@@ -1,0 +1,33 @@
+{
+  "archive": "C:\\Users\\rando\\_MK163\\_inbox\\AERA_Catalogue_Replacement_2026-12-05.zip",
+  "sha256": "a3fa60025a5e5e2e0c436bbe8113c9a34b2241896e53e142c5f51d8132a9d774",
+  "baseline": "dfdc85142fa673691bcb8a93f38d9f5a8e44eb3b",
+  "files": {
+    "OPEN.md": {
+      "sha256": "a63524679f9ba907f1234ae4bcff708e54d0abbe107589ffa22270cf74db00a7",
+      "bytes": 1448
+    },
+    "REALM_AND_RULES.md": {
+      "sha256": "a15bc974e66b00404a77ff7a14d23f22e12f40ae30f3f05bcb486c25e298f368",
+      "bytes": 4396
+    },
+    "SHAPINGS_MASTER.csv": {
+      "sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+      "bytes": 48778
+    },
+    "VALIDATION.md": {
+      "sha256": "fef11109471a943dfb25acf95b2e9acd4460d37670023d2fff162f119a77e278",
+      "bytes": 162
+    },
+    "executable.md": {
+      "sha256": "e9aa4d426939cfc3671831878c2c382b3eb14624cc94ff9c0eb338d53fa6bc31",
+      "bytes": 2536
+    }
+  },
+  "retired_catalogue": {
+    "path": "L1\\SHAPINGS\\SHAPINGS_MASTER.csv",
+    "commit": "dfdc85142fa673691bcb8a93f38d9f5a8e44eb3b",
+    "sha256": "4e7d13925b024f679aca369a08a8ca2b064b4794cde3654431e28bee531edab3",
+    "bytes": 1943317
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "scope": "Historical upstream-reconciliation-001 package reconstructed from pinned baseline blobs; not the new schema",
+  "baseline": "dfdc85142fa673691bcb8a93f38d9f5a8e44eb3b",
+  "original_validator_unchanged": true,
+  "output": "PASS: hashes, 1245 unique records, 65 columns, basin distribution, CSR, single master CSV, byte preservation",
+  "frozen_chromatic_validator": "Release-specific assertions not applicable; link checker reused by current validator"
+}

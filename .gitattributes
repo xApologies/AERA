@@ -12,3 +12,7 @@
 # Preserve the author-supplied catalogue bytes, including CRLF line endings.
 L1/SHAPINGS/SHAPINGS_MASTER.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 provenance/upstream-reconciliation-001/package/validate.py text eol=lf
+
+# Preserve all December 5 source bytes; the active master remains byte-identical.
+provenance/catalogue-replacement-2026-12-05/sources/** -text -whitespace
+L1/SHAPINGS/SHAPINGS_MASTER.csv -text -whitespace

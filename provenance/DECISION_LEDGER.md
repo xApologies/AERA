@@ -68,3 +68,13 @@ Source: author's AERA_UPSTREAM_RECONCILIATION_001_CLEAN package and pinned, prev
 - UR-004: trained White Awakened may use six closed normalized `aen` rings for singular White Genesis Collapse. Mastery does not vary recursion depth. Approximately 17-hour baseline is a design benchmark, 11–13-hour combat example is illustrative; no coefficients, invulnerability or Card compatibility added.
 - UR-005/006: recover compatible CSR O/Y/B/V supply and expedition deltas. Existing PSSP, global operational Card exclusivity, fatigue, Dimensional Ring inheritance reassignment and source authority remain intact; MK163 prices/possessions stay scoped.
 - UR-007–011 and other candidate areas remain audit backlog, without canonical promotion. The earlier MK163-only Genesis Systems author package remains unapplied to AERA. No external repository, L0, L3/L4, constitution, prophecy, existing biology, original source asset or unrelated historical record is changed.
+
+## Catalogue replacement — 2026-12-05
+
+Source: author-supplied AERA_Catalogue_Replacement_2026-12-05.zip and request to execute its instructions. [Integration and reverse semantic audit](catalogue-replacement-2026-12-05/INTEGRATION_REPORT.md); [original decisions](catalogue-replacement-2026-12-05/sources/REALM_AND_RULES.md).
+
+- Replace UR-003's active 1,245-row/65-column catalogue with the supplied 328-row/11-column standard catalogue. Preserve the retired commit/hash, legacy equivalence crosswalk, historical narratives and pricing. No old creature permutations or character overrides remain active.
+- Red Dragons: Dimensional Geometry and Chirality, third specialization OPEN. Orange Vaelith: Coherence and Decoherence only, restoration under Coherence; no separate Regeneration/Rebirth. Yellow Primordials: Resonance and Elemental Transduction moved from Red, no redundant Structural Augmentation. Green Resolution unchanged; Blue Genesis Expression; Violet direct Genesis Field Topology. Optional population status and separate L0 structures remain.
+- Fourteen architecture ranks; ordinary standard 2–5 basins; exactly four rank-five/six-basin Primes; proposed variants remain working defaults. Engineered reductions, interface quality, rank and energy draw remain distinct. Chirality manufacture prohibited; native enforcement/composite legality OPEN.
+- Fire Orb ROB and Genesis Shield OYGB supersede conflicting old configurations; Beam YG and CSR OYBV retained under local replacement IDs. No MK163 character reductions or prices become standard AERA records.
+- Earlier decisions below/above retain historical scope where superseded. No Resolution, constitution, L0, prophecy, character/story history or external repository is changed.

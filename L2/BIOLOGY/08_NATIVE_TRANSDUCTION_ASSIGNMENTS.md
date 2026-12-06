@@ -1,27 +1,29 @@
-# Chromatic native Transduction assignments — author decision 2026-11-23
+# Chromatic native Transduction assignments — author decision 2026-12-05
 
-**Scope:** AERA optional inhabited-realm realization / MK163 six chromatic native populations. **Humans excluded.** This is a race-level allocation of native capabilities, not a revision to the universal L1 operation categories, the six L0 chromatic basins, or the seven prophecies.
+**Scope:** AERA optional inhabited-realm realization / selected six chromatic native populations. **Humans excluded.** This is a race-level allocation of native capabilities, not a revision to the six L0 chromatic basins, protected Resolution, or the seven prophecies. It supersedes the November 8 Red Elemental assignment and November 23 allocation only in the explicit scopes below. MK163 and other narrative repositories are not modified by this AERA update.
 
-| Realm | Native race | Established primary structural specialization | Native capability allocation after author revision |
+| Realm | Native race | Established primary structural specialization | Current native capability allocation |
 | --- | --- | --- | --- |
-| Red | Dragons | Chirality | **Elemental Transduction**, **Dimensional Geometry** (including CSR flight), **Chirality** |
-| Orange | Vaelith | Topology | Existing persistent topology, coherence/decoherence, regeneration and restorative focus **unchanged** |
-| Yellow | Primordials | Persistence | **Resonance**, moved out of the Dragon native list |
+| Red | Dragons | Chirality | **Dimensional Geometry** (including CSR flight), **Chirality**; third specialization **OPEN** |
+| Orange | Vaelith | Topology | **Coherence and Decoherence only**; restoration, including lost-limb restoration, belongs to Coherence |
+| Yellow | Primordials | Persistence | **Resonance and Elemental Transduction**; Elemental Transduction moves from Red |
 | Green | Sprites | Resolution | Existing admissible-potential realization and collective recursion **unchanged** |
-| Blue | Leviathans | Bandwidth | **Genesis Expression**, moved out of the Dragon native list |
-| Violet | Unicorns | Genesis Field | **Genesis Field Topology**, moved out of the Dragon native list |
+| Blue | Leviathans | Bandwidth | **Genesis Expression**, including all fourteen architectures and Genesis Flight |
+| Violet | Unicorns | Genesis Field | **Genesis Field Topology**: direct field weaving, not an individual catalogue Shaping |
 
 ## Interpretive boundaries
 
-- Dragons now have **three**, not six, listed native capabilities. Do not describe Genesis Field Topology, Genesis Expression or Resonance as Dragon-native capabilities under this allocation. Individual ability and mastery remain limited by skill and energy; the allocation does not make every Dragon master all three.
-- The Primordials' Resonance allocation does **not** erase their Persistence specialization. Likewise Leviathan Bandwidth and Unicorn Genesis Field remain primary structural emphases.
-- Vaelith and Sprite mechanisms and established healing/restoration descriptions are retained without alteration.
-- The universal L1 operational taxonomy remains available across the framework; this document specifies native racial allocation for the selected inhabited-realm realization, **not** an absolute metaphysical prohibition on other forms of Transduction.
-- The prophecy crosswalk remains unchanged. Leviathan association with III Borrowed Hours is weak/interpretive and **does not establish time manipulation**.
-- Exact spells, quantitative capacities and additional racial magical repertoires remain OPEN unless established elsewhere.
+- Dragons have two selected native specializations and a third **OPEN** slot. Do not restore Elemental Transduction, Genesis Field Topology, Genesis Expression or Resonance to their native list. Individual ability and mastery remain limited by skill and energy; allocation does not grant automatic mastery.
+- Regeneration and Rebirth are removed as separate Orange native disciplines. Vaelith repair and restoration remain under Coherence; their living-network anatomy, energetic reproduction and original visuals remain. Do not infer immortality, resurrection or a new reproduction mechanism.
+- Structural Augmentation is not a separate Yellow discipline; maintained personal augmentation belongs to Resonance. Natural Primordial biology remains distinct from the catalogue's artificial miniature summoned manifestations.
+- The Primordials' new allocation does **not** erase Persistence. Likewise Leviathan Bandwidth and Unicorn Genesis Field remain primary structural emphases. No native population is limited to using its realm-color energy basin; energy basins are not magical schools.
+- Chirality as operational void magic concerns existence/nonexistence and unmaking; standalone Chirality Cards and Bindings may not be manufactured. Composite Resonance legality and native Dragon enforcement remain **OPEN**; do not extend the prohibition by inference.
+- The universal L1 operational taxonomy remains available across the framework; this document specifies the selected native allocation, **not** an absolute metaphysical prohibition on other forms of Transduction.
+- The prophecy crosswalk is unchanged. Leviathan association with III Borrowed Hours is weak/interpretive and **does not establish time manipulation**. Protected Sprite/Resolution mechanics are unchanged.
+- Exact capacities and additional repertoires remain OPEN unless established elsewhere. [Catalogue authority](../../L1/SHAPINGS/AUTHORITY_AND_OPEN.md) distinguishes current working defaults from author-locked selections.
 
 ## Provenance
 
-Author's explicit 2026-11-23 decision: remove Genesis Field Topology, Genesis Expression and Resonance from Dragons; move them to Unicorns, Leviathans and Primordials respectively. Retain Dragon Elemental Transduction, Dimensional Geometry and Chirality.
+The supplied [December 5 rules](../../provenance/catalogue-replacement-2026-12-05/sources/REALM_AND_RULES.md) and [OPEN decisions](../../provenance/catalogue-replacement-2026-12-05/sources/OPEN.md) govern this scoped amendment. The [November 23 source audit](../../provenance/chromatic-native-2026-11-23/SEMANTIC_AUDIT.md) and [November 8 original correction](../../provenance/vaen-dual-2026-11-08/sources/02_AERA/02_RED_REALM_ELEMENTAL_TRANSDUCTION_CORRECTION.md) remain historical evidence; neither older Red Elemental assignment overrides this replacement.
 
-Related sources: `L2/BIOLOGY/00_READ_FIRST.md`, `L1/OPERATIONS.md`, `L2/BIOLOGY/01_VAELITH.md`, `L2/BIOLOGY/02_SPRITES.md`, `L2/BIOLOGY/07_VAELITH_PROPHECY_CROSSWALK.md`. The source documents' older descriptions are preserved where historical; this newer explicit decision governs only its stated scope.
+Related owners: [current denizens](00_READ_FIRST.md), [operations](../../L1/OPERATIONS.md), [Vaelith](01_VAELITH.md), [Sprites](02_SPRITES.md), and [prophecy crosswalk](07_VAELITH_PROPHECY_CROSSWALK.md).

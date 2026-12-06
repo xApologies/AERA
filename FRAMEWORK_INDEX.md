@@ -72,14 +72,14 @@ Read [L2/LANGUAGE/AE_AI_NAMING_CONVENTION.md](L2/LANGUAGE/AE_AI_NAMING_CONVENTIO
 
 The [Aenith / Aineth / Ain lexicon](L2/LANGUAGE/AENITH_AINETH_AIN.md) locks the enchanted object, enchanting process and individual enchantment terms. Its AE/AI relationship is specific to this family; existing Enchanting mechanics and the optional naming convention remain intact.
 
-## Natural vaen and optional Red Realm expression
+## Natural vaen and current native capabilities
 
-[Genesis expression versus vaen identity](L2/ALCHEMY_VAEN.md); [Elemental Transduction in the optional Red Realm](L2/BIOLOGY/00_READ_FIRST.md). Distinguish a realm’s expression from an individual Dragon’s specialization and from the generic L1 taxonomy.
+[Genesis expression versus vaen identity](L2/ALCHEMY_VAEN.md); [December 5 native assignments](L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md). Elemental Transduction is now Yellow/Primordial; Red/Dragon keeps Dimensional Geometry and Chirality with a third specialization OPEN. Orange restoration belongs to Coherence. Distinguish native allocations from structural emphases, energy colors and the generic L1 taxonomy; protected Resolution is unchanged.
 
 ## Upstream reconciliation — 2026-11-25
 
 - [White Genesis Collapse](L1/NEUROGENESIS/05_WHITE_GENESIS_COLLAPSE.md) and [bodily augmentation](L1/NEUROGENESIS/06_BODILY_AUGMENTATION.md) — distinct trained applications with unchanged foundations.
-- [Single Shaping master catalogue](L1/SHAPINGS/README.md) and [authority/open records](L1/SHAPINGS/AUTHORITY_AND_OPEN.md) — 1,245 byte-preserved records; source status is not blanket canonical promotion.
+- [Single Shaping master catalogue](L1/SHAPINGS/README.md) and [authority/open records](L1/SHAPINGS/AUTHORITY_AND_OPEN.md) — current 328-row replacement; prior 1,245-row source catalogue is historical. Proposed current defaults are not blanket historical author approval.
 - [Binding supply and CSR](L1/INTERFACES/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md) — shared O/Y/B/V requirements, distinct Binding bandwidth and Card exclusivity.
 - [Enhanced weapons](L2/TECHNOLOGY/GENESIS_ENHANCED_WEAPONS.md) and [expedition equipment](L2/TECHNOLOGY/CSR_AND_DIMENSIONAL_EXPEDITION_EQUIPMENT.md) — optional L2 applications, with engineering and local economics qualified.
 - [Integration report and remaining audit backlog](provenance/upstream-reconciliation-001/INTEGRATION_REPORT.md).

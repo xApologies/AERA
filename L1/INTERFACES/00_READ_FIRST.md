@@ -15,3 +15,9 @@ Read the companion source and mechanism files. All mechanisms are fictional Laye
 ## Reconciled applications — 2026-11-25
 
 Read [Binding supply and CSR](05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md) for the shared O/Y/B/V requirement and source-qualified logistics, [White Genesis Collapse](../NEUROGENESIS/05_WHITE_GENESIS_COLLAPSE.md) for six-ring access with no active operational Cards, and the [catalogue authority notes](../SHAPINGS/AUTHORITY_AND_OPEN.md) before using individual catalogue records.
+
+## Current standard catalogue — 2026-12-05
+
+The [2026-12-05 catalogue replacement](../../provenance/catalogue-replacement-2026-12-05/INTEGRATION_REPORT.md) supplies 328 standard Shapings, not character loadouts or another interface. Rank 1–5 is the power/pricing classification; interface quality, basin count and actual energy draw are separate. Ordinary standard entries require 2–5 distinct chromatic basins; the four standard Primes require all six and Rank 5. White is superposition, not a seventh basin. `vaen`-assisted Bindings and advanced Cardsmithing may reduce an operation's required active basin set; a Prime may reach four or exceptionally three, without a guaranteed reduction or new standard catalogue row. An active Card still exclusively occupies its actual required personal basins across every interface.
+
+Standalone Chirality is forbidden void magic; no Chirality Card or Binding may be manufactured. The catalogue records those operations without authorizing those interfaces. Composite Resonance legality and enforcement for native Dragons remain OPEN, so the prohibition is not extended to them by inference. Consult the [catalogue authority notes](../SHAPINGS/AUTHORITY_AND_OPEN.md) for working defaults and remaining decisions.

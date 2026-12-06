@@ -18,5 +18,9 @@ The Seven Prophecies are foundational descriptions of magic's operations and con
 
 - [White Genesis Collapse](NEUROGENESIS/05_WHITE_GENESIS_COLLAPSE.md) — trained six-ring normalization, singular recursion and cumulative fatigue; active operational Cards are incompatible.
 - [Bodily augmentation](NEUROGENESIS/06_BODILY_AUGMENTATION.md) — temporary body-anchored Transduction, distinct from Collapse and equipment enchantment.
-- [Shaping master catalogue](SHAPINGS/README.md) and [record authority](SHAPINGS/AUTHORITY_AND_OPEN.md) — one byte-preserved catalogue, source statuses and unresolved records retained.
+- [Shaping master catalogue](SHAPINGS/README.md) and [record authority](SHAPINGS/AUTHORITY_AND_OPEN.md) — the 2026-12-05 replacement supplies 328 standard operations; old catalogue identities/prices remain historical and proposed assignments remain working defaults.
 - [Binding supply and CSR](INTERFACES/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md) — O/Y/B/V requirements, source-qualified flight endurance and distinct capacity constraints.
+
+## Current catalogue — 2026-12-05
+
+The standard catalogue separates Shaping rank 1–5 from interface quality, basin count and actual draw. Read its [legacy ID crosswalk](SHAPINGS/LEGACY_ID_CROSSWALK.csv) before resolving old references. Ordinary standard entries use 2–5 basins; four Rank-5 Primes use all six. Qualified `vaen`/Cardsmithing reductions do not create new standard rows or bypass Card exclusivity. No standalone Chirality Card or Binding manufacture is authorized; native Dragon enforcement and composite Resonance legality remain OPEN. Protected Resolution and the four distinct framework classifications remain unchanged.

@@ -1,0 +1,281 @@
+{
+  "baseline": "dfdc85142fa673691bcb8a93f38d9f5a8e44eb3b",
+  "tracked_text_files_scanned": 207,
+  "reference_files": [
+    {
+      "file": "L1/INTERFACES/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md",
+      "scope": "formerly active reference reconciled in current document",
+      "ids": [
+        {
+          "legacy_id": "DG-0031",
+          "replacement_id": "AERA-S-0188",
+          "disposition": "VERIFIED_EQUIVALENT"
+        }
+      ],
+      "result": "Mapped CSR uses current ID; obsolete pending IDs and source catalogue are now explicitly historical/retired."
+    },
+    {
+      "file": "L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "scope": "formerly active reference reconciled in current document",
+      "ids": [
+        {
+          "legacy_id": "DG-0031",
+          "replacement_id": "AERA-S-0188",
+          "disposition": "VERIFIED_EQUIVALENT"
+        },
+        {
+          "legacy_id": "GE-0598",
+          "replacement_id": "",
+          "disposition": "RETIRED_NO_VERIFIED_EQUIVALENT"
+        },
+        {
+          "legacy_id": "GE-0599",
+          "replacement_id": "",
+          "disposition": "RETIRED_NO_VERIFIED_EQUIVALENT"
+        },
+        {
+          "legacy_id": "PE-001",
+          "replacement_id": "AERA-S-0325",
+          "disposition": "IDENTITY_ONLY"
+        },
+        {
+          "legacy_id": "PE-002",
+          "replacement_id": "AERA-S-0326",
+          "disposition": "IDENTITY_ONLY"
+        },
+        {
+          "legacy_id": "PE-003",
+          "replacement_id": "AERA-S-0328",
+          "disposition": "IDENTITY_ONLY"
+        },
+        {
+          "legacy_id": "SE-0133",
+          "replacement_id": "",
+          "disposition": "RETIRED_NO_VERIFIED_EQUIVALENT"
+        }
+      ],
+      "result": "Mapped CSR uses current ID; obsolete pending IDs and source catalogue are now explicitly historical/retired."
+    },
+    {
+      "file": "L1/SHAPINGS/README.md",
+      "scope": "formerly active reference reconciled in current document",
+      "ids": [
+        {
+          "legacy_id": "DG-0031",
+          "replacement_id": "AERA-S-0188",
+          "disposition": "VERIFIED_EQUIVALENT"
+        }
+      ],
+      "result": "Mapped CSR uses current ID; obsolete pending IDs and source catalogue are now explicitly historical/retired."
+    },
+    {
+      "file": "NEXT_THREAD_HANDOFF.md",
+      "scope": "formerly active reference reconciled in current document",
+      "ids": [
+        {
+          "legacy_id": "GE-0598",
+          "replacement_id": "",
+          "disposition": "RETIRED_NO_VERIFIED_EQUIVALENT"
+        },
+        {
+          "legacy_id": "GE-0599",
+          "replacement_id": "",
+          "disposition": "RETIRED_NO_VERIFIED_EQUIVALENT"
+        }
+      ],
+      "result": "Mapped CSR uses current ID; obsolete pending IDs and source catalogue are now explicitly historical/retired."
+    },
+    {
+      "file": "provenance/DECISION_LEDGER.md",
+      "scope": "historical",
+      "ids": [
+        {
+          "legacy_id": "GE-0598",
+          "replacement_id": "",
+          "disposition": "RETIRED_NO_VERIFIED_EQUIVALENT"
+        },
+        {
+          "legacy_id": "GE-0599",
+          "replacement_id": "",
+          "disposition": "RETIRED_NO_VERIFIED_EQUIVALENT"
+        },
+        {
+          "legacy_id": "PE-001",
+          "replacement_id": "AERA-S-0325",
+          "disposition": "IDENTITY_ONLY"
+        }
+      ]
+    },
+    {
+      "file": "provenance/upstream-reconciliation-001/INTEGRATION_REPORT.md",
+      "scope": "historical",
+      "ids": [
+        {
+          "legacy_id": "DG-0031",
+          "replacement_id": "AERA-S-0188",
+          "disposition": "VERIFIED_EQUIVALENT"
+        },
+        {
+          "legacy_id": "GE-0598",
+          "replacement_id": "",
+          "disposition": "RETIRED_NO_VERIFIED_EQUIVALENT"
+        },
+        {
+          "legacy_id": "GE-0599",
+          "replacement_id": "",
+          "disposition": "RETIRED_NO_VERIFIED_EQUIVALENT"
+        },
+        {
+          "legacy_id": "PE-001",
+          "replacement_id": "AERA-S-0325",
+          "disposition": "IDENTITY_ONLY"
+        },
+        {
+          "legacy_id": "SE-0133",
+          "replacement_id": "",
+          "disposition": "RETIRED_NO_VERIFIED_EQUIVALENT"
+        }
+      ]
+    },
+    {
+      "file": "provenance/upstream-reconciliation-001/package/validate.py",
+      "scope": "historical",
+      "ids": [
+        {
+          "legacy_id": "DG-0031",
+          "replacement_id": "AERA-S-0188",
+          "disposition": "VERIFIED_EQUIVALENT"
+        }
+      ]
+    },
+    {
+      "file": "provenance/upstream-reconciliation-001/sources/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md",
+      "scope": "historical",
+      "ids": [
+        {
+          "legacy_id": "DG-0031",
+          "replacement_id": "AERA-S-0188",
+          "disposition": "VERIFIED_EQUIVALENT"
+        }
+      ]
+    }
+  ],
+  "retired_internal_dependencies": [
+    {
+      "legacy_id": "PE-001",
+      "references": [
+        "GE-0042",
+        "GE-0043",
+        "GE-0444",
+        "GE-0528",
+        "GF-0038",
+        "GF-0044",
+        "GF-0045"
+      ],
+      "scope": "retired catalogue internal dependencies; no recipe migration"
+    },
+    {
+      "legacy_id": "PE-002",
+      "references": [
+        "GF-0005",
+        "GF-0044",
+        "GF-0045",
+        "GF-0048",
+        "PT-0001",
+        "PT-0002",
+        "PT-0003"
+      ],
+      "scope": "retired catalogue internal dependencies; no recipe migration"
+    },
+    {
+      "legacy_id": "PE-003",
+      "references": [
+        "GE-0537",
+        "GF-0045",
+        "GF-0082",
+        "RS-0006",
+        "RS-0012",
+        "RS-0018",
+        "RS-0019",
+        "RS-0027",
+        "RS-0042"
+      ],
+      "scope": "retired catalogue internal dependencies; no recipe migration"
+    },
+    {
+      "legacy_id": "PE-004",
+      "references": [
+        "DG-0010",
+        "DG-0011",
+        "DG-0028",
+        "DG-0031",
+        "GF-0044",
+        "GF-0045"
+      ],
+      "scope": "retired catalogue internal dependencies; no recipe migration"
+    },
+    {
+      "legacy_id": "PE-005",
+      "references": [
+        "CH-0003",
+        "CH-0015",
+        "CH-0027",
+        "CH-0045",
+        "GF-0044",
+        "GF-0045"
+      ],
+      "scope": "retired catalogue internal dependencies; no recipe migration"
+    },
+    {
+      "legacy_id": "PE-006",
+      "references": [
+        "GE-0047",
+        "GE-0050",
+        "GE-0056",
+        "GE-0196",
+        "GF-0044",
+        "GF-0045"
+      ],
+      "scope": "retired catalogue internal dependencies; no recipe migration"
+    },
+    {
+      "legacy_id": "PE-007",
+      "references": [
+        "GE-0167",
+        "GE-0176",
+        "GE-0236",
+        "GE-0477",
+        "GF-0044",
+        "GF-0045"
+      ],
+      "scope": "retired catalogue internal dependencies; no recipe migration"
+    },
+    {
+      "legacy_id": "PE-008",
+      "references": [
+        "GE-0390",
+        "GE-0392",
+        "GE-0396",
+        "GE-0532",
+        "GF-0044",
+        "GF-0045"
+      ],
+      "scope": "retired catalogue internal dependencies; no recipe migration"
+    },
+    {
+      "legacy_id": "PE-009",
+      "references": [
+        "GE-0027",
+        "GE-0029",
+        "GE-0033",
+        "GE-0491",
+        "GF-0044",
+        "GF-0045"
+      ],
+      "scope": "retired catalogue internal dependencies; no recipe migration"
+    }
+  ],
+  "mapped_identities": 15,
+  "retired_without_verified_equivalent": 1230,
+  "limits": "Tracked AERA text/structured sources only; binary documents and external repositories are not rewritten. Retired references are reported, not guessed."
+}

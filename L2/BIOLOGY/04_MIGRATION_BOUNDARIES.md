@@ -10,7 +10,7 @@
 
 ## Proposed alternative under workshop
 - Black Sprite crystal instead of Phoenix Egg for first Binding, containing a suspended rainbow Black Sprite.
-- New AERA Orange default Vaelith with Coherence/Decoherence/Rebirth.
+- Current AERA Orange default Vaelith with **Coherence/Decoherence only** under the [December 5 native assignment](08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md). The earlier Rebirth proposal is retired; applying the changed population to MK231 remains a separate story decision.
 - Green default Sprite collective with Kitsune-derived potential realization.
 - How Kira's first magical capability, healing, chronology, Black prophecy trigger, and six companions are revised is OPEN.
 - Do not apply this package to `xApologies/MK231`; author has requested **AERA** update only.

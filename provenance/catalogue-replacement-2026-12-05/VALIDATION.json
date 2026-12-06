@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "mode": "staged",
+  "checks": 2754,
+  "failures": [],
+  "baseline": "dfdc85142fa673691bcb8a93f38d9f5a8e44eb3b",
+  "changed_files": {
+    "M": 25,
+    "A": 18
+  },
+  "baseline_files_preserved": 223,
+  "untouched_baseline_files": 198,
+  "markdown_links_checked": 652,
+  "new_broken_links": [],
+  "preexisting_broken_links": [],
+  "legacy_identities_mapped": 15,
+  "retired_without_verified_equivalent": 1230,
+  "source_files_verified": 5,
+  "protected_resolution_and_constitutions": "UNCHANGED"
+}

@@ -20,3 +20,8 @@ Sources:
 ## Recovered basin-supply clarification
 
 The [2026-11-17 CSR source reconciliation](05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md) adds O/Y/B/V supply, conditional shared-basin Binding/native concurrency and finite White-superposed emergency supply. The existing 60% allocation remains illustrative, including OPEN accounting for access Bindings. These additions preserve identity resolution, PSSP and persistent installed bandwidth.
+
+
+## Catalogue manufacture boundary — 2026-12-05
+
+The [current catalogue](../SHAPINGS/README.md) defines standard configurations, with `vaen`-assisted reductions possible but not guaranteed; the [supply owner](05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md) distinguishes these from bandwidth and Card exclusivity. No standalone Chirality Binding or Card may be manufactured. Composite Resonance legality and native Dragon enforcement remain OPEN. A recorded operation is not automatic manufacture authorization, and no rank/quality/basin pricing formula is inferred.

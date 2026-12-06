@@ -1,0 +1,7 @@
+# Explicit provisional decisions
+- Newly assigned basin colors are design defaults, not mathematical derivations. Rank 2 summons now use corresponding individual ability basin sets as a provisional assignment, not universal supply law. Higher summon variants use provisional rank-group sets; review diversity independently of rank. No claim of author approval for these newly completed assignments.
+- Magma Shard contradictory prior wording; Ring/Wave not explicitly confirmed. Only Orb/Projectile active pending clarification.
+- Spatial Lock provisional; preserve existing civilization locking separately. Coherence/Decoherence Prime repertoires proposed, not locked. Summon energy supply/sustain and exact costs open.
+- Individual metal enumeration uses conventional metallic element symbols; common OG pair proposed, disputed superheavy classifications and material compatibility require review. General OGB proposed; universal five replaces historical six as working default. Mercury elemental manipulation and Hg metal-specific operation distinct scope; review alias if necessary.
+- New IDs are local replacement IDs, not verified historical crosswalk. Full historical dependency crawl and repository validation delegated to Codex. No repository write performed in this chat.
+- Prior audit total 132 counted metal families rather than concrete rows; use actual CSV counts. Resolution protected, not expanded. Third Dragon specialization open.

@@ -1,0 +1,1246 @@
+legacy_id,legacy_name,replacement_id,replacement_name,disposition,scope
+PT-0001,Coherence Field,AERA-S-0199,Coherence Field,VERIFIED_EQUIVALENT,Same bounded Coherence Field function
+PT-0002,Directed Coherence,AERA-S-0197,Directed Coherence,VERIFIED_EQUIVALENT,Same directed single-target restoration
+PT-0003,Persistent Coherence,AERA-S-0200,Coherence Anchor,SCOPED_FUNCTIONAL_EQUIVALENT,Old mechanism explicitly anchors restoration over time; no prices or duration imported
+PT-0004,Decoherence Field,AERA-S-0204,Decoherence Field,VERIFIED_EQUIVALENT,Same bounded Decoherence Field function
+PT-0005,Directed Decoherence,AERA-S-0202,Directed Decoherence,VERIFIED_EQUIVALENT,Same directed single-target destabilization
+PT-0006,Persistent Decoherence,AERA-S-0205,Decoherence Anchor,SCOPED_FUNCTIONAL_EQUIVALENT,Old mechanism explicitly anchors degradation over time; no prices or duration imported
+DG-0001,Expanded Adjacency Bridge,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0002,Expanded Compression Corridor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0003,Expanded Directional Bias,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0004,Expanded Expansion Pocket,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0005,Expanded Geometric Cage,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0006,Expanded Landing Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0007,Expanded Orientation Lock,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0008,Expanded Relative Distance Bias,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0009,Expanded Rotation Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0010,Expanded Spatial Anchor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0011,Expanded Spatial Exclusion,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0012,Expanded Spatial Shear,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0013,Expanded Spatial Step,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0014,Expanded Trajectory Bias,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0015,Expanded Vector Redirect,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0016,Focused Adjacency Bridge,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0017,Focused Compression Corridor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0018,Focused Directional Bias,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0019,Focused Expansion Pocket,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0020,Focused Geometric Cage,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0021,Focused Landing Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0022,Focused Orientation Lock,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0023,Focused Relative Distance Bias,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0024,Focused Rotation Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0025,Focused Spatial Anchor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0026,Focused Spatial Exclusion,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0027,Focused Spatial Shear,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0028,Focused Spatial Step,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0029,Focused Trajectory Bias,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0030,Focused Vector Redirect,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+DG-0031,Continuous Spatial Resolution (CSR),AERA-S-0188,CSR Flight,VERIFIED_EQUIVALENT,Continuous spatial resolution flight and OYBV
+GF-0001,Expanded Anchor Map,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0002,Expanded Bandwidth Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0003,Expanded Basin Load Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0004,Expanded Binding Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0005,Expanded Coherence Diagnostic,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0006,Expanded Egress Map,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0007,Expanded Event Residue Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0008,Expanded Field Gradient Sense,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0009,Expanded Field Occlusion Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0010,Expanded Formation Map,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0011,Expanded Genesis Sight,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0012,Expanded Hazard Resolve,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0013,Expanded Identity Signature,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0014,Expanded Ingress Map,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0015,Expanded Motion Forecast,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0016,Expanded Range Map,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0017,Expanded Structural Weakness Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0018,Expanded Intercept Resolve,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0019,Expanded Transduction Trace,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0020,Expanded Velis Survey,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0021,Focused Anchor Map,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0022,Focused Bandwidth Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0023,Focused Basin Load Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0024,Focused Binding Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0025,Focused Coherence Diagnostic,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0026,Focused Egress Map,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0027,Focused Event Residue Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0028,Focused Field Gradient Sense,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0029,Focused Field Occlusion Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0030,Focused Formation Map,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0031,Focused Genesis Sight,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0032,Focused Hazard Resolve,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0033,Focused Identity Signature,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0034,Focused Ingress Map,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0035,Focused Motion Forecast,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0036,Focused Range Map,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0037,Focused Structural Weakness Read,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0038,Focused Intercept Resolve,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0039,Focused Transduction Trace,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0040,Focused Velis Survey,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0041,Basin Shedding,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0042,Burst Manifest,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0043,Command Relay,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0044,Conditional Command,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0045,Deep Manifest,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0046,Dismiss,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0047,Emergency Collapse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0048,Escort Command,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0049,Extraction Carry,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0050,Formation Link,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0051,Guard Command,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0052,Harrier Command,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0053,Hold Position,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0054,Hunt Command,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0055,Intercept Command,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0056,Leash Boundary,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0057,Light Manifest,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0058,Linked Sustain,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0059,Manifestation Audit,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0060,Pack Link,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0061,Parallel Focus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0062,Patrol Loop,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0063,Persistence Anchor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0064,Priority Stack,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0065,Range Anchor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0066,Recall,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0067,Reconstitute,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0068,Remote Manifest,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0069,Reserve Feed,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0070,Return Route,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0071,Return on Fatigue,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0072,Sacrificial Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0073,Safe Dismissal,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0074,Scout Relay,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0075,Search Command,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0076,Shared Hearing,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0077,Shared Sight,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0078,Silent Command,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0079,Slow Manifest,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0080,Split Focus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0081,Summon Amplify,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0082,Summon Barrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0083,Summon Coherence,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0084,Summon Dampen,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0085,Summon Handoff,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0086,Summon Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0087,Target Share,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0088,Shared Intercept Resolve,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0089,Track Command,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GF-0090,Waypoint Lattice,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0001,Forking Acoustic Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0002,Single Acoustic Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0003,Burst Acoustic Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0004,Channeled Acoustic Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0005,Implosive Acoustic Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0006,Outward Acoustic Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0007,Mobile Acoustic Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0008,Static Acoustic Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0009,Focused Acoustic Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0010,Sweeping Acoustic Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0011,Piercing Acoustic Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0012,Staged Acoustic Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0013,Controlled Acoustic Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0014,Detonating Acoustic Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0015,Overcharged Acoustic Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0016,Released Acoustic Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0017,Contracting Acoustic Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0018,Expanding Acoustic Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0019,Repeating Acoustic Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0020,Single-Front Acoustic Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0021,Forking Atmospheric Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0022,Single Atmospheric Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0023,Burst Atmospheric Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0024,Channeled Atmospheric Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0025,Implosive Atmospheric Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0026,Outward Atmospheric Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0027,Mobile Atmospheric Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0028,Static Atmospheric Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0029,Focused Atmospheric Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0030,Sweeping Atmospheric Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0031,Piercing Atmospheric Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0032,Staged Atmospheric Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0033,Controlled Atmospheric Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0034,Detonating Atmospheric Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0035,Overcharged Atmospheric Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0036,Released Atmospheric Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0037,Contracting Atmospheric Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0038,Expanding Atmospheric Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0039,Repeating Atmospheric Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0040,Single-Front Atmospheric Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0041,Barrier Dome,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0042,Barrier Plane,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0043,Genesis Beam,AERA-S-0013,Genesis Beam,VERIFIED_EQUIVALENT,Same beam function and YG
+GE-0044,Forking Combustion Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0045,Single Combustion Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0046,Burst Combustion Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0047,Channeled Combustion Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0048,Implosive Combustion Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0049,Outward Combustion Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0050,Mobile Combustion Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0051,Static Combustion Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0052,Focused Combustion Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0053,Sweeping Combustion Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0054,Piercing Combustion Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0055,Staged Combustion Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0056,Controlled Combustion Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0057,Detonating Combustion Orb,AERA-S-0034,Fire Orb,AUTHOR_SUPERSESSION,Fireball identity; ROY replaced by ROB
+GE-0058,Overcharged Combustion Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0059,Released Combustion Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0060,Contracting Combustion Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0061,Expanding Combustion Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0062,Repeating Combustion Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0063,Single-Front Combustion Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0064,Forking Copper Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0065,Single Copper Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0066,Burst Copper Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0067,Channeled Copper Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0068,Implosive Copper Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0069,Outward Copper Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0070,Mobile Copper Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0071,Static Copper Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0072,Focused Copper Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0073,Sweeping Copper Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0074,Piercing Copper Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0075,Staged Copper Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0076,Controlled Copper Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0077,Detonating Copper Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0078,Overcharged Copper Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0079,Released Copper Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0080,Contracting Copper Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0081,Expanding Copper Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0082,Repeating Copper Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0083,Single-Front Copper Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0084,Bear Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0085,Bear Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0086,Bear Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0087,Bear Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0088,Bear Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0089,Beetle Swarm Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0090,Beetle Swarm Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0091,Beetle Swarm Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0092,Beetle Swarm Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0093,Beetle Swarm Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0094,Drake Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0095,Drake Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0096,Drake Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0097,Drake Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0098,Drake Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0099,Falcon Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0100,Falcon Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0101,Falcon Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0102,Falcon Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0103,Falcon Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0104,Hound Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0105,Hound Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0106,Hound Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0107,Hound Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0108,Hound Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0109,Leviathan Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0110,Leviathan Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0111,Leviathan Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0112,Leviathan Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0113,Leviathan Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0114,Moth Swarm Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0115,Moth Swarm Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0116,Moth Swarm Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0117,Moth Swarm Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0118,Moth Swarm Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0119,Raptor Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0120,Raptor Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0121,Raptor Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0122,Raptor Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0123,Raptor Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0124,Serpent Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0125,Serpent Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0126,Serpent Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0127,Serpent Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0128,Serpent Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0129,Spider Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0130,Spider Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0131,Spider Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0132,Spider Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0133,Spider Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0134,Stag Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0135,Stag Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0136,Stag Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0137,Stag Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0138,Stag Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0139,Wolf Manifestation — Breaker,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0140,Wolf Manifestation — Carrier,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0141,Wolf Manifestation — Guard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0142,Wolf Manifestation — Hunter,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0143,Wolf Manifestation — Scout,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0144,Forking Cryogenic Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0145,Single Cryogenic Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0146,Burst Cryogenic Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0147,Channeled Cryogenic Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0148,Implosive Cryogenic Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0149,Outward Cryogenic Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0150,Mobile Cryogenic Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0151,Static Cryogenic Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0152,Focused Cryogenic Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0153,Sweeping Cryogenic Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0154,Piercing Cryogenic Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0155,Staged Cryogenic Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0156,Controlled Cryogenic Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0157,Detonating Cryogenic Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0158,Overcharged Cryogenic Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0159,Released Cryogenic Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0160,Contracting Cryogenic Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0161,Expanding Cryogenic Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0162,Repeating Cryogenic Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0163,Single-Front Cryogenic Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0164,Forking Electrical Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0165,Single Electrical Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0166,Burst Electrical Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0167,Channeled Electrical Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0168,Implosive Electrical Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0169,Outward Electrical Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0170,Mobile Electrical Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0171,Static Electrical Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0172,Focused Electrical Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0173,Sweeping Electrical Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0174,Piercing Electrical Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0175,Staged Electrical Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0176,Controlled Electrical Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0177,Detonating Electrical Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0178,Overcharged Electrical Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0179,Released Electrical Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0180,Contracting Electrical Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0181,Expanding Electrical Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0182,Repeating Electrical Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0183,Single-Front Electrical Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0184,Ash Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0185,Ash Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0186,Ash Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0187,Ash Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0188,Ash Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0189,Ash Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0190,Ash Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0191,Ash Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0192,Combustion Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0193,Combustion Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0194,Combustion Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0195,Combustion Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0196,Combustion Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0197,Combustion Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0198,Combustion Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0199,Combustion Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0200,Copper Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0201,Copper Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0202,Copper Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0203,Copper Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0204,Copper Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0205,Copper Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0206,Copper Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0207,Copper Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0208,Glass Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0209,Glass Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0210,Glass Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0211,Glass Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0212,Glass Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0213,Glass Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0214,Glass Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0215,Glass Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0216,Ice Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0217,Ice Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0218,Ice Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0219,Ice Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0220,Ice Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0221,Ice Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0222,Ice Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0223,Ice Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0224,Iron Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0225,Iron Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0226,Iron Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0227,Iron Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0228,Iron Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0229,Iron Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0230,Iron Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0231,Iron Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0232,Lightning Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0233,Lightning Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0234,Lightning Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0235,Lightning Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0236,Lightning Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0237,Lightning Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0238,Lightning Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0239,Lightning Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0240,Photonic Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0241,Photonic Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0242,Photonic Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0243,Photonic Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0244,Photonic Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0245,Photonic Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0246,Photonic Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0247,Photonic Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0248,Plasma Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0249,Plasma Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0250,Plasma Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0251,Plasma Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0252,Plasma Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0253,Plasma Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0254,Plasma Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0255,Plasma Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0256,Sand Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0257,Sand Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0258,Sand Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0259,Sand Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0260,Sand Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0261,Sand Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0262,Sand Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0263,Sand Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0264,Smoke Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0265,Smoke Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0266,Smoke Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0267,Smoke Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0268,Smoke Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0269,Smoke Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0270,Smoke Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0271,Smoke Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0272,Steam Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0273,Steam Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0274,Steam Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0275,Steam Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0276,Steam Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0277,Steam Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0278,Steam Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0279,Steam Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0280,Stone Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0281,Stone Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0282,Stone Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0283,Stone Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0284,Stone Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0285,Stone Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0286,Stone Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0287,Stone Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0288,Water Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0289,Water Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0290,Water Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0291,Water Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0292,Water Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0293,Water Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0294,Water Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0295,Water Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0296,Wind Colossus Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0297,Wind Drake Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0298,Wind Hound Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0299,Wind Raptor Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0300,Wind Sentinel Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0301,Wind Serpent Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0302,Wind Swarm Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0303,Wind Wisp Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0304,Forking Glass Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0305,Single Glass Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0306,Burst Glass Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0307,Channeled Glass Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0308,Implosive Glass Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0309,Outward Glass Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0310,Mobile Glass Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0311,Static Glass Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0312,Focused Glass Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0313,Sweeping Glass Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0314,Piercing Glass Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0315,Staged Glass Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0316,Controlled Glass Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0317,Detonating Glass Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0318,Overcharged Glass Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0319,Released Glass Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0320,Contracting Glass Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0321,Expanding Glass Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0322,Repeating Glass Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0323,Single-Front Glass Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0324,Forking Iron Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0325,Single Iron Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0326,Burst Iron Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0327,Channeled Iron Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0328,Implosive Iron Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0329,Outward Iron Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0330,Mobile Iron Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0331,Static Iron Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0332,Focused Iron Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0333,Sweeping Iron Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0334,Piercing Iron Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0335,Staged Iron Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0336,Controlled Iron Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0337,Detonating Iron Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0338,Overcharged Iron Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0339,Released Iron Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0340,Contracting Iron Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0341,Expanding Iron Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0342,Repeating Iron Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0343,Single-Front Iron Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0344,Forking Kinetic Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0345,Single Kinetic Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0346,Burst Kinetic Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0347,Channeled Kinetic Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0348,Implosive Kinetic Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0349,Outward Kinetic Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0350,Mobile Kinetic Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0351,Static Kinetic Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0352,Focused Kinetic Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0353,Sweeping Kinetic Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0354,Piercing Kinetic Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0355,Staged Kinetic Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0356,Controlled Kinetic Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0357,Detonating Kinetic Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0358,Overcharged Kinetic Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0359,Released Kinetic Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0360,Contracting Kinetic Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0361,Expanding Kinetic Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0362,Repeating Kinetic Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0363,Single-Front Kinetic Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0364,Forking Magnetic Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0365,Single Magnetic Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0366,Burst Magnetic Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0367,Channeled Magnetic Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0368,Implosive Magnetic Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0369,Outward Magnetic Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0370,Mobile Magnetic Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0371,Static Magnetic Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0372,Focused Magnetic Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0373,Sweeping Magnetic Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0374,Piercing Magnetic Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0375,Staged Magnetic Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0376,Controlled Magnetic Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0377,Detonating Magnetic Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0378,Overcharged Magnetic Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0379,Released Magnetic Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0380,Contracting Magnetic Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0381,Expanding Magnetic Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0382,Repeating Magnetic Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0383,Single-Front Magnetic Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0384,Forking Mineral Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0385,Single Mineral Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0386,Burst Mineral Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0387,Channeled Mineral Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0388,Implosive Mineral Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0389,Outward Mineral Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0390,Mobile Mineral Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0391,Static Mineral Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0392,Focused Mineral Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0393,Sweeping Mineral Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0394,Piercing Mineral Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0395,Staged Mineral Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0396,Controlled Mineral Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0397,Detonating Mineral Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0398,Overcharged Mineral Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0399,Released Mineral Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0400,Contracting Mineral Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0401,Expanding Mineral Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0402,Repeating Mineral Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0403,Single-Front Mineral Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0404,Arc Barrage Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0405,Barrage Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0406,Carpet Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0407,Cascade Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0408,Corkscrew Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0409,Crossfire Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0410,Delayed Split Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0411,Echo Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0412,Fan Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0413,Focus Barrage Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0414,Fork Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0415,Grid Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0416,Halo Pattern Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0417,Hammer Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0418,Ladder Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0419,Mirror Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0420,Net Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0421,Offset Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0422,Overlap Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0423,Pincer Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0424,Pinwheel Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0425,Precision Volley Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0426,Pulse Chain Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0427,Pulse Grid Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0428,Quad Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0429,Rain Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0430,Rainburst Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0431,Reverse Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0432,Ring Barrage Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0433,Scatter Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0434,Shotgun Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0435,Shotline Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0436,Spiral Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0437,Split Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0438,Spread Barrage Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0439,Stagger Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0440,Sweep Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0441,Triple Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0442,Twin Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0443,Wave Pattern,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0444,Genesis Orb,AERA-S-0003,Genesis Orb,VERIFIED_EQUIVALENT,Same controllable Genesis Orb function
+GE-0445,Forking Photonic Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0446,Single Photonic Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0447,Burst Photonic Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0448,Channeled Photonic Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0449,Implosive Photonic Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0450,Outward Photonic Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0451,Mobile Photonic Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0452,Static Photonic Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0453,Focused Photonic Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0454,Sweeping Photonic Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0455,Piercing Photonic Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0456,Staged Photonic Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0457,Controlled Photonic Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0458,Detonating Photonic Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0459,Overcharged Photonic Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0460,Released Photonic Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0461,Contracting Photonic Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0462,Expanding Photonic Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0463,Repeating Photonic Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0464,Single-Front Photonic Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0465,Forking Plasma Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0466,Single Plasma Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0467,Burst Plasma Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0468,Channeled Plasma Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0469,Implosive Plasma Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0470,Outward Plasma Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0471,Mobile Plasma Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0472,Static Plasma Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0473,Focused Plasma Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0474,Sweeping Plasma Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0475,Piercing Plasma Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0476,Staged Plasma Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0477,Controlled Plasma Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0478,Detonating Plasma Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0479,Overcharged Plasma Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0480,Released Plasma Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0481,Contracting Plasma Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0482,Expanding Plasma Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0483,Repeating Plasma Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0484,Single-Front Plasma Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0485,Forking Pressure Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0486,Single Pressure Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0487,Burst Pressure Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0488,Channeled Pressure Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0489,Implosive Pressure Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0490,Outward Pressure Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0491,Mobile Pressure Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0492,Static Pressure Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0493,Focused Pressure Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0494,Sweeping Pressure Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0495,Piercing Pressure Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0496,Staged Pressure Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0497,Controlled Pressure Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0498,Detonating Pressure Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0499,Overcharged Pressure Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0500,Released Pressure Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0501,Contracting Pressure Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0502,Expanding Pressure Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0503,Repeating Pressure Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0504,Single-Front Pressure Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0505,Forking Sand Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0506,Single Sand Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0507,Burst Sand Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0508,Channeled Sand Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0509,Implosive Sand Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0510,Outward Sand Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0511,Mobile Sand Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0512,Static Sand Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0513,Focused Sand Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0514,Sweeping Sand Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0515,Piercing Sand Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0516,Staged Sand Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0517,Controlled Sand Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0518,Detonating Sand Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0519,Overcharged Sand Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0520,Released Sand Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0521,Contracting Sand Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0522,Expanding Sand Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0523,Repeating Sand Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0524,Single-Front Sand Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0525,Atmospheric Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0526,Copper Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0527,Electrical Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0528,Genesis Shard,AERA-S-0008,Genesis Shard,VERIFIED_EQUIVALENT,Same discrete Genesis Shard function
+GE-0529,Glass Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0530,Iron Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0531,Kinetic Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0532,Mineral Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0533,Plasma Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0534,Pressure Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0535,Thermal Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0536,Water Shard,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0537,Absorption Shield,AERA-S-0010,Genesis Shield,AUTHOR_SUPERSESSION,Shield identity; YV replaced by OYGB
+GE-0538,Forking Steam Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0539,Single Steam Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0540,Burst Steam Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0541,Channeled Steam Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0542,Implosive Steam Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0543,Outward Steam Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0544,Mobile Steam Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0545,Static Steam Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0546,Focused Steam Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0547,Sweeping Steam Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0548,Piercing Steam Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0549,Staged Steam Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0550,Controlled Steam Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0551,Detonating Steam Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0552,Overcharged Steam Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0553,Released Steam Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0554,Contracting Steam Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0555,Expanding Steam Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0556,Repeating Steam Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0557,Single-Front Steam Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0558,Forking Thermal Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0559,Single Thermal Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0560,Burst Thermal Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0561,Channeled Thermal Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0562,Implosive Thermal Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0563,Outward Thermal Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0564,Mobile Thermal Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0565,Static Thermal Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0566,Focused Thermal Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0567,Sweeping Thermal Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0568,Piercing Thermal Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0569,Staged Thermal Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0570,Controlled Thermal Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0571,Detonating Thermal Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0572,Overcharged Thermal Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0573,Released Thermal Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0574,Contracting Thermal Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0575,Expanding Thermal Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0576,Repeating Thermal Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0577,Single-Front Thermal Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0578,Forking Water Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0579,Single Water Arc,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0580,Burst Water Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0581,Channeled Water Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0582,Implosive Water Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0583,Outward Water Burst,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0584,Mobile Water Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0585,Static Water Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0586,Focused Water Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0587,Sweeping Water Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0588,Piercing Water Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0589,Staged Water Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0590,Controlled Water Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0591,Detonating Water Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0592,Overcharged Water Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0593,Released Water Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0594,Contracting Water Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0595,Expanding Water Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0596,Repeating Water Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0597,Single-Front Water Wave,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0001,Adaptive Acceleration Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0002,Adaptive Agility Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0003,Adaptive Anaerobic Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0004,Adaptive Auditory Filtering Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0005,Adaptive Balance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0006,Adaptive Bone Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0007,Adaptive Burst Dash Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0008,Adaptive Cardiac Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0009,Adaptive Circulatory Efficiency Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0010,Adaptive Climbing Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0011,Adaptive Cold Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0012,Adaptive Core Stability Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0013,Adaptive Dermal Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0014,Adaptive Explosive Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0015,Adaptive Fatigue Resistance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0016,Adaptive Grip Strength Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0017,Adaptive Heat Shedding Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0018,Adaptive Impact Frame Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0019,Adaptive Joint Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0020,Adaptive Jump Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0021,Adaptive Landing Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0022,Adaptive Ligament Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0023,Adaptive Localized Recovery Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0024,Adaptive Lower-Body Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0025,Adaptive Metabolic Efficiency Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0026,Adaptive Motor Precision Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0027,Adaptive Muscular Strength Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0028,Adaptive Neural Conduction Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0029,Adaptive Organ Bracing Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0030,Adaptive Pain Gating Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0031,Adaptive Pressure Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0032,Adaptive Proprioception Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0033,Adaptive Reaction Speed Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0034,Adaptive Recovery Rate Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0035,Adaptive Respiratory Throughput Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0036,Adaptive Shock Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0037,Adaptive Spinal Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0038,Adaptive Sprint Speed Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0039,Adaptive Structural Resonance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0040,Adaptive Sustained Run Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0041,Adaptive Swimming Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0042,Adaptive Tendon Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0043,Adaptive Turning Authority Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0044,Adaptive Upper-Body Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0045,Adaptive Vestibular Control Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0046,Adaptive Visual Tracking Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0047,Burst Acceleration Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0048,Burst Agility Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0049,Burst Anaerobic Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0050,Burst Auditory Filtering Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0051,Burst Balance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0052,Burst Bone Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0053,Burst Burst Dash Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0054,Burst Cardiac Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0055,Burst Circulatory Efficiency Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0056,Burst Climbing Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0057,Burst Cold Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0058,Burst Core Stability Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0059,Burst Dermal Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0060,Burst Explosive Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0061,Burst Fatigue Resistance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0062,Burst Grip Strength Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0063,Burst Heat Shedding Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0064,Burst Impact Frame Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0065,Burst Joint Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0066,Burst Jump Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0067,Burst Landing Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0068,Burst Ligament Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0069,Burst Localized Recovery Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0070,Burst Lower-Body Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0071,Burst Metabolic Efficiency Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0072,Burst Motor Precision Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0073,Burst Muscular Strength Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0074,Burst Neural Conduction Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0075,Burst Organ Bracing Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0076,Burst Pain Gating Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0077,Burst Pressure Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0078,Burst Proprioception Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0079,Burst Reaction Speed Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0080,Burst Recovery Rate Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0081,Burst Respiratory Throughput Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0082,Burst Shock Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0083,Burst Spinal Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0084,Burst Sprint Speed Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0085,Burst Structural Resonance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0086,Burst Sustained Run Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0087,Burst Swimming Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0088,Burst Tendon Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0089,Burst Turning Authority Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0090,Burst Upper-Body Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0091,Burst Vestibular Control Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0092,Burst Visual Tracking Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0093,Localized Acceleration Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0094,Localized Agility Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0095,Localized Anaerobic Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0096,Localized Auditory Filtering Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0097,Localized Balance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0098,Localized Bone Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0099,Localized Burst Dash Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0100,Localized Cardiac Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0101,Localized Circulatory Efficiency Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0102,Localized Climbing Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0103,Localized Cold Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0104,Localized Core Stability Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0105,Localized Dermal Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0106,Localized Explosive Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0107,Localized Fatigue Resistance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0108,Localized Grip Strength Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0109,Localized Heat Shedding Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0110,Localized Impact Frame Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0111,Localized Joint Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0112,Localized Jump Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0113,Localized Landing Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0114,Localized Ligament Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0115,Localized Localized Recovery Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0116,Localized Lower-Body Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0117,Localized Metabolic Efficiency Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0118,Localized Motor Precision Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0119,Localized Muscular Strength Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0120,Localized Neural Conduction Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0121,Localized Organ Bracing Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0122,Localized Pain Gating Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0123,Localized Pressure Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0124,Localized Proprioception Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0125,Localized Reaction Speed Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0126,Localized Recovery Rate Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0127,Localized Respiratory Throughput Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0128,Localized Shock Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0129,Localized Spinal Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0130,Localized Sprint Speed Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0131,Localized Structural Resonance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0132,Localized Sustained Run Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0133,Localized Swimming Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0134,Localized Tendon Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0135,Localized Turning Authority Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0136,Localized Upper-Body Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0137,Localized Vestibular Control Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0138,Localized Visual Tracking Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0139,Overdrive Acceleration Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0140,Overdrive Agility Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0141,Overdrive Anaerobic Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0142,Overdrive Auditory Filtering Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0143,Overdrive Balance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0144,Overdrive Bone Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0145,Overdrive Burst Dash Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0146,Overdrive Cardiac Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0147,Overdrive Circulatory Efficiency Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0148,Overdrive Climbing Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0149,Overdrive Cold Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0150,Overdrive Core Stability Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0151,Overdrive Dermal Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0152,Overdrive Explosive Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0153,Overdrive Fatigue Resistance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0154,Overdrive Grip Strength Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0155,Overdrive Heat Shedding Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0156,Overdrive Impact Frame Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0157,Overdrive Joint Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0158,Overdrive Jump Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0159,Overdrive Landing Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0160,Overdrive Ligament Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0161,Overdrive Localized Recovery Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0162,Overdrive Lower-Body Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0163,Overdrive Metabolic Efficiency Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0164,Overdrive Motor Precision Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0165,Overdrive Muscular Strength Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0166,Overdrive Neural Conduction Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0167,Overdrive Organ Bracing Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0168,Overdrive Pain Gating Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0169,Overdrive Pressure Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0170,Overdrive Proprioception Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0171,Overdrive Reaction Speed Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0172,Overdrive Recovery Rate Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0173,Overdrive Respiratory Throughput Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0174,Overdrive Shock Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0175,Overdrive Spinal Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0176,Overdrive Sprint Speed Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0177,Overdrive Structural Resonance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0178,Overdrive Sustained Run Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0179,Overdrive Swimming Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0180,Overdrive Tendon Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0181,Overdrive Turning Authority Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0182,Overdrive Upper-Body Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0183,Overdrive Vestibular Control Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0184,Overdrive Visual Tracking Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0185,Persistent Acceleration Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0186,Persistent Agility Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0187,Persistent Anaerobic Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0188,Persistent Auditory Filtering Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0189,Persistent Balance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0190,Persistent Bone Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0191,Persistent Burst Dash Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0192,Persistent Cardiac Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0193,Persistent Circulatory Efficiency Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0194,Persistent Climbing Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0195,Persistent Cold Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0196,Persistent Core Stability Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0197,Persistent Dermal Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0198,Persistent Explosive Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0199,Persistent Fatigue Resistance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0200,Persistent Grip Strength Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0201,Persistent Heat Shedding Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0202,Persistent Impact Frame Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0203,Persistent Joint Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0204,Persistent Jump Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0205,Persistent Landing Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0206,Persistent Ligament Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0207,Persistent Localized Recovery Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0208,Persistent Lower-Body Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0209,Persistent Metabolic Efficiency Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0210,Persistent Motor Precision Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0211,Persistent Muscular Strength Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0212,Persistent Neural Conduction Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0213,Persistent Organ Bracing Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0214,Persistent Pain Gating Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0215,Persistent Pressure Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0216,Persistent Proprioception Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0217,Persistent Reaction Speed Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0218,Persistent Recovery Rate Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0219,Persistent Respiratory Throughput Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0220,Persistent Shock Tolerance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0221,Persistent Spinal Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0222,Persistent Sprint Speed Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0223,Persistent Structural Resonance Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0224,Persistent Sustained Run Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0225,Persistent Swimming Output Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0226,Persistent Tendon Reinforcement Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0227,Persistent Turning Authority Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0228,Persistent Upper-Body Power Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0229,Persistent Vestibular Control Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+RS-0230,Persistent Visual Tracking Augmentation,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0001,Counter-Resolve Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0002,Counter-Resolve Bolt,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0003,Counter-Resolve Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0004,Counter-Resolve Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0005,Counter-Resolve Pulse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0006,Counter-Resolve Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0007,Dampen Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0008,Dampen Bolt,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0009,Dampen Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0010,Dampen Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0011,Dampen Pulse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0012,Dampen Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0013,Deflect Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0014,Deflect Bolt,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0015,Deflect Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0016,Deflect Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0017,Deflect Pulse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0018,Deflect Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0019,Desynchronize Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0020,Desynchronize Bolt,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0021,Desynchronize Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0022,Desynchronize Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0023,Desynchronize Pulse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0024,Desynchronize Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0025,Interrupt Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0026,Interrupt Bolt,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0027,Interrupt Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0028,Interrupt Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0029,Interrupt Pulse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0030,Interrupt Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0031,Saturate Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0032,Saturate Bolt,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0033,Saturate Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0034,Saturate Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0035,Saturate Pulse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0036,Saturate Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0037,Scatter Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0038,Scatter Bolt,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0039,Scatter Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0040,Scatter Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0041,Scatter Pulse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0042,Scatter Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0043,Sever Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0044,Sever Bolt,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0045,Sever Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0046,Sever Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0047,Sever Pulse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0048,Sever Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0049,Suppress Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0050,Suppress Bolt,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0051,Suppress Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0052,Suppress Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0053,Suppress Pulse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0054,Suppress Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0055,Unanchor Beam,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0056,Unanchor Bolt,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0057,Unanchor Field,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0058,Unanchor Mark,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0059,Unanchor Pulse,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+CH-0060,Unanchor Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0598,Hydrogen Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+GE-0599,Premixed Combustible Gas Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0001,Combustion Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0002,Combustion Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0003,Combustion Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0004,Combustion Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0005,Combustion Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0006,Combustion Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0007,Combustion Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0008,Combustion Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0009,Combustion Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0010,Combustion Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0011,Plasma Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0012,Plasma Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0013,Plasma Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0014,Plasma Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0015,Plasma Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0016,Plasma Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0017,Plasma Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0018,Plasma Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0019,Plasma Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0020,Plasma Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0021,Lightning Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0022,Lightning Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0023,Lightning Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0024,Lightning Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0025,Lightning Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0026,Lightning Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0027,Lightning Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0028,Lightning Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0029,Lightning Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0030,Lightning Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0031,Thermal Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0032,Thermal Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0033,Thermal Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0034,Thermal Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0035,Thermal Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0036,Thermal Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0037,Thermal Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0038,Thermal Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0039,Thermal Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0040,Thermal Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0041,Cryogenic Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0042,Cryogenic Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0043,Cryogenic Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0044,Cryogenic Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0045,Cryogenic Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0046,Cryogenic Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0047,Cryogenic Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0048,Cryogenic Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0049,Cryogenic Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0050,Cryogenic Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0051,Steam Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0052,Steam Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0053,Steam Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0054,Steam Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0055,Steam Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0056,Steam Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0057,Steam Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0058,Steam Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0059,Steam Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0060,Steam Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0061,Atmospheric Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0062,Atmospheric Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0063,Atmospheric Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0064,Atmospheric Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0065,Atmospheric Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0066,Atmospheric Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0067,Atmospheric Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0068,Atmospheric Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0069,Atmospheric Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0070,Atmospheric Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0071,Water Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0072,Water Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0073,Water Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0074,Water Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0075,Water Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0076,Water Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0077,Water Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0078,Water Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0079,Water Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0080,Water Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0081,Mineral Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0082,Mineral Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0083,Mineral Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0084,Mineral Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0085,Mineral Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0086,Mineral Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0087,Mineral Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0088,Mineral Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0089,Mineral Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0090,Mineral Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0091,Sand Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0092,Sand Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0093,Sand Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0094,Sand Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0095,Sand Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0096,Sand Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0097,Sand Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0098,Sand Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0099,Sand Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0100,Sand Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0101,Glass Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0102,Glass Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0103,Glass Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0104,Glass Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0105,Glass Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0106,Glass Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0107,Glass Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0108,Glass Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0109,Glass Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0110,Glass Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0111,Iron Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0112,Iron Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0113,Iron Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0114,Iron Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0115,Iron Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0116,Iron Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0117,Iron Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0118,Iron Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0119,Iron Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0120,Iron Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0121,Copper Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0122,Copper Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0123,Copper Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0124,Copper Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0125,Copper Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0126,Copper Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0127,Copper Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0128,Copper Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0129,Copper Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0130,Copper Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0131,Magnetic Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0132,Magnetic Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0133,Magnetic Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0134,Magnetic Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0135,Magnetic Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0136,Magnetic Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0137,Magnetic Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0138,Magnetic Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0139,Magnetic Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0140,Magnetic Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0141,Photonic Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0142,Photonic Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0143,Photonic Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0144,Photonic Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0145,Photonic Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0146,Photonic Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0147,Photonic Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0148,Photonic Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0149,Photonic Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0150,Photonic Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0151,Acoustic Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0152,Acoustic Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0153,Acoustic Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0154,Acoustic Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0155,Acoustic Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0156,Acoustic Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0157,Acoustic Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0158,Acoustic Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0159,Acoustic Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0160,Acoustic Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0161,Smoke Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0162,Smoke Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0163,Smoke Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0164,Smoke Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0165,Smoke Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0166,Smoke Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0167,Smoke Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0168,Smoke Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0169,Smoke Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0170,Smoke Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0171,Ash Wisp,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0172,Ash Hound,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0173,Ash Raptor,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0174,Ash Serpent,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0175,Ash Sentinel,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0176,Ash Manta,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0177,Ash Swarm,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0178,Ash Stag,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0179,Ash Colossus,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0180,Ash Drake,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0181,Resolved Pursuit Hound Pattern 1,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0182,Resolved Aerial Hunter Pattern 1,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0183,Resolved Burrower Pattern 1,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0184,Resolved Wall Crawler Pattern 1,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0185,Resolved Guardian Pattern 1,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0186,Resolved Carrier Pattern 1,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0187,Resolved Constricter Pattern 1,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0188,Resolved Breaker Pattern 1,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0189,Resolved Pursuit Hound Pattern 2,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0190,Resolved Aerial Hunter Pattern 2,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0191,Resolved Burrower Pattern 2,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0192,Resolved Wall Crawler Pattern 2,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0193,Resolved Guardian Pattern 2,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0194,Resolved Carrier Pattern 2,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0195,Resolved Constricter Pattern 2,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0196,Resolved Breaker Pattern 2,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0197,Resolved Pursuit Hound Pattern 3,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0198,Resolved Aerial Hunter Pattern 3,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0199,Resolved Burrower Pattern 3,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0200,Resolved Wall Crawler Pattern 3,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0201,Resolved Guardian Pattern 3,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0202,Resolved Carrier Pattern 3,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0203,Resolved Constricter Pattern 3,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0204,Resolved Breaker Pattern 3,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0205,Resolved Pursuit Hound Pattern 4,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0206,Resolved Aerial Hunter Pattern 4,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0207,Resolved Burrower Pattern 4,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0208,Resolved Wall Crawler Pattern 4,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0209,Resolved Guardian Pattern 4,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0210,Resolved Carrier Pattern 4,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0211,Resolved Constricter Pattern 4,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0212,Resolved Breaker Pattern 4,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0213,Resolved Pursuit Hound Pattern 5,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0214,Resolved Aerial Hunter Pattern 5,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0215,Resolved Burrower Pattern 5,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0216,Resolved Wall Crawler Pattern 5,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0217,Resolved Guardian Pattern 5,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0218,Resolved Carrier Pattern 5,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0219,Resolved Constricter Pattern 5,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+SE-0220,Resolved Breaker Pattern 5,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+PE-001,Genesis Prime Elemental,AERA-S-0325,Summon Genesis Prime,IDENTITY_ONLY,Genesis humanoid specialist; no old recipes lower variants or character overrides
+PE-002,Coherence Prime Elemental,AERA-S-0326,Summon Coherence Prime,IDENTITY_ONLY,Coherence humanoid specialist; no old recipes lower variants or character overrides
+PE-003,Resonance Prime Elemental,AERA-S-0328,Summon Resonance Prime,IDENTITY_ONLY,Resonance humanoid specialist; no old recipes lower variants or character overrides
+PE-004,Dimensional Prime Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+PE-005,Chirality Prime Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+PE-006,Combustion Prime Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+PE-007,Lightning Prime Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+PE-008,Mineral Prime Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
+PE-009,Atmospheric Prime Elemental,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit

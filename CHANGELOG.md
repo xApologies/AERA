@@ -131,3 +131,7 @@ Dragons retain Elemental Transduction, Dimensional Geometry (including CSR fligh
 - Installed one byte-identical 1,245-record/65-column Shaping master with source status, pricing and unresolved-record qualifications.
 - Recovered compatible CSR and expedition deltas from two exact pinned MK163 AERA-targeted documents; preserved unrelated source and framework authority.
 - Updated navigation, profession/fatigue/concurrency records and current handoff; retained both constitutions, L0/L3/L4, original assets and historical provenance. See the [integration report](provenance/upstream-reconciliation-001/INTEGRATION_REPORT.md).
+
+## 2026-12-05 — standard Shaping catalogue replacement
+
+Replaced the active catalogue with 328 supplied working records; preserved old identities/prices in Git history and recorded supported legacy mappings. Reconciled native specializations, standard interfaces, functional descriptions, proposed statuses and OPEN decisions. The earlier 1,245-row and Red-native Elemental entries above are historical in this scope. [Integration, reverse semantic audit and validation](provenance/catalogue-replacement-2026-12-05/INTEGRATION_REPORT.md).

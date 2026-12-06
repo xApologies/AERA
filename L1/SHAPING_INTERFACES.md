@@ -33,3 +33,9 @@ The author may create additional interfaces without altering L0 math or the univ
 ## Social professional classification is independent
 
 `maege`/`maegi`, `helkir`, Summoner, Augmenter and Architect describe how a civilization *categorizes practitioners*. A card-wielding helkir or a fractal-tattoo engineer is logically possible. No author must use those professional labels.
+
+## Catalogue and manufacture boundaries — 2026-12-05
+
+The [replacement standard catalogue](SHAPINGS/README.md) records realized Shapings, not interfaces or character cards. Rank 1–5 classifies power/pricing separately from interface quality, basin count and actual energy draw. Ordinary standard operations require 2–5 distinct basins; four standard Rank-5 Primes require all six. `vaen`-assisted Bindings and advanced Cardsmithing may reduce the active set, including Prime use of four or exceptionally three, without a guaranteed outcome or a character-specific standard row. Active Card exclusivity still applies to every actually required basin; White superposition is not a seventh basin.
+
+Standalone Chirality is forbidden void magic. No Chirality Cards or Bindings may be manufactured; native operation records do not grant manufacture permission. Composite Resonance legality and native Dragon enforcement remain OPEN, with no inferred extension. [Current authority and provisional decisions](SHAPINGS/AUTHORITY_AND_OPEN.md) distinguish these decisions from preserved historical narrative and pricing evidence.

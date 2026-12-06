@@ -6,8 +6,8 @@ AERA accepts the following six **operation categories** as established. They des
 2. **Dimensional Geometry:** operations involving geometrical/dimensional relationships and their appropriate constraints.
 3. **Genesis Field Topology:** direct organizational/topological interactions within the Genesis Field.
 4. **Genesis Expression:** organized manifested expressions of Genesis capability.
-5. **Resonance:** coupling, oscillatory organization, reinforcement and sustained interactions.
-6. **Chirality:** organizational grammar, orientation/admissibility and related structural interaction.
+5. **Resonance:** the current rank-five personal Shaping combines Genesis Expression, Coherence and Chirality into maintained strength, speed, jump and strike augmentation. General structural coupling language does not specify an additional standalone catalogue operation.
+6. **Chirality:** at L1, forbidden void magic concerning existence/nonexistence and unmaking. Eleven catalogue architectures exclude Arc, Link and Anchor; no standalone Chirality Card or Binding manufacture. Native Dragon enforcement and composite Resonance legality remain OPEN. L0 Chirality Fabric is a separate foundational description and is unchanged.
 
 Source terminology: [MK157 Transduction](https://github.com/xApologies/MK157/blob/main/canon/TRANSDUCTION.md), and [MK231 core stack](https://github.com/xApologies/MK231/blob/main/canon/00_THE_STACK_AND_BOUNDARIES.md). **Do not invent an exhaustive taxonomy of operations from these short names**; the source-level math and each author's application decide valid implementation details.
 
@@ -19,3 +19,8 @@ Source terminology: [MK157 Transduction](https://github.com/xApologies/MK157/blo
 - **Six lifecycle stages**: temporal operational sequence, not these domains.
 
 There is **no general Red=Persistent Topology, Orange=Dimensional, etc. mapping**. A Dragon might specialize individually in one Transduction domain without that changing its native Red energy identity. Basins are not magical schools or person-level character ranks by default.
+
+
+## December 5 catalogue scope
+
+The [current standard catalogue and functional rules](SHAPINGS/CATALOGUE_RULES.md) refine applications without changing the six foundational operation categories. Coherence restores topology, including lost limbs; Decoherence destabilizes it. Gravity is subordinate to Dimensional Geometry; Genesis Field Topology is direct field weaving, not an individual catalogue Shaping. Elemental Transduction includes Earth/Metal and Fire/Thermal specialization and is native to the selected Yellow Primordials, moved from Red. Structural Augmentation, Regeneration and Rebirth are not separate current catalogue disciplines. Resolution remains untouched. Realized Shapings, optional native/Binding/Card interfaces, rank, quality and basin count remain distinct.
