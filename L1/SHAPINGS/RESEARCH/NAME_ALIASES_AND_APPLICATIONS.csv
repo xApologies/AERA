@@ -1,0 +1,7 @@
+source_id,source_name,target_source_id,target_master_id,target_name,relationship_note
+GR-024,Genesis Swarm,GR-024,AERA-S-0334,Genesis Motes,"Former name of the same caster-controlled Motes identity, preserved by the r07 repository. Not an extra source record or independent Shaping."
+GR7-014,Eruption Garden,GR-031,AERA-S-0335,Genesis Garden,Eruption Garden names the existing contact-triggered Garden cascade.
+GR7-016,Petrification,GR-081,AERA-S-0343,Entanglement,Petrification names the accepted movement restraint of Entanglement; it does not turn tissue to stone.
+GR-038,Genesis Reflection,INT-02,AERA-S-0345,Reflection Shield,The old mirrored-geometry record is superseded by the functional Reflection record; do not count another Shaping.
+GR-080,Saturation,GR7-007,AERA-S-0355,Genesis Butterflies,"Saturation is the collective accumulation/absorption application of Genesis Butterflies, not another independent Shaping."
+GR7-017,Genesis Moths,GR7-007,AERA-S-0355,Genesis Butterflies,The retired Moths term is retained only as a source crosswalk to Genesis Butterflies.

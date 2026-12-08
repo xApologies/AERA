@@ -1,0 +1,12 @@
+{
+  "package": "AERA_Black_Realm_Compendium_r08",
+  "scope": "Local artifact integrity and catalogue specification; not remote repository integration",
+  "passed": true,
+  "checks_run": 910,
+  "failed_checks": [],
+  "manifest_exclusions": [
+    "MANIFEST.json",
+    "VALIDATION.json"
+  ],
+  "notes": "Manifest self-reference and this generated validation report are excluded from payload hashing. All other files are hashed."
+}

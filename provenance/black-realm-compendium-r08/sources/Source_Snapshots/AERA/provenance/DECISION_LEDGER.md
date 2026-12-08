@@ -1,0 +1,100 @@
+# Decisions and exclusions — 2026-10-10
+
+## Established by author
+- Public framework name **AERA**; first repository `xApologies/AERA`.
+- World Clock **is** L0–L4 stack; no new universal calendar or scheduling algorithm.
+- Six chromatic energy basins R/O/Y/G/B/V and White superposition are **L0 energy structures**; they are not the six operational Transduction domains.
+- Six Transduction operational domains and six-stage lifecycle are separate classifications.
+- Seven Prophecies + unique eighth Black Prophecy are separate from both.
+- L1 universal operation **Transduction**, not mandatory Binding Circles. Authors may choose cards, tattoos, Genesis stones, entities, or other compatible interfaces.
+- Layer 1 fiction grants conscious biological Genesis access and direct physical sigil interaction; access mechanisms and professions vary by author.
+- Alchemy is material science, Type 1 periodic table, Type 2 ~80%, Type 3 ~40%, Type 4 ~10–20%, Type 5 one or two known examples. Higher types intentionally expandable.
+- Available systems include `vaen`, `ru’ne`, sigils, `velis`, Architects, `maege glass`, Raeon, Genesis cards, Prism, Genesis biology, ELDRIS, dungeons, storms, `domai`.
+- ER Foam **placeholder only**; do not invent mathematical details.
+- Black Prophecy unique event in AERA shared fictional continuity; MK231 is its seven-book worked narrative.
+- Initial publication must use **this conversation's** knowledge; **do not clone upstream repositories**. Later full-corpus migration separately authorized.
+- Local Windows root `%USERPROFILE%\_AERA`; `_inbox` remains untracked, never committed. New GitHub destination `https://github.com/xApologies/AERA`.
+
+## Explicitly author-configurable, NOT framework gaps
+- Realms versus structural energy basins; native populations; star systems, local clocks, travel gateway designs; shaping interface; biological access; government and culture; individual characters and stories.
+- Exact chromatic neon stability configurations can vary; equality not necessary for equilibrium.
+- The first release does **not** require completing fictional Type 2–5 periodic tables or every optional technology's mechanism.
+
+## Deferred
+- Complete source-corpus migration from upstream Git repos.
+- Full pedagogical recursive author-workshop guide (outline already recorded).
+- Source-level ER Foam equations and other inaccessible original MK Ultra material.
+- Author-selected licensing and publication/reuse permissions.
+
+## Non-contamination
+- Do not conflate book color with native companion realm color.
+- Do not treat old screenshot 'Six Realms' as canon; correct name **Seven Realms**.
+- Do not promote provisional art or examples into universal AERA laws.
+- No automatic source clone, overwrite, forced push or GitHub publication claims without actual remote verification.
+
+## Scoped environmental restoration — v0.5.0 (2026-10-10)
+
+Source and status: author-supplied environmental semantic package; inherited source detail, with historical and optional scope retained. See [change record](environment-v0.5.0/CHANGE_RECORD.md) and [source boundaries](environment-v0.5.0/SOURCE_BOUNDARIES.md).
+
+- ENV-01: effectively confined to compatible strata supersedes the weaker tend-to-stay sentence in L2/GENESIS_ENVIRONMENTS.md; detailed destination L2/ENVIRONMENT/03_DUNGEONS.md.
+- ENV-02: restore oscillation, full outputs/no-monster examples and admissibility rather than fairness in L2/ENVIRONMENT/03_DUNGEONS.md.
+- ENV-03: restore domai lifecycle, perception and qualitative lifespan in L2/ENVIRONMENT/04_STORMS_AND_DOMAI.md without fixed timers.
+- ENV-04: restore eldris substance, families, threat groups and identification in L2/ENVIRONMENT/02_ELDRIS.md; no-White is supplemental source evidence.
+- ENV-05: restore the Wilds risk definition and optional civic examples in L2/ENVIRONMENT/05_STABILIZATION_AND_WILDS.md.
+- ENV-06: correct dungeon/dmai excursions to dungeon/domai excursions only in L2/CULTURE_AND_GAMES.md.
+- SRC-01: preserve original PDF, complete text and all 19 sections, prior audit and selected snapshots in environment-v0.5.0/; origin and spirit-context boundaries remain explicit.
+
+These references preserve earlier decisions. Both constitutions, seven concepts, Black Prophecy, L0/L1 and ER Foam remain unchanged; later source migration stays deferred.
+
+## Definitive device-source recovery — v0.6.0 (2026-10-10)
+
+Source: author-supplied Genesis Diamond and Dimensional Ring masters, preserved in [technology-v0.6.0](technology-v0.6.0/SOURCE_REGISTER.md). Status: source-recovered device specifications, available optional AERA implementations.
+
+- Diamond lattice is a container; stored energy remains distinct. Nine charge states, six reference charging times, infrastructure charging and four sizes retain their source qualifications.
+- Ring storage/retrieval preserves the exact sequences and inheritance reassignment model, illustrative reach values, conscious recognition and Jenkins principle; no pocket dimension or inventory UI is added.
+- Supersedes only the earlier diamond/ring detail deferral. Mathematical source recovery, environmental work, both constitutions, seven concepts, Black Prophecy, ER Foam, Prism and workshop boundaries remain unchanged.
+
+## Natural vaen and Red Realm correction · 2026-11-08
+
+Ink-approved definition: a second environmental Genesis event realizes a persistent identity-bearing geometry in an expressive whole item or component. Realm and prophecy pathways are interpretive. In AERA’s optional inhabited realms, Red expresses Elemental Transduction; any attribution of realm-primary Coherence–Decoherence to Red is superseded. Generic L1 operations, Orange Vaelith coherence, individual Dragon variation and MK163’s Red–Chirality structural emphasis remain intact. [Before/after review and source ledger](vaen-dual-2026-11-08/SEMANTIC_AUDIT.md).
+
+## Scoped upstream reconciliation 001 — 2026-11-25
+
+Source: author's AERA_UPSTREAM_RECONCILIATION_001_CLEAN package and pinned, previously approved AERA-targeted MK163 workshop sources. [Integration report](upstream-reconciliation-001/INTEGRATION_REPORT.md).
+
+- UR-001: optional enhanced-weapon architecture separates handling inertia/gravitational load from impact recoupling, with conservation and recoil accounting. Detailed engineering remains OPEN.
+- UR-002: bodily augmentation locally anchors compatible Transduction to temporary biological enhancement. Effect duration differs from fatigue; Collapse/enchanting remain distinct.
+- UR-003: install the sole updated author-supplied 1,245-record catalogue unchanged. This supersedes earlier catalogue import exclusions only, not source status, exceptional-effect or economy boundaries. GE-0598/GE-0599 basin/cost promotion is deferred pending reconciliation of their OPEN status; PE-001/002/003 legacy overrides remain historical.
+- UR-004: trained White Awakened may use six closed normalized `aen` rings for singular White Genesis Collapse. Mastery does not vary recursion depth. Approximately 17-hour baseline is a design benchmark, 11–13-hour combat example is illustrative; no coefficients, invulnerability or Card compatibility added.
+- UR-005/006: recover compatible CSR O/Y/B/V supply and expedition deltas. Existing PSSP, global operational Card exclusivity, fatigue, Dimensional Ring inheritance reassignment and source authority remain intact; MK163 prices/possessions stay scoped.
+- UR-007–011 and other candidate areas remain audit backlog, without canonical promotion. The earlier MK163-only Genesis Systems author package remains unapplied to AERA. No external repository, L0, L3/L4, constitution, prophecy, existing biology, original source asset or unrelated historical record is changed.
+
+## Catalogue replacement — 2026-12-05
+
+Source: author-supplied AERA_Catalogue_Replacement_2026-12-05.zip and request to execute its instructions. [Integration and reverse semantic audit](catalogue-replacement-2026-12-05/INTEGRATION_REPORT.md); [original decisions](catalogue-replacement-2026-12-05/sources/REALM_AND_RULES.md).
+
+- Replace UR-003's active 1,245-row/65-column catalogue with the supplied 328-row/11-column standard catalogue. Preserve the retired commit/hash, legacy equivalence crosswalk, historical narratives and pricing. No old creature permutations or character overrides remain active.
+- Red Dragons: Dimensional Geometry and Chirality, third specialization OPEN. Orange Vaelith: Coherence and Decoherence only, restoration under Coherence; no separate Regeneration/Rebirth. Yellow Primordials: Resonance and Elemental Transduction moved from Red, no redundant Structural Augmentation. Green Resolution unchanged; Blue Genesis Expression; Violet direct Genesis Field Topology. Optional population status and separate L0 structures remain.
+- Fourteen architecture ranks; ordinary standard 2–5 basins; exactly four rank-five/six-basin Primes; proposed variants remain working defaults. Engineered reductions, interface quality, rank and energy draw remain distinct. Chirality manufacture prohibited; native enforcement/composite legality OPEN.
+- Fire Orb ROB and Genesis Shield OYGB supersede conflicting old configurations; Beam YG and CSR OYBV retained under local replacement IDs. No MK163 character reductions or prices become standard AERA records.
+- Earlier decisions below/above retain historical scope where superseded. No Resolution, constitution, L0, prophecy, character/story history or external repository is changed.
+
+## Black Realm compendium r07 — cumulative integration, 2026-12-08
+
+Source: author-supplied `AERA_Black_Realm_Compendium_r07.zip`, current root handoff and explicit AERA-only integration/publication request. [Exact original decisions](black-realm-compendium-r07/sources/AUTHOR_DECISIONS_r07.md), [r06 decisions](black-realm-compendium-r07/sources/Baseline_r06/AUTHOR_DECISIONS_r06.md), [reverse semantic audit](black-realm-compendium-r07/REVERSE_SEMANTIC_AUDIT.md).
+
+- BR07-01: Green Resolution is admissible possibility-realization. Fall/River are Blue Expression; Orbit/Constellation remain composite review. White inheritance and Black's seven blueprints remain distinct. No revised exhaustive operation count is inferred.
+- BR07-02: preserve all 97 approved biological records and earlier selected revisions. Keep 60 original MI records, 70 candidate names and four flight aliases separate from the unchanged 328-entry Shaping master. MI-071–080 route to Dimensional Geometry; MI-096 retains its rejection conflict.
+- BR07-03: functional Butterflies supersede only the prior generic Butterfly rejection, retire Moths and absorb the Invasive Blooms discussion. Motes remain directly controlled. Saturation has an OPEN interception stage and does not select automatic biological drain or access suppression.
+- BR07-04: retain Black Flame, Frostfire, Dreamfire, Mirrorwalk, Mirage, Hard Light and Solid Mist with stated statuses. Hard Light is a specific composite exception, not solid photons. Living Shadow and phantom/spiritual effects stay rejected; Glassfire is set aside; Liquid Flame is unreviewed.
+- BR07-05: twelve healing concepts are reviewed, with names and implementation OPEN; six further proposals remain unreviewed. Green healing is not Orange Coherence. Stasis supports realigned tissue; Purification accounts for matter. Withering is a selected offensive direction, not automatic Decoherence identity.
+- BR07-06: Eruption Garden aliases the existing contact cascade; Restoration Garden and Aegis Garden have collective healing/protection. Petrification aliases Entanglement; Imprisonment is separate research. Briar/Fracture remain research; Ravenous Flame needs compatible energy accounting.
+- BR07-07: Pursuit and Reconstitution are selected modifiers across compatible architectures; Rupture/Propagation remain proposed. Directed interference Rupture is separate. Air/Fire shielding is requested research; other elemental variants are proposals without automatic permutations.
+- BR07-08: retain aen, normalized six-ring White Collapse and three increasing Halo diameters with mist throughout. No new fatigue, concurrency, manufacture, rank, basin or mastery rule follows.
+- BR07-09: readout noncreation and the distinction between Resolution and Bandwidth do not prove healing. All application gates and source neon-landmark reconciliation remain OPEN. Preserve original mathematics and narrative evidence; do not alter MK163 or MK-ULTRA.
+
+All earlier source decisions remain intact outside these explicit scopes. [Complete integration report](black-realm-compendium-r07/INTEGRATION_REPORT.md).
+
+## Fireball terminology correction — 2026-12-08
+
+Direct author lock: Fireball and Fire Ball are informal nicknames for either Fire Orb (AERA-S-0034) or Fire Projectile (AERA-S-0035), not formal Shaping names, architectures, catalogue aliases or independent abilities. Remove the exclusive Orb association. The 328-row master, both distinct IDs, all ranks/basins and mathematical specifications remain unchanged. GR-085's former name and description are historical evidence only, excluded from current candidate readings. All other r07 records and earlier source files remain unchanged. [Exact directive and validation](fireball-terminology-2026-12-08/INTEGRATION_REPORT.md).

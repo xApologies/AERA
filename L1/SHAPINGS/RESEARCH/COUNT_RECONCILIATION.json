@@ -1,36 +1,91 @@
 {
+  "current_revision": "r08",
   "source_r06_records": 96,
   "source_r07_records": 134,
   "carried_r06_ids": 96,
   "r07_additional_ids": 38,
   "r06_records_changed_by_r07": 15,
   "disposition_counts": {
-    "SELECTED_CONCEPT_OR_BEHAVIOR_MECHANISM_OPEN": 34,
-    "WORKSHOP_CANDIDATE_OR_PROPOSAL": 75,
-    "ALIAS_OR_EXISTING_OPERATION": 5,
-    "INACTIVE_HISTORY": 8,
-    "REVIEWED_CONCEPT_MECHANISM_OPEN": 12
+    "canonical_shaping": 43,
+    "candidate": 63,
+    "conventional_review": 7,
+    "alias": 9,
+    "rejected": 6,
+    "non_shaping_system": 2,
+    "modifier": 4
   },
-  "selected_reading_records": 39,
-  "candidate_reading_records": 73,
+  "canonical_source_records": 43,
+  "accepted_distinct_master_additions": 43,
+  "selected_crosswalk_records": 43,
+  "candidate_source_category_records": 63,
+  "conventional_review_records": 7,
+  "active_candidate_reading_records": 69,
+  "inactive_set_aside_candidates": [
+    "GR7-018"
+  ],
+  "retired_name_crosswalks": [
+    "GR7-017"
+  ],
+  "rejected_source_records": 6,
   "modifier_records": 4,
+  "non_shaping_system_records": 2,
   "interference_records": 5,
+  "interference_records_are_subset_of_accepted_additions": true,
   "dg_routed_MI_views": 10,
   "elemental_shielding_review_families": 8,
-  "elemental_author_requested_review_families": 2,
+  "later_unapproved_name_queue": 20,
+  "later_queue_is_separate_from_134_source_records": true,
   "standard_master_before": 328,
-  "standard_master_after": 328,
-  "standard_master_sha256_before": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
-  "standard_master_sha256_after": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
-  "standard_master_rows_added": 0,
+  "standard_master_after": 371,
+  "standard_master_rows_added": 43,
+  "standard_master_kinds_after": {
+    "Individual": 261,
+    "Summon": 106,
+    "Prime": 4
+  },
+  "expected_master_sha256_after": "6db68d9baa09d76c614acfe304e85fa9ff5be770b2ed3a852bb0eb83418eae0c",
   "source_record_fields_preserved": [
     "id",
     "name",
     "description",
     "status"
   ],
-  "source_id_policy": "Package-local research IDs; no AERA-S identity assigned",
+  "source_id_policy": "Historical source IDs stay stable. Accepted functions link to AERA-S-0329 through AERA-S-0371; aliases and applications do not add independent rows.",
   "mathematical_closure_claimed": false,
-  "active_reading_records": 121,
-  "later_supersession": "2026-12-08: GR-085 inactive historical terminology; no independent Fireball name or formal alias"
+  "r07_historical_counts": {
+    "source_r06_records": 96,
+    "source_r07_records": 134,
+    "carried_r06_ids": 96,
+    "r07_additional_ids": 38,
+    "r06_records_changed_by_r07": 15,
+    "disposition_counts": {
+      "SELECTED_CONCEPT_OR_BEHAVIOR_MECHANISM_OPEN": 34,
+      "WORKSHOP_CANDIDATE_OR_PROPOSAL": 75,
+      "ALIAS_OR_EXISTING_OPERATION": 5,
+      "INACTIVE_HISTORY": 8,
+      "REVIEWED_CONCEPT_MECHANISM_OPEN": 12
+    },
+    "selected_reading_records": 39,
+    "candidate_reading_records": 73,
+    "modifier_records": 4,
+    "interference_records": 5,
+    "dg_routed_MI_views": 10,
+    "elemental_shielding_review_families": 8,
+    "elemental_author_requested_review_families": 2,
+    "standard_master_before": 328,
+    "standard_master_after": 328,
+    "standard_master_sha256_before": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+    "standard_master_sha256_after": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+    "standard_master_rows_added": 0,
+    "source_record_fields_preserved": [
+      "id",
+      "name",
+      "description",
+      "status"
+    ],
+    "source_id_policy": "Package-local research IDs; no AERA-S identity assigned",
+    "mathematical_closure_claimed": false,
+    "active_reading_records": 121,
+    "later_supersession": "2026-12-08: GR-085 inactive historical terminology; no independent Fireball name or formal alias"
+  }
 }

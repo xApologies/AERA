@@ -18,15 +18,16 @@ The Seven Prophecies are foundational descriptions of magic's operations and con
 
 - [White Genesis Collapse](NEUROGENESIS/05_WHITE_GENESIS_COLLAPSE.md) — trained six-ring normalization, singular recursion and cumulative fatigue; active operational Cards are incompatible.
 - [Bodily augmentation](NEUROGENESIS/06_BODILY_AUGMENTATION.md) — temporary body-anchored Transduction, distinct from Collapse and equipment enchantment.
-- [Shaping master catalogue](SHAPINGS/README.md) and [record authority](SHAPINGS/AUTHORITY_AND_OPEN.md) — the 2026-12-05 replacement supplies 328 standard operations; old catalogue identities/prices remain historical and proposed assignments remain working defaults.
+- [Shaping master catalogue](SHAPINGS/README.md) and [record authority](SHAPINGS/AUTHORITY_AND_OPEN.md) — 371 current operations: 328 preserved December 5 rows and 43 approved r08 Resolution additions. Old catalogue identities/prices remain historical; proposed assignments remain working defaults.
 - [Binding supply and CSR](INTERFACES/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md) — O/Y/B/V requirements, source-qualified flight endurance and distinct capacity constraints.
 
-## Current catalogue — 2026-12-05
+## Current catalogue — r08, 2026-12-08
 
-The standard catalogue separates Shaping rank 1–5 from interface quality, basin count and actual draw. Read its [legacy ID crosswalk](SHAPINGS/LEGACY_ID_CROSSWALK.csv) before resolving old references. Ordinary standard entries use 2–5 basins; four Rank-5 Primes use all six. Qualified `vaen`/Cardsmithing reductions do not create new standard rows or bypass Card exclusivity. No standalone Chirality Card or Binding manufacture is authorized; native Dragon enforcement and composite Resonance legality remain OPEN. Protected Resolution and the four distinct framework classifications remain unchanged.
+The standard catalogue separates Shaping rank 1–5 from interface quality, basin count and actual draw. Read its [legacy ID crosswalk](SHAPINGS/LEGACY_ID_CROSSWALK.csv) before resolving old references. Ordinary standard entries use 2–5 basins; four Rank-5 Primes use all six. Qualified `vaen`/Cardsmithing reductions do not create new standard rows or bypass Card exclusivity. Standalone Chirality magic is prohibited, including native use and the manufacture and use of standalone Chirality Cards and Bindings. The documented Chirality contribution within composite Resonance is distinct; this is not a general exemption for arbitrary composites. Jurisdiction and enforcement details remain OPEN. The four distinct framework classifications remain separate.
 
-## Resolution and cumulative research — r07
+## Resolution architectures and cumulative research — r08
 
 - [Resolution](RESOLUTION.md) — admissible possibility-realization, selected discipline and unresolved mathematical requirements.
-- [Research register](SHAPINGS/RESEARCH/README.md) — complete selected/proposed/alias dispositions; no automatic addition to the standard master.
+- [Resolution catalogue](SHAPINGS/RESOLUTION/README.md) — twelve architectural families, sixty numeric rank progressions and 43 complete ranked definitions with proposed two-to-five-basin configurations.
+- [Research register](SHAPINGS/RESEARCH/README.md) — all 134 source records reconciled to the 43 accepted additions, candidates, modifiers, aliases and inactive history; no automatic promotion of unreviewed entries.
 - [Genesis Halo](NEUROGENESIS/07_GENESIS_HALO.md) — distinct conduit, three increasing diameters with mist throughout; aen and Collapse preserved.

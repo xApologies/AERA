@@ -1,0 +1,52 @@
+{
+  "source_repository": "xApologies/AERA",
+  "baseline_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+  "original_r07_members": 43,
+  "original_r07_records": 134,
+  "source_dispositions": {
+    "canonical_shaping": 43,
+    "candidate": 63,
+    "conventional_review": 7,
+    "alias": 9,
+    "rejected": 6,
+    "non_shaping_system": 2,
+    "modifier": 4
+  },
+  "resolution_architectures": 12,
+  "progression_descriptions": 60,
+  "new_accepted_individual_shapings": 43,
+  "new_shapings_by_rank": {
+    "1": 1,
+    "2": 7,
+    "3": 16,
+    "4": 11,
+    "5": 8
+  },
+  "new_shapings_by_basin_count": {
+    "2": 4,
+    "3": 13,
+    "4": 17,
+    "5": 9
+  },
+  "master_baseline": {
+    "total": 328,
+    "Individual": 218,
+    "Summon": 106,
+    "Prime": 4
+  },
+  "master_preview": {
+    "total": 371,
+    "Individual": 261,
+    "Summon": 106,
+    "Prime": 4
+  },
+  "proposed_master_id_range": [
+    "AERA-S-0329",
+    "AERA-S-0371"
+  ],
+  "existing_biological_records_preserved": 97,
+  "existing_original_magical_identities_preserved": 60,
+  "existing_magical_identity_candidate_names_preserved": 70,
+  "later_unapproved_name_queue": 20,
+  "repository_write_performed_by_this_package_build": false
+}

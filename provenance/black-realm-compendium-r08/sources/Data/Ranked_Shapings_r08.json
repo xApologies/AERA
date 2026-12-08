@@ -1,0 +1,2530 @@
+[
+  {
+    "id": "AERA-S-0329",
+    "source_id": "GR-001",
+    "name": "Genesis Fall",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Precipitation",
+    "rank": 5,
+    "rank_authority": "author_selected_rank",
+    "rank_rationale": "Author explicitly assigns rank 5 to the raining multicolored-orb Shaping.",
+    "definition": "Red-through-Violet Genesis orbs descend over an area as an organized Fall manifestation.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select the existing Genesis Projectile configuration for the organized descending payload system, with Genesis Orb as the node-shape precedent. Rank 5 expresses the authored system complexity; the four-basin working configuration does not come from counting ranks or visible colors.",
+    "basin_precedent_ids": [
+      "AERA-S-0003",
+      "AERA-S-0014"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "The displayed Red-through-Violet range does not by itself require six active basins. Exact production and scheduling of the falling manifestations remain implementation questions.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Genesis Fall",
+    "previous_source_description": "Red through Violet orbs rain down; Blue composite Genesis Expression.",
+    "previous_source_status": "Author-selected behavior; reclassify Blue",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-001",
+    "review_note": "Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0330",
+    "source_id": "GR-002A",
+    "name": "Genesis Orbit — Kinetic",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Relational",
+    "rank": 3,
+    "rank_authority": "author_working_rank",
+    "rank_rationale": "Coordinated orbiting nodes exchange kinetic energy; rank 3 follows the author's working Orbit selection.",
+    "definition": "Genesis orbs circle a common center and interact through kinetic exchange.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "ROGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select a four-basin configuration combining the current Orb and Ring precedent sets for retained nodes organized around a common center. This is a chosen configuration for this Orbit implementation, not a mandatory set-union rule.",
+    "basin_precedent_ids": [
+      "AERA-S-0003",
+      "AERA-S-0004"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0004",
+        "name": "Genesis Ring",
+        "rank": 2,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Kinetic exchange and maintained orbiting geometry require compatible realization; their coupling and limits are not mathematically solved by listing the basins.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Genesis Orbit — Kinetic",
+    "previous_source_description": "Orbiting orbs exchange kinetic energy.",
+    "previous_source_status": "Blue/composite review; selected behavior",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-002A",
+    "review_note": "Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0331",
+    "source_id": "GR-002B",
+    "name": "Genesis Orbit — Rupture",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Relational",
+    "rank": 3,
+    "rank_authority": "author_working_rank",
+    "rank_rationale": "Orbiting nodes have contact-triggered release; retain rank 3 for the Orbit family without inferring a mandatory rank increase for the variant.",
+    "definition": "Genesis orbs circle a common center and release energy on contact.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "ROGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Keep the same working configuration as Kinetic Orbit. Contact-triggered energetic release changes the behavior of the orbiting nodes without an automatic extra-basin requirement.",
+    "basin_precedent_ids": [
+      "AERA-S-0003",
+      "AERA-S-0004"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0004",
+        "name": "Genesis Ring",
+        "rank": 2,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "This is the accepted contact-release Orbit variant. It does not promote the general proposed Rupture modifier to an approved independent Shaping.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Genesis Orbit — Rupture",
+    "previous_source_description": "Orbiting orbs explode on contact.",
+    "previous_source_status": "Blue/composite review; selected behavior",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-002B",
+    "review_note": "Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0332",
+    "source_id": "GR-003B",
+    "name": "Genesis Bloom — Eruption",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Botanical",
+    "rank": 2,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "A single functional bloom releases its stored expression; collective cascade behavior belongs to Garden.",
+    "definition": "An individual flower-like Genesis manifestation ruptures outward on activation.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "basin_code": "ROB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Red, Orange and Blue using the current Burst and Orb configurations as precedents for a discrete manifested bloom with an outward release. Botanical geometry and activation distinguish it from either conventional operation.",
+    "basin_precedent_ids": [
+      "AERA-S-0001",
+      "AERA-S-0003"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0001",
+        "name": "Genesis Burst",
+        "rank": 1,
+        "basins": [
+          "Red",
+          "Orange"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "A single erupting bloom is not the collective Garden cascade, and the set does not specify limitless stored energy.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Genesis Bloom — Eruption",
+    "previous_source_description": "Blooms rupture outward on activation.",
+    "previous_source_status": "Author-selected behavior; mechanics open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-003B",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0333",
+    "source_id": "GR-005",
+    "name": "Genesis Constellation",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Relational",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Multiple nodes share energy through a maintained interconnected network with damaging connections.",
+    "definition": "Genesis nodes share energy through geometric beams; crossing the connections causes damage.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 5,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select the five-basin configuration suggested by considering the current Link and Beam configurations together: distinct nodes share energy through active damaging connections. This explicit choice is not a rule that all composites use the union of their precedents.",
+    "basin_precedent_ids": [
+      "AERA-S-0011",
+      "AERA-S-0013"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0013",
+        "name": "Genesis Beam",
+        "rank": 5,
+        "basins": [
+          "Yellow",
+          "Green"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "The links, energy-sharing relationships and damaging connections still need an implementation-specific manifold; no extra autonomous intelligence is implied.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Genesis Constellation",
+    "previous_source_description": "Nodes share energy via damaging connections.",
+    "previous_source_status": "Blue/composite review; selected behavior",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-005",
+    "review_note": "Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0334",
+    "source_id": "GR-024",
+    "name": "Genesis Motes",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Collective",
+    "rank": 2,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "A directly caster-controlled collective; semi-autonomous seeking is reserved for Butterflies.",
+    "definition": "The caster directs a collective of small multicolored Genesis motes.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 2,
+    "basins": [
+      "Red",
+      "Blue"
+    ],
+    "basin_code": "RB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Reuse the Genesis Orb configuration as the working starting set for small directly controlled energy manifestations. Their collective arrangement differs from a single Orb without automatically requiring another basin.",
+    "basin_precedent_ids": [
+      "AERA-S-0003"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "This assignment covers caster-controlled Motes; it does not grant the target-seeking behavior of Butterflies.",
+    "source_aliases_or_applications": [
+      {
+        "source_id": "GR-024",
+        "source_name": "Genesis Swarm",
+        "reason": "Former name of the same caster-controlled Motes identity, preserved by the r07 repository. Not an extra source record or independent Shaping."
+      }
+    ],
+    "previous_source_name": "Genesis Motes (Swarm)",
+    "previous_source_description": "Small multicolored motes directly controlled by caster; natural counterpart purpose unknown.",
+    "previous_source_status": "Author-selected",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-024",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0335",
+    "source_id": "GR-031",
+    "name": "Genesis Garden",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Botanical",
+    "rank": 5,
+    "rank_authority": "author_selected_rank",
+    "rank_rationale": "Author assigns Genesis Gardens rank 5; the accepted contact cascade and optional Reconstitution remain its existing behavior.",
+    "definition": "A group of Genesis flowers produces a local contact-triggered detonation cascade. Compatible Reconstitution can restore damaged manifestations using available source energy.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 5,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select a five-basin configuration for multiple contact-responsive blooms and their organized cascade. Orb, Burst, Link and Beam are functional precedents for discrete manifestations, release and interconnection; this is a new chosen recipe, not their full set union.",
+    "basin_precedent_ids": [
+      "AERA-S-0001",
+      "AERA-S-0003",
+      "AERA-S-0011",
+      "AERA-S-0013"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0001",
+        "name": "Genesis Burst",
+        "rank": 1,
+        "basins": [
+          "Red",
+          "Orange"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0013",
+        "name": "Genesis Beam",
+        "rank": 5,
+        "basins": [
+          "Yellow",
+          "Green"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "Optional Reconstitution remains source-powered and conditional on compatibility. The basin set does not itself create free regeneration or an unlimited cascade.",
+    "source_aliases_or_applications": [
+      {
+        "source_id": "GR7-014",
+        "source_name": "Eruption Garden",
+        "reason": "Eruption Garden names the existing contact-triggered Garden cascade."
+      }
+    ],
+    "previous_source_name": "Genesis Garden",
+    "previous_source_description": "Multiple botanical manifestations; contact with flower can detonate it and neighboring flowers in a local cascade; optional Reconstitution from available energy.",
+    "previous_source_status": "Author-selected behavior; mechanics open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-031",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0336",
+    "source_id": "GR-050",
+    "name": "Genesis Morphic",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Morphic",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Complex change of manifestation geometry while the identity persists; no biological metamorphosis or universal transmutation is inferred.",
+    "definition": "An organized Genesis manifestation changes its geometry while preserving its operative identity.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r06 AUTHOR_DECISIONS: \"Morphic exemplifies Resolution\"; latest author approves Morphic architecture and asks to rank abilities.",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select the existing Ring/Anchor configuration as a precedent for a maintained Genesis organization whose geometry changes while identity persists. The Morphic realization is a distinct operation using that same chosen set.",
+    "basin_precedent_ids": [
+      "AERA-S-0004",
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0004",
+        "name": "Genesis Ring",
+        "rank": 2,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "This entry covers the accepted geometry-and-identity behavior. It is not universal material transmutation, biological metamorphosis or permission to reproduce every Black-realm item.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Genesis Morphic",
+    "previous_source_description": "Geometry changes while identity persists.",
+    "previous_source_status": "Workshop candidate",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-050",
+    "review_note": "Borderline source: r07 row still said workshop candidate. Recommend promote the explicitly affirmed identity-preserving geometry function only, preserving uncertainty about reproducible intrinsic item identities.",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0337",
+    "source_id": "GR-072",
+    "name": "Illusion",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Optical",
+    "rank": 2,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Localized optical realization without mental alteration.",
+    "definition": "Visible optical expression, not mind manipulation.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 2,
+    "basins": [
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "GB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the current Genesis Plane configuration as the starting choice for a localized displayed optical expression. The shared pair is a catalogue design precedent; it does not assert that a mechanical plane is itself an illusion.",
+    "basin_precedent_ids": [
+      "AERA-S-0002"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "The configuration must realize outward electromagnetic appearance, not an effect inside an observer's mind.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Illusion",
+    "previous_source_description": "Visible optical expression, not mind manipulation.",
+    "previous_source_status": "Author-selected",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-072",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0338",
+    "source_id": "GR-073",
+    "name": "Mirage",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Optical",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "An environmental optical presentation with the selected threshold/interior distinction.",
+    "definition": "Three-dimensional field projects alternative environment outward; crossing threshold reveals different interior.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "OGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Orange, Green, Blue and Violet after comparing the current Plane and Field configurations, for a maintained three-dimensional environmental optical presentation. The configuration is selected explicitly rather than inferred from the word Optical.",
+    "basin_precedent_ids": [
+      "AERA-S-0002",
+      "AERA-S-0007"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "The authored outside/inside appearance distinction is retained. This is not a portal or a change in the actual environment behind the appearance.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Mirage",
+    "previous_source_description": "Three-dimensional field projects alternative environment outward; crossing threshold reveals different interior.",
+    "previous_source_status": "Author-selected",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-073",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0339",
+    "source_id": "GR-075",
+    "name": "Afterimage",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Optical",
+    "rank": 2,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "One persistent optical decoy left at a location.",
+    "definition": "Persistent illusory decoy left at a location.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 2,
+    "basins": [
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "GB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Keep the same two-basin starting set as Illusion for a localized visible decoy. Persistence and position are encoded in the realization; their addition does not automatically increase the basin count.",
+    "basin_precedent_ids": [
+      "AERA-S-0002"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "This does not duplicate a person, acquire independent consciousness or copy the original's magic.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Afterimage",
+    "previous_source_description": "Persistent illusory decoy left at a location.",
+    "previous_source_status": "Author-selected",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-075",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0340",
+    "source_id": "GR-076",
+    "name": "Veiling",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Optical",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "A maintained surface reproduces appearances from its opposite side.",
+    "definition": "Reproduces electromagnetic appearance across opposite sides of a surface.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select the existing Anchor configuration for a maintained surface that reproduces the electromagnetic appearance available on its opposite side. Plane supplies the surface precedent without fixing the operation.",
+    "basin_precedent_ids": [
+      "AERA-S-0002",
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "The source-to-opposite-surface optical relationship is the selected mechanism direction; exact sensing and viewpoint handling remain open.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Veiling",
+    "previous_source_description": "Reproduces electromagnetic appearance across opposite sides of a surface.",
+    "previous_source_status": "Author-selected",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-076",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0341",
+    "source_id": "GR-077",
+    "name": "Invisibility",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Optical",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Dynamic optical concealment of a subject is broader than the selected surface Veiling behavior.",
+    "definition": "Optical concealment of a subject.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the locked Shield configuration as a practical precedent for a maintained subject-associated envelope, while assigning a wholly different optical function to this realization. A shared set does not make Invisibility a Shield variant.",
+    "basin_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "Whole-subject optical concealment is the working distinction from surface Veiling. This assignment grants no protection, mind effect or universal concealment from every sense.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Invisibility",
+    "previous_source_description": "Optical concealment; reconcile Veiling.",
+    "previous_source_status": "Author-selected",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-077",
+    "review_note": "Keep accepted Invisibility distinct as whole-subject dynamic concealment, with Veiling as a surface-specific technique. This is a working functional distinction, not a mathematical proof of separate operators.",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0342",
+    "source_id": "GR-078",
+    "name": "Disguise",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Optical",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Detailed apparent appearance changes while underlying biology and mind remain untouched.",
+    "definition": "Changes perceived appearance, not biology or mind.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Reuse the selected maintained-presentation set used for Veiling, with a different optical configuration for an apparent identity or appearance. Individual Shapings may share a basin set while performing different functions.",
+    "basin_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Disguise changes outward appearance only; the underlying organism and consciousness are not replaced.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Disguise",
+    "previous_source_description": "Changes perceived appearance, not biology or mind.",
+    "previous_source_status": "Author-selected",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-078",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0343",
+    "source_id": "GR-081",
+    "name": "Entanglement",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "A maintained shield-like mechanical restraint resists a target's movement; forceful opposition remains possible.",
+    "definition": "Shield-like expression restricts movement; target can fight resistance. Petrification aliases here.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Retain the locked Genesis Shield set for the author's explicitly shield-like movement restraint. The change from interception to opposing motion is represented in manifold behavior, not a fabricated new basin function.",
+    "basin_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "The target can resist the restraint. Petrification is an alias here, not literal manufacture of stone or another independent Shaping.",
+    "source_aliases_or_applications": [
+      {
+        "source_id": "GR7-016",
+        "source_name": "Petrification",
+        "reason": "Petrification names the accepted movement restraint of Entanglement; it does not turn tissue to stone."
+      }
+    ],
+    "previous_source_name": "Entanglement",
+    "previous_source_description": "Shield-like expression restricts movement; target can fight resistance. Petrification aliases here.",
+    "previous_source_status": "Author-selected consolidation",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR-081",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0344",
+    "source_id": "INT-01",
+    "name": "Genesis Dispel",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Interference",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Disrupts the organization of an active manifold; rank reflects interaction with an already organized Shaping.",
+    "definition": "Disrupt active Genesis manifold organization; Decoherence relationship open.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Red, Yellow, Blue and Violet after comparing organized discrete Genesis interaction with the current Decoherence Field configuration. The set is a working choice for disrupting an active manifold, not an assertion that Resolution Dispel is ordinary Decoherence.",
+    "basin_precedent_ids": [
+      "AERA-S-0008",
+      "AERA-S-0204"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0008",
+        "name": "Genesis Shard",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0204",
+        "name": "Decoherence Field",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Compatibility, interception stage and the exact distinction from Decoherence need further specification. No guaranteed dispel of any target follows.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Genesis Dispel",
+    "previous_source_description": "Disrupt active Genesis manifold organization; Decoherence relationship open.",
+    "previous_source_status": "Author-selected direction; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#INT-01",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0345",
+    "source_id": "INT-02",
+    "name": "Reflection Shield",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Interference",
+    "rank": 5,
+    "rank_authority": "working_rank_assignment_from_verified_baseline",
+    "rank_rationale": "Current Genesis Shield is locked at rank 4; absorption plus outward re-emission is assigned rank 5 under the author's above-baseline comparison.",
+    "definition": "A Genesis shield absorbs compatible incoming energy and re-emits it outward, combining protection with reflection.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Keep the ordinary Shield's locked Orange, Yellow, Green and Blue set. Absorption followed by outward re-emission is a more organized realization within the chosen set, so rank rises to 5 without an automatic fifth basin.",
+    "basin_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "The return direction, conversion losses and interception limits remain implementation details. This does not reflect every possible attack or imply independent target pursuit.",
+    "source_aliases_or_applications": [
+      {
+        "source_id": "GR-038",
+        "source_name": "Genesis Reflection",
+        "reason": "The old mirrored-geometry record is superseded by the functional Reflection record; do not count another Shaping."
+      }
+    ],
+    "previous_source_name": "Genesis Reflection",
+    "previous_source_description": "Field absorbs incoming energy and re-emits it outward; geometry of re-emission open.",
+    "previous_source_status": "Author-selected direction; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#INT-02",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0346",
+    "source_id": "INT-03",
+    "name": "Genesis Drain",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Interference",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "A maintained field extracts energy from passing compatible active manifolds.",
+    "definition": "Maintained field extracts energy from passing active manifolds.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the Shield absorption precedent's existing configuration for selective extraction from passing compatible active manifolds. Drain's maintained extraction behavior distinguishes it from a protective Shield.",
+    "basin_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "Extraction does not mean biological life drain, unrestricted access suppression or arbitrary energy multiplication.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Genesis Drain",
+    "previous_source_description": "Maintained field extracts energy from passing active manifolds.",
+    "previous_source_status": "Author-selected direction; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#INT-03",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0347",
+    "source_id": "INT-04",
+    "name": "Genesis Suppression",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Interference",
+    "rank": 5,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Intervenes at Genesis Field access, rather than only in a passing manifested structure.",
+    "definition": "Interferes with access to Genesis Field; no mind magic.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 5,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "OYGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select a five-basin configuration after comparing the current maintained Field and Shield configurations, for the selected intervention at field access. This is an explicit working allocation for a new interaction, not a proven closure from those two precedents.",
+    "basin_precedent_ids": [
+      "AERA-S-0007",
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "The relationship between the target and the Genesis Field still needs mechanism-level work. No mind control or unconditional denial of access is established.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Genesis Suppression",
+    "previous_source_description": "Interferes with access to Genesis Field; no mind magic.",
+    "previous_source_status": "Author-selected direction; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#INT-04",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0348",
+    "source_id": "INT-05",
+    "name": "Genesis Rupture",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Interference",
+    "rank": 5,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Direct intervention destabilizes the target's biological or Genesis organization; distinguish releasing one's own manifestation.",
+    "definition": "Directed energy destabilization of target biology or Genesis architecture; distinct from deliberately rupturing the caster's own manifestation.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the current Decoherence Beam configuration as a structural allocation precedent for a directed destabilizing intervention. Resolution Rupture keeps its own selected identity and need not inherit the comparison operation's mechanism.",
+    "basin_precedent_ids": [
+      "AERA-S-0206"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0206",
+        "name": "Decoherence Beam",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "This is directed destabilization of a target's biological or structural organization, distinct from releasing the caster's own manifestation. It is not Chirality unmaking.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Genesis Rupture",
+    "previous_source_description": "Investigate directed energy destabilization of target biology or Genesis architecture; not generic Overload.",
+    "previous_source_status": "Author-selected direction; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#INT-05",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0349",
+    "source_id": "GR7-001",
+    "name": "Black Flame",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Pyric",
+    "rank": 2,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Controlled unconventional flame appearance is selected; rank does not invent an unmaking or Black Neon mechanism.",
+    "definition": "Unnatural black flame; orb possible; actual thermal and destructive mechanism open; not Black Neon.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Red",
+      "Orange",
+      "Violet"
+    ],
+    "basin_code": "ROV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select the current Fire Beam configuration as a catalogue starting point for an unconventional sustained flame-like expression. Its black appearance is not a seventh or eighth basin requirement.",
+    "basin_precedent_ids": [
+      "AERA-S-0032"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0032",
+        "name": "Fire Beam",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Orange",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Black Flame is not the full Black Neon spectrum. Its specific destructive behavior remains open; this set does not create a new dark-magic discipline.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Black Flame",
+    "previous_source_description": "Unnatural black flame; orb possible; actual thermal and destructive mechanism open; not Black Neon.",
+    "previous_source_status": "Selected concept",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-001",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0350",
+    "source_id": "GR7-002",
+    "name": "Frostfire",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Pyric",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Sustained thermal extraction through flame-like expression.",
+    "definition": "Flame-like expression extracts thermal energy rather than heating.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue"
+    ],
+    "basin_code": "RYB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Red, Yellow and Blue after comparing Thermal Manipulation and an organized Genesis node. This configuration is chosen for flame-like expression with thermal extraction; Blue is not being defined as cold.",
+    "basin_precedent_ids": [
+      "AERA-S-0003",
+      "AERA-S-0095"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0095",
+        "name": "Thermal Manipulation",
+        "rank": 1,
+        "basins": [
+          "Red",
+          "Yellow"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Thermal energy must have a destination. The recipe does not establish a numerical heat-transfer rate or create cold as a material.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Frostfire",
+    "previous_source_description": "Flame-like expression extracts thermal energy rather than heating.",
+    "previous_source_status": "Selected concept; thermal accounting open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-002",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0351",
+    "source_id": "GR7-003",
+    "name": "Dreamfire",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Pyric",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Its selected interaction concerns compatible active manifolds.",
+    "definition": "Flame interacts with compatible active manifolds rather than ordinary combustion.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 5,
+    "basins": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "ROGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Red, Orange, Green, Blue and Violet after comparing a flame-like functional precedent and maintained Genesis relationships, for interaction with compatible active manifolds. The set is an editorial working allocation, not a composite formula.",
+    "basin_precedent_ids": [
+      "AERA-S-0031",
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0031",
+        "name": "Fire Manipulation",
+        "rank": 1,
+        "basins": [
+          "Red",
+          "Orange"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Dreamfire may remain a natural or portal-only manifestation. Canonical existence and a basin assignment do not make human reproduction available.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Dreamfire",
+    "previous_source_description": "Flame interacts with compatible active manifolds rather than ordinary combustion.",
+    "previous_source_status": "Selected candidate; may remain portal-only",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-003",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0352",
+    "source_id": "GR7-004",
+    "name": "Mirrorwalk",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Optical",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "A moving independent optical reflection; no physical travel or duplicate organism.",
+    "definition": "Reflection emerges as independently moving optical illusion; no spatial passage.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the current Link configuration as a precedent for maintaining a moving optical reflection relative to its source. It is a chosen optical relationship, not a transported body.",
+    "basin_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Mirrorwalk creates a moving reflection illusion. No dimensional passage, independent organism or mind reading follows.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Mirrorwalk",
+    "previous_source_description": "Reflection emerges as independently moving optical illusion; no spatial passage.",
+    "previous_source_status": "Selected concept",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-004",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0353",
+    "source_id": "GR7-005",
+    "name": "Hard Light",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Mechanically resistant organized Genesis structures with electromagnetic appearance; no assumed automatic adaptation.",
+    "definition": "Composite electromagnetic appearance and mechanically resistant Genesis manifold; photons not solid. Offensive and defensive applications.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Choose the locked Shield configuration as the maintained mechanical-interaction precedent, with Plane as a simpler organized-manifold comparison. Hard Light adds its selected electromagnetic appearance while retaining its distinct construct function.",
+    "basin_precedent_ids": [
+      "AERA-S-0002",
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "The resistance belongs to a Genesis manifold, not solid photons. The entry does not automatically inherit all protective Shield behavior.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Hard Light",
+    "previous_source_description": "Composite electromagnetic appearance and mechanically resistant Genesis manifold; photons not solid. Offensive and defensive applications.",
+    "previous_source_status": "Selected candidate; distinct mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-005",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0354",
+    "source_id": "GR7-006",
+    "name": "Solid Mist",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Nebular",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "A sustained functional volume impedes motion.",
+    "definition": "Volumetric Genesis field hinders movement; condensed mist-like expression.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Choose the Shield configuration for sustained mechanical opposition distributed through a mist-like Genesis volume. Field is the volumetric precedent; appearance does not turn the effect into ordinary water or air.",
+    "basin_precedent_ids": [
+      "AERA-S-0007",
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "Motion is hindered, not universally stopped. Interaction strength and behavior through gaps remain unspecified.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Solid Mist",
+    "previous_source_description": "Volumetric Genesis field hinders movement; condensed mist-like expression.",
+    "previous_source_status": "Selected concept",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-006",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0355",
+    "source_id": "GR7-007",
+    "name": "Genesis Butterflies",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Collective",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Semi-autonomous target-seeking manifestations coordinate accumulation and energy absorption.",
+    "definition": "Semi-autonomous target-seeking butterfly-shaped energy manifestations accumulate on targets and absorb energy associated with attempted Shapings; not biological summons or consciousness.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Red, Yellow, Blue and Violet after comparing discrete Shard organization with connected Genesis interaction. This is the chosen configuration for the semi-autonomous target-seeking and absorption collective; no color is assigned a universal targeting function.",
+    "basin_precedent_ids": [
+      "AERA-S-0008",
+      "AERA-S-0006"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0008",
+        "name": "Genesis Shard",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0006",
+        "name": "Genesis Arc",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Acquisition, compatible energy and the interception stage remain open. The Butterflies are energy manifestations, not biological summons or conscious beings.",
+    "source_aliases_or_applications": [
+      {
+        "source_id": "GR-080",
+        "source_name": "Saturation",
+        "reason": "Saturation is the collective accumulation/absorption application of Genesis Butterflies, not another independent Shaping."
+      },
+      {
+        "source_id": "GR7-017",
+        "source_name": "Genesis Moths",
+        "reason": "The retired Moths term is retained only as a source crosswalk to Genesis Butterflies."
+      }
+    ],
+    "previous_source_name": "Genesis Butterflies",
+    "previous_source_description": "Semi-autonomous target-seeking butterfly-shaped energy manifestations accumulate on targets and absorb energy associated with attempted Shapings; not biological summons or consciousness.",
+    "previous_source_status": "Selected; replaces Moths; target acquisition open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-007",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0356",
+    "source_id": "GR7-008",
+    "name": "Withering",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Biological",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "An adverse Resolution of biological configuration, distinct from Orange Decoherence.",
+    "definition": "Offensive counterpart to Green healing; impairs biological configuration through Resolution; distinguish Decoherence.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Red, Yellow, Blue and Violet after comparing current directed restorative and destabilizing allocations. The chosen Resolution configuration concerns adverse biological realization, not an automatic switch to the Decoherence discipline.",
+    "basin_precedent_ids": [
+      "AERA-S-0197",
+      "AERA-S-0202"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0197",
+        "name": "Directed Coherence",
+        "rank": 2,
+        "basins": [
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0202",
+        "name": "Directed Decoherence",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Keep the biological target and identity constraints explicit. The set establishes neither universal biological collapse nor unmaking.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Withering",
+    "previous_source_description": "Offensive counterpart to Green healing; impairs biological configuration through Resolution; distinguish Decoherence.",
+    "previous_source_status": "Selected direction",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-008",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0357",
+    "source_id": "GR7-009",
+    "name": "Ravenous Flame",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Pyric",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Interacts with and grows from compatible active Shaping energy.",
+    "definition": "Flame grows by absorbing energy from compatible active Shapings.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 5,
+    "basins": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "ROYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Red, Orange, Yellow, Green and Blue after comparing the current Fire Manipulation and Shield absorption sets. This is a deliberate working allocation for a flame-like manifestation that grows by receiving compatible Shaping energy.",
+    "basin_precedent_ids": [
+      "AERA-S-0031",
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0031",
+        "name": "Fire Manipulation",
+        "rank": 1,
+        "basins": [
+          "Red",
+          "Orange"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "Compatible energy intake, disposition and growth need a supported realization. The set does not authorize limitless growth or absorption of every interaction.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Ravenous Flame",
+    "previous_source_description": "Flame grows by absorbing energy from compatible active Shapings.",
+    "previous_source_status": "Selected concept",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-009",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0358",
+    "source_id": "GR7-012",
+    "name": "Liquid Aegis",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Fluidic",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "A mechanically interactive liquid-like shield; rank does not guarantee unlimited deformation or regeneration.",
+    "definition": "Liquid-like shield; potential deformation and recovery.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Retain the locked Shield configuration for a shield-like manifestation expressed with liquid-like geometry. The changed geometry alone does not require an additional basin.",
+    "basin_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "Deformation and recovery remain bounded by the supported realization; no ordinary water source, automatic healing or unlimited repair is implied.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Liquid Aegis",
+    "previous_source_description": "Liquid-like shield; potential deformation and recovery.",
+    "previous_source_status": "Selected concept",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-012",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0359",
+    "source_id": "GR7-013",
+    "name": "Aegis Garden",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Botanical",
+    "rank": 5,
+    "rank_authority": "author_selected_family_rank",
+    "rank_rationale": "Apply the author's Genesis Gardens rank-5 decision to the accepted collective protective dome.",
+    "definition": "Manifested flowers collectively emit a unified protective dome.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 5,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "OYGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Orange, Yellow, Green, Blue and Violet after comparing Genesis Dome and the locked Genesis Shield, for multiple flowers sustaining a unified protective dome. The five-basin selection is specific to this Garden, not required of all rank-5 Shapings.",
+    "basin_precedent_ids": [
+      "AERA-S-0009",
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0009",
+        "name": "Genesis Dome",
+        "rank": 3,
+        "basins": [
+          "Yellow",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "implementation_note": "The collective structure and energy supply still require implementation. This does not promise absolute defense or continuous regeneration.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Aegis Garden",
+    "previous_source_description": "Manifested flowers collectively emit a unified protective dome.",
+    "previous_source_status": "Selected concept",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#GR7-013",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0360",
+    "source_id": "RH-001",
+    "name": "Mend",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Biological",
+    "rank": 1,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Superficial wound closure fits a limited biological adjustment.",
+    "definition": "Superficial wound closure.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 2,
+    "basins": [
+      "Orange",
+      "Green"
+    ],
+    "basin_code": "OG",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the existing Coherence Ring pair as a modest allocation precedent for superficial restorative work. The Resolution manifold performs the authored biological adjustment through its own route; the pair does not make the operations identical.",
+    "basin_precedent_ids": [
+      "AERA-S-0198"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0198",
+        "name": "Coherence Ring",
+        "rank": 2,
+        "basins": [
+          "Orange",
+          "Green"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Mend covers superficial wound closure. Reconstruction of missing organs or limbs is not included.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Mend",
+    "previous_source_description": "Superficial wound closure.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-001",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0361",
+    "source_id": "RH-002",
+    "name": "Renewal",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Biological",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Sustained restorative Resolution.",
+    "definition": "Sustained restorative Resolution; analogous outcome to Persistent Coherence, distinct route.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the existing Coherence Anchor configuration as the catalogue precedent for sustained restoration. The author's analogy to Persistent Coherence supports comparison while preserving Renewal as Resolution.",
+    "basin_precedent_ids": [
+      "AERA-S-0200"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0200",
+        "name": "Coherence Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Persistence needs continued compatible support; this is neither the Coherence operator nor an inexhaustible restorative source.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Renewal",
+    "previous_source_description": "Sustained restorative Resolution; analogous outcome to Persistent Coherence, distinct route.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-002",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0362",
+    "source_id": "RH-003",
+    "name": "Rejuvenation",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Biological",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Restores stressed biological function without asserting age reversal or a fatigue reset.",
+    "definition": "Restores stressed or exhausted biological function; no automatic age reversal or fatigue reset.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "YBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the Directed Coherence configuration as a baseline allocation for restoring stressed biological function through Resolution. This is a chosen shared structural requirement, not a claim of the same operator.",
+    "basin_precedent_ids": [
+      "AERA-S-0197"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0197",
+        "name": "Directed Coherence",
+        "rank": 2,
+        "basins": [
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "No automatic age reversal or fatigue reset is included.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Rejuvenation",
+    "previous_source_description": "Restores stressed or exhausted biological function; no automatic age reversal or fatigue reset.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-003",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0363",
+    "source_id": "RH-004",
+    "name": "Regrowth",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Biological",
+    "rank": 5,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Extensive reconstruction of missing biological structure.",
+    "definition": "Reconstruction of missing biological structures; matter, energy and identity constraints open.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 5,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Red, Yellow, Green, Blue and Violet after comparing directed restoration with organized Genesis relationships, to support extensive reconstruction of missing biological structure. The configuration is an editorial choice for this implementation.",
+    "basin_precedent_ids": [
+      "AERA-S-0197",
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0197",
+        "name": "Directed Coherence",
+        "rank": 2,
+        "basins": [
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Reconstruction must account for matter, energy and the organism's identity. Basin possession alone does not supply missing material or guarantee mastery.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Regrowth",
+    "previous_source_description": "Reconstruction of missing biological structures; matter, energy and identity constraints open.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-004",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0364",
+    "source_id": "RH-005",
+    "name": "Scarless",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Biological",
+    "rank": 2,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Localized tissue restoration resolves scarring toward compatible healthy architecture.",
+    "definition": "Resolve scarred tissue toward compatible healthy architecture.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "YBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Reuse the Directed Coherence allocation precedent for localized restoration of scarred tissue toward a compatible configuration. The same chosen set can support multiple distinct biological realizations.",
+    "basin_precedent_ids": [
+      "AERA-S-0197"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0197",
+        "name": "Directed Coherence",
+        "rank": 2,
+        "basins": [
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "The result concerns tissue configuration, not an unrestricted rewrite of identity or appearance.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Scarless",
+    "previous_source_description": "Resolve scarred tissue toward compatible healthy architecture.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-005",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0365",
+    "source_id": "RH-006",
+    "name": "Purification",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Biological",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Sustained support of biological processing, elimination and recovery.",
+    "definition": "Facilitate metabolism, elimination and recovery from alcohol, toxins or poisons; no disappearance of matter.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "YBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the same three-basin biological allocation precedent as Rejuvenation, with the authored function focused on supported metabolism, elimination and recovery. There is no special purification color.",
+    "basin_precedent_ids": [
+      "AERA-S-0197"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0197",
+        "name": "Directed Coherence",
+        "rank": 2,
+        "basins": [
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Toxins and alcohol are processed or removed through supported biological pathways; they do not disappear from matter accounting.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Purification",
+    "previous_source_description": "Facilitate metabolism, elimination and recovery from alcohol, toxins or poisons; no disappearance of matter.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-006",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0366",
+    "source_id": "RH-007",
+    "name": "Restorative Stasis",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Biological",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Maintains a localized realigned biological structure; it does not automatically rebuild or heal the bone.",
+    "definition": "Temporary Genesis structuring maintains realigned fracture or damaged tissue; not automatic repair.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select the Shield configuration as the mechanical-support precedent, informed by sustained restorative anchoring. Maintaining a realigned biological structure uses a chosen support manifold rather than automatic reconstruction.",
+    "basin_precedent_ids": [
+      "AERA-S-0010",
+      "AERA-S-0200"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      },
+      {
+        "id": "AERA-S-0200",
+        "name": "Coherence Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "The temporary support does not itself heal the fracture or guarantee correct initial alignment.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Restorative Stasis",
+    "previous_source_description": "Temporary Genesis structuring maintains realigned fracture or damaged tissue; not automatic repair.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-007",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0367",
+    "source_id": "RH-008",
+    "name": "Healing Bloom",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Botanical",
+    "rank": 2,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "A single functional restorative bloom.",
+    "definition": "Individual manifested flowers emit localized restorative expression.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the Coherence Anchor configuration as the allocation precedent for a fixed individual bloom that sustains a local restorative expression. Its flower organization and Resolution route retain their distinct identities.",
+    "basin_precedent_ids": [
+      "AERA-S-0200"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0200",
+        "name": "Coherence Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "One bloom is the baseline. A collective unified field is catalogued separately as Restoration Garden.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Healing Bloom",
+    "previous_source_description": "Individual manifested flowers emit localized restorative expression.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-008",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0368",
+    "source_id": "RH-009",
+    "name": "Healing Mist",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Nebular",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Sustained restorative volume.",
+    "definition": "Volumetric restorative field.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "RGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Use the existing Coherence Field configuration as the closest allocation precedent for a restorative volume, while preserving the distinct Resolution realization.",
+    "basin_precedent_ids": [
+      "AERA-S-0199"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0199",
+        "name": "Coherence Field",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "The mist is a Genesis expression. It does not by itself add medicinal chemistry, atmospheric control or automatic healing of every injury.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Healing Mist",
+    "previous_source_description": "Volumetric restorative field.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-009",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0369",
+    "source_id": "RH-010",
+    "name": "Healing Rain",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Precipitation",
+    "rank": 4,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "Distributed falling manifestations deliver a specialized restorative effect.",
+    "definition": "Miniature falling restorative projectiles transfer expression on contact.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 5,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Red, Yellow, Green, Blue and Violet after considering the current Projectile and restorative Field configurations, for falling discrete manifestations that deliver the healing expression on contact.",
+    "basin_precedent_ids": [
+      "AERA-S-0014",
+      "AERA-S-0199"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0199",
+        "name": "Coherence Field",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "Delivery by miniature projectiles remains distinct from volumetric Mist. Appearance and rank do not determine the numerical energy draw.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Healing Rain",
+    "previous_source_description": "Miniature falling restorative projectiles transfer expression on contact.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-010",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0370",
+    "source_id": "RH-011",
+    "name": "Healing Spring",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Fluidic",
+    "rank": 3,
+    "rank_authority": "working_rank_assignment",
+    "rank_rationale": "A sustained pool-like Genesis configuration delivers healing through immersion.",
+    "definition": "Pool of liquid-like Genesis energy, not ordinary water; immersion delivers healing.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 3,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "RGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Keep the restorative-volume allocation used for Healing Mist, with a different sustained pool-like Genesis geometry. A liquid-like form does not automatically require the Water Manipulation recipe.",
+    "basin_precedent_ids": [
+      "AERA-S-0199"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0199",
+        "name": "Coherence Field",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "The Spring consists of Genesis expression rather than ordinary water. Immersion is the selected delivery relationship, not a new material source.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Healing Spring",
+    "previous_source_description": "Pool of liquid-like Genesis energy, not ordinary water; immersion delivers healing.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-011",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  },
+  {
+    "id": "AERA-S-0371",
+    "source_id": "RH-012",
+    "name": "Restoration Garden",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Botanical",
+    "rank": 5,
+    "rank_authority": "author_selected_family_rank",
+    "rank_rationale": "Apply the author's Genesis Gardens rank-5 decision to the accepted unified restorative garden.",
+    "definition": "Flowers collectively emit unified healing field.",
+    "function_status": "Author-approved existence and selected function",
+    "approval_basis": "r07 author-selected or author-reviewed function; latest author directs approved Shapings into master",
+    "basin_count": 5,
+    "basins": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "ROGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+    "basin_rationale": "Select Red, Orange, Green, Blue and Violet after comparing restorative Field, sustained Anchor and linked-node organization. This is the chosen multi-flower configuration for a unified healing field.",
+    "basin_precedent_ids": [
+      "AERA-S-0199",
+      "AERA-S-0200",
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0199",
+        "name": "Coherence Field",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0200",
+        "name": "Coherence Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "implementation_note": "The flowers act collectively; the set supplies neither unlimited restoration nor guaranteed repair of every biological structure.",
+    "source_aliases_or_applications": [],
+    "previous_source_name": "Restoration Garden",
+    "previous_source_description": "Flowers collectively emit unified healing field.",
+    "previous_source_status": "Author-reviewed concept; mechanism open",
+    "source_path": "Baseline_r07/Data/Working_Register_r07.json#RH-012",
+    "review_note": null,
+    "source_repository": "xApologies/AERA",
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition."
+  }
+]

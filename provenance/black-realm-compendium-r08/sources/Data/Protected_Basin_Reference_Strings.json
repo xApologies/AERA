@@ -1,0 +1,32 @@
+[
+  {
+    "basin": "Red",
+    "landmark": "1/7",
+    "display_string": "0.142857"
+  },
+  {
+    "basin": "Orange",
+    "landmark": "2/7",
+    "display_string": "0.2857"
+  },
+  {
+    "basin": "Yellow",
+    "landmark": "3/7",
+    "display_string": "0.42857"
+  },
+  {
+    "basin": "Green",
+    "landmark": "4/7",
+    "display_string": "0.57"
+  },
+  {
+    "basin": "Blue",
+    "landmark": "5/7",
+    "display_string": "0.7"
+  },
+  {
+    "basin": "Violet",
+    "landmark": "6/7",
+    "display_string": "0.857"
+  }
+]

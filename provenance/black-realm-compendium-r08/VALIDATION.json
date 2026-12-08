@@ -1,0 +1,15 @@
+{
+  "scope": "AERA r08 integrated repository; source integrity, semantic invariants, counts, links and preservation, not proof of mathematical closure",
+  "baseline": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+  "mode": "working_tree",
+  "passed": true,
+  "checks_run": 1718,
+  "failed_checks": [],
+  "catalogue_counts": {
+    "total": 371,
+    "Individual": 261,
+    "Summon": 106,
+    "Prime": 4
+  },
+  "package_gate_checks": 910
+}

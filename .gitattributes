@@ -19,3 +19,9 @@ L1/SHAPINGS/SHAPINGS_MASTER.csv -text -whitespace
 
 # Preserve complete Black Realm r07 source bytes, including historical archives.
 provenance/black-realm-compendium-r07/sources/** -text -whitespace
+
+# Preserve exact accumulated r08 package source bytes.
+provenance/black-realm-compendium-r08/sources/** -text -whitespace
+
+# Retain exact author-supplied Resolution structured views.
+L1/SHAPINGS/RESOLUTION/data/** -text -whitespace

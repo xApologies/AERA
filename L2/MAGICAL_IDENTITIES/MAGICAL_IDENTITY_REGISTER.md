@@ -8,7 +8,7 @@ All original names, descriptions, source statuses, review statuses, alias target
 
 ## Shared limits
 
-Compatibility with an item, energy supply, activation, reproducibility, material and energy accounting, and applicability of natural Chirality remain OPEN. No ranks, basin assignments, numerical fatigue, automatic mastery, crystal manufacture, standalone Chirality manufacture or new Card/Binding permissions follow from import. Existing master metadata governs the four flight targets; an artifact application remains a separate engineering question. Green Resolution, Blue Genesis Expression and Black seven-realm blueprints remain distinct. White inherits disciplines without a separate native magic.
+Compatibility with an item, energy supply, activation, reproducibility, and material/energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented Chirality contribution within composite Resonance is distinct and is not automatically reclassified as standalone forbidden magic; this is not a general exemption for arbitrary composites. Jurisdiction, enforcement and implementation details remain OPEN. L0 structural Chirality terminology is unchanged. No item rank, basin assignment, numerical fatigue, automatic mastery, crystal manufacture or new Card/Binding permission follows from this MI register; the separate accepted L1 Shapings retain their r08 working ranks and proposed recipes. Existing master metadata governs the four flight targets; an artifact application remains a separate engineering question. Green Resolution, Blue Genesis Expression and Black seven-realm blueprints remain distinct. White inherits disciplines without a separate native magic.
 
 Pursuit and Reconstitution are selected modifiers, not duplicate standalone Shapings. Restoration/Regeneration as provisional intrinsic object-property names do not reintroduce separate Orange native disciplines. Optical and perceptual proposals do not permit mind magic, independent light/dark disciplines, consciousness or omniscience. Spatial/topological proposals require Dimensional Geometry review. The r07 functional Butterfly exception is narrowly scoped and does not approve MI-096 or other rejected Interception concepts.
 
@@ -25,7 +25,7 @@ Changes physical geometry while retaining its Genesis identity.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. r06 selects Morphic as an example of Resolution; the intrinsic item manifestation and its engineering remain provisional.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. r06 selects Morphic as an example of Resolution; the intrinsic item manifestation and its engineering remain provisional.
 
 #### MI-002 — Gravitational Load Reduction
 
@@ -35,7 +35,7 @@ Reduces gravitational load experienced by an object.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-003 — Gravitational Load Amplification
 
@@ -45,7 +45,7 @@ Increases gravitational load experienced by an object.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-004 — Reinforcement
 
@@ -55,7 +55,7 @@ Uses Genesis energy to strengthen its physical structure.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. An intrinsic object-property proposal does not create a separate native Structural Augmentation discipline.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. An intrinsic object-property proposal does not create a separate native Structural Augmentation discipline.
 
 #### MI-005 — Restoration
 
@@ -65,7 +65,7 @@ Repairs damage to its physical structure.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. This provisional object property is not a new Orange native discipline; Vaelith restoration remains under Coherence, with no separate Regeneration or Rebirth discipline.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. This provisional object property is not a new Orange native discipline; Vaelith restoration remains under Coherence, with no separate Regeneration or Rebirth discipline.
 
 #### MI-006 — Regeneration
 
@@ -75,7 +75,7 @@ Reconstructs missing portions of its structure.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. This provisional object property is not a new Orange native discipline; Vaelith restoration remains under Coherence, with no separate Regeneration or Rebirth discipline.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. This provisional object property is not a new Orange native discipline; Vaelith restoration remains under Coherence, with no separate Regeneration or Rebirth discipline.
 
 #### MI-007 — Rigidity Modulation
 
@@ -85,7 +85,7 @@ Changes between flexible and rigid configurations.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. An intrinsic object-property proposal does not create a separate native Structural Augmentation discipline.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. An intrinsic object-property proposal does not create a separate native Structural Augmentation discipline.
 
 #### MI-008 — Structural Memory
 
@@ -95,7 +95,7 @@ Recovers a previously occupied physical configuration.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-009 — Impact Absorption
 
@@ -105,7 +105,7 @@ Absorbs a portion of an encountered physical impact.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-010 — Impact Redistribution
 
@@ -115,7 +115,7 @@ Distributes an encountered impact throughout its structure.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-011 — Structural Adaptation
 
@@ -125,7 +125,7 @@ Reorganizes its physical structure in response to environmental conditions.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. An intrinsic object-property proposal does not create a separate native Structural Augmentation discipline.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. An intrinsic object-property proposal does not create a separate native Structural Augmentation discipline.
 
 #### MI-012 — Segmentation
 
@@ -135,7 +135,7 @@ Separates into multiple functional components while retaining a shared identity.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-013 — Reassembly
 
@@ -145,7 +145,7 @@ Reconstitutes its original structure from separated components.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 ### Genesis energy
 
@@ -157,7 +157,7 @@ Collects energy directly from the Genesis Field.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-015 — Genesis Absorption
 
@@ -167,7 +167,7 @@ Absorbs a portion of an encountered Genesis expression.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. Reconcile absorption with existing Genesis Shield; this row does not establish a duplicate Shaping.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. Reconcile absorption with existing Genesis Shield; this row does not establish a duplicate Shaping.
 
 #### MI-016 — Genesis Retention
 
@@ -177,7 +177,7 @@ Stores collected Genesis energy.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-017 — Genesis Redistribution
 
@@ -187,7 +187,7 @@ Redirects energy throughout its structure.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-018 — Genesis Transfer
 
@@ -197,7 +197,7 @@ Transfers Genesis energy to another compatible identity.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-019 — Amplification
 
@@ -207,7 +207,7 @@ Increases the magnitude of a supplied Genesis expression.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-020 — Autonomous Transduction
 
@@ -217,7 +217,7 @@ Supplies its own energy for an intrinsic Transductive capability.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-021 — Genesis Regulation
 
@@ -227,7 +227,7 @@ Maintains a stable energy supply despite environmental fluctuations.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-022 — Collective Expression
 
@@ -237,7 +237,7 @@ Coordinates with other objects to produce a shared Genesis expression.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-023 — Genesis Reflection
 
@@ -247,7 +247,7 @@ Redirects an encountered Genesis expression.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 ### Relational
 
@@ -259,7 +259,7 @@ Maintains a Genesis relationship with another object despite separation.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-025 — Recall
 
@@ -269,7 +269,7 @@ Returns to an established relational anchor.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-026 — Consciousness Coupling
 
@@ -279,7 +279,7 @@ Responds directly to conscious interaction.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. Conscious user interaction is not permission for mind magic, compulsion or independent object consciousness.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. Conscious user interaction is not permission for mind magic, compulsion or independent object consciousness.
 
 #### MI-027 — Identity Recognition
 
@@ -289,7 +289,7 @@ Recognizes an established Genesis identity.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-028 — Relational Tracking
 
@@ -299,7 +299,7 @@ Maintains awareness of an identified entity’s location.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. No omniscience, unrestricted range or mind access is established.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. No omniscience, unrestricted range or mind access is established.
 
 #### MI-029 — Perception Sharing
 
@@ -309,7 +309,7 @@ Communicates observed information between compatible identities.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. No omniscience, unrestricted range or mind access is established.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. No omniscience, unrestricted range or mind access is established.
 
 #### MI-030 — Collective Perception
 
@@ -319,7 +319,7 @@ Integrates observations from multiple connected identities.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. No omniscience, unrestricted range or mind access is established.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. No omniscience, unrestricted range or mind access is established.
 
 #### MI-031 — Synchronization
 
@@ -329,7 +329,7 @@ Coordinates its behavior with another object.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-032 — Relational Sensitivity
 
@@ -339,7 +339,7 @@ Responds to changes within an established Genesis relationship.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 ### Dimensional
 
@@ -351,7 +351,7 @@ Increases accessible internal space without corresponding external expansion.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. Spatial/topological proposals route to Dimensional Geometry review, not automatic Resolution Shapings.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. Spatial/topological proposals route to Dimensional Geometry review, not automatic Resolution Shapings.
 
 #### MI-034 — Dimensional Compression
 
@@ -361,7 +361,7 @@ Reduces occupied external space while preserving internal organization.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. Spatial/topological proposals route to Dimensional Geometry review, not automatic Resolution Shapings.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. Spatial/topological proposals route to Dimensional Geometry review, not automatic Resolution Shapings.
 
 #### MI-035 — Genesis Flight
 
@@ -373,7 +373,7 @@ Facilitates flight through Genesis Expression.
 
 **Alias target:** `AERA-S-0015` in the existing [Shaping master](../../L1/SHAPINGS/SHAPINGS_MASTER.csv).
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-036 — CSR Flight
 
@@ -385,7 +385,7 @@ Facilitates flight through CSR.
 
 **Alias target:** `AERA-S-0188` in the existing [Shaping master](../../L1/SHAPINGS/SHAPINGS_MASTER.csv).
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-037 — Gravity Flight
 
@@ -397,7 +397,7 @@ Facilitates flight through gravitational interaction.
 
 **Alias target:** `AERA-S-0194` in the existing [Shaping master](../../L1/SHAPINGS/SHAPINGS_MASTER.csv).
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-038 — Air Flight
 
@@ -409,7 +409,7 @@ Facilitates flight through Elemental Transduction.
 
 **Alias target:** `AERA-S-0096` in the existing [Shaping master](../../L1/SHAPINGS/SHAPINGS_MASTER.csv).
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-039 — Spatial Displacement
 
@@ -419,7 +419,7 @@ Relocates an identity through an admissible dimensional interaction.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. Spatial/topological proposals route to Dimensional Geometry review, not automatic Resolution Shapings.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. Spatial/topological proposals route to Dimensional Geometry review, not automatic Resolution Shapings.
 
 #### MI-040 — Dimensional Anchoring
 
@@ -429,7 +429,7 @@ Maintains an established spatial relationship.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. Spatial/topological proposals route to Dimensional Geometry review, not automatic Resolution Shapings.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. Spatial/topological proposals route to Dimensional Geometry review, not automatic Resolution Shapings.
 
 #### MI-041 — Spatial Orientation
 
@@ -439,7 +439,7 @@ Maintains a selected orientation independently of ordinary physical support.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. Spatial/topological proposals route to Dimensional Geometry review, not automatic Resolution Shapings.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. Spatial/topological proposals route to Dimensional Geometry review, not automatic Resolution Shapings.
 
 ### Perceptual
 
@@ -451,7 +451,7 @@ Reveals otherwise imperceptible Genesis expressions.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. No omniscience, unrestricted range or mind access is established.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. No omniscience, unrestricted range or mind access is established.
 
 #### MI-043 — Spectral Perception
 
@@ -461,7 +461,7 @@ Distinguishes different chromatic and Neon expressions.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. No omniscience, unrestricted range or mind access is established.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. No omniscience, unrestricted range or mind access is established.
 
 #### MI-044 — Visual Transparency
 
@@ -471,7 +471,7 @@ Facilitates visual perception through an otherwise opaque structure.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-045 — Visual Superposition
 
@@ -481,7 +481,7 @@ Overlays additional information onto ordinary vision.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-046 — Genesis Echolocation
 
@@ -491,7 +491,7 @@ Determines surrounding geometry through projected and returning Genesis expressi
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. No omniscience, unrestricted range or mind access is established.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. No omniscience, unrestricted range or mind access is established.
 
 #### MI-047 — Structural Perception
 
@@ -501,7 +501,7 @@ Reveals internal structural organization or damage.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned. No omniscience, unrestricted range or mind access is established.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record. No omniscience, unrestricted range or mind access is established.
 
 #### MI-048 — Genesis Concealment
 
@@ -511,7 +511,7 @@ Suppresses perceptibility of its own Genesis expression.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-049 — Visual Concealment
 
@@ -521,7 +521,7 @@ Alters visual perceptibility of its physical structure.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-050 — Configuration Memory
 
@@ -531,7 +531,7 @@ Retains information about a previously observed configuration.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 ### Unusual intrinsic
 
@@ -543,7 +543,7 @@ Maintains continuously evolving internal Genesis geometry.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-052 — Persistent Oscillation
 
@@ -553,7 +553,7 @@ Maintains a sustained oscillatory expression.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-053 — Thermal Regulation
 
@@ -563,7 +563,7 @@ Maintains a selected temperature through Genesis interaction.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-054 — Thermal Isolation
 
@@ -573,7 +573,7 @@ Restricts thermal exchange with its surroundings.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-055 — Acoustic Isolation
 
@@ -583,7 +583,7 @@ Restricts propagation of sound.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-056 — Luminescence
 
@@ -593,7 +593,7 @@ Produces visible light through intrinsic Genesis Expression.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-057 — Biological Preservation
 
@@ -603,7 +603,7 @@ Maintains structural integrity of biological material.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-058 — Geometric Continuity
 
@@ -613,7 +613,7 @@ Maintains functional Genesis geometry while undergoing physical deformation.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-059 — Identity Inheritance
 
@@ -623,7 +623,7 @@ Acquires a compatible structural property from another identity.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 #### MI-060 — Autonomous Realization
 
@@ -633,7 +633,7 @@ Realizes an admissible configuration through intrinsic Resolution.
 
 **Current integration status:** Provisional intrinsic identity; item application unapproved.
 
-**Review boundary:** Item compatibility, supply, activation, reproducibility, energy accounting and natural Chirality applicability remain OPEN. No rank, basin, fatigue or manufacture permission is assigned.
+**Review boundary:** Item compatibility, supply, activation, reproducibility and energy accounting remain OPEN. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented composite Resonance contribution is distinct, not a blanket exemption for arbitrary composites; implementation, jurisdiction and enforcement details remain OPEN. No item rank, basin, fatigue or manufacture permission is assigned by this MI record.
 
 ## MI-061–130 name-only candidate queue
 

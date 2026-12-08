@@ -1,0 +1,464 @@
+{
+  "package": "AERA_Black_Realm_Compendium_r08",
+  "revision": "r08",
+  "prepared_date": "2026-12-08",
+  "target_repository": "xApologies/AERA",
+  "baseline_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+  "excluded_generated_files": [
+    "MANIFEST.json",
+    "VALIDATION.json"
+  ],
+  "payload_file_count": 90,
+  "files": [
+    {
+      "path": "AUTHOR_DECISIONS_r08.md",
+      "size_bytes": 10691,
+      "sha256": "51d1a2c51f5d8e4d2919462f3419603148185b35b147ba5d6a4b07a30e1ca63a"
+    },
+    {
+      "path": "BASIN_ASSIGNMENT_METHOD.md",
+      "size_bytes": 7943,
+      "sha256": "5b0ae9847512ba7a24ae55b9b7ba1b8255ec6e285969e4c467ac9d7bce14d95d"
+    },
+    {
+      "path": "Baseline_r07/AUTHOR_DECISIONS_r07.md",
+      "size_bytes": 2851,
+      "sha256": "f4df8c3fc8df4b2fe64a55eb06a44eeceed746d94c0ea85dfb97da95ee6cc88f"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/AUTHOR_DECISIONS_r06.md",
+      "size_bytes": 2560,
+      "sha256": "7aa0b3d5ad05aef95b9b9acb08137671309d73bc0f2edb9f25eaba1686cbdacd"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/AERA_Black_Realm_Framework_r05.md",
+      "size_bytes": 29642,
+      "sha256": "e714d33b647ea41313d2eaa9502b863fe5973c3237bd06a3a0b6bdc128111307"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/AERA_Magical_Effects_Compendium_r05.md",
+      "size_bytes": 166030,
+      "sha256": "82ccdf233b8fa6885efe6a244127350ffb7226b5d16946c859ecd00f18d6bd82"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/AUTHOR_DECISIONS.md",
+      "size_bytes": 634,
+      "sha256": "91fb01effca88c81b378fa574ca1ff04f070d52ff4d8e6008dd88415d163e88c"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r02.zip",
+      "size_bytes": 505783,
+      "sha256": "620725bcf1bf57e81f7082a083e318f2a9f9c4dd14e94c71be41b91dca845b72"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip",
+      "size_bytes": 912968,
+      "sha256": "bb93253fc2fa8c9c5e91f4d062d6ad65c1b986d11c930ee159f26c7e853603a3"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Archive/AERA_Magical_Effects_Compendium_r01.md",
+      "size_bytes": 11671,
+      "sha256": "70ec8e9a430c9848c710c5e089eb1d82a71a8768dba99b684ada23cefbba90d2"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Archive/MASTER_2.pdf",
+      "size_bytes": 306762,
+      "sha256": "beaf68d1fc739b9129b3bce853d8d0aa76824e1d75fd1053534f753372d87275"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Archive/README.md",
+      "size_bytes": 688,
+      "sha256": "16780b59d46e075c2ab686e555bc451656ea5f36b735a7b61c45439c328014f1"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.csv",
+      "size_bytes": 43838,
+      "sha256": "bb4fe35599b41621ce212bf6d16125114545caeb2bd72b9578721f2702ddb791"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json",
+      "size_bytes": 108555,
+      "sha256": "dbc08e18e038f47dd0e13b071fdf4810b4a1d31550304fa9dbb573f0724a4b14"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json",
+      "size_bytes": 144840,
+      "sha256": "7aee7b50bcf6d1ee407e8d5db476afdedea2115a058ea495e54b645724fb6ada"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Index_r05.csv",
+      "size_bytes": 125800,
+      "sha256": "e0973d51df6447b50c76918232f24599c1552710020959b50136cf9d5c913d52"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Executable.md",
+      "size_bytes": 790,
+      "sha256": "951945f9f66ab502f9ec8960d37b81a21a3889867ca9ca03f90bbdfdb4103405"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Magical_Identities_r05.md",
+      "size_bytes": 28507,
+      "sha256": "ea31c4ce0dc993fc12eb893014cce6832ec20416c86c46bb71427374e1bac09a"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/Manifest_r05.json",
+      "size_bytes": 2749,
+      "sha256": "0c6fb1e4a06409ed869cad9fe69242dccd67030c2d83a1a848e24c71abd07e94"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/README.md",
+      "size_bytes": 422,
+      "sha256": "34b13532ce9463aaf0a57cb2b52d7f2ff8f08fac9e0ebfe77a92bcb86307a76c"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/ALCHEMY_VAEN.md",
+      "size_bytes": 7779,
+      "sha256": "1b8f4cec0a569309cbe012bd60257bf998fc8bf204e2606914b0a096cd40ec99"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/CHROMATIC_EXISTENCE.md",
+      "size_bytes": 3624,
+      "sha256": "17dc8ff5acc7a218601dd1cf0a99a99a74a661405356a1779336e6dffbfd1639"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/DUNGEONS.md",
+      "size_bytes": 5792,
+      "sha256": "f7cb7bd2a09ba38ec92c26ce0374ed0849eb6ba8eaecab7928cb79d2e105bf3f"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_CONFIGURATIONS.md",
+      "size_bytes": 2309,
+      "sha256": "4f015ae309fb7a2ce24e519244df5b68b89a85490b6d36fc1e40112e237ce24c"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_ENERGY_SOURCES.md",
+      "size_bytes": 2045,
+      "sha256": "5517b9c4a94dd02c80f2630b23e6048a8c1d23670dbd771ed72b2d5227606c6d"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/GENESIS_BIOLOGY.md",
+      "size_bytes": 8287,
+      "sha256": "190e9dae513d8f9491385287c3bec6b689d46254738969dc75453751c122cbdf"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/NATIVE_TRANSDUCTION_ASSIGNMENTS.md",
+      "size_bytes": 4226,
+      "sha256": "e704097f7cad04a9045925dcb237ddc52655d4731818ad8b3fe9a50d431799cd"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/SPRITES.md",
+      "size_bytes": 3577,
+      "sha256": "03d769b15f7327709cb46e1c779d7218989c93a1bd7bc5c13645b1d2c66798ca"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/MK163/GREEN_FAUNA_REGISTER.md",
+      "size_bytes": 3338,
+      "sha256": "d4fc4e7a134a587d55bf78c7a39c5ead450d715f5272382a6e4770d54541b604"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/MK163/GREEN_FLORA_REGISTER.md",
+      "size_bytes": 4113,
+      "sha256": "921db16a71521c547eab9776dbed3ea0cb714c61b9131647c21aa4a78e113377"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Baseline_r05/References/MK163/NYX.md",
+      "size_bytes": 19520,
+      "sha256": "b59c9c548157ee2d1925443e91e31d49f522fc0d06664a0ebadf82b631b66f1b"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Data/Resolution_and_Modifiers_r06.csv",
+      "size_bytes": 9492,
+      "sha256": "292ead84a6bafd1d50430eabdd384149c1a8cbdc211789836d806445f53b6630"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Data/Resolution_and_Modifiers_r06.json",
+      "size_bytes": 16556,
+      "sha256": "a34b4b357a0d26f9e5f46bb82de76da59d685fbf1d678cfbf3db3dbb6e79b828"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Executable.md",
+      "size_bytes": 1408,
+      "sha256": "a08e8512e86be14db6e9ebb81453b8836035ad976df963db733c844ee4350884"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Magical_Identity_Candidate_Index.md",
+      "size_bytes": 2241,
+      "sha256": "84b728b08724e5cd587d9dbb7c62580fb657e7dd682a76e425dba4cf6a1dc0c4"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Manifest_r06.json",
+      "size_bytes": 3895,
+      "sha256": "8249272f1255250c207e2371688b5a0695a6fce4b0529ebb3349d192fe2ef2c1"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/README.md",
+      "size_bytes": 397,
+      "sha256": "2ae0074236b54660f1a026446802630128c46511188ae529a9c0f6293edeaae8"
+    },
+    {
+      "path": "Baseline_r07/Baseline_r06/Resolution_and_Modifiers_r06.md",
+      "size_bytes": 11117,
+      "sha256": "b50a647e3135cef5040f804223820f776a5dd35b9082a4d3af5f788107f6125e"
+    },
+    {
+      "path": "Baseline_r07/Data/Working_Register_r07.csv",
+      "size_bytes": 14265,
+      "sha256": "167914c4e6e0147280d1d7a41f1ca3f4c600140c801118e451ad6b21831b6b5f"
+    },
+    {
+      "path": "Baseline_r07/Data/Working_Register_r07.json",
+      "size_bytes": 24133,
+      "sha256": "00110d389d6bdfdbf136a62603efc034da7d0294f27d1a4c0814bcd0bb22f34e"
+    },
+    {
+      "path": "Baseline_r07/Executable.md",
+      "size_bytes": 2979,
+      "sha256": "1e79e395c10206317a3a71f14d0bd927097f15a8dd7469252e00f62ce3158263"
+    },
+    {
+      "path": "Baseline_r07/MANIFEST.json",
+      "size_bytes": 5126,
+      "sha256": "0ff037fe252224359d8b29b8cdbafe5d88276c48335c8e2613b76043b6d03a3f"
+    },
+    {
+      "path": "Baseline_r07/Mathematical_and_Narrative_Provenance.md",
+      "size_bytes": 1664,
+      "sha256": "8676de0361383fe63904374fe2410ce791c0e9979812586b2fbdc80e302535ea"
+    },
+    {
+      "path": "Baseline_r07/README.md",
+      "size_bytes": 242,
+      "sha256": "1065c8e471147dd5b09eb7e09d2bd0bd77b3fcc94e6da34d0a9b03a4bf75c181"
+    },
+    {
+      "path": "Baseline_r07/Working_Register_r07.md",
+      "size_bytes": 16502,
+      "sha256": "c8c5c557c847dfe21e267089dc1b1dd0ae8956f74f34dc6fa5e977d74f9da748"
+    },
+    {
+      "path": "CHANGELOG_r08.md",
+      "size_bytes": 1202,
+      "sha256": "e70c2e174baae9da97ce10197d1527a847c503f578bfae987a620e5f49a813c1"
+    },
+    {
+      "path": "Codex_Prompt.md",
+      "size_bytes": 931,
+      "sha256": "12d289adeeddae94e66980ebb3f35e7e275236c2c1605fdbd64e0e6067eaa1e9"
+    },
+    {
+      "path": "Data/Baseline_r07_Member_Inventory.json",
+      "size_bytes": 13916,
+      "sha256": "b30cf1836bd2fdfb4673f42d655e690fad5d5ac220b57d45800bddb3110591e4"
+    },
+    {
+      "path": "Data/Basin_Assignments_r08.json",
+      "size_bytes": 67947,
+      "sha256": "d3990347c43c85cd7f24dbd233b03c9b2bffbc9dd338c292f497364ffa8e85ad"
+    },
+    {
+      "path": "Data/CATALOGUE_COUNTS_r08.json",
+      "size_bytes": 1199,
+      "sha256": "19784f5da093a63d48b60956c786be87326ecef32712cbfe53920a16eabdc6a3"
+    },
+    {
+      "path": "Data/Master_Catalogue_Additions_r08.csv",
+      "size_bytes": 16676,
+      "sha256": "8832aaad5c9ab42fea4c2e174a4e5b024c28dc306ab2481a591e3bb5fba198b2"
+    },
+    {
+      "path": "Data/Name_Aliases_and_Applications_r08.csv",
+      "size_bytes": 1082,
+      "sha256": "0a0c77c6e4320b73722a4df173e70517f1fd28286298d64190fd87d8dca2c28c"
+    },
+    {
+      "path": "Data/Protected_Basin_Reference_Strings.json",
+      "size_bytes": 510,
+      "sha256": "273f9ad328dede2368b687c0e78c1e864c1095eac9391200033feb3769a7b348"
+    },
+    {
+      "path": "Data/Ranked_Shapings_r08.csv",
+      "size_bytes": 29913,
+      "sha256": "945f605d7e6e471efb4600a1110599785dd1ea61f3d564c874877cd227bd59b4"
+    },
+    {
+      "path": "Data/Ranked_Shapings_r08.json",
+      "size_bytes": 107016,
+      "sha256": "eafee0b995eaf4657e2d7eaf99cf034782c575c78a95d8aea3ffe8f7f479d9f0"
+    },
+    {
+      "path": "Data/Repository_Source_Inventory.json",
+      "size_bytes": 7883,
+      "sha256": "cc26e46253a9552a56a211ff105e4dfe398e04edefd5d092780831458cc1d7cc"
+    },
+    {
+      "path": "Data/Resolution_Architecture_Progressions_r08.csv",
+      "size_bytes": 12439,
+      "sha256": "e9e9afc63fa6005a278125671584e25dc2a1959c88a84693d933d83629608479"
+    },
+    {
+      "path": "Data/Resolution_Architecture_Progressions_r08.json",
+      "size_bytes": 8524,
+      "sha256": "80448e4e106d1340f4cf151a38069430a1d136d2ca44d66816511cf2430eb229"
+    },
+    {
+      "path": "Data/SHAPINGS_MASTER_preview.csv",
+      "size_bytes": 65360,
+      "sha256": "6db68d9baa09d76c614acfe304e85fa9ff5be770b2ed3a852bb0eb83418eae0c"
+    },
+    {
+      "path": "Data/Source_Dispositions_r08.csv",
+      "size_bytes": 31937,
+      "sha256": "88c35fa8f3bbef0c353f5bdf996043b05cf31526b7f777498c0068ec6f562d57"
+    },
+    {
+      "path": "Data/Source_Dispositions_r08.json",
+      "size_bytes": 121814,
+      "sha256": "fa1b30b7fa8cb2373d2f1c1b28257575bd769124a5094c130f16d748132df778"
+    },
+    {
+      "path": "Data/Source_to_Master_Crosswalk_r08.csv",
+      "size_bytes": 5956,
+      "sha256": "8b968bcf40dff6690062927b842618545555814ef3c3fc10ae1d3de50836211d"
+    },
+    {
+      "path": "Executable.md",
+      "size_bytes": 12722,
+      "sha256": "f3ef6d02eff86d095aa313c965d63ed938a040669bdab773ee5b04dbefdcfe71"
+    },
+    {
+      "path": "Post_r07_Candidate_Queue.md",
+      "size_bytes": 743,
+      "sha256": "5dce5ccba221842746104eb1c1e3a7a5b192c66f09c4c623eacf925ba14f80c7"
+    },
+    {
+      "path": "RANKED_SHAPINGS_r08.md",
+      "size_bytes": 54148,
+      "sha256": "034dd00121555275adf43d0c02d3a9be74b9a5b9c57558c4bee2594378c1936c"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3430,
+      "sha256": "4e7a11d249d19da38ae3fc212714300b1d0ff0104287b3feecb89f23aec6dc81"
+    },
+    {
+      "path": "RESOLUTION_ARCHITECTURES_AND_RANKS.md",
+      "size_bytes": 19986,
+      "sha256": "0a349109840d12f0cef5a3641f955cc2619c6f07a98f50f75cb313a81abe7346"
+    },
+    {
+      "path": "Repository_Integration_Map.md",
+      "size_bytes": 5098,
+      "sha256": "bf14ebc69de80aa569d3312195f553bb08193820f937f61d8f389ea37ae17abc"
+    },
+    {
+      "path": "SOURCE_REGISTER.md",
+      "size_bytes": 3645,
+      "sha256": "650118fa13cd101a585c1a764e5c236939d0da1313b9b3f611810161b9fecc57"
+    },
+    {
+      "path": "Source_Dispositions_r08.md",
+      "size_bytes": 27984,
+      "sha256": "67bfb0f9e0efc70ca161a603fc45b188445036043a8e85266101f0b319ededf2"
+    },
+    {
+      "path": "Source_Snapshots/AERA/AGENTS.md",
+      "size_bytes": 3177,
+      "sha256": "5de09f454d4cf55a82e3f96b9f59468d7ab3791d27c27a6ba36090ba43689dd4"
+    },
+    {
+      "path": "Source_Snapshots/AERA/CONSTITUTION.md",
+      "size_bytes": 13445,
+      "sha256": "72307e772b1898ac0138bb4e348eb03e7682754829c528b889a22cbac6f0495c"
+    },
+    {
+      "path": "Source_Snapshots/AERA/FRAMEWORK_INDEX.md",
+      "size_bytes": 11120,
+      "sha256": "9df2b5ff7e9f56ca6a4d509f11d158399755a573e8002544935c005fe644249d"
+    },
+    {
+      "path": "Source_Snapshots/AERA/HEAD.json",
+      "size_bytes": 365,
+      "sha256": "16810a4c351c253225f8654e1c509e2ec5a34e8329c7e58e4756dc9685aae00c"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L0/CHROMATIC_EXISTENCE.md",
+      "size_bytes": 3624,
+      "sha256": "17dc8ff5acc7a218601dd1cf0a99a99a74a661405356a1779336e6dffbfd1639"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/GENESIS_ACCESS.md",
+      "size_bytes": 5039,
+      "sha256": "5ecf2f7d0e14f62a286ee59e1bdaaa50e78672dc8c0afa55a8886df63568a16a"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/OPERATIONS.md",
+      "size_bytes": 4518,
+      "sha256": "54e6e1fe6ffc9d80dfd7adbc1fb5e0c4701268cb109ebd56aedcc2877379e865"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/RESOLUTION.md",
+      "size_bytes": 8479,
+      "sha256": "f2aba17039c165df75f84dfb015cb04c6f60e4fd20849af192ca8e046d948549"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "size_bytes": 5012,
+      "sha256": "04b426716324209c8f3a9492b1da1c536e3a8032717a5eb3ec785e4c61b7ce73"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "size_bytes": 9300,
+      "sha256": "f2ff483d50c2fc0b32dd25bc673acc5d4d03a329c24976338450d63c0a580358"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "size_bytes": 2919,
+      "sha256": "544b0b14ddfbbdafb51fc563635fe58b27c77d0f88a6c3b29387aec26cde20d3"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MANIFOLD_INTERFERENCE.md",
+      "size_bytes": 4166,
+      "sha256": "d15c928da585ecfcb718de6dbac131313dd9884b83e9dfcad45117ee91648d14"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "size_bytes": 3430,
+      "sha256": "02497b20fc1b5a31088bca53e0cfd96cfe2497da90420699603e795268ca1ed1"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "size_bytes": 25491,
+      "sha256": "208aa5f4a76061e21f5e6fcb7355e49a8691d4992f34866704009f6a30a3c753"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "size_bytes": 183570,
+      "sha256": "4a1ed266078ca8e5fbaedaa68e6fdea7849bd266f9d528dd3cf26f4d7e40ef9b"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "size_bytes": 48778,
+      "sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/TERMINOLOGY.md",
+      "size_bytes": 1928,
+      "sha256": "285a9d23da2839b6d34b232dd65061cc538e6a190a983183f736886bce19eed5"
+    },
+    {
+      "path": "Source_Snapshots/AERA/README.md",
+      "size_bytes": 9612,
+      "sha256": "e1a95bf10587ca9c8b1189a4871a0cb3461be924695d70441fa7016c053d5283"
+    },
+    {
+      "path": "Source_Snapshots/AERA/provenance/DECISION_LEDGER.md",
+      "size_bytes": 13311,
+      "sha256": "cc9b24442fbd70fb13cd90d426552c406ebf929a47001afac4848c5993e049d6"
+    },
+    {
+      "path": "validate_package.py",
+      "size_bytes": 12079,
+      "sha256": "fcc16f0eafd3d6fd9610b68c59084baf5d375b935e0cee2f742a6baea6a4cd85"
+    }
+  ]
+}

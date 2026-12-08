@@ -1,72 +1,17 @@
-# Manifold interference — selected directions, unresolved mechanisms
+# Accepted manifold-interference entries — r08
 
-These five directions were selected for investigation, not established as closed mathematical operators or ready-made Cards. Each must identify its target, interaction stage, compatible manifold, admissible effect, supply, persistence, failure conditions and relationship to existing operations. No new mind magic, standalone Chirality permission, numerical fatigue or guaranteed denial follows.
+The five former INT research directions now have accepted **Resolution / Interference** catalogue identities, current ranks and proposed basin recipes. Their definitions and implementation notes are authoritative in the [ranked register](../RESOLUTION/RANKED_SHAPINGS.md). Unfinished operators and interaction limits remain open; they do not demote the accepted functions to unapproved research.
 
-Saturation in GR-080 is the collective Butterfly application, not a synonym for field-access Suppression or biological Drain. The rejected GR-044 Interception and generic Overload are not restored by investigating these narrower functional questions. Reflection's absorption/re-emission direction supersedes the earlier mirror-geometry proposal only in its stated scope; it does not guarantee identical output energy or geometry.
+| Historical source ID | Current definition | Rank | Proposed basins |
+|---|---|---:|---|
+| INT-01 | [Genesis Dispel — AERA-S-0344](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0344) | 4 | Red; Yellow; Blue; Violet |
+| INT-02 | [Reflection Shield — AERA-S-0345](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0345) | 5 | Orange; Yellow; Green; Blue |
+| INT-03 | [Genesis Drain — AERA-S-0346](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0346) | 3 | Orange; Yellow; Green; Blue |
+| INT-04 | [Genesis Suppression — AERA-S-0347](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0347) | 5 | Orange; Yellow; Green; Blue; Violet |
+| INT-05 | [Genesis Rupture — AERA-S-0348](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0348) | 5 | Red; Yellow; Blue; Violet |
 
-Read the [selected concepts](SELECTED_RESEARCH.md), [modifiers](MODIFIERS.md), [research authority](README.md) and [all dispositions](ALIASES_AND_DISPOSITIONS.csv).
+Reflection Shield consolidates INT-02 and the earlier GR-038 mirrored-geometry source. Its rank-5 absorption-and-return function remains distinct from rank-4 Genesis Shield. The return geometry, conversion losses and interception limits still need implementation; no universal reflection or automatic target pursuit is asserted.
 
-<a id="int-01"></a>
-## INT-01 — Genesis Dispel
+Dispel remains distinct from an unsupported guarantee to remove any target; its relationship to Decoherence requires specification. Drain extracts compatible energy from active manifolds, not biological life by default. Suppression concerns field access, not thought control. Directed Rupture is not Chirality unmaking and does not approve the general proposed release-Rupture modifier. [Modifier distinction](MODIFIERS.md).
 
-Disrupt active Genesis manifold organization; Decoherence relationship open.
-
-**Source status:** Author-selected direction; mechanism open.
-
-**Disposition:** SELECTED_CONCEPT_OR_BEHAVIOR_MECHANISM_OPEN. **Route:** Manifold interference; disciplinary mechanism OPEN.
-
-The selected research direction concerns active manifold organization. Its relationship to Orange Decoherence, target compatibility, energy budget and failure conditions remains OPEN.
-
-No new rank, basin set, manufacturing permission, automatic mastery or mathematical closure is established.
-
-<a id="int-02"></a>
-## INT-02 — Genesis Reflection
-
-Field absorbs incoming energy and re-emits it outward; geometry of re-emission open.
-
-**Source status:** Author-selected direction; mechanism open.
-
-**Disposition:** SELECTED_CONCEPT_OR_BEHAVIOR_MECHANISM_OPEN. **Route:** Manifold interference; disciplinary mechanism OPEN.
-
-Absorption and outward re-emission are selected directions. Re-emission geometry and energy accounting remain OPEN; this is not a claim of lossless reflection, unconditional interception or solid mirrors.
-
-No new rank, basin set, manufacturing permission, automatic mastery or mathematical closure is established.
-
-<a id="int-03"></a>
-## INT-03 — Genesis Drain
-
-Maintained field extracts energy from passing active manifolds.
-
-**Source status:** Author-selected direction; mechanism open.
-
-**Disposition:** SELECTED_CONCEPT_OR_BEHAVIOR_MECHANISM_OPEN. **Route:** Manifold interference; disciplinary mechanism OPEN.
-
-A maintained field interacts with passing active manifolds. It does not automatically extract biological vitality, own another practitioner's basins or suppress their field access.
-
-No new rank, basin set, manufacturing permission, automatic mastery or mathematical closure is established.
-
-<a id="int-04"></a>
-## INT-04 — Genesis Suppression
-
-Interferes with access to Genesis Field; no mind magic.
-
-**Source status:** Author-selected direction; mechanism open.
-
-**Disposition:** SELECTED_CONCEPT_OR_BEHAVIOR_MECHANISM_OPEN. **Route:** Manifold interference; disciplinary mechanism OPEN.
-
-Field-access interference is a distinct research question. No mind manipulation, automatic denial, target capacity or new concurrency rule is established.
-
-No new rank, basin set, manufacturing permission, automatic mastery or mathematical closure is established.
-
-<a id="int-05"></a>
-## INT-05 — Genesis Rupture
-
-Investigate directed energy destabilization of target biology or Genesis architecture; not generic Overload.
-
-**Source status:** Author-selected direction; mechanism open.
-
-**Disposition:** SELECTED_CONCEPT_OR_BEHAVIOR_MECHANISM_OPEN. **Route:** Manifold interference; disciplinary mechanism OPEN.
-
-Directed destabilization of target biology or Genesis architecture remains a selected investigation. It is distinct from deliberately rupturing one's own manifestation (MOD-03), and does not restore rejected generic Overload.
-
-No new rank, basin set, manufacturing permission, automatic mastery or mathematical closure is established.
+All original descriptions, statuses and r06 predecessors remain in the [source-accounting record](WORKING_REGISTER_R07.json). Hard Light, Solid Mist, Liquid Aegis and Butterfly Saturation retain their own functions rather than becoming aliases of interference simply because they impede or absorb something. [Current Resolution owner](../../RESOLUTION.md).

@@ -74,23 +74,28 @@ The [Aenith / Aineth / Ain lexicon](L2/LANGUAGE/AENITH_AINETH_AIN.md) locks the 
 
 ## Natural vaen and current native capabilities
 
-[Genesis expression versus vaen identity](L2/ALCHEMY_VAEN.md); [December 5 native assignments](L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md). Elemental Transduction is now Yellow/Primordial; Red/Dragon keeps Dimensional Geometry and Chirality with a third specialization OPEN. Orange restoration belongs to Coherence. Distinguish native allocations from structural emphases, energy colors and the generic L1 taxonomy; protected Resolution is unchanged.
+[Genesis expression versus vaen identity](L2/ALCHEMY_VAEN.md); [December 5 native assignments](L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md). Elemental Transduction is now Yellow/Primordial; Red/Dragon keeps Dimensional Geometry and Chirality with a third specialization OPEN. Orange restoration belongs to Coherence. Distinguish native allocations from structural emphases, energy colors and the generic L1 taxonomy; Resolution remains distinct and now has the r08 ranked catalogue section. Native Chirality capability does not exempt standalone use from the current prohibition.
 
 ## Upstream reconciliation — 2026-11-25
 
 - [White Genesis Collapse](L1/NEUROGENESIS/05_WHITE_GENESIS_COLLAPSE.md) and [bodily augmentation](L1/NEUROGENESIS/06_BODILY_AUGMENTATION.md) — distinct trained applications with unchanged foundations.
-- [Single Shaping master catalogue](L1/SHAPINGS/README.md) and [authority/open records](L1/SHAPINGS/AUTHORITY_AND_OPEN.md) — current 328-row replacement; prior 1,245-row source catalogue is historical. Proposed current defaults are not blanket historical author approval.
+- [Single Shaping master catalogue](L1/SHAPINGS/README.md) and [authority/open records](L1/SHAPINGS/AUTHORITY_AND_OPEN.md) — current 371-row catalogue, comprising the preserved 328-row replacement plus 43 approved Resolution additions; the prior 1,245-row source catalogue remains historical. Approved function, working ranks and proposed recipes have separate authority.
 - [Binding supply and CSR](L1/INTERFACES/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md) — shared O/Y/B/V requirements, distinct Binding bandwidth and Card exclusivity.
 - [Enhanced weapons](L2/TECHNOLOGY/GENESIS_ENHANCED_WEAPONS.md) and [expedition equipment](L2/TECHNOLOGY/CSR_AND_DIMENSIONAL_EXPEDITION_EQUIPMENT.md) — optional L2 applications, with engineering and local economics qualified.
 - [Integration report and remaining audit backlog](provenance/upstream-reconciliation-001/INTEGRATION_REPORT.md).
 
-## Current Black Realm and Resolution research — r07
+## Current Black Realm, Resolution catalogue and research — r08
 
 | Question | Current owner |
 |---|---|
 | What is the Resolution discipline and what is still mathematically required? | [Resolution](L1/RESOLUTION.md) |
-| Which workshop concepts are selected, proposed, aliases or retired? | [Research register](L1/SHAPINGS/RESEARCH/README.md) |
+| Which accepted abilities have ranks, recipes and current master identities? | [Resolution catalogue](L1/SHAPINGS/RESOLUTION/README.md) and [full ranked definitions](L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md) |
+| What are the twelve families and sixty numeric-rank progressions? | [Architectures and ranks](L1/SHAPINGS/RESOLUTION/ARCHITECTURES_AND_RANKS.md) |
+| How do proposed basin recipes differ from approved function? | [Basin assignment method](L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md) |
+| Which workshop concepts are promoted, proposed, aliases or retired? | [Current research dispositions](L1/SHAPINGS/RESEARCH/README.md) |
 | Which biological records and Black-realm blueprints are preserved? | [Black framework and organisms](L2/BIOLOGY/BLACK_REALM/README.md) |
 | Which identities are intrinsic examples or unapproved candidate names? | [Magical identities](L2/MAGICAL_IDENTITIES/README.md) |
 | How does Halo differ from aen and Collapse? | [Halo owner](L1/NEUROGENESIS/07_GENESIS_HALO.md) |
-| What was superseded, tested or left OPEN? | [Integration report](provenance/black-realm-compendium-r07/INTEGRATION_REPORT.md) |
+| What currently supersedes the r07 freeze and routing? | [r08 author decisions](provenance/black-realm-compendium-r08/sources/AUTHOR_DECISIONS_r08.md) |
+| What are the exact authored basin display strings? | [Chromatic existence](L0/CHROMATIC_EXISTENCE.md) |
+| What was tested or left OPEN in the earlier cumulative import? | [Historical r07 integration report](provenance/black-realm-compendium-r07/INTEGRATION_REPORT.md) |

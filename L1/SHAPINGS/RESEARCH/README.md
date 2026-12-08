@@ -1,43 +1,46 @@
-# Resolution and cross-disciplinary research — cumulative r07
+# Source reconciliation and remaining research — cumulative r08
 
-This is the current, status-separated research register for the author's cumulative r05–r07 handoff. It preserves selected behavior, reviewed concepts, workshop candidates, aliases and inactive history without turning them into established standard Shapings. The **single standard master remains 328 rows, byte-identical**, with its existing IDs, ranks, basins and statuses. No research record is assigned an AERA-S ID, rank or basin set; null means unselected, not zero. No new Card, Binding or standalone Chirality manufacture is authorized.
+The current author-approved catalogue contains **371 Shapings: 261 Individual, 106 Summon and 4 Prime**. This update adds **43 accepted Resolution functions**, with selected architectures, numeric ranks and complete **Proposed basins** assignments. Their active definitions belong to the [Resolution catalogue](../RESOLUTION/README.md) and [ranked register](../RESOLUTION/RANKED_SHAPINGS.md). Open engineering does not reverse approval of their existence and function or exclude them from the master.
 
-The governing [Resolution owner](../../RESOLUTION.md) distinguishes admissible possibility-realization from generic Genesis projection. Fall and River belong to Blue Genesis Expression; River remains a candidate. Orbit and Constellation retain selected behavior with Blue/composite reconciliation OPEN. GR is a historical package prefix, not proof of a Green discipline. White inherits disciplines without a separate native magic; Black uses all seven realm blueprints, not Green alone. These assignments do not conflate energy basins, operational domains, Prophecies or lifecycle stages.
+This directory accounts for all **134 original r07 working records**. The filename `WORKING_REGISTER_R07.json` identifies the source set; its explicit current dispositions are r08. Original names, descriptions and statuses remain historical source fields, including earlier candidate labels and routing. All 96 r06 predecessors remain intact. Current metadata and linked canonical owners govern where r08 supersedes those earlier states.
 
-## Complete reading map
+## Reading and data owners
 
-- [Selected and author-reviewed concepts](SELECTED_RESEARCH.md): full descriptions, source status and scoped reconciliation; reviewed healing concepts remain mechanically OPEN.
-- [Workshop candidates and unreviewed proposals](CANDIDATE_RESEARCH.md): full descriptions and the six unreviewed healing proposals, without promotion.
-- [Pursuit, Reconstitution and proposed modifiers](MODIFIERS.md): cross-disciplinary, compatible architectures only.
-- [Manifold interference](MANIFOLD_INTERFERENCE.md): five selected directions whose operators and interactions remain unresolved.
-- [Elemental shielding review](ELEMENTAL_SHIELDING.md): Air/Fire requested by the author; six further proposed families; no automatic permutations.
-- [Dimensional Geometry upgrade queue](DIMENSIONAL_GEOMETRY_QUEUE.md): routed MI-071–080 views of the single Magical Identity register.
-- [Aliases, rejections and supersessions](ALIASES_AND_DISPOSITIONS.md) and [all 134 source-ID dispositions](ALIASES_AND_DISPOSITIONS.csv).
-- [Complete structured research record](WORKING_REGISTER_R07.json): full current source fields and all 96 earlier r06 records, grouped by explicit disposition metadata.
-- [Count reconciliation](COUNT_RECONCILIATION.json); [existing master](../SHAPINGS_MASTER.csv); [catalogue authority](../AUTHORITY_AND_OPEN.md).
-- [External Halo owner](../../NEUROGENESIS/07_GENESIS_HALO.md), [Magical Identity register](../../../L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md), and [integration audit](../../../provenance/black-realm-compendium-r07/INTEGRATION_REPORT.md).
+- [Accepted source-to-catalogue view](SELECTED_RESEARCH.md): 43 promoted source identities, linked to their authoritative definitions, ranks and recipes.
+- [Remaining candidates and conventional review](CANDIDATE_RESEARCH.md): 69 active records with full descriptions and source history, including the six unreviewed healing extensions.
+- [Modifiers](MODIFIERS.md): selected Pursuit and Reconstitution; proposed release-Rupture and Propagation. No independent master entries or automatic rank surcharge.
+- [Manifold interference crosswalk](MANIFOLD_INTERFERENCE.md): five accepted entries already included in the 43 additions.
+- [Aliases, applications, systems and inactive evidence](ALIASES_AND_DISPOSITIONS.md): nine source aliases/applications, two non-Shaping systems, six rejected records and set-aside Glassfire. Moths remains a retired name only.
+- [Complete source-accounting JSON](WORKING_REGISTER_R07.json), [full-field disposition CSV](ALIASES_AND_DISPOSITIONS.csv), [source-to-master crosswalk](SOURCE_TO_MASTER_CROSSWALK.csv), and [name/application crosswalk](NAME_ALIASES_AND_APPLICATIONS.csv).
+- [Elemental shielding review](ELEMENTAL_SHIELDING.md), [Dimensional Geometry queue](DIMENSIONAL_GEOMETRY_QUEUE.md), and [twenty later unapproved names](POST_R07_CANDIDATE_QUEUE.md). These are not extra accepted catalogue entries.
+- [Count reconciliation](COUNT_RECONCILIATION.json), [current master](../SHAPINGS_MASTER.csv), [discipline owner](../../RESOLUTION.md), and [integration audit](../../../provenance/black-realm-compendium-r08/INTEGRATION_REPORT.md).
 
-## Counting and authority
+## Current dispositions and scoped supersessions
 
-The 96 r06 IDs are all represented among 134 r07 records; r07 adds 38 source identities and changes 15 carried records. These totals count workshop records, not approved Shapings. The status/disposition map includes 8 inactive historical records and 5 aliases/existing-operation dispositions; neither adds a new catalogue entry. The master remains **218 Individual + 106 Summon + 4 Prime = 328**. The ten DG queue rows and eight elemental review families are references/review groupings, not new canonical counts. The original 60 MI and MI-061–130 names belong to the separate Magical Identity owner; four flight aliases keep their established master targets.
+| Source disposition | Count | Current treatment |
+|---|---:|---|
+| canonical_shaping | 43 | Accepted functions with current master IDs, architecture, rank and proposed basin configuration. |
+| candidate | 63 | 62 active candidates plus Glassfire retained inactive as set aside. |
+| conventional_review | 7 | Unapproved conventional reconciliation, included with active candidates. |
+| alias | 9 | Existing identity, modifier or application crosswalk; no independent addition. Includes retired Moths. |
+| rejected | 6 | Inactive historical evidence, including GR-085. |
+| non_shaping_system | 2 | Halo conduit and foundational Realization capability. |
+| modifier | 4 | Two selected and two proposed modifiers. |
 
-Every source description and status is retained in the structured register and disposition map. The selected/candidate reading lists omit rejected or retired entries, which remain historical source evidence with explicit disposition pointers. r06 wording that differs from r07 is preserved as history. Latest explicit author decisions control only their stated scope: notably Motes versus Butterflies, Saturation, Entanglement, Blue classification and Garden aliases. A selected concept can still be unreproducible, portal-only or mechanically unresolved. A source status saying candidate remains visible even when its concept was retained for study.
+Fall, both Orbit variants and Constellation now use the selected **Resolution** classification. Earlier Blue/composite routing is historical for these accepted functions. **River remains a candidate in conventional Blue review.** The generic GR prefix never establishes a discipline by itself. White inheritance, Black's seven-realm blueprints, the six basins and lifecycle remain distinct classifications.
 
-## Protected distinctions and open gates
+Genesis Garden and Eruption Garden share one identity. Motes are caster-controlled; Swarm is their former name. Butterflies are target-seeking energy manifestations without independent consciousness. Saturation is their accumulation/absorption application; Moths is a retired source name. Petrification points to Entanglement, and both Reflection source records resolve to Reflection Shield. The twelve reviewed healing abilities are accepted; six later healing proposals remain unreviewed. Genesis Morphic's earlier candidate status does not override its r08 inclusion.
 
-Motes are caster-controlled; Butterflies are semi-autonomous target-seeking energy expressions without independent consciousness. Saturation is their collective accumulation/energy-absorption application, not automatic biological drain or field-access denial. No mind magic, spiritual/ethereal/phantom manifestation, independent light/dark discipline, arbitrary elemental creation or crystal manufacture is licensed. Hard Light is a specific retained candidate combining electromagnetic appearance and a resistant Genesis manifold, not solid photons; its relation to ordinary Shield remains distinct. Dreamfire may remain a portal-only phenomenon.
+**Fireball / Fire Ball / Genesis Fireball is not a formal Shaping name or catalogue alias.** GR-085 is inactive source evidence. Fire Orb and Fire Projectile remain distinct existing operations; no replacement ability is invented from GR-085's old multicolored description.
 
-Green healing concepts do not import Orange Coherence operators, guaranteed restoration, resurrection, medical efficacy or character mastery. Withering is the Green research counterpart, not an automatic alias for Decoherence. Twelve healing concepts were reviewed; six more remain unreviewed. Healing names are provisional. Material, energy and biological identity accounting remain required. Restoration Garden, Aegis Garden and Eruption Garden have distinct collective functions; Eruption is the existing Garden cascade rather than a new count.
+## Status and implementation boundaries
 
-For each attempted implementation identify: Genesis Field interaction, Resolution admissibility, Bandwidth organization, Persistence, applicable Chirality, energy source/accounting, manifold and failure conditions. No missing equation or theorem is invented. The supplied formal readout references are not healing proofs. Ranks, basins, numerical fatigue, targeting/interception stage, current concurrency and manufacture remain unselected where not already owned. Reconstitution remains source-powered. Existing aen throughput, six normalized closed rings for White Genesis Collapse, Card exclusivity and the three-stage mist-bearing Halo remain separately owned.
+The author has selected the functions and authorized the working ranks and recipes. A proposed basin status qualifies the technical configuration, not approval of the ability. Rank, basin count, quality, visible color and actual energy draw remain independent. No mathematical closure, uniquely minimal recipe, manufactured interface, price, fatigue coefficient, universal human availability or automatic mastery follows from catalogue inclusion.
+
+Preserve field interaction, admissibility, bandwidth organization, persistence, applicable structural constraints, resource accounting and failure questions. Healing also requires biological identity and material accounting; no automatic resurrection, age reversal or fatigue reset is introduced. These implementation questions guide further work without quarantining accepted functions as merely unapproved research.
+
+Standalone Chirality magic remains prohibited, including native use and standalone Card/Binding manufacture and use. Its documented contribution to composite Resonance is a distinct existing case, not a blanket composite exemption. L0 Chirality Fabric terminology and the unresolved enforcement details remain separate.
 
 ## Sources
 
-- [r07 author decisions](../../../provenance/black-realm-compendium-r07/sources/AUTHOR_DECISIONS_r07.md), [full working register](../../../provenance/black-realm-compendium-r07/sources/Working_Register_r07.md), [mathematical/narrative boundaries](../../../provenance/black-realm-compendium-r07/sources/Mathematical_and_Narrative_Provenance.md).
-- [r06 author decisions](../../../provenance/black-realm-compendium-r07/sources/Baseline_r06/AUTHOR_DECISIONS_r06.md), [full r06 record](../../../provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md), [candidate names](../../../provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md).
-
-MK163 and MK-ULTRA are read-only sources; this register selects no story dates, character acquisitions, clinical claims or changes to their repositories.
-
-## Later terminology supersession — 2026-12-08
-
-The author has retired GR-085's “Genesis Fireball” label from current research use. Its exact source fields and r06 predecessor remain historical evidence; no new formal name, catalogue alias, architecture or independent ability is created. Fireball / Fire Ball may informally describe either distinct Fire Orb or Fire Projectile. Current active reading coverage is 121 entries, including 73 candidate entries; all 134 source records remain accounted for. See [current terminology](../TERMINOLOGY.md) and [inactive dispositions](ALIASES_AND_DISPOSITIONS.md).
+[r08 author decisions](../../../provenance/black-realm-compendium-r08/sources/AUTHOR_DECISIONS_r08.md), [r08 source dispositions](../../../provenance/black-realm-compendium-r08/sources/Source_Dispositions_r08.md), and [r08 execution scope](../../../provenance/black-realm-compendium-r08/sources/Executable.md) govern this update. [Original r07](../../../provenance/black-realm-compendium-r07/sources/Working_Register_r07.md) and [r06](../../../provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md) remain unchanged. The preserved r08 `Baseline_r07` inventory maps back to those existing sources. MK163 and MK-ULTRA remain read-only; no story dates, character acquisition or upstream theorem is changed.
