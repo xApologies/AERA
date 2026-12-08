@@ -1,0 +1,3882 @@
+[
+  {
+    "id": "MI-001",
+    "name": "Morphic",
+    "discipline": "Physical and structural",
+    "description": "Changes physical geometry while retaining its Genesis identity.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-002",
+    "name": "Gravitational Load Reduction",
+    "discipline": "Physical and structural",
+    "description": "Reduces gravitational load experienced by an object.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-003",
+    "name": "Gravitational Load Amplification",
+    "discipline": "Physical and structural",
+    "description": "Increases gravitational load experienced by an object.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-004",
+    "name": "Reinforcement",
+    "discipline": "Physical and structural",
+    "description": "Uses Genesis energy to strengthen its physical structure.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-005",
+    "name": "Restoration",
+    "discipline": "Physical and structural",
+    "description": "Repairs damage to its physical structure.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-006",
+    "name": "Regeneration",
+    "discipline": "Physical and structural",
+    "description": "Reconstructs missing portions of its structure.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-007",
+    "name": "Rigidity Modulation",
+    "discipline": "Physical and structural",
+    "description": "Changes between flexible and rigid configurations.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-008",
+    "name": "Structural Memory",
+    "discipline": "Physical and structural",
+    "description": "Recovers a previously occupied physical configuration.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-009",
+    "name": "Impact Absorption",
+    "discipline": "Physical and structural",
+    "description": "Absorbs a portion of an encountered physical impact.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-010",
+    "name": "Impact Redistribution",
+    "discipline": "Physical and structural",
+    "description": "Distributes an encountered impact throughout its structure.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-011",
+    "name": "Structural Adaptation",
+    "discipline": "Physical and structural",
+    "description": "Reorganizes its physical structure in response to environmental conditions.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-012",
+    "name": "Segmentation",
+    "discipline": "Physical and structural",
+    "description": "Separates into multiple functional components while retaining a shared identity.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-013",
+    "name": "Reassembly",
+    "discipline": "Physical and structural",
+    "description": "Reconstitutes its original structure from separated components.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-014",
+    "name": "Genesis Cultivation",
+    "discipline": "Genesis energy",
+    "description": "Collects energy directly from the Genesis Field.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-015",
+    "name": "Genesis Absorption",
+    "discipline": "Genesis energy",
+    "description": "Absorbs a portion of an encountered Genesis expression.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-016",
+    "name": "Genesis Retention",
+    "discipline": "Genesis energy",
+    "description": "Stores collected Genesis energy.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-017",
+    "name": "Genesis Redistribution",
+    "discipline": "Genesis energy",
+    "description": "Redirects energy throughout its structure.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-018",
+    "name": "Genesis Transfer",
+    "discipline": "Genesis energy",
+    "description": "Transfers Genesis energy to another compatible identity.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-019",
+    "name": "Amplification",
+    "discipline": "Genesis energy",
+    "description": "Increases the magnitude of a supplied Genesis expression.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-020",
+    "name": "Autonomous Transduction",
+    "discipline": "Genesis energy",
+    "description": "Supplies its own energy for an intrinsic Transductive capability.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-021",
+    "name": "Genesis Regulation",
+    "discipline": "Genesis energy",
+    "description": "Maintains a stable energy supply despite environmental fluctuations.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-022",
+    "name": "Collective Expression",
+    "discipline": "Genesis energy",
+    "description": "Coordinates with other objects to produce a shared Genesis expression.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-023",
+    "name": "Genesis Reflection",
+    "discipline": "Genesis energy",
+    "description": "Redirects an encountered Genesis expression.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-024",
+    "name": "Persistent Pairing",
+    "discipline": "Relational",
+    "description": "Maintains a Genesis relationship with another object despite separation.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-025",
+    "name": "Recall",
+    "discipline": "Relational",
+    "description": "Returns to an established relational anchor.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-026",
+    "name": "Consciousness Coupling",
+    "discipline": "Relational",
+    "description": "Responds directly to conscious interaction.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-027",
+    "name": "Identity Recognition",
+    "discipline": "Relational",
+    "description": "Recognizes an established Genesis identity.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-028",
+    "name": "Relational Tracking",
+    "discipline": "Relational",
+    "description": "Maintains awareness of an identified entity’s location.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-029",
+    "name": "Perception Sharing",
+    "discipline": "Relational",
+    "description": "Communicates observed information between compatible identities.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-030",
+    "name": "Collective Perception",
+    "discipline": "Relational",
+    "description": "Integrates observations from multiple connected identities.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-031",
+    "name": "Synchronization",
+    "discipline": "Relational",
+    "description": "Coordinates its behavior with another object.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-032",
+    "name": "Relational Sensitivity",
+    "discipline": "Relational",
+    "description": "Responds to changes within an established Genesis relationship.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-033",
+    "name": "Dimensional Expansion",
+    "discipline": "Dimensional",
+    "description": "Increases accessible internal space without corresponding external expansion.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-034",
+    "name": "Dimensional Compression",
+    "discipline": "Dimensional",
+    "description": "Reduces occupied external space while preserving internal organization.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-035",
+    "name": "Genesis Flight",
+    "discipline": "Dimensional",
+    "description": "Facilitates flight through Genesis Expression.",
+    "source_status": "Workshop candidate",
+    "review_status": "Alias",
+    "alias_of": "AERA-S-0015",
+    "restriction": ""
+  },
+  {
+    "id": "MI-036",
+    "name": "CSR Flight",
+    "discipline": "Dimensional",
+    "description": "Facilitates flight through CSR.",
+    "source_status": "Workshop candidate",
+    "review_status": "Alias",
+    "alias_of": "AERA-S-0188",
+    "restriction": ""
+  },
+  {
+    "id": "MI-037",
+    "name": "Gravity Flight",
+    "discipline": "Dimensional",
+    "description": "Facilitates flight through gravitational interaction.",
+    "source_status": "Workshop candidate",
+    "review_status": "Alias",
+    "alias_of": "AERA-S-0194",
+    "restriction": ""
+  },
+  {
+    "id": "MI-038",
+    "name": "Air Flight",
+    "discipline": "Dimensional",
+    "description": "Facilitates flight through Elemental Transduction.",
+    "source_status": "Workshop candidate",
+    "review_status": "Alias",
+    "alias_of": "AERA-S-0096",
+    "restriction": ""
+  },
+  {
+    "id": "MI-039",
+    "name": "Spatial Displacement",
+    "discipline": "Dimensional",
+    "description": "Relocates an identity through an admissible dimensional interaction.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-040",
+    "name": "Dimensional Anchoring",
+    "discipline": "Dimensional",
+    "description": "Maintains an established spatial relationship.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-041",
+    "name": "Spatial Orientation",
+    "discipline": "Dimensional",
+    "description": "Maintains a selected orientation independently of ordinary physical support.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-042",
+    "name": "Genesis Perception",
+    "discipline": "Perceptual",
+    "description": "Reveals otherwise imperceptible Genesis expressions.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-043",
+    "name": "Spectral Perception",
+    "discipline": "Perceptual",
+    "description": "Distinguishes different chromatic and Neon expressions.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-044",
+    "name": "Visual Transparency",
+    "discipline": "Perceptual",
+    "description": "Facilitates visual perception through an otherwise opaque structure.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-045",
+    "name": "Visual Superposition",
+    "discipline": "Perceptual",
+    "description": "Overlays additional information onto ordinary vision.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-046",
+    "name": "Genesis Echolocation",
+    "discipline": "Perceptual",
+    "description": "Determines surrounding geometry through projected and returning Genesis expressions.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-047",
+    "name": "Structural Perception",
+    "discipline": "Perceptual",
+    "description": "Reveals internal structural organization or damage.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-048",
+    "name": "Genesis Concealment",
+    "discipline": "Perceptual",
+    "description": "Suppresses perceptibility of its own Genesis expression.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-049",
+    "name": "Visual Concealment",
+    "discipline": "Perceptual",
+    "description": "Alters visual perceptibility of its physical structure.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-050",
+    "name": "Configuration Memory",
+    "discipline": "Perceptual",
+    "description": "Retains information about a previously observed configuration.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-051",
+    "name": "Recursive Geometry",
+    "discipline": "Unusual intrinsic",
+    "description": "Maintains continuously evolving internal Genesis geometry.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-052",
+    "name": "Persistent Oscillation",
+    "discipline": "Unusual intrinsic",
+    "description": "Maintains a sustained oscillatory expression.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-053",
+    "name": "Thermal Regulation",
+    "discipline": "Unusual intrinsic",
+    "description": "Maintains a selected temperature through Genesis interaction.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-054",
+    "name": "Thermal Isolation",
+    "discipline": "Unusual intrinsic",
+    "description": "Restricts thermal exchange with its surroundings.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-055",
+    "name": "Acoustic Isolation",
+    "discipline": "Unusual intrinsic",
+    "description": "Restricts propagation of sound.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-056",
+    "name": "Luminescence",
+    "discipline": "Unusual intrinsic",
+    "description": "Produces visible light through intrinsic Genesis Expression.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-057",
+    "name": "Biological Preservation",
+    "discipline": "Unusual intrinsic",
+    "description": "Maintains structural integrity of biological material.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-058",
+    "name": "Geometric Continuity",
+    "discipline": "Unusual intrinsic",
+    "description": "Maintains functional Genesis geometry while undergoing physical deformation.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-059",
+    "name": "Identity Inheritance",
+    "discipline": "Unusual intrinsic",
+    "description": "Acquires a compatible structural property from another identity.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "MI-060",
+    "name": "Autonomous Realization",
+    "discipline": "Unusual intrinsic",
+    "description": "Realizes an admissible configuration through intrinsic Resolution.",
+    "source_status": "Workshop candidate",
+    "review_status": "Provisional",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0001",
+    "name": "Genesis Burst",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0002",
+    "name": "Genesis Plane",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0003",
+    "name": "Genesis Orb",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0004",
+    "name": "Genesis Ring",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0005",
+    "name": "Genesis Wave",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0006",
+    "name": "Genesis Arc",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0007",
+    "name": "Genesis Field",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0008",
+    "name": "Genesis Shard",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0009",
+    "name": "Genesis Dome",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0010",
+    "name": "Genesis Shield",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Locked",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0011",
+    "name": "Genesis Link",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0012",
+    "name": "Genesis Anchor",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0013",
+    "name": "Genesis Beam",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Locked",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0014",
+    "name": "Genesis Projectile",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0015",
+    "name": "Genesis Flight",
+    "discipline": "Genesis Expression",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0016",
+    "name": "Air Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0017",
+    "name": "Air Beam",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0018",
+    "name": "Air Field",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0019",
+    "name": "Air Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0020",
+    "name": "Air Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0021",
+    "name": "Air Ring",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0022",
+    "name": "Air Wave",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0023",
+    "name": "Water Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0024",
+    "name": "Water Beam",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0025",
+    "name": "Water Burst",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0026",
+    "name": "Water Field",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0027",
+    "name": "Water Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0028",
+    "name": "Water Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0029",
+    "name": "Water Ring",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0030",
+    "name": "Water Wave",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0031",
+    "name": "Fire Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0032",
+    "name": "Fire Beam",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0033",
+    "name": "Fire Field",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0034",
+    "name": "Fire Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Locked",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0035",
+    "name": "Fire Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0036",
+    "name": "Fire Ring",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0037",
+    "name": "Fire Wave",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0038",
+    "name": "Fire Shard",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0039",
+    "name": "Earth Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0040",
+    "name": "Magma Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0041",
+    "name": "Magma Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0042",
+    "name": "Magma Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0043",
+    "name": "Mercury Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0044",
+    "name": "Mercury Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0045",
+    "name": "Mercury Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0046",
+    "name": "Mercury Wave",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0047",
+    "name": "Tree Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0048",
+    "name": "Mud Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0049",
+    "name": "Mud Field",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0050",
+    "name": "Mud Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0051",
+    "name": "Mud Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0052",
+    "name": "Mud Ring",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0053",
+    "name": "Mud Wave",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0054",
+    "name": "Ice Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0055",
+    "name": "Ice Field",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0056",
+    "name": "Ice Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0057",
+    "name": "Ice Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0058",
+    "name": "Ice Ring",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0059",
+    "name": "Ice Shard",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0060",
+    "name": "Crystal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0061",
+    "name": "Crystal Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0062",
+    "name": "Crystal Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0063",
+    "name": "Crystal Shard",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0064",
+    "name": "Sand Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0065",
+    "name": "Sand Beam",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0066",
+    "name": "Sand Burst",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0067",
+    "name": "Sand Field",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0068",
+    "name": "Sand Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0069",
+    "name": "Sand Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0070",
+    "name": "Sand Ring",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0071",
+    "name": "Sand Wave",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0072",
+    "name": "Obsidian Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0073",
+    "name": "Obsidian Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0074",
+    "name": "Obsidian Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0075",
+    "name": "Obsidian Shard",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0076",
+    "name": "Steam Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0077",
+    "name": "Steam Arc",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0078",
+    "name": "Steam Beam",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0079",
+    "name": "Steam Burst",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0080",
+    "name": "Steam Field",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0081",
+    "name": "Steam Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0082",
+    "name": "Steam Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0083",
+    "name": "Steam Ring",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0084",
+    "name": "Steam Wave",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0085",
+    "name": "Lightning Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0086",
+    "name": "Lightning Arc",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0087",
+    "name": "Lightning Beam",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0088",
+    "name": "Lightning Burst",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0089",
+    "name": "Lightning Field",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0090",
+    "name": "Lightning Orb",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0091",
+    "name": "Lightning Projectile",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0092",
+    "name": "Lightning Ring",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0093",
+    "name": "Lightning Wave",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0094",
+    "name": "Lightning Shard",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0095",
+    "name": "Thermal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0096",
+    "name": "Air Flight",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0097",
+    "name": "Li Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0098",
+    "name": "Be Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0099",
+    "name": "Na Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0100",
+    "name": "Mg Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0101",
+    "name": "Al Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0102",
+    "name": "K Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0103",
+    "name": "Ca Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0104",
+    "name": "Sc Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0105",
+    "name": "Ti Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0106",
+    "name": "V Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0107",
+    "name": "Cr Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0108",
+    "name": "Mn Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0109",
+    "name": "Fe Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0110",
+    "name": "Co Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0111",
+    "name": "Ni Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0112",
+    "name": "Cu Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0113",
+    "name": "Zn Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0114",
+    "name": "Ga Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0115",
+    "name": "Rb Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0116",
+    "name": "Sr Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0117",
+    "name": "Y Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0118",
+    "name": "Zr Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0119",
+    "name": "Nb Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0120",
+    "name": "Mo Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0121",
+    "name": "Tc Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0122",
+    "name": "Ru Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0123",
+    "name": "Rh Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0124",
+    "name": "Pd Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0125",
+    "name": "Ag Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0126",
+    "name": "Cd Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0127",
+    "name": "In Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0128",
+    "name": "Sn Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0129",
+    "name": "Cs Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0130",
+    "name": "Ba Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0131",
+    "name": "La Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0132",
+    "name": "Ce Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0133",
+    "name": "Pr Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0134",
+    "name": "Nd Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0135",
+    "name": "Pm Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0136",
+    "name": "Sm Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0137",
+    "name": "Eu Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0138",
+    "name": "Gd Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0139",
+    "name": "Tb Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0140",
+    "name": "Dy Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0141",
+    "name": "Ho Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0142",
+    "name": "Er Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0143",
+    "name": "Tm Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0144",
+    "name": "Yb Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0145",
+    "name": "Lu Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0146",
+    "name": "Hf Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0147",
+    "name": "Ta Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0148",
+    "name": "W Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0149",
+    "name": "Re Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0150",
+    "name": "Os Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0151",
+    "name": "Ir Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0152",
+    "name": "Pt Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0153",
+    "name": "Au Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0154",
+    "name": "Hg Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0155",
+    "name": "Tl Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0156",
+    "name": "Pb Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0157",
+    "name": "Bi Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0158",
+    "name": "Fr Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0159",
+    "name": "Ra Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0160",
+    "name": "Ac Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0161",
+    "name": "Th Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0162",
+    "name": "Pa Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0163",
+    "name": "U Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0164",
+    "name": "Np Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0165",
+    "name": "Pu Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0166",
+    "name": "Am Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0167",
+    "name": "Cm Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0168",
+    "name": "Bk Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0169",
+    "name": "Cf Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0170",
+    "name": "Es Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0171",
+    "name": "Fm Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0172",
+    "name": "Md Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0173",
+    "name": "No Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0174",
+    "name": "Lr Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0175",
+    "name": "Rf Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0176",
+    "name": "Db Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0177",
+    "name": "Sg Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0178",
+    "name": "Bh Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0179",
+    "name": "Hs Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0180",
+    "name": "Mt Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0181",
+    "name": "Ds Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0182",
+    "name": "Rg Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0183",
+    "name": "Cn Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0184",
+    "name": "General Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0185",
+    "name": "Universal Metal Manipulation",
+    "discipline": "Elemental Transduction",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0186",
+    "name": "Spatial Manipulation",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0187",
+    "name": "Spatial Reorientation",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0188",
+    "name": "CSR Flight",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Locked",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0189",
+    "name": "Spatial Corridor",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0190",
+    "name": "Spatial Adjacency",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0191",
+    "name": "Spatial Lock",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Provisional inclusion",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0192",
+    "name": "Gravity Manipulation",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0193",
+    "name": "Gravity Repulsion",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0194",
+    "name": "Gravity Flight",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0195",
+    "name": "Gravity Field",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0196",
+    "name": "Gravity Well",
+    "discipline": "Dimensional Geometry",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0197",
+    "name": "Directed Coherence",
+    "discipline": "Coherence",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0198",
+    "name": "Coherence Ring",
+    "discipline": "Coherence",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0199",
+    "name": "Coherence Field",
+    "discipline": "Coherence",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0200",
+    "name": "Coherence Anchor",
+    "discipline": "Coherence",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0201",
+    "name": "Coherence Beam",
+    "discipline": "Coherence",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0202",
+    "name": "Directed Decoherence",
+    "discipline": "Decoherence",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0203",
+    "name": "Decoherence Ring",
+    "discipline": "Decoherence",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0204",
+    "name": "Decoherence Field",
+    "discipline": "Decoherence",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0205",
+    "name": "Decoherence Anchor",
+    "discipline": "Decoherence",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0206",
+    "name": "Decoherence Beam",
+    "discipline": "Decoherence",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0207",
+    "name": "Chirality Burst",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0208",
+    "name": "Chirality Plane",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0209",
+    "name": "Chirality Orb",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0210",
+    "name": "Chirality Ring",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0211",
+    "name": "Chirality Wave",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0212",
+    "name": "Chirality Field",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0213",
+    "name": "Chirality Shard",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0214",
+    "name": "Chirality Dome",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0215",
+    "name": "Chirality Shield",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0216",
+    "name": "Chirality Beam",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0217",
+    "name": "Chirality Projectile",
+    "discipline": "Chirality",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": "Forbidden standalone magic; no Binding or Card manufacture. Natural Black artifact applicability OPEN."
+  },
+  {
+    "id": "AERA-S-0218",
+    "name": "Resonance",
+    "discipline": "Resonance",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0219",
+    "name": "Summon Air Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0220",
+    "name": "Summon Air Primordial — Beam",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0221",
+    "name": "Summon Air Primordial — Field",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0222",
+    "name": "Summon Air Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0223",
+    "name": "Summon Air Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0224",
+    "name": "Summon Air Primordial — Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0225",
+    "name": "Summon Air Primordial — Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0226",
+    "name": "Summon Air Primordial — Beam Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0227",
+    "name": "Summon Air Primordial — Beam Orb Projectile Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0228",
+    "name": "Summon Air Primordial — Beam Orb Projectile Ring Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0229",
+    "name": "Summon Water Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0230",
+    "name": "Summon Water Primordial — Beam",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0231",
+    "name": "Summon Water Primordial — Burst",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0232",
+    "name": "Summon Water Primordial — Field",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0233",
+    "name": "Summon Water Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0234",
+    "name": "Summon Water Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0235",
+    "name": "Summon Water Primordial — Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0236",
+    "name": "Summon Water Primordial — Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0237",
+    "name": "Summon Water Primordial — Orb Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0238",
+    "name": "Summon Water Primordial — Orb Projectile Field Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0239",
+    "name": "Summon Water Primordial — Orb Projectile Field Wave Burst",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0240",
+    "name": "Summon Fire Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0241",
+    "name": "Summon Fire Primordial — Beam",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0242",
+    "name": "Summon Fire Primordial — Field",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0243",
+    "name": "Summon Fire Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0244",
+    "name": "Summon Fire Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0245",
+    "name": "Summon Fire Primordial — Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0246",
+    "name": "Summon Fire Primordial — Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0247",
+    "name": "Summon Fire Primordial — Shard",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0248",
+    "name": "Summon Fire Primordial — Orb Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0249",
+    "name": "Summon Fire Primordial — Orb Projectile Beam Shard",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0250",
+    "name": "Summon Fire Primordial — Orb Projectile Beam Shard Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0251",
+    "name": "Summon Earth Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0252",
+    "name": "Summon Magma Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0253",
+    "name": "Summon Magma Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0254",
+    "name": "Summon Magma Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0255",
+    "name": "Summon Magma Primordial — Orb Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0256",
+    "name": "Summon Mercury Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0257",
+    "name": "Summon Mercury Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0258",
+    "name": "Summon Mercury Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0259",
+    "name": "Summon Mercury Primordial — Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0260",
+    "name": "Summon Mercury Primordial — Projectile Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0261",
+    "name": "Summon Tree Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0262",
+    "name": "Summon Mud Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0263",
+    "name": "Summon Mud Primordial — Field",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0264",
+    "name": "Summon Mud Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0265",
+    "name": "Summon Mud Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0266",
+    "name": "Summon Mud Primordial — Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0267",
+    "name": "Summon Mud Primordial — Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0268",
+    "name": "Summon Mud Primordial — Field Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0269",
+    "name": "Summon Mud Primordial — Field Wave Orb Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0270",
+    "name": "Summon Ice Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0271",
+    "name": "Summon Ice Primordial — Field",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0272",
+    "name": "Summon Ice Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0273",
+    "name": "Summon Ice Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0274",
+    "name": "Summon Ice Primordial — Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0275",
+    "name": "Summon Ice Primordial — Shard",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0276",
+    "name": "Summon Ice Primordial — Shard Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0277",
+    "name": "Summon Ice Primordial — Shard Projectile Field Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0278",
+    "name": "Summon Crystal Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0279",
+    "name": "Summon Crystal Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0280",
+    "name": "Summon Crystal Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0281",
+    "name": "Summon Crystal Primordial — Shard",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0282",
+    "name": "Summon Crystal Primordial — Shard Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0283",
+    "name": "Summon Crystal Primordial — Orb Projectile Shard",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0284",
+    "name": "Summon Sand Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0285",
+    "name": "Summon Sand Primordial — Beam",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0286",
+    "name": "Summon Sand Primordial — Burst",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0287",
+    "name": "Summon Sand Primordial — Field",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0288",
+    "name": "Summon Sand Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0289",
+    "name": "Summon Sand Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0290",
+    "name": "Summon Sand Primordial — Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0291",
+    "name": "Summon Sand Primordial — Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0292",
+    "name": "Summon Sand Primordial — Burst Beam",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0293",
+    "name": "Summon Sand Primordial — Burst Beam Field Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0294",
+    "name": "Summon Sand Primordial — Beam Burst Field Projectile Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0295",
+    "name": "Summon Obsidian Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0296",
+    "name": "Summon Obsidian Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0297",
+    "name": "Summon Obsidian Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0298",
+    "name": "Summon Obsidian Primordial — Shard",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0299",
+    "name": "Summon Obsidian Primordial — Shard Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0300",
+    "name": "Summon Steam Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0301",
+    "name": "Summon Steam Primordial — Arc",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0302",
+    "name": "Summon Steam Primordial — Beam",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0303",
+    "name": "Summon Steam Primordial — Burst",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0304",
+    "name": "Summon Steam Primordial — Field",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0305",
+    "name": "Summon Steam Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0306",
+    "name": "Summon Steam Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0307",
+    "name": "Summon Steam Primordial — Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0308",
+    "name": "Summon Steam Primordial — Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0309",
+    "name": "Summon Steam Primordial — Field Burst",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0310",
+    "name": "Summon Steam Primordial — Field Burst Beam Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0311",
+    "name": "Summon Steam Primordial — Field Burst Beam Wave Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0312",
+    "name": "Summon Lightning Primordial — melee",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0313",
+    "name": "Summon Lightning Primordial — Arc",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0314",
+    "name": "Summon Lightning Primordial — Beam",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0315",
+    "name": "Summon Lightning Primordial — Burst",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0316",
+    "name": "Summon Lightning Primordial — Field",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0317",
+    "name": "Summon Lightning Primordial — Orb",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0318",
+    "name": "Summon Lightning Primordial — Projectile",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0319",
+    "name": "Summon Lightning Primordial — Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0320",
+    "name": "Summon Lightning Primordial — Wave",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0321",
+    "name": "Summon Lightning Primordial — Shard",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0322",
+    "name": "Summon Lightning Primordial — Arc Beam",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0323",
+    "name": "Summon Lightning Primordial — Arc Beam Projectile Shard",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0324",
+    "name": "Summon Lightning Primordial — Arc Beam Projectile Shard Ring",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Proposed curated variant",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0325",
+    "name": "Summon Genesis Prime",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Locked rank and basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0326",
+    "name": "Summon Coherence Prime",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Locked rank and basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0327",
+    "name": "Summon Decoherence Prime",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Locked rank and basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  },
+  {
+    "id": "AERA-S-0328",
+    "name": "Summon Resonance Prime",
+    "discipline": "Summoning",
+    "description": "",
+    "source_status": "Locked rank and basins",
+    "review_status": "Provisional item manifestation",
+    "alias_of": "",
+    "restriction": ""
+  }
+]

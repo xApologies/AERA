@@ -1,0 +1,73 @@
+# MI-061–130 — provisional names only
+Descriptions remain to be reconciled; not approved. MI-071–080 route to Dimensional Geometry. MI-096 requires reconciliation with rejected Interception.
+
+- MI-061 Selective Solidity
+- MI-062 Surface Adhesion
+- MI-063 Friction Modulation
+- MI-064 Inertial Reduction
+- MI-065 Inertial Amplification
+- MI-066 Kinetic Retention
+- MI-067 Directional Resistance
+- MI-068 Momentum Redirection
+- MI-069 Surface Extension
+- MI-070 Material Separation
+- MI-071 Spatial Fixation
+- MI-072 Relative Fixation
+- MI-073 Spatial Exchange
+- MI-074 Spatial Aperture
+- MI-075 Boundary Expansion
+- MI-076 Spatial Repetition
+- MI-077 Directional Passage
+- MI-078 Spatial Folding
+- MI-079 Geometric Locking
+- MI-080 Topological Separation
+- MI-081 Replication
+- MI-082 Identity Fusion
+- MI-083 Identity Partition
+- MI-084 Property Mimicry
+- MI-085 Property Suppression
+- MI-086 Property Exchange
+- MI-087 Morphological Recording
+- MI-088 Conditional Morphic
+- MI-089 Scale Modulation
+- MI-090 Identity Reversion
+- MI-091 Autonomous Movement
+- MI-092 Directed Pursuit
+- MI-093 Conditional Expression
+- MI-094 Sequential Expression
+- MI-095 Repetitive Expression
+- MI-096 Autonomous Interception
+- MI-097 Delayed Expression
+- MI-098 Remote Activation
+- MI-099 Expression Recording
+- MI-100 Expression Reproduction
+- MI-101 Remote Perception
+- MI-102 Sensory Recording
+- MI-103 Sensory Reproduction
+- MI-104 Visual Projection
+- MI-105 Volumetric Projection
+- MI-106 Geometric Mapping
+- MI-107 Trajectory Perception
+- MI-108 Energy Visualization
+- MI-109 Resonance Detection
+- MI-110 Perceptual Translation
+- MI-111 Thermal Retention
+- MI-112 Acoustic Retention
+- MI-113 Optical Redirection
+- MI-114 Optical Separation
+- MI-115 Selective Permeability
+- MI-116 Density Modulation
+- MI-117 Elasticity Modulation
+- MI-118 Corrosion Restoration
+- MI-119 Internal Isolation
+- MI-120 Material Integration
+- MI-121 Shared Energy Reserve
+- MI-122 Distributed Expression
+- MI-123 Relational Reinforcement
+- MI-124 Relational Restoration
+- MI-125 Shared Activation
+- MI-126 Relative Orientation
+- MI-127 Relational Distance Perception
+- MI-128 Relational Direction Perception
+- MI-129 Collective Geometry
+- MI-130 Relational Isolation

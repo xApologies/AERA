@@ -9,3 +9,9 @@ Protect the four different mathematical / magical classifications: six R–V fou
 When consolidating, preserve exact terms and accepted distinctions, record origin and decision status, source links and conflicts. Never fake a precise ER Foam math specification or a proof of experimental physics. Do not create copyright licenses without author choice.
 
 **Local root `%USERPROFILE%\_AERA`**, Git remote `https://github.com/xApologies/AERA`, branch `main`. `_inbox` is local-only. Extract safely, verify SHA, avoid overwriting unrelated local/remote work, no force push, report actual remote commit and semantic coverage.
+
+## Current Black Realm / Resolution cumulative integration — r07
+
+Read [Resolution](L1/RESOLUTION.md), the [research register](L1/SHAPINGS/RESEARCH/README.md) and [r07 audit](provenance/black-realm-compendium-r07/INTEGRATION_REPORT.md). Preserve the 328 standard catalogue rows and existing IDs/ranks/basins. The 134 package-local working records are not 134 approved new Shapings; selected concepts, author-reviewed healing, proposals, aliases and retirements remain separate. Preserve all 97 biological records, the original 60 magical identities, the 70-name candidate queue and four flight aliases without duplicating the master.
+
+Green is Resolution; Fall/River are Blue Expression, Orbit/Constellation classification remains OPEN. Functional Butterflies supersede only their prior generic rejection; Motes remain caster-controlled. Keep all mathematical gates, neon landmark reconciliation, aen/three-stage Halo boundaries and no-manufactured-crystal/no-mind-magic restrictions explicit. MK163 and MK-ULTRA are read-only provenance and are not updated by this package.

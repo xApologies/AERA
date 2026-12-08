@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "files": 43,
+  "manifest_hashes_verified": 42,
+  "zip_crc": "PASS",
+  "safe_paths": "PASS",
+  "all_members_accounted": true,
+  "self_manifest_hash_in_source_map": true
+}

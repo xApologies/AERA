@@ -19,3 +19,7 @@ Do not change L0 mathematics, six operational domains, the six-stage Transductio
 
 - [White Genesis Collapse](05_WHITE_GENESIS_COLLAPSE.md) — simultaneous closed `aen` rings, equal output normalized to Violet, singular recursive configuration and selective incorporation; not automatic upon Awakening.
 - [Bodily augmentation](06_BODILY_AUGMENTATION.md) — temporary changes in biological state through body-anchored Transduction; distinct from Collapse and enchanting.
+
+## Selected conduit research — r07
+
+[Genesis Halo](07_GENESIS_HALO.md) has a selected three-stage appearance and OPEN engineering. It remains distinct from cutaneous aen and supplies no exception to existing Card exclusivity or six-ring Collapse requirements.

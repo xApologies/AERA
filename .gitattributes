@@ -16,3 +16,6 @@ provenance/upstream-reconciliation-001/package/validate.py text eol=lf
 # Preserve all December 5 source bytes; the active master remains byte-identical.
 provenance/catalogue-replacement-2026-12-05/sources/** -text -whitespace
 L1/SHAPINGS/SHAPINGS_MASTER.csv -text -whitespace
+
+# Preserve complete Black Realm r07 source bytes, including historical archives.
+provenance/black-realm-compendium-r07/sources/** -text -whitespace

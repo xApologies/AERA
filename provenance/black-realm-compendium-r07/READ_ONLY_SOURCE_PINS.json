@@ -1,0 +1,50 @@
+[
+  {
+    "repo": "MK-ULTRA",
+    "commit": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+    "path": "api/gr-qmo/checkpoints/expanded/Genesis_GR_Step_03/evidence/nested/Resolution Readout/RESOLUTION_READOUT_V1_0_20260816/FORMAL/01_PRIMITIVES.md",
+    "sha256": "616f40f660b4156cccd7e803a109ea9e0d1d65d648cafb0082c9039aa8668db4",
+    "git_blob": "acf2f3320ee0228428303998971b47a94c1207f5",
+    "bytes": 1567
+  },
+  {
+    "repo": "MK-ULTRA",
+    "commit": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+    "path": "api/gr-qmo/checkpoints/expanded/Genesis_GR_Step_03/evidence/nested/Resolution Readout/RESOLUTION_READOUT_V1_0_20260816/FORMAL/02_READOUT_FUNCTOR.md",
+    "sha256": "8438603179da24ea9fb146b17745401a09be50a7b92a0ff9ae6ddf94b624fa8c",
+    "git_blob": "c75e06461255742efa5d2e37a9c53038d893c874",
+    "bytes": 1088
+  },
+  {
+    "repo": "MK-ULTRA",
+    "commit": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+    "path": "api/gr-qmo/checkpoints/expanded/Genesis_GR_Step_03/evidence/nested/Resolution Readout/RESOLUTION_READOUT_V1_0_20260816/FORMAL/04_THEOREMS.md",
+    "sha256": "137673b3e8f10971dac24cb62a77f6b686291eba386754a84fc6fbcb08885847",
+    "git_blob": "3a0c58fdabd315e524e6092142c76ec57170e805",
+    "bytes": 1363
+  },
+  {
+    "repo": "MK163",
+    "commit": "697941e4e34eeebcd1f8786e89b9cf73c47ada38",
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/REALMS/GREEN_SPRITES.md",
+    "sha256": "190a9e57f75d5e0e0a648de9eb10a0b3506e2d84196e50d6781210a57b5edd65",
+    "git_blob": "073f2036c144fc7de8cfaba79ef7aeefd45bc894",
+    "bytes": 13421
+  },
+  {
+    "repo": "MK163",
+    "commit": "697941e4e34eeebcd1f8786e89b9cf73c47ada38",
+    "path": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md",
+    "sha256": "842d3047750713248fce017efe5a0346350918212eac20a4a46f3338988ff975",
+    "git_blob": "51b73374a8387c488ca06bff33e7a33d17c31a2b",
+    "bytes": 32973
+  },
+  {
+    "repo": "MK163",
+    "commit": "697941e4e34eeebcd1f8786e89b9cf73c47ada38",
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/REALMS/BLUE_LEVIATHANS.md",
+    "sha256": "6d316c376bb37e24be37165c049982cfa0562adfd604ef5ca7da4832bddfaeee",
+    "git_blob": "130d5f6fee4b10b3219f201777ed4801a7d27367",
+    "bytes": 9093
+  }
+]

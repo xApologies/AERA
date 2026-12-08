@@ -1,0 +1,563 @@
+{
+  "manifests": [
+    {
+      "location": "r07!MANIFEST.json",
+      "entries": 42,
+      "failures": []
+    },
+    {
+      "location": "r07!Baseline_r06/Manifest_r06.json",
+      "entries": 34,
+      "failures": []
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Manifest_r05.json",
+      "entries": 26,
+      "failures": []
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r02.zip!AERA_Black_Realm_Compendium_r02/Manifest_r02.json",
+      "entries": 21,
+      "failures": []
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip!AERA_Black_Realm_Compendium_r04/Archive/AERA_Black_Realm_Compendium_r02.zip!AERA_Black_Realm_Compendium_r02/Manifest_r02.json",
+      "entries": 21,
+      "failures": []
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip!AERA_Black_Realm_Compendium_r04/Manifest_r04.json",
+      "entries": 22,
+      "failures": []
+    }
+  ],
+  "archives": [
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r02.zip",
+      "members": 22,
+      "crc_failure": null,
+      "sha256": "620725bcf1bf57e81f7082a083e318f2a9f9c4dd14e94c71be41b91dca845b72"
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip",
+      "members": 23,
+      "crc_failure": null,
+      "sha256": "bb93253fc2fa8c9c5e91f4d062d6ad65c1b986d11c930ee159f26c7e853603a3"
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip!AERA_Black_Realm_Compendium_r04/Archive/AERA_Black_Realm_Compendium_r02.zip",
+      "members": 22,
+      "crc_failure": null,
+      "sha256": "620725bcf1bf57e81f7082a083e318f2a9f9c4dd14e94c71be41b91dca845b72"
+    }
+  ],
+  "datasets": [
+    {
+      "location": "r07!Data/Working_Register_r07.csv",
+      "rows": 134,
+      "columns": [
+        "id",
+        "name",
+        "description",
+        "status"
+      ],
+      "unique_ids": 134,
+      "json_pair": "Data/Working_Register_r07.json",
+      "csv_json_equal": true,
+      "statuses": {
+        "status": {
+          "Author-selected behavior; reclassify Blue": 1,
+          "Blue/composite review; selected behavior": 3,
+          "Workshop candidate": 59,
+          "Author-selected behavior; mechanics open": 3,
+          "Reclassify Blue; candidate": 1,
+          "Rejected": 5,
+          "Author-selected": 9,
+          "Modifier alias": 2,
+          "Research": 4,
+          "Author-selected direction; interception stage open": 1,
+          "Author-selected consolidation": 1,
+          "Author example": 2,
+          "Author-selected direction; mechanism open": 5,
+          "Proposed modifier": 2,
+          "Selected concept": 6,
+          "Selected concept; thermal accounting open": 1,
+          "Selected candidate; may remain portal-only": 1,
+          "Selected candidate; distinct mechanism open": 1,
+          "Selected; replaces Moths; target acquisition open": 1,
+          "Selected direction": 1,
+          "Retained for research": 2,
+          "Alias/variant of GR-031; not new count": 1,
+          "Alias GR-081": 1,
+          "Retired alias GR7-007": 1,
+          "Set aside": 1,
+          "Unreviewed candidate": 1,
+          "Author-reviewed concept; mechanism open": 12,
+          "Unreviewed proposal": 6
+        }
+      },
+      "nonempty_aliases": {}
+    },
+    {
+      "location": "r07!Baseline_r06/Data/Resolution_and_Modifiers_r06.csv",
+      "rows": 96,
+      "columns": [
+        "id",
+        "name",
+        "description",
+        "status"
+      ],
+      "unique_ids": 96,
+      "json_pair": "Baseline_r06/Data/Resolution_and_Modifiers_r06.json",
+      "csv_json_equal": true,
+      "statuses": {
+        "status": {
+          "Author-selected behavior; mechanics open": 8,
+          "Workshop candidate": 60,
+          "Rejected": 3,
+          "Modifier alias": 2,
+          "Author-selected": 8,
+          "Research": 6,
+          "Author example": 2,
+          "Author-selected direction; mechanism open": 5,
+          "Proposed modifier": 2
+        }
+      },
+      "nonempty_aliases": {}
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r02.zip!AERA_Black_Realm_Compendium_r02/Data/Organism_Index_r02.csv",
+      "rows": 101,
+      "columns": [
+        "id",
+        "title",
+        "section",
+        "group",
+        "status",
+        "review_decision",
+        "behavior",
+        "geometry",
+        "research",
+        "value",
+        "question"
+      ],
+      "unique_ids": 101,
+      "json_pair": "AERA_Black_Realm_Compendium_r02/Data/Organism_Entries_r02.json",
+      "csv_json_equal": true,
+      "statuses": {
+        "status": {
+          "Author seed — collection and glowing veins selected in this discussion; anatomical explanation proposed": 1,
+          "Repository-grounded author seed — Nyx/Vaeryn relationship established; research anatomy proposed": 1,
+          "Workshop candidate — proposed, unselected": 46,
+          "Author seed — proximity-responsive fire flower and Red-inspired ecology selected as possibilities; mechanism proposed": 1,
+          "Author seed — coordinated fire-flower patch selected as a possibility; local network and anatomy proposed": 1,
+          "Workshop candidate": 51
+        },
+        "review_decision": {
+          "Unreviewed": 101
+        },
+        "section": {
+          "Flora": 50,
+          "Fauna": 51
+        }
+      },
+      "nonempty_aliases": {}
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip!AERA_Black_Realm_Compendium_r04/Archive/AERA_Black_Realm_Compendium_r02.zip!AERA_Black_Realm_Compendium_r02/Data/Organism_Index_r02.csv",
+      "rows": 101,
+      "columns": [
+        "id",
+        "title",
+        "section",
+        "group",
+        "status",
+        "review_decision",
+        "behavior",
+        "geometry",
+        "research",
+        "value",
+        "question"
+      ],
+      "unique_ids": 101,
+      "json_pair": "AERA_Black_Realm_Compendium_r02/Data/Organism_Entries_r02.json",
+      "csv_json_equal": true,
+      "statuses": {
+        "status": {
+          "Author seed — collection and glowing veins selected in this discussion; anatomical explanation proposed": 1,
+          "Repository-grounded author seed — Nyx/Vaeryn relationship established; research anatomy proposed": 1,
+          "Workshop candidate — proposed, unselected": 46,
+          "Author seed — proximity-responsive fire flower and Red-inspired ecology selected as possibilities; mechanism proposed": 1,
+          "Author seed — coordinated fire-flower patch selected as a possibility; local network and anatomy proposed": 1,
+          "Workshop candidate": 51
+        },
+        "review_decision": {
+          "Unreviewed": 101
+        },
+        "section": {
+          "Flora": 50,
+          "Fauna": 51
+        }
+      },
+      "nonempty_aliases": {}
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip!AERA_Black_Realm_Compendium_r04/Data/Organism_Index_r04.csv",
+      "rows": 97,
+      "columns": [
+        "id",
+        "title",
+        "status",
+        "group",
+        "behavior",
+        "geometry",
+        "research",
+        "value",
+        "question",
+        "section",
+        "review_decision"
+      ],
+      "unique_ids": 97,
+      "json_pair": "AERA_Black_Realm_Compendium_r04/Data/Organism_Entries_r04.json",
+      "csv_json_equal": true,
+      "statuses": {
+        "status": {
+          "Author seed — collection and glowing veins selected in this discussion; anatomical explanation proposed": 1,
+          "Repository-grounded author seed — Nyx/Vaeryn relationship established; research anatomy proposed": 1,
+          "Workshop candidate — proposed, unselected": 44,
+          "Author revised and approved": 2,
+          "Workshop candidate": 48,
+          "Author revision — reinforcement replaces rejected energy-shedding mechanism": 1
+        },
+        "review_decision": {
+          "Author approved capability; proposed mechanisms remain open": 97
+        },
+        "section": {
+          "Flora": 48,
+          "Fauna": 49
+        }
+      },
+      "nonempty_aliases": {}
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.csv",
+      "rows": 388,
+      "columns": [
+        "id",
+        "name",
+        "discipline",
+        "description",
+        "source_status",
+        "review_status",
+        "alias_of",
+        "restriction"
+      ],
+      "unique_ids": 388,
+      "json_pair": "Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json",
+      "csv_json_equal": true,
+      "statuses": {
+        "review_status": {
+          "Provisional": 56,
+          "Alias": 4,
+          "Provisional item manifestation": 328
+        },
+        "source_status": {
+          "Workshop candidate": 60,
+          "Proposed basins": 292,
+          "Locked": 4,
+          "Provisional inclusion": 1,
+          "Proposed curated variant": 27,
+          "Locked rank and basins": 4
+        }
+      },
+      "nonempty_aliases": {
+        "MI-035": "AERA-S-0015",
+        "MI-036": "AERA-S-0188",
+        "MI-037": "AERA-S-0194",
+        "MI-038": "AERA-S-0096"
+      }
+    },
+    {
+      "location": "r07!Baseline_r06/Baseline_r05/Data/Organism_Index_r05.csv",
+      "rows": 97,
+      "columns": [
+        "id",
+        "title",
+        "status",
+        "group",
+        "behavior",
+        "geometry",
+        "research",
+        "value",
+        "question",
+        "section",
+        "review_decision"
+      ],
+      "unique_ids": 97,
+      "json_pair": "Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json",
+      "csv_json_equal": true,
+      "statuses": {
+        "status": {
+          "Author seed — collection and glowing veins selected in this discussion; anatomical explanation proposed": 1,
+          "Repository-grounded author seed — Nyx/Vaeryn relationship established; research anatomy proposed": 1,
+          "Workshop candidate — proposed, unselected": 44,
+          "Author revised and approved": 2,
+          "Workshop candidate": 48,
+          "Author revision — reinforcement replaces rejected energy-shedding mechanism": 1
+        },
+        "review_decision": {
+          "Author approved capability; proposed mechanisms remain open": 97
+        },
+        "section": {
+          "Flora": 48,
+          "Fauna": 49
+        }
+      },
+      "nonempty_aliases": {}
+    }
+  ],
+  "source_pins": [
+    {
+      "repo": "MK-ULTRA",
+      "commit": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+      "path": "api/gr-qmo/checkpoints/expanded/Genesis_GR_Step_03/evidence/nested/Resolution Readout/RESOLUTION_READOUT_V1_0_20260816/FORMAL/01_PRIMITIVES.md",
+      "sha256": "616f40f660b4156cccd7e803a109ea9e0d1d65d648cafb0082c9039aa8668db4",
+      "git_blob": "acf2f3320ee0228428303998971b47a94c1207f5",
+      "bytes": 1567
+    },
+    {
+      "repo": "MK-ULTRA",
+      "commit": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+      "path": "api/gr-qmo/checkpoints/expanded/Genesis_GR_Step_03/evidence/nested/Resolution Readout/RESOLUTION_READOUT_V1_0_20260816/FORMAL/02_READOUT_FUNCTOR.md",
+      "sha256": "8438603179da24ea9fb146b17745401a09be50a7b92a0ff9ae6ddf94b624fa8c",
+      "git_blob": "c75e06461255742efa5d2e37a9c53038d893c874",
+      "bytes": 1088
+    },
+    {
+      "repo": "MK-ULTRA",
+      "commit": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+      "path": "api/gr-qmo/checkpoints/expanded/Genesis_GR_Step_03/evidence/nested/Resolution Readout/RESOLUTION_READOUT_V1_0_20260816/FORMAL/04_THEOREMS.md",
+      "sha256": "137673b3e8f10971dac24cb62a77f6b686291eba386754a84fc6fbcb08885847",
+      "git_blob": "3a0c58fdabd315e524e6092142c76ec57170e805",
+      "bytes": 1363
+    }
+  ],
+  "master": {
+    "rows": 328,
+    "git_blob": "690499727edb0b69f48f61059994554151abd888",
+    "sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+    "expected_git_blob": "690499727edb0b69f48f61059994554151abd888",
+    "columns": [
+      "id",
+      "name",
+      "discipline",
+      "kind",
+      "architecture",
+      "rank",
+      "basin_count",
+      "basins",
+      "inherent_abilities",
+      "notes",
+      "status"
+    ],
+    "kinds": {
+      "Individual": 218,
+      "Summon": 106,
+      "Prime": 4
+    },
+    "statuses": {
+      "Proposed basins": 292,
+      "Locked": 4,
+      "Provisional inclusion": 1,
+      "Proposed curated variant": 27,
+      "Locked rank and basins": 4
+    },
+    "package_id_set_equal": true,
+    "package_shaping_rows": 328,
+    "package_name_discipline_status_drift": []
+  },
+  "audit_status": "PASS_WITH_OPEN_MECHANISMS",
+  "repository_commit": "870f792d5d90004947acb315db26c091b14ff890",
+  "r07_markdown_csv_json_parity": {
+    "rows": 134,
+    "matches": true,
+    "all_r06_ids_preserved": true
+  },
+  "math_committed_blobs_verified": true,
+  "math_references_clean_worktree": true,
+  "current_catalogue_validation": {
+    "status": "PASS",
+    "checks": 3145,
+    "failures": [],
+    "mode": "active catalogue",
+    "source_sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+    "catalogue_sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+    "rows": 328,
+    "kinds": {
+      "Individual": 218,
+      "Summon": 106,
+      "Prime": 4
+    },
+    "statuses": {
+      "Proposed basins": 292,
+      "Locked": 4,
+      "Provisional inclusion": 1,
+      "Proposed curated variant": 27,
+      "Locked rank and basins": 4
+    },
+    "disciplines": {
+      "Genesis Expression": 15,
+      "Elemental Transduction": 170,
+      "Dimensional Geometry": 11,
+      "Coherence": 5,
+      "Decoherence": 5,
+      "Chirality": 11,
+      "Resonance": 1,
+      "Summoning": 110
+    },
+    "architectures": {
+      "Burst": 1,
+      "Plane": 1,
+      "Orb": 2,
+      "Ring": 2,
+      "Wave": 2,
+      "Arc": 3,
+      "Field": 3,
+      "Shard": 3,
+      "Dome": 3,
+      "Shield": 4,
+      "Link": 4,
+      "Anchor": 4,
+      "Beam": 5,
+      "Projectile": 5
+    },
+    "elemental_repertoires": {
+      "Air": [
+        "Beam",
+        "Field",
+        "Orb",
+        "Projectile",
+        "Ring",
+        "Wave"
+      ],
+      "Water": [
+        "Beam",
+        "Burst",
+        "Field",
+        "Orb",
+        "Projectile",
+        "Ring",
+        "Wave"
+      ],
+      "Fire": [
+        "Beam",
+        "Field",
+        "Orb",
+        "Projectile",
+        "Ring",
+        "Shard",
+        "Wave"
+      ],
+      "Earth": [],
+      "Magma": [
+        "Orb",
+        "Projectile"
+      ],
+      "Mercury": [
+        "Orb",
+        "Projectile",
+        "Wave"
+      ],
+      "Tree": [],
+      "Mud": [
+        "Field",
+        "Orb",
+        "Projectile",
+        "Ring",
+        "Wave"
+      ],
+      "Ice": [
+        "Field",
+        "Orb",
+        "Projectile",
+        "Ring",
+        "Shard"
+      ],
+      "Crystal": [
+        "Orb",
+        "Projectile",
+        "Shard"
+      ],
+      "Sand": [
+        "Beam",
+        "Burst",
+        "Field",
+        "Orb",
+        "Projectile",
+        "Ring",
+        "Wave"
+      ],
+      "Obsidian": [
+        "Orb",
+        "Projectile",
+        "Shard"
+      ],
+      "Steam": [
+        "Arc",
+        "Beam",
+        "Burst",
+        "Field",
+        "Orb",
+        "Projectile",
+        "Ring",
+        "Wave"
+      ],
+      "Lightning": [
+        "Arc",
+        "Beam",
+        "Burst",
+        "Field",
+        "Orb",
+        "Projectile",
+        "Ring",
+        "Shard",
+        "Wave"
+      ]
+    },
+    "ordinary_rank_2_variants": 65,
+    "proposed_individual_metals": 87,
+    "archive": null,
+    "limits": [
+      "Proposed basins are working defaults, not author-locked history.",
+      "CSV validation does not settle material compatibility, prices, supply/sustain or OPEN legal questions.",
+      "Historical crosswalk and active-document semantic reconciliation require their separate audit."
+    ]
+  },
+  "authority_findings": [
+    "Latest r07 explicit decisions override r06 only in stated scope; nested archives are evidence and must not be executed.",
+    "The six named operational categories remain established. Resolution is a selected discipline; its relationship to an exhaustive numeric domain taxonomy is OPEN. No seventh basin or renumbered lifecycle follows.",
+    "The 97 biology review_decision fields approve capabilities only despite retained historical candidate status labels. Proposed geometry and research applications remain OPEN.",
+    "No new Card/Binding manufacture permission is conferred by this workshop. This does not retire existing selected catalogue/interface permissions. Standalone Chirality manufacture remains prohibited.",
+    "Four MI flight aliases are MI-035 to AERA-S-0015, MI-036 to AERA-S-0188, MI-037 to AERA-S-0194 and MI-038 to AERA-S-0096.",
+    "All 134 r07 rows retain distinct stated status; this is not a count of approved Shapings. Twelve healing concepts are author-reviewed with mechanisms OPEN; six further proposals remain unreviewed.",
+    "GR-001 Fall and GR-004 River classify Blue. Orbit and Constellation remain under Blue/composite review. GR identifiers do not imply universal Green classification.",
+    "Butterflies replace Moths and supersede the earlier generic Butterfly rejection only for the selected target-seeking function; Motes remain directly controlled. Saturation is not automatic biological draining or suppression of field access.",
+    "Hard Light is the explicit exception to optical emphasis, combining electromagnetic appearance with mechanical Genesis manifold support; solid photons are not asserted.",
+    "No additional author decision is required to preserve these explicit OPEN statuses; none of the reviewed source directions requires silently choosing a conflicting canonical mechanism."
+  ],
+  "unresolved_gates": [
+    "Formal Resolution readout results do not prove biological healing or authorize arbitrary matter creation.",
+    "Each application must establish field interaction, admissibility, bandwidth organization, persistence, applicable Chirality, energy source, manifold and failure conditions.",
+    "Healing additionally needs admissible state selection, supported realization, matter/energy budget, identity preservation and persistence. Regrowth is not retroactive Book Red capability.",
+    "Hard Light optical/mechanical contributions and distinction from ordinary Shield; Frostfire thermal accounting; Butterfly target acquisition and interception stage; Dreamfire availability beyond portals remain OPEN.",
+    "Ranks, basin assignments, numerical fatigue, item compatibility, supply/activation and manufacturing reproducibility remain unselected for research rows.",
+    "Black pocket cognition, local blueprint scope, domai-core versus pocket-anchor support, failure timing and extracted specimen persistence remain OPEN.",
+    "Native Dragon Chirality enforcement and composite Resonance legal status remain inherited OPEN issues; this workshop does not close them."
+  ],
+  "test_recommendations": [
+    "Run existing provenance/catalogue-replacement-2026-12-05/validate_catalogue.py with --output to new audit/scratch; already PASS 3145 checks.",
+    "Use new r07-specific preservation/schema/source/alias/status checks and a changed-Markdown link audit; verify staged changes and git diff --check.",
+    "Do not relabel the Dec5 validate_integration.py exact historical change-scope check as a current r07 validator. It requires old exact changed set and unchanged protected Constitution, so its assumptions are intentionally inapplicable.",
+    "Keep earlier upstream-reconciliation and chromatic-denizens package validators historical and evaluate only against their original releases when applicable."
+  ]
+}

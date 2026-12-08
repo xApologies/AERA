@@ -1,0 +1,309 @@
+{
+  "archive": "AERA_Black_Realm_Compendium_r07.zip",
+  "archive_sha256": "b67ead47da1a6ed05fa2dd8b9e506e0d62af4ba5169f96a1e3e57f145f4066be",
+  "baseline": "870f792d5d90004947acb315db26c091b14ff890",
+  "files": [
+    {
+      "package_path": "AUTHOR_DECISIONS_r07.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/AUTHOR_DECISIONS_r07.md",
+      "bytes": 2851,
+      "sha256": "f4df8c3fc8df4b2fe64a55eb06a44eeceed746d94c0ea85dfb97da95ee6cc88f",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/AUTHOR_DECISIONS_r06.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/AUTHOR_DECISIONS_r06.md",
+      "bytes": 2560,
+      "sha256": "7aa0b3d5ad05aef95b9b9acb08137671309d73bc0f2edb9f25eaba1686cbdacd",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/AERA_Black_Realm_Framework_r05.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/AERA_Black_Realm_Framework_r05.md",
+      "bytes": 29642,
+      "sha256": "e714d33b647ea41313d2eaa9502b863fe5973c3237bd06a3a0b6bdc128111307",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/AERA_Magical_Effects_Compendium_r05.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/AERA_Magical_Effects_Compendium_r05.md",
+      "bytes": 166030,
+      "sha256": "82ccdf233b8fa6885efe6a244127350ffb7226b5d16946c859ecd00f18d6bd82",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r02.zip",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r02.zip",
+      "bytes": 505783,
+      "sha256": "620725bcf1bf57e81f7082a083e318f2a9f9c4dd14e94c71be41b91dca845b72",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip",
+      "bytes": 912968,
+      "sha256": "bb93253fc2fa8c9c5e91f4d062d6ad65c1b986d11c930ee159f26c7e853603a3",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Archive/AERA_Magical_Effects_Compendium_r01.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/AERA_Magical_Effects_Compendium_r01.md",
+      "bytes": 11671,
+      "sha256": "70ec8e9a430c9848c710c5e089eb1d82a71a8768dba99b684ada23cefbba90d2",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Archive/MASTER_2.pdf",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/MASTER_2.pdf",
+      "bytes": 306762,
+      "sha256": "beaf68d1fc739b9129b3bce853d8d0aa76824e1d75fd1053534f753372d87275",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Archive/README.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/README.md",
+      "bytes": 688,
+      "sha256": "16780b59d46e075c2ab686e555bc451656ea5f36b735a7b61c45439c328014f1",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/AUTHOR_DECISIONS.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/AUTHOR_DECISIONS.md",
+      "bytes": 634,
+      "sha256": "91fb01effca88c81b378fa574ca1ff04f070d52ff4d8e6008dd88415d163e88c",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.csv",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.csv",
+      "bytes": 43838,
+      "sha256": "bb4fe35599b41621ce212bf6d16125114545caeb2bd72b9578721f2702ddb791",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json",
+      "bytes": 108555,
+      "sha256": "dbc08e18e038f47dd0e13b071fdf4810b4a1d31550304fa9dbb573f0724a4b14",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json",
+      "bytes": 144840,
+      "sha256": "7aee7b50bcf6d1ee407e8d5db476afdedea2115a058ea495e54b645724fb6ada",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Data/Organism_Index_r05.csv",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Organism_Index_r05.csv",
+      "bytes": 125800,
+      "sha256": "e0973d51df6447b50c76918232f24599c1552710020959b50136cf9d5c913d52",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Executable.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Executable.md",
+      "bytes": 790,
+      "sha256": "951945f9f66ab502f9ec8960d37b81a21a3889867ca9ca03f90bbdfdb4103405",
+      "role": "Historical instruction, not executed"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Magical_Identities_r05.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Magical_Identities_r05.md",
+      "bytes": 28507,
+      "sha256": "ea31c4ce0dc993fc12eb893014cce6832ec20416c86c46bb71427374e1bac09a",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/Manifest_r05.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Manifest_r05.json",
+      "bytes": 2749,
+      "sha256": "0c6fb1e4a06409ed869cad9fe69242dccd67030c2d83a1a848e24c71abd07e94",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/README.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/README.md",
+      "bytes": 422,
+      "sha256": "34b13532ce9463aaf0a57cb2b52d7f2ff8f08fac9e0ebfe77a92bcb86307a76c",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/AERA/ALCHEMY_VAEN.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/ALCHEMY_VAEN.md",
+      "bytes": 7779,
+      "sha256": "1b8f4cec0a569309cbe012bd60257bf998fc8bf204e2606914b0a096cd40ec99",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/AERA/CHROMATIC_EXISTENCE.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/CHROMATIC_EXISTENCE.md",
+      "bytes": 3624,
+      "sha256": "17dc8ff5acc7a218601dd1cf0a99a99a74a661405356a1779336e6dffbfd1639",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/AERA/DUNGEONS.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/DUNGEONS.md",
+      "bytes": 5792,
+      "sha256": "f7cb7bd2a09ba38ec92c26ce0374ed0849eb6ba8eaecab7928cb79d2e105bf3f",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_CONFIGURATIONS.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_CONFIGURATIONS.md",
+      "bytes": 2309,
+      "sha256": "4f015ae309fb7a2ce24e519244df5b68b89a85490b6d36fc1e40112e237ce24c",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_ENERGY_SOURCES.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_ENERGY_SOURCES.md",
+      "bytes": 2045,
+      "sha256": "5517b9c4a94dd02c80f2630b23e6048a8c1d23670dbd771ed72b2d5227606c6d",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/AERA/GENESIS_BIOLOGY.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/GENESIS_BIOLOGY.md",
+      "bytes": 8287,
+      "sha256": "190e9dae513d8f9491385287c3bec6b689d46254738969dc75453751c122cbdf",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/AERA/NATIVE_TRANSDUCTION_ASSIGNMENTS.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/NATIVE_TRANSDUCTION_ASSIGNMENTS.md",
+      "bytes": 4226,
+      "sha256": "e704097f7cad04a9045925dcb237ddc52655d4731818ad8b3fe9a50d431799cd",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/AERA/SPRITES.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/SPRITES.md",
+      "bytes": 3577,
+      "sha256": "03d769b15f7327709cb46e1c779d7218989c93a1bd7bc5c13645b1d2c66798ca",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/MK163/GREEN_FAUNA_REGISTER.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/MK163/GREEN_FAUNA_REGISTER.md",
+      "bytes": 3338,
+      "sha256": "d4fc4e7a134a587d55bf78c7a39c5ead450d715f5272382a6e4770d54541b604",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/MK163/GREEN_FLORA_REGISTER.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/MK163/GREEN_FLORA_REGISTER.md",
+      "bytes": 4113,
+      "sha256": "921db16a71521c547eab9776dbed3ea0cb714c61b9131647c21aa4a78e113377",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Baseline_r05/References/MK163/NYX.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/MK163/NYX.md",
+      "bytes": 19520,
+      "sha256": "b59c9c548157ee2d1925443e91e31d49f522fc0d06664a0ebadf82b631b66f1b",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Data/Resolution_and_Modifiers_r06.csv",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Data/Resolution_and_Modifiers_r06.csv",
+      "bytes": 9492,
+      "sha256": "292ead84a6bafd1d50430eabdd384149c1a8cbdc211789836d806445f53b6630",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Data/Resolution_and_Modifiers_r06.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Data/Resolution_and_Modifiers_r06.json",
+      "bytes": 16556,
+      "sha256": "a34b4b357a0d26f9e5f46bb82de76da59d685fbf1d678cfbf3db3dbb6e79b828",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Executable.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Executable.md",
+      "bytes": 1408,
+      "sha256": "a08e8512e86be14db6e9ebb81453b8836035ad976df963db733c844ee4350884",
+      "role": "Historical instruction, not executed"
+    },
+    {
+      "package_path": "Baseline_r06/Magical_Identity_Candidate_Index.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md",
+      "bytes": 2241,
+      "sha256": "84b728b08724e5cd587d9dbb7c62580fb657e7dd682a76e425dba4cf6a1dc0c4",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Manifest_r06.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Manifest_r06.json",
+      "bytes": 3895,
+      "sha256": "8249272f1255250c207e2371688b5a0695a6fce4b0529ebb3349d192fe2ef2c1",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/README.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/README.md",
+      "bytes": 397,
+      "sha256": "2ae0074236b54660f1a026446802630128c46511188ae529a9c0f6293edeaae8",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Baseline_r06/Resolution_and_Modifiers_r06.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md",
+      "bytes": 11117,
+      "sha256": "b50a647e3135cef5040f804223820f776a5dd35b9082a4d3af5f788107f6125e",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Data/Working_Register_r07.csv",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Data/Working_Register_r07.csv",
+      "bytes": 14265,
+      "sha256": "167914c4e6e0147280d1d7a41f1ca3f4c600140c801118e451ad6b21831b6b5f",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Data/Working_Register_r07.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Data/Working_Register_r07.json",
+      "bytes": 24133,
+      "sha256": "00110d389d6bdfdbf136a62603efc034da7d0294f27d1a4c0814bcd0bb22f34e",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Executable.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Executable.md",
+      "bytes": 2979,
+      "sha256": "1e79e395c10206317a3a71f14d0bd927097f15a8dd7469252e00f62ce3158263",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "MANIFEST.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/MANIFEST.json",
+      "bytes": 5126,
+      "sha256": "0ff037fe252224359d8b29b8cdbafe5d88276c48335c8e2613b76043b6d03a3f",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Mathematical_and_Narrative_Provenance.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Mathematical_and_Narrative_Provenance.md",
+      "bytes": 1664,
+      "sha256": "8676de0361383fe63904374fe2410ce791c0e9979812586b2fbdc80e302535ea",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "README.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/README.md",
+      "bytes": 242,
+      "sha256": "1065c8e471147dd5b09eb7e09d2bd0bd77b3fcc94e6da34d0a9b03a4bf75c181",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    },
+    {
+      "package_path": "Working_Register_r07.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md",
+      "bytes": 16502,
+      "sha256": "c8c5c557c847dfe21e267089dc1b1dd0ae8956f74f34dc6fa5e977d74f9da748",
+      "role": "Original supplied evidence; status governed by root r07 decisions"
+    }
+  ],
+  "boundary": "All supplied bytes retained. Nested historical archives and handoffs are evidence, not current execution instructions. Reference snapshots do not replace current owners."
+}

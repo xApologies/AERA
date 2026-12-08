@@ -1,0 +1,48 @@
+{
+  "source_r06_records": 96,
+  "source_r07_records": 134,
+  "carried_r06_ids": 96,
+  "r07_additional_ids": 38,
+  "r06_records_changed_by_r07": 15,
+  "disposition_counts": {
+    "SELECTED_CONCEPT_OR_BEHAVIOR_MECHANISM_OPEN": 34,
+    "WORKSHOP_CANDIDATE_OR_PROPOSAL": 76,
+    "ALIAS_OR_EXISTING_OPERATION": 5,
+    "INACTIVE_HISTORY": 7,
+    "REVIEWED_CONCEPT_MECHANISM_OPEN": 12
+  },
+  "selected_reading_records": 39,
+  "candidate_reading_records": 74,
+  "modifier_records": 4,
+  "interference_records": 5,
+  "dg_routed_MI_views": 10,
+  "elemental_shielding_review_families": 8,
+  "elemental_author_requested_review_families": 2,
+  "standard_master_before": 328,
+  "standard_master_after": 328,
+  "standard_master_sha256_before": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+  "standard_master_sha256_after": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+  "standard_master_rows_added": 0,
+  "source_record_fields_preserved": [
+    "id",
+    "name",
+    "description",
+    "status"
+  ],
+  "source_id_policy": "Package-local research IDs; no AERA-S identity assigned",
+  "mathematical_closure_claimed": false,
+  "biological_records": 97,
+  "flora": 48,
+  "fauna": 49,
+  "magical_identity_rows": 130,
+  "original_magical_identity_rows": 60,
+  "name_only_MI_candidates": 70,
+  "flight_aliases_within_original_MI": 4,
+  "r07_working_records": 134,
+  "master_kinds": {
+    "Individual": 218,
+    "Summon": 106,
+    "Prime": 4
+  },
+  "inventories_are_not_additive_shaping_counts": true
+}

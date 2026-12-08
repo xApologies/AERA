@@ -43,3 +43,7 @@ These descriptions come from the retired catalogue at commit `dfdc85142fa673691b
 The old Genesis, Coherence and Resonance Prime identities map only to corresponding humanoid specialist roles. Their old lower variants and three-basin/character recipes are retired. The replacement defines exactly four rank-five, six-basin standard Primes, including Decoherence. No additional behavioral toolkit or autonomous-person identity is imported.
 
 Inertial Manipulation belongs to [weapon enchantment engineering](../../L2/TECHNOLOGY/GENESIS_ENHANCED_WEAPONS.md), not the personal catalogue. [White Genesis Collapse](../NEUROGENESIS/05_WHITE_GENESIS_COLLAPSE.md), equipment, storage, coupled Cards and sigils retain separate owners. No Resolution rules are changed or expanded.
+
+## Later r07 Resolution research scope
+
+The December 5 source statements above that Resolution is untouched describe the scope of that replacement, not a prohibition on later author decisions. The [current Resolution owner](../RESOLUTION.md) and [r07 research register](RESEARCH/README.md) now govern the explicitly selected research concepts and distinctions. The 328-row master, architecture ranks, protected basin sets and existing manufacture restrictions remain unchanged. Blue Fall/River, unresolved composite Orbit/Constellation, selected source-powered modifiers and status-separated healing/optical/manifold studies do not create new master rows or a blanket Green assignment. No standalone Chirality manufacture, crystal manufacture, automatic mastery or mathematical closure is licensed.

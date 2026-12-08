@@ -24,3 +24,9 @@ The Seven Prophecies are foundational descriptions of magic's operations and con
 ## Current catalogue — 2026-12-05
 
 The standard catalogue separates Shaping rank 1–5 from interface quality, basin count and actual draw. Read its [legacy ID crosswalk](SHAPINGS/LEGACY_ID_CROSSWALK.csv) before resolving old references. Ordinary standard entries use 2–5 basins; four Rank-5 Primes use all six. Qualified `vaen`/Cardsmithing reductions do not create new standard rows or bypass Card exclusivity. No standalone Chirality Card or Binding manufacture is authorized; native Dragon enforcement and composite Resonance legality remain OPEN. Protected Resolution and the four distinct framework classifications remain unchanged.
+
+## Resolution and cumulative research — r07
+
+- [Resolution](RESOLUTION.md) — admissible possibility-realization, selected discipline and unresolved mathematical requirements.
+- [Research register](SHAPINGS/RESEARCH/README.md) — complete selected/proposed/alias dispositions; no automatic addition to the standard master.
+- [Genesis Halo](NEUROGENESIS/07_GENESIS_HALO.md) — distinct conduit, three increasing diameters with mist throughout; aen and Collapse preserved.

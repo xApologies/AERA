@@ -83,3 +83,14 @@ The [Aenith / Aineth / Ain lexicon](L2/LANGUAGE/AENITH_AINETH_AIN.md) locks the 
 - [Binding supply and CSR](L1/INTERFACES/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md) — shared O/Y/B/V requirements, distinct Binding bandwidth and Card exclusivity.
 - [Enhanced weapons](L2/TECHNOLOGY/GENESIS_ENHANCED_WEAPONS.md) and [expedition equipment](L2/TECHNOLOGY/CSR_AND_DIMENSIONAL_EXPEDITION_EQUIPMENT.md) — optional L2 applications, with engineering and local economics qualified.
 - [Integration report and remaining audit backlog](provenance/upstream-reconciliation-001/INTEGRATION_REPORT.md).
+
+## Current Black Realm and Resolution research — r07
+
+| Question | Current owner |
+|---|---|
+| What is the Resolution discipline and what is still mathematically required? | [Resolution](L1/RESOLUTION.md) |
+| Which workshop concepts are selected, proposed, aliases or retired? | [Research register](L1/SHAPINGS/RESEARCH/README.md) |
+| Which biological records and Black-realm blueprints are preserved? | [Black framework and organisms](L2/BIOLOGY/BLACK_REALM/README.md) |
+| Which identities are intrinsic examples or unapproved candidate names? | [Magical identities](L2/MAGICAL_IDENTITIES/README.md) |
+| How does Halo differ from aen and Collapse? | [Halo owner](L1/NEUROGENESIS/07_GENESIS_HALO.md) |
+| What was superseded, tested or left OPEN? | [Integration report](provenance/black-realm-compendium-r07/INTEGRATION_REPORT.md) |

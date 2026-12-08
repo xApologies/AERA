@@ -78,3 +78,19 @@ Source: author-supplied AERA_Catalogue_Replacement_2026-12-05.zip and request to
 - Fourteen architecture ranks; ordinary standard 2–5 basins; exactly four rank-five/six-basin Primes; proposed variants remain working defaults. Engineered reductions, interface quality, rank and energy draw remain distinct. Chirality manufacture prohibited; native enforcement/composite legality OPEN.
 - Fire Orb ROB and Genesis Shield OYGB supersede conflicting old configurations; Beam YG and CSR OYBV retained under local replacement IDs. No MK163 character reductions or prices become standard AERA records.
 - Earlier decisions below/above retain historical scope where superseded. No Resolution, constitution, L0, prophecy, character/story history or external repository is changed.
+
+## Black Realm compendium r07 — cumulative integration, 2026-12-08
+
+Source: author-supplied `AERA_Black_Realm_Compendium_r07.zip`, current root handoff and explicit AERA-only integration/publication request. [Exact original decisions](black-realm-compendium-r07/sources/AUTHOR_DECISIONS_r07.md), [r06 decisions](black-realm-compendium-r07/sources/Baseline_r06/AUTHOR_DECISIONS_r06.md), [reverse semantic audit](black-realm-compendium-r07/REVERSE_SEMANTIC_AUDIT.md).
+
+- BR07-01: Green Resolution is admissible possibility-realization. Fall/River are Blue Expression; Orbit/Constellation remain composite review. White inheritance and Black's seven blueprints remain distinct. No revised exhaustive operation count is inferred.
+- BR07-02: preserve all 97 approved biological records and earlier selected revisions. Keep 60 original MI records, 70 candidate names and four flight aliases separate from the unchanged 328-entry Shaping master. MI-071–080 route to Dimensional Geometry; MI-096 retains its rejection conflict.
+- BR07-03: functional Butterflies supersede only the prior generic Butterfly rejection, retire Moths and absorb the Invasive Blooms discussion. Motes remain directly controlled. Saturation has an OPEN interception stage and does not select automatic biological drain or access suppression.
+- BR07-04: retain Black Flame, Frostfire, Dreamfire, Mirrorwalk, Mirage, Hard Light and Solid Mist with stated statuses. Hard Light is a specific composite exception, not solid photons. Living Shadow and phantom/spiritual effects stay rejected; Glassfire is set aside; Liquid Flame is unreviewed.
+- BR07-05: twelve healing concepts are reviewed, with names and implementation OPEN; six further proposals remain unreviewed. Green healing is not Orange Coherence. Stasis supports realigned tissue; Purification accounts for matter. Withering is a selected offensive direction, not automatic Decoherence identity.
+- BR07-06: Eruption Garden aliases the existing contact cascade; Restoration Garden and Aegis Garden have collective healing/protection. Petrification aliases Entanglement; Imprisonment is separate research. Briar/Fracture remain research; Ravenous Flame needs compatible energy accounting.
+- BR07-07: Pursuit and Reconstitution are selected modifiers across compatible architectures; Rupture/Propagation remain proposed. Directed interference Rupture is separate. Air/Fire shielding is requested research; other elemental variants are proposals without automatic permutations.
+- BR07-08: retain aen, normalized six-ring White Collapse and three increasing Halo diameters with mist throughout. No new fatigue, concurrency, manufacture, rank, basin or mastery rule follows.
+- BR07-09: readout noncreation and the distinction between Resolution and Bandwidth do not prove healing. All application gates and source neon-landmark reconciliation remain OPEN. Preserve original mathematics and narrative evidence; do not alter MK163 or MK-ULTRA.
+
+All earlier source decisions remain intact outside these explicit scopes. [Complete integration report](black-realm-compendium-r07/INTEGRATION_REPORT.md).

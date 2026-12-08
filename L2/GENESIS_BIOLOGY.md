@@ -49,3 +49,8 @@ White Awakening does not create Affliction. It preserves the inherited recursive
 ## An expressive organism and a vaen component
 
 A Genesis-adapted or Genesis-dependent organism can remain at the first event (Genesis expression). A second, distinct environmental event must realize an identity-bearing geometry before the whole item or a part is vaen. One or two mushrooms may qualify within an otherwise expressive patch; antlers may qualify without classifying the entire deer as a harvestable resource. Glow alone is insufficient. [Vaen formation, nonliving substrates and examples](ALCHEMY_VAEN.md).
+
+
+## Black Realm biological research — cumulative r07
+
+The [Black Realm framework and full biological register](BIOLOGY/BLACK_REALM/README.md) add an optional seven-realm-blueprint realization: finite pockets with distinct White anchors and **97 approved biological capabilities** (48 flora, 49 fauna). Proposed anatomy, mechanisms and research applications remain OPEN. Full records preserve source statuses, author approvals and the removed/revised ID history; they do not replace the species owners above or migrate MK163 examples. [Intrinsic magical identities](MAGICAL_IDENTITIES/README.md) remain a separate provisional research register, not biological approval or manufacture permission.

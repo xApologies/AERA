@@ -58,3 +58,9 @@ These are optional source-derived expansions. Diamond density conversions and ri
 - [CSR and dimensional expedition equipment](TECHNOLOGY/CSR_AND_DIMENSIONAL_EXPEDITION_EQUIPMENT.md) — optional relay work and equipment choices under the unchanged Dimensional Ring master.
 - [Bodily augmentation](../L1/NEUROGENESIS/06_BODILY_AUGMENTATION.md) — the L1 mechanism underlying the optional Augmenter profession.
 - [Reconciliation audit](../provenance/upstream-reconciliation-001/INTEGRATION_REPORT.md) — selected source inheritance, catalogue qualifications and remaining audit backlog.
+
+## Black Realm compendium — cumulative r07
+
+- [Black seven-realm framework and complete biological register](BIOLOGY/BLACK_REALM/README.md) — optional setting implementation, source-qualified organisms and preserved realm blueprints.
+- [Magical identities](MAGICAL_IDENTITIES/README.md) — 60 original identity records, 70 unapproved candidate names, four flight aliases and links to the unchanged standard catalogue.
+- [Current Resolution discipline](../L1/RESOLUTION.md) — separate from intrinsic properties, natural observations and automatic human mastery.

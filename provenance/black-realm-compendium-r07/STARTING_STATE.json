@@ -1,0 +1,23 @@
+{
+  "AERA": {
+    "root": "C:/Users/rando/_AERA",
+    "head": "870f792d5d90004947acb315db26c091b14ff890",
+    "status": "",
+    "branch": "codex/black-realm-compendium-r07",
+    "remote": "https://github.com/xApologies/AERA"
+  },
+  "MK163": {
+    "root": "C:/Users/rando/_MK163",
+    "head": "697941e4e34eeebcd1f8786e89b9cf73c47ada38",
+    "status": "?? _art/",
+    "branch": "main",
+    "remote": "https://github.com/xApologies/MK163.git"
+  },
+  "MK-ULTRA": {
+    "root": "C:/Users/rando/MK-ULTRA",
+    "head": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+    "status": "?? _work/",
+    "branch": "main",
+    "remote": "https://github.com/xApologies/MK-ULTRA.git"
+  }
+}

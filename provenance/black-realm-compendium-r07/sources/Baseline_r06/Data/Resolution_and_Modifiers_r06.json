@@ -1,0 +1,578 @@
+[
+  {
+    "id": "GR-001",
+    "name": "Genesis Fall",
+    "description": "Red through Violet orbs rain down over an area.",
+    "status": "Author-selected behavior; mechanics open"
+  },
+  {
+    "id": "GR-002A",
+    "name": "Genesis Orbit — Kinetic",
+    "description": "Orbiting orbs interact through kinetic exchange.",
+    "status": "Author-selected behavior; mechanics open"
+  },
+  {
+    "id": "GR-002B",
+    "name": "Genesis Orbit — Rupture",
+    "description": "Orbiting orbs explode on contact.",
+    "status": "Author-selected behavior; mechanics open"
+  },
+  {
+    "id": "GR-003A",
+    "name": "Genesis Bloom",
+    "description": "Flower-like Genesis geometries unfold.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-003B",
+    "name": "Genesis Bloom — Eruption",
+    "description": "Blooms rupture outward on activation.",
+    "status": "Author-selected behavior; mechanics open"
+  },
+  {
+    "id": "GR-004",
+    "name": "Genesis River",
+    "description": "Continuous flowing energy follows a path.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-005",
+    "name": "Genesis Constellation",
+    "description": "Nodes share energy through geometric beams; crossing beams causes damage.",
+    "status": "Author-selected behavior; mechanics open"
+  },
+  {
+    "id": "GR-006",
+    "name": "Genesis Veil",
+    "description": "Flowing energy curtain across a boundary; distinguish optical veiling.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-007",
+    "name": "Genesis Arbor",
+    "description": "Branching energy geometry.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-008",
+    "name": "Genesis Spiral",
+    "description": "Expressions rotate in expanding or contracting spiral.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-009",
+    "name": "Genesis Lattice",
+    "description": "Three-dimensional interconnected energy geometry.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-010",
+    "name": "Genesis Cascade",
+    "description": "Successive expressions propagate outward.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-011",
+    "name": "Genesis Echo",
+    "description": "Secondary manifestations follow original trajectory.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-012",
+    "name": "Genesis Fractal",
+    "description": "Recursive branching into smaller expressions.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-013",
+    "name": "Genesis Vortex",
+    "description": "Persistent circulating energy.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-014",
+    "name": "Genesis Convergence",
+    "description": "Expressions converge; reconcile existing Kaira card systems.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-015",
+    "name": "Genesis Pulse",
+    "description": "Periodic concentric expressions.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-016",
+    "name": "Genesis Chains",
+    "description": "Flexible connected energy segments; distinguish Arc.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-017",
+    "name": "Genesis Wings",
+    "description": "Wing-like flight geometry; reconcile flight.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-018",
+    "name": "Genesis Bridge",
+    "description": "Supportive energy structure; review item-like geometry.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-019",
+    "name": "Genesis Stairway",
+    "description": "Removed by author.",
+    "status": "Rejected"
+  },
+  {
+    "id": "GR-020",
+    "name": "Genesis Hands",
+    "description": "Hand-like physical interaction; review shape-only duplication.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-021",
+    "name": "Genesis Threads",
+    "description": "Fine flexible energy strands.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-022",
+    "name": "Genesis Cocoon",
+    "description": "Layered enveloping energy.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-023",
+    "name": "Genesis Mirror",
+    "description": "Redirects compatible expressions; reconcile Reflection.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-024",
+    "name": "Genesis Swarm",
+    "description": "Small multicolored motes swarm; natural purpose unknown.",
+    "status": "Author-selected behavior; mechanics open"
+  },
+  {
+    "id": "GR-025",
+    "name": "Genesis Tide",
+    "description": "Advancing and retreating energy.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-026",
+    "name": "Genesis Fountain",
+    "description": "Upward projection descends around origin.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-027",
+    "name": "Genesis Comet",
+    "description": "Moving energy formation with luminous tail.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-028",
+    "name": "Genesis Aurora",
+    "description": "Evolving suspended chromatic ribbons.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-029",
+    "name": "Genesis Halo",
+    "description": "External energy conduit behind practitioner; three increasing diameters, mist present at all stages and increasingly pronounced. Retain alongside aen; fatigue and concurrency open.",
+    "status": "Author-selected behavior; mechanics open"
+  },
+  {
+    "id": "GR-030",
+    "name": "Genesis Rain",
+    "description": "Fine descending energy droplets.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-031",
+    "name": "Genesis Garden",
+    "description": "Multiple botanical manifestations; contact with flower can detonate it and neighboring flowers in a local cascade; optional Reconstitution from available energy.",
+    "status": "Author-selected behavior; mechanics open"
+  },
+  {
+    "id": "GR-032",
+    "name": "Genesis Drift",
+    "description": "Luminous configurations drift independently of wind.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-033",
+    "name": "Genesis Dew",
+    "description": "Energy spheres accumulate on vegetation.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-034",
+    "name": "Genesis Weave",
+    "description": "Filaments spontaneously interweave.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-035",
+    "name": "Genesis Prism",
+    "description": "Separates chromatic components.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-036",
+    "name": "Genesis Nebula",
+    "description": "Suspended reorganizing energy cloud.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-037",
+    "name": "Genesis Cradle",
+    "description": "Contains smaller manifestations.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-038",
+    "name": "Genesis Reflection",
+    "description": "Mirrored geometry proposal superseded by functional absorption and re-emission; reconcile.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-039",
+    "name": "Genesis Tapestry",
+    "description": "Evolving patterned surface; review shape-only status.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-040",
+    "name": "Genesis Migration",
+    "description": "Independent manifestations travel together.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-041",
+    "name": "Genesis Crystallization",
+    "description": "Removed; crystal growth environmental only.",
+    "status": "Rejected"
+  },
+  {
+    "id": "GR-042",
+    "name": "Genesis Serpent",
+    "description": "Serpentine geometry; review against animal-shape exclusion.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-043",
+    "name": "Genesis Pursuit",
+    "description": "Consolidate as modifier.",
+    "status": "Modifier alias"
+  },
+  {
+    "id": "GR-044",
+    "name": "Genesis Interception",
+    "description": "Rejected.",
+    "status": "Rejected"
+  },
+  {
+    "id": "GR-045",
+    "name": "Genesis Rebound",
+    "description": "Rebounds while retaining organization.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-046",
+    "name": "Genesis Suspension",
+    "description": "Suspended expressions; reconcile dimensional geometry.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-047",
+    "name": "Genesis Replication",
+    "description": "Additional energy geometries; no resource duplication.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-048",
+    "name": "Genesis Fusion",
+    "description": "Expressions combine.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-049",
+    "name": "Genesis Division",
+    "description": "Expression divides.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-050",
+    "name": "Genesis Morphic",
+    "description": "Geometry changes while identity persists.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-051",
+    "name": "Genesis Restoration",
+    "description": "Consolidate with Reconstitution where manifold repair.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-052",
+    "name": "Genesis Sphere Within",
+    "description": "Nested evolving spheres.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-053",
+    "name": "Genesis Möbius",
+    "description": "Circulating ribbon geometry; review shape-only status.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-054",
+    "name": "Genesis Knot",
+    "description": "Knotted energy geometry; reconcile dimensional geometry.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-055",
+    "name": "Genesis Labyrinth",
+    "description": "Changing boundary arrangement.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-056",
+    "name": "Genesis Pendulum",
+    "description": "Suspended oscillation.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-057",
+    "name": "Genesis Shell",
+    "description": "Outer geometry contains internal expression.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-058",
+    "name": "Genesis Interlace",
+    "description": "Independent overlapping geometries.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-059",
+    "name": "Genesis Inversion",
+    "description": "Inward/outward reorganization.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-060",
+    "name": "Genesis Resonant Array",
+    "description": "Coordinated oscillations; reconcile Resonance.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-061",
+    "name": "Genesis Unfolding",
+    "description": "Compact expression unfolds.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-062",
+    "name": "Genesis Sculpting",
+    "description": "Shapes existing expression; review abstract capability.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-063",
+    "name": "Genesis Animation",
+    "description": "Coordinated movement without consciousness.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-064",
+    "name": "Genesis Multiplicity",
+    "description": "Simultaneous distinct manifestations.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-065",
+    "name": "Genesis Assimilation",
+    "description": "Incorporates compatible energy expressions.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-066",
+    "name": "Genesis Differentiation",
+    "description": "Regions with distinct properties.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-067",
+    "name": "Genesis Continuity",
+    "description": "Function persists through geometric change.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-068",
+    "name": "Genesis Reconstitution",
+    "description": "Consolidate as modifier.",
+    "status": "Modifier alias"
+  },
+  {
+    "id": "GR-069",
+    "name": "Genesis Living Art",
+    "description": "Evolving artistic geometry; review shape-only status.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-070",
+    "name": "Genesis Collective",
+    "description": "Independent expressions organize together.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-071",
+    "name": "Genesis Realization",
+    "description": "Foundational capability, not automatically a Shaping.",
+    "status": "Workshop candidate"
+  },
+  {
+    "id": "GR-072",
+    "name": "Genesis Illusion",
+    "description": "Visible optical expression, not mind manipulation.",
+    "status": "Author-selected"
+  },
+  {
+    "id": "GR-073",
+    "name": "Genesis Mirage",
+    "description": "Three-dimensional field projects an apparent environment outward; interior differs across threshold.",
+    "status": "Author-selected"
+  },
+  {
+    "id": "GR-074",
+    "name": "Genesis Clone",
+    "description": "Illusory duplicate; physical interaction and cloning of magic open.",
+    "status": "Research"
+  },
+  {
+    "id": "GR-075",
+    "name": "Genesis Afterimage",
+    "description": "Persistent illusory decoy left at a location.",
+    "status": "Author-selected"
+  },
+  {
+    "id": "GR-076",
+    "name": "Genesis Veiling",
+    "description": "Reproduces electromagnetic appearance across opposite sides of a surface.",
+    "status": "Author-selected"
+  },
+  {
+    "id": "GR-077",
+    "name": "Genesis Invisibility",
+    "description": "Optical concealment; reconcile Veiling.",
+    "status": "Author-selected"
+  },
+  {
+    "id": "GR-078",
+    "name": "Genesis Disguise",
+    "description": "Changes perceived appearance, not biology or mind.",
+    "status": "Author-selected"
+  },
+  {
+    "id": "GR-079",
+    "name": "Genesis Pillar",
+    "description": "Vertical energy projection.",
+    "status": "Research"
+  },
+  {
+    "id": "GR-080",
+    "name": "Genesis Saturation",
+    "description": "Accumulation of Swarm motes; further behavior open.",
+    "status": "Research"
+  },
+  {
+    "id": "GR-081",
+    "name": "Genesis Entanglement",
+    "description": "Shield-like expression restricts motion; resistance can be overcome.",
+    "status": "Research"
+  },
+  {
+    "id": "GR-082",
+    "name": "Genesis Imprisonment",
+    "description": "Maintained enclosure restricts escape.",
+    "status": "Research"
+  },
+  {
+    "id": "GR-083",
+    "name": "Genesis Silence",
+    "description": "Acoustic suppression mechanism unresolved; distinct from access suppression.",
+    "status": "Research"
+  },
+  {
+    "id": "GR-084",
+    "name": "Genesis Meteor",
+    "description": "Descending Genesis energy formation, not celestial object.",
+    "status": "Author example"
+  },
+  {
+    "id": "GR-085",
+    "name": "Genesis Fireball",
+    "description": "Multicolored flame-like Genesis formation; distinguish elemental Fire Orb.",
+    "status": "Author example"
+  },
+  {
+    "id": "INT-01",
+    "name": "Genesis Dispel",
+    "description": "Disrupt active Genesis manifold organization; Decoherence relationship open.",
+    "status": "Author-selected direction; mechanism open"
+  },
+  {
+    "id": "INT-02",
+    "name": "Genesis Reflection",
+    "description": "Field absorbs incoming energy and re-emits it outward; geometry of re-emission open.",
+    "status": "Author-selected direction; mechanism open"
+  },
+  {
+    "id": "INT-03",
+    "name": "Genesis Drain",
+    "description": "Maintained field extracts energy from passing active manifolds.",
+    "status": "Author-selected direction; mechanism open"
+  },
+  {
+    "id": "INT-04",
+    "name": "Genesis Suppression",
+    "description": "Interferes with access to Genesis Field; no mind magic.",
+    "status": "Author-selected direction; mechanism open"
+  },
+  {
+    "id": "INT-05",
+    "name": "Genesis Rupture",
+    "description": "Investigate directed energy destabilization of target biology or Genesis architecture; not generic Overload.",
+    "status": "Author-selected direction; mechanism open"
+  },
+  {
+    "id": "MOD-01",
+    "name": "Pursuit",
+    "description": "Dynamic trajectory or orientation adjustment; Orb, Projectile, Shard, Beam and other compatible architectures.",
+    "status": "Author-selected"
+  },
+  {
+    "id": "MOD-02",
+    "name": "Reconstitution",
+    "description": "Repair partially destabilized manifold using available source energy; Orb, Projectile, Shard, Shield, Dome, Plane, Garden and other compatible architectures.",
+    "status": "Author-selected"
+  },
+  {
+    "id": "MOD-03",
+    "name": "Rupture",
+    "description": "Deliberate rupture and release of maintained manifestation; distinguish directed Rupture interference.",
+    "status": "Proposed modifier"
+  },
+  {
+    "id": "MOD-04",
+    "name": "Propagation",
+    "description": "Movement of otherwise stationary geometry; thin horizontal projected Plane covers Severance.",
+    "status": "Proposed modifier"
+  }
+]

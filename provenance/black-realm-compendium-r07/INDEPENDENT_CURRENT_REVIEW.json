@@ -1,0 +1,48 @@
+{
+  "research": {
+    "rows": 134,
+    "unique_ids": 134,
+    "id_sets_equal": true,
+    "source_field_changes": [],
+    "r06_field_changes": [],
+    "unselected_metadata": true,
+    "dispositions": {
+      "SELECTED_CONCEPT_OR_BEHAVIOR_MECHANISM_OPEN": 34,
+      "WORKSHOP_CANDIDATE_OR_PROPOSAL": 76,
+      "ALIAS_OR_EXISTING_OPERATION": 5,
+      "INACTIVE_HISTORY": 7,
+      "REVIEWED_CONCEPT_MECHANISM_OPEN": 12
+    },
+    "csv_rows": 134,
+    "csv_unique_ids": 134,
+    "csv_source_fields_changes": [],
+    "rejected_in_reading_owners": []
+  },
+  "research_missing_link_files": {
+    "README.md": [],
+    "SELECTED_RESEARCH.md": [],
+    "CANDIDATE_RESEARCH.md": [],
+    "MODIFIERS.md": [],
+    "MANIFOLD_INTERFERENCE.md": [],
+    "ELEMENTAL_SHIELDING.md": [],
+    "DIMENSIONAL_GEOMETRY_QUEUE.md": [],
+    "ALIASES_AND_DISPOSITIONS.md": []
+  },
+  "biology": {
+    "rows": 97,
+    "source_fields_unchanged": true,
+    "unique_ids": 97
+  },
+  "magical_identities": {
+    "rows": 130,
+    "source_fields_unchanged": true,
+    "unique_ids": 130,
+    "name_only_candidates_uninvented": true
+  },
+  "active_reading_coverage": {
+    "expected": 122,
+    "actual": 122,
+    "duplicate_ids": [],
+    "issues": []
+  }
+}

@@ -41,3 +41,8 @@ See `01_VAELITH.md`, `02_SPRITES.md`, `03_BLACK_SPRITE_CRYSTAL.md`, and `04_MIGR
 ## Other optional inherited biology
 
 [Afflicted biology](05_AFFLICTED.md) describes an optional inherited human Genesis-channel condition, not an additional chromatic denizen or a requirement for every Starscape. Its elevated Neon-affinity causal context remains proposed. White Awakening preserves the preexisting recursive identity while applying the general Awakened biology; Afflicted humans remain distinct from Sprites and ELDRIS. Read the [source reconciliation](../../provenance/afflicted-v1/SEMANTIC_AUDIT.md) before transferring current workshop examples into MK231 or MK727 story history.
+
+
+## Black Realm pocket research — cumulative r07
+
+The [optional Black Realm pocket framework](BLACK_REALM/README.md) draws blueprints from all six chromatic realms and White. Its ordinary projected organisms are distinct from the six exceptional native Black beings. The complete 48-flora/49-fauna capability register preserves current author review without replacing the native populations, existing species anatomy or narrative migration boundaries above. Projected cognition, the proposed pocket-anchor mind locus and its support relationships remain OPEN; the separate domai core remains non-conscious. See [magical identity research](../MAGICAL_IDENTITIES/README.md) for the separately provisional item and ability queue.
