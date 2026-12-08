@@ -1,0 +1,392 @@
+{
+  "repository": "xApologies/AERA",
+  "baseline_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+  "method": "Every target is compared before any write; modified upstream files require reconciliation.",
+  "changes": [
+    {
+      "path": ".gitattributes",
+      "action": "update",
+      "old_sha256": "bffd417c867fbdaf04c02c1f482b9cd069f9666293724f9785cb4d6e774ac673",
+      "new_sha256": "741064411c7fb1bff173539ccb585b8e59674303cebd385e86aed2ad4b303f2c",
+      "new_bytes": 1111
+    },
+    {
+      "path": "AGENTS.md",
+      "action": "update",
+      "old_sha256": "9c8449cc142e5e4553afcc0e265b08ea82271c183158c35b2e3a4f3975405e10",
+      "new_sha256": "53c543fd9c800d574fe98c6b7731e173b6620b68d56457a7517a718b5f0ffe32",
+      "new_bytes": 5707
+    },
+    {
+      "path": "CONSTITUTION.md",
+      "action": "update",
+      "old_sha256": "8c48f4a27df599516b02d57d97b15dedec45b51ba9200f5e81c05a4e3955fe44",
+      "new_sha256": "efd397e6349531853f9d2c73782dbb77119afe8f646ec16e25809b810d940e16",
+      "new_bytes": 18448
+    },
+    {
+      "path": "FRAMEWORK_INDEX.md",
+      "action": "update",
+      "old_sha256": "36b68d107704897a5d594fdb7199303148e7c470559e9f654d395bc316652120",
+      "new_sha256": "33e3a9d44c54ad1c66179e8173f32e155fd8453d4ed3b254fd61e7ddffcb500d",
+      "new_bytes": 12680
+    },
+    {
+      "path": "L1/OPERATIONS.md",
+      "action": "update",
+      "old_sha256": "85b84d2f41fe041cec820ab3da2044e34a1fa9c244bd692f056335c9de858341",
+      "new_sha256": "8a11cf35b4e93db8824964a8224411458cf9418fb3e55c29f0d6aed7022b716d",
+      "new_bytes": 5658
+    },
+    {
+      "path": "L1/README.md",
+      "action": "update",
+      "old_sha256": "649bfc0fe3e4a6ecf270d830e4e8b8ecd3e66bc29cf16c414732e6c2988b15df",
+      "new_sha256": "769d64c185ff41055026777b8a85f3d3a38a8ea184fff787ede2ada825360f93",
+      "new_bytes": 4978
+    },
+    {
+      "path": "L1/RESOLUTION.md",
+      "action": "update",
+      "old_sha256": "e734f00f58929eec04412b91a873e34c6d5b698fd77ee2d2775503c729a8dd00",
+      "new_sha256": "65a7f15790f07cdde751cade026f4c306ec141565b8063146a58ee2d08e5d7e5",
+      "new_bytes": 13592
+    },
+    {
+      "path": "L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "action": "update",
+      "old_sha256": "de1bf7610455bc7935791118378840c05a02727b5b1478ffcd5587606584bde8",
+      "new_sha256": "a7e8fef6e6b0d925bfec5bc9c12f83e5efd0a1d28474c79b467328c0c5d18d72",
+      "new_bytes": 8027
+    },
+    {
+      "path": "L1/SHAPINGS/CATALOGUE_RULES.md",
+      "action": "update",
+      "old_sha256": "3cb606abcdb02d5edeae4c3706d3fe669b015c7a421bb888f60f1d754ed4611a",
+      "new_sha256": "c9041043f518a1a74359185ba73f9851f23b0c522086f9dfa0a9b2b16c1e6a95",
+      "new_bytes": 12193
+    },
+    {
+      "path": "L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "d9303aada3bf0ff8bf1256f7eabad94d55b085d8d8a95b229e115948acfb6186",
+      "new_bytes": 95042
+    },
+    {
+      "path": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "b19fed18537ac63f94fffd11767bc28d3554a66a77e7583e2f27b925ec97c7c0",
+      "new_bytes": 92486
+    },
+    {
+      "path": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "3d06d76fd4e9782f4ddeba92ea0552efda7666e6fa97d6e79533da0dade96ae5",
+      "new_bytes": 111409
+    },
+    {
+      "path": "L1/SHAPINGS/COMPLETENESS/README.md",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "f0ade055b858790f3f75c69fd6927f42ebc786d088e1aeb85b90ad2fda2410c9",
+      "new_bytes": 1764
+    },
+    {
+      "path": "L1/SHAPINGS/COMPLETENESS/data/Biological_Capability_Crosswalk.json",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "19cb465b0577d496245108345d19c5afb26d5a4d252c0c5fd747a1a6321138c5",
+      "new_bytes": 172054
+    },
+    {
+      "path": "L1/SHAPINGS/COMPLETENESS/data/Catalogue_Counts.json",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "55a9b15de9518195834dc4d139e02b4349214810749c4a217f6c141cdb61408d",
+      "new_bytes": 2109
+    },
+    {
+      "path": "L1/SHAPINGS/COMPLETENESS/data/Named_Source_Reconciliation.json",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "840c2221ecb1d0e29e761b984cf4d65f195d99b201e63501e9d580050ef4918e",
+      "new_bytes": 135132
+    },
+    {
+      "path": "L1/SHAPINGS/COMPLETENESS/data/New_Operations.json",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "00f04049250caecc1a095008dfb68f1ba52f4396ca5a0f82f19f398eb927746d",
+      "new_bytes": 191165
+    },
+    {
+      "path": "L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "action": "update",
+      "old_sha256": "613d5fba5e1dfad6561e64771f91e932fcaaac528e84c7374d8d84daf9401800",
+      "new_sha256": "dc2340c1a099318880b527f2a204ef2e49ed7126db8b3f562451db267aa64a43",
+      "new_bytes": 4955
+    },
+    {
+      "path": "L1/SHAPINGS/README.md",
+      "action": "update",
+      "old_sha256": "207d5d08c2081675f59601eeabf31ab2002e9eca5bfcb1e859736f7dd56b3f69",
+      "new_sha256": "61440b13151031802cdb8f8f92607bc78120ee8d5384e1dfd072aa7b0a41b893",
+      "new_bytes": 6135
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "action": "update",
+      "old_sha256": "bf0ff7e8c90ef0d37e44eef9f547aa81a1b41282db994cc5356c8ef3d5777cde",
+      "new_sha256": "a2b00d897863f572047fa2aecc297b0214bcc1d8867671a3e2ca1e5cc8067cd6",
+      "new_bytes": 96053
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "action": "update",
+      "old_sha256": "f2476df0eec54eff48aefb2eefae8f9e909cab5e401ce192ad0596303b39b6b4",
+      "new_sha256": "e65e2125bb874b5c5ded74c3ba47a2438bcd58ad4fdd6ac37b1a6c1c9a0657df",
+      "new_bytes": 1041
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "action": "update",
+      "old_sha256": "2562eeab21f225570e79641c2d700ad338c20e0bd009eb2712c672c864846317",
+      "new_sha256": "fa017795eef68643625a268c7b0fb9e8ebcb3a033d97526ddf82cab12cf7e522",
+      "new_bytes": 1937
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "action": "update",
+      "old_sha256": "26c43c6b6af25125a8990b74423c7f71fabf485f4bd76a2baa3d2971bbbc7727",
+      "new_sha256": "51754bfdf11d7f2858466f58dc00cc69546f4aa3f78878771feecaa13b695408",
+      "new_bytes": 5609
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "action": "update",
+      "old_sha256": "2bec50712db196e76b0bbd2a03e0d429abfeec15be3b559b2e25a1077d51d782",
+      "new_sha256": "a9047cb3812e18eadd1cad42062099556eed53e100f0410751f252993b9c9f77",
+      "new_bytes": 7490
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "action": "update",
+      "old_sha256": "a48d7545de61b1c1952a1512007c31249dc138b4000346001532980195fa2ae5",
+      "new_sha256": "753f617ab7e45d72531319fe82272eacfebbe8cba11f9519feae15cd09b58071",
+      "new_bytes": 9359
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/README.md",
+      "action": "update",
+      "old_sha256": "b6d7067a5af35a1568e78ece0b534bfbb82bd52b63c64a3ca6ded41d88dd72bc",
+      "new_sha256": "39fd18f0dc2f273df516b86d121a185077a829f4b9db234bf8f337aa24db6269",
+      "new_bytes": 1567
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "action": "update",
+      "old_sha256": "2382bed079dc0499562e1df0f7d9f91229394cb6e0401c2f874ec15b131bef19",
+      "new_sha256": "95e82ebe532658b6b286795b2b60978e33dd9d46298d000af5e5be5530702abf",
+      "new_bytes": 4868
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "action": "update",
+      "old_sha256": "93fdd068612747e1e12922f08f161bb3228571040ace72d2d230c4bf8d7e5d45",
+      "new_sha256": "d3d230fe02f697730918ef29c678216231167d26f5881be610210988bb3c761a",
+      "new_bytes": 35550
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "action": "update",
+      "old_sha256": "36de2c7f6b28205f3509680b3adf67424c77b7b0941b7475bf905d8da7a43c17",
+      "new_sha256": "e8afd449094b1ca8ab76a8b00077587eefd03102bfdca03b2f243dde2f60d66c",
+      "new_bytes": 712766
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "action": "update",
+      "old_sha256": "678bc0fde350e1cf0b4391256a8b186e970b6c7952acc408525386800bc25f15",
+      "new_sha256": "288298dae35d8f9c357221c1136fae3516b0120a754c77b5c2e77c38f9ff55d4",
+      "new_bytes": 8815
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "action": "update",
+      "old_sha256": "8c887aeccd73850cbfbfaac78bb1582c8f064d248da18027adb57cd5cd44d148",
+      "new_sha256": "d29b49e2415ee10e30a6abcdd9a9e344f68b682f081ee754edeef194ffe67e2e",
+      "new_bytes": 62309
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/README.md",
+      "action": "update",
+      "old_sha256": "1f490be69808f7d074251b22c48d9e0ff1d32918de9a34ed4668cdc4b04e2b47",
+      "new_sha256": "121002d500e420abe4682baf4bc57666b72eb1b209ffcec5579da0e4f17ae681",
+      "new_bytes": 1384
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "action": "update",
+      "old_sha256": "d3990347c43c85cd7f24dbd233b03c9b2bffbc9dd338c292f497364ffa8e85ad",
+      "new_sha256": "0c1a1444bd8e0f490492dbaf346d9811c233c6f891d0d9cb963154020964403b",
+      "new_bytes": 150791
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "action": "update",
+      "old_sha256": "945f605d7e6e471efb4600a1110599785dd1ea61f3d564c874877cd227bd59b4",
+      "new_sha256": "ae03d91f48f6216a3223f1e99f09db51860654b61c77b9dadbc536a8bf7f7d62",
+      "new_bytes": 78571
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "action": "update",
+      "old_sha256": "eafee0b995eaf4657e2d7eaf99cf034782c575c78a95d8aea3ffe8f7f479d9f0",
+      "new_sha256": "a168d8f179fa05477f8e7306dfc00b4f2b8f6ff1e5a272b27c7da665b1dacf7b",
+      "new_bytes": 295130
+    },
+    {
+      "path": "L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "action": "update",
+      "old_sha256": "6db68d9baa09d76c614acfe304e85fa9ff5be770b2ed3a852bb0eb83418eae0c",
+      "new_sha256": "4341a5af3b52bc5f55b732ec7d5d4f58a355b7eee76bacb24df5ca7ca0d6e942",
+      "new_bytes": 95066
+    },
+    {
+      "path": "L1/SHAPINGS/TERMINOLOGY.md",
+      "action": "update",
+      "old_sha256": "46a375d455e74ce49ae6b79295f6ca243d25c3236f1d97bbe38ce8fdbf814ae0",
+      "new_sha256": "ec738e2639978045c569078a68b751558c5bf33f7aca8edb4fd5b92dd11c37d2",
+      "new_bytes": 2125
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "action": "update",
+      "old_sha256": "071244bdab5922dbd70f884020bc48360a6b072b7be92d27ecf11b34358c4826",
+      "new_sha256": "7a4947d2b27c90419fb007480ddb17bc20b8815fc1951c97b47520c4eee9b23e",
+      "new_bytes": 35974
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "action": "update",
+      "old_sha256": "20d340243c19dd39f93444ede3d56d6d04ff8fd7a735893d4671009a3397edbe",
+      "new_sha256": "f9e74738f2a8e282e2a679bc6eeec885bb77952ea5b100bc95a11f325f214fe8",
+      "new_bytes": 187455
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/README.md",
+      "action": "update",
+      "old_sha256": "50155db4e0ad326fb3ea5a5e44b3cd28af1fa3e4fb9cb62885ad0ebe4f9dc830",
+      "new_sha256": "fa452b9fd94f85e8b626174ef669d9028e28007c81866d3d0e194c77d66db924",
+      "new_bytes": 6311
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "action": "update",
+      "old_sha256": "116d4b258a4bbb62f713e19808899dba99bee3ab816cf93ecf19b8f68ff6c9df",
+      "new_sha256": "6359a35148293fe8f1b3fa1a4d6961c9ab0e7f2e2c069e8aa7c9d73ca12e1a37",
+      "new_bytes": 234134
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "action": "update",
+      "old_sha256": "f146f5d8e4790eeaae79d762e9f4bf27272857522d7507015562f13e087c74a7",
+      "new_sha256": "70d7b3971a52c96c32021637c2e24bd4e707e9bc2129bcb7f164b888263be516",
+      "new_bytes": 280559
+    },
+    {
+      "path": "NEXT_THREAD_HANDOFF.md",
+      "action": "update",
+      "old_sha256": "8d294e06c6fc49169155ec148e7beb7d3352efe3ab276451dd3a2cad4ce7eaf5",
+      "new_sha256": "7fdc71229f28f3b3f4291b367fc98572b777de8e21f89e10cfd3c452ed5f8e42",
+      "new_bytes": 21882
+    },
+    {
+      "path": "README.md",
+      "action": "update",
+      "old_sha256": "aad874ce3d93942193f61a4c1b72e9c5f0b71a23fb1dd7b7d4f084633efca3a4",
+      "new_sha256": "b8924f222f17e6e438170e9a7ccee595189c6d74e67881e959723c2a52b54958",
+      "new_bytes": 11509
+    },
+    {
+      "path": "provenance/DECISION_LEDGER.md",
+      "action": "update",
+      "old_sha256": "985a4782c3d2ac695d0f034aa4979365a6aa55fd59ee2bae8d6ae0b22fe5438d",
+      "new_sha256": "acb3d11df3981949b6c293c6a17b340ca40b62b962939eb5424e492b87d210ca",
+      "new_bytes": 20274
+    },
+    {
+      "path": "provenance/black-realm-compendium-r09/Baseline_r08_Inventory.json",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "12ba9f48852dc6e1be2c7d93e2e0b757f5ae71080e638b1e08b123a541286c80",
+      "new_bytes": 16984
+    },
+    {
+      "path": "provenance/black-realm-compendium-r09/CATALOGUE_COUNTS_r09.json",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "55a9b15de9518195834dc4d139e02b4349214810749c4a217f6c141cdb61408d",
+      "new_bytes": 2109
+    },
+    {
+      "path": "provenance/black-realm-compendium-r09/COMPLETENESS_REPORT.md",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "d81ce83213018dff7e7166613e0756fdfe271af1ec8c8514230b235baef2e64a",
+      "new_bytes": 6180
+    },
+    {
+      "path": "provenance/black-realm-compendium-r09/README.md",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "9234f4f8e1f5e337f182c0e12c73aa791a37fd0b3c1b3ad18e6579f7727f1b96",
+      "new_bytes": 1238
+    },
+    {
+      "path": "provenance/black-realm-compendium-r09/Source_Snapshot_Inventory.json",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "9943c431d784d0c4a273ad69dcf2de0c5cf77b0893d154c34716ad3bf0ae4746",
+      "new_bytes": 11557
+    },
+    {
+      "path": "provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "09a5e7875a06312537bd761510e3a4c4033b88f31a7a5ddc6507136837fed9d8",
+      "new_bytes": 7794
+    },
+    {
+      "path": "provenance/black-realm-compendium-r09/sources/Data/Biological_Capability_Crosswalk_r09.json",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "19cb465b0577d496245108345d19c5afb26d5a4d252c0c5fd747a1a6321138c5",
+      "new_bytes": 172054
+    },
+    {
+      "path": "provenance/black-realm-compendium-r09/sources/Data/Master_Catalogue_Additions_r09.csv",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "3481b6a398c02ebde84e02c06227806af1d08638397c408990c01b8e78006995",
+      "new_bytes": 29800
+    },
+    {
+      "path": "provenance/black-realm-compendium-r09/sources/Data/Named_Source_Reconciliation_r09.json",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "840c2221ecb1d0e29e761b984cf4d65f195d99b201e63501e9d580050ef4918e",
+      "new_bytes": 135132
+    },
+    {
+      "path": "provenance/black-realm-compendium-r09/sources/Data/New_Operations_r09.json",
+      "action": "create",
+      "old_sha256": null,
+      "new_sha256": "00f04049250caecc1a095008dfb68f1ba52f4396ca5a0f82f19f398eb927746d",
+      "new_bytes": 191165
+    }
+  ]
+}

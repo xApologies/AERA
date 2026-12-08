@@ -1,55 +1,78 @@
-# Accepted source records — r08 catalogue crosswalk
+# Named sources with catalogue identities — r09
 
-These **43 functions are accepted catalogue additions**. Their complete current definitions, rank provenance, basin recipes and implementation notes have one authoritative owner in the [ranked Resolution register](../RESOLUTION/RANKED_SHAPINGS.md). This view reconciles source IDs; it is not a second set of definitions or a requirement to finish all mathematics before admission to the master.
+These 70 source records map to independent operations: 43 retained r08 entries and 27 recovered named entries. The master additionally contains the reusable biological operations and the entire earlier catalogue. No total in this named-source view is the full master count.
 
-The [full source-accounting record](WORKING_REGISTER_R07.json) retains each original description/status and all r06 predecessors. Earlier source labels such as candidate, reviewed concept or Blue/composite do not supersede r08's explicit acceptance and routing. The [remaining candidates](CANDIDATE_RESEARCH.md) are separate.
+| Source | Source name | Master destination |
+| --- | --- | --- |
+| GR-001 | Genesis Fall | AERA-S-0329 — Genesis Fall |
+| GR-002A | Genesis Orbit — Kinetic | AERA-S-0330 — Genesis Orbit — Kinetic |
+| GR-002B | Genesis Orbit — Rupture | AERA-S-0331 — Genesis Orbit — Rupture |
+| GR-003A | Genesis Bloom | AERA-S-0372 — Genesis Bloom |
+| GR-003B | Genesis Bloom — Eruption | AERA-S-0332 — Genesis Bloom — Eruption |
+| GR-004 | Genesis River | AERA-S-0373 — Genesis River |
+| GR-005 | Genesis Constellation | AERA-S-0333 — Genesis Constellation |
+| GR-007 | Genesis Arbor | AERA-S-0374 — Genesis Arbor |
+| GR-009 | Genesis Lattice | AERA-S-0375 — Genesis Lattice |
+| GR-010 | Genesis Cascade | AERA-S-0376 — Genesis Cascade |
+| GR-011 | Genesis Echo | AERA-S-0377 — Genesis Echo |
+| GR-012 | Genesis Fractal | AERA-S-0378 — Genesis Fractal |
+| GR-021 | Genesis Threads | AERA-S-0379 — Genesis Threads |
+| GR-022 | Genesis Cocoon | AERA-S-0380 — Genesis Cocoon |
+| GR-023 | Genesis Mirror | AERA-S-0381 — Genesis Mirror |
+| GR-024 | Genesis Motes (Swarm) | AERA-S-0334 — Genesis Motes |
+| GR-026 | Genesis Fountain | AERA-S-0382 — Genesis Fountain |
+| GR-030 | Genesis Rain | AERA-S-0383 — Genesis Rain |
+| GR-031 | Genesis Garden | AERA-S-0335 — Genesis Garden |
+| GR-034 | Genesis Weave | AERA-S-0384 — Genesis Weave |
+| GR-035 | Genesis Prism | AERA-S-0385 — Genesis Prism |
+| GR-036 | Genesis Nebula | AERA-S-0386 — Genesis Nebula |
+| GR-048 | Genesis Fusion | AERA-S-0387 — Genesis Fusion |
+| GR-049 | Genesis Division | AERA-S-0388 — Genesis Division |
+| GR-050 | Genesis Morphic | AERA-S-0336 — Genesis Morphic |
+| GR-055 | Genesis Labyrinth | AERA-S-0389 — Genesis Labyrinth |
+| GR-060 | Genesis Resonant Array | AERA-S-0390 — Genesis Resonant Array |
+| GR-063 | Genesis Animation | AERA-S-0391 — Genesis Animation |
+| GR-066 | Genesis Differentiation | AERA-S-0392 — Genesis Differentiation |
+| GR-070 | Genesis Collective | AERA-S-0393 — Genesis Collective |
+| GR-072 | Illusion | AERA-S-0337 — Illusion |
+| GR-073 | Mirage | AERA-S-0338 — Mirage |
+| GR-075 | Afterimage | AERA-S-0339 — Afterimage |
+| GR-076 | Veiling | AERA-S-0340 — Veiling |
+| GR-077 | Invisibility | AERA-S-0341 — Invisibility |
+| GR-078 | Disguise | AERA-S-0342 — Disguise |
+| GR-081 | Entanglement | AERA-S-0343 — Entanglement |
+| GR-082 | Genesis Imprisonment | AERA-S-0394 — Genesis Imprisonment |
+| GR-083 | Genesis Silence | AERA-S-0395 — Genesis Silence |
+| GR-084 | Genesis Meteor | AERA-S-0396 — Genesis Meteor |
+| INT-01 | Genesis Dispel | AERA-S-0344 — Genesis Dispel |
+| INT-02 | Genesis Reflection | AERA-S-0345 — Reflection Shield |
+| INT-03 | Genesis Drain | AERA-S-0346 — Genesis Drain |
+| INT-04 | Genesis Suppression | AERA-S-0347 — Genesis Suppression |
+| INT-05 | Genesis Rupture | AERA-S-0348 — Genesis Rupture |
+| GR7-001 | Black Flame | AERA-S-0349 — Black Flame |
+| GR7-002 | Frostfire | AERA-S-0350 — Frostfire |
+| GR7-003 | Dreamfire | AERA-S-0351 — Dreamfire |
+| GR7-004 | Mirrorwalk | AERA-S-0352 — Mirrorwalk |
+| GR7-005 | Hard Light | AERA-S-0353 — Hard Light |
+| GR7-006 | Solid Mist | AERA-S-0354 — Solid Mist |
+| GR7-007 | Genesis Butterflies | AERA-S-0355 — Genesis Butterflies |
+| GR7-008 | Withering | AERA-S-0356 — Withering |
+| GR7-009 | Ravenous Flame | AERA-S-0357 — Ravenous Flame |
+| GR7-010 | Briar | AERA-S-0397 — Briar |
+| GR7-011 | Fracture | AERA-S-0398 — Fracture |
+| GR7-012 | Liquid Aegis | AERA-S-0358 — Liquid Aegis |
+| GR7-013 | Aegis Garden | AERA-S-0359 — Aegis Garden |
+| RH-001 | Mend | AERA-S-0360 — Mend |
+| RH-002 | Renewal | AERA-S-0361 — Renewal |
+| RH-003 | Rejuvenation | AERA-S-0362 — Rejuvenation |
+| RH-004 | Regrowth | AERA-S-0363 — Regrowth |
+| RH-005 | Scarless | AERA-S-0364 — Scarless |
+| RH-006 | Purification | AERA-S-0365 — Purification |
+| RH-007 | Restorative Stasis | AERA-S-0366 — Restorative Stasis |
+| RH-008 | Healing Bloom | AERA-S-0367 — Healing Bloom |
+| RH-009 | Healing Mist | AERA-S-0368 — Healing Mist |
+| RH-010 | Healing Rain | AERA-S-0369 — Healing Rain |
+| RH-011 | Healing Spring | AERA-S-0370 — Healing Spring |
+| RH-012 | Restoration Garden | AERA-S-0371 — Restoration Garden |
 
-| Source ID | Current master and definition | Architecture | Rank | Proposed basins |
-|---|---|---|---:|---|
-| GR-001 | [AERA-S-0329 — Genesis Fall](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0329) | Precipitation | 5 | Red; Yellow; Blue; Violet |
-| GR-002A | [AERA-S-0330 — Genesis Orbit — Kinetic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0330) | Relational | 3 | Red; Orange; Green; Blue |
-| GR-002B | [AERA-S-0331 — Genesis Orbit — Rupture](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0331) | Relational | 3 | Red; Orange; Green; Blue |
-| GR-003B | [AERA-S-0332 — Genesis Bloom — Eruption](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0332) | Botanical | 2 | Red; Orange; Blue |
-| GR-005 | [AERA-S-0333 — Genesis Constellation](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0333) | Relational | 4 | Red; Yellow; Green; Blue; Violet |
-| GR-024 | [AERA-S-0334 — Genesis Motes](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0334) | Collective | 2 | Red; Blue |
-| GR-031 | [AERA-S-0335 — Genesis Garden](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0335) | Botanical | 5 | Red; Yellow; Green; Blue; Violet |
-| GR-050 | [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336) | Morphic | 3 | Orange; Green; Blue |
-| GR-072 | [AERA-S-0337 — Illusion](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0337) | Optical | 2 | Green; Blue |
-| GR-073 | [AERA-S-0338 — Mirage](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0338) | Optical | 4 | Orange; Green; Blue; Violet |
-| GR-075 | [AERA-S-0339 — Afterimage](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0339) | Optical | 2 | Green; Blue |
-| GR-076 | [AERA-S-0340 — Veiling](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0340) | Optical | 3 | Orange; Green; Blue |
-| GR-077 | [AERA-S-0341 — Invisibility](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0341) | Optical | 4 | Orange; Yellow; Green; Blue |
-| GR-078 | [AERA-S-0342 — Disguise](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0342) | Optical | 3 | Orange; Green; Blue |
-| GR-081 | [AERA-S-0343 — Entanglement](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0343) | Constructive | 4 | Orange; Yellow; Green; Blue |
-| INT-01 | [AERA-S-0344 — Genesis Dispel](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0344) | Interference | 4 | Red; Yellow; Blue; Violet |
-| INT-02 | [AERA-S-0345 — Reflection Shield](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0345) | Interference | 5 | Orange; Yellow; Green; Blue |
-| INT-03 | [AERA-S-0346 — Genesis Drain](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0346) | Interference | 3 | Orange; Yellow; Green; Blue |
-| INT-04 | [AERA-S-0347 — Genesis Suppression](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0347) | Interference | 5 | Orange; Yellow; Green; Blue; Violet |
-| INT-05 | [AERA-S-0348 — Genesis Rupture](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0348) | Interference | 5 | Red; Yellow; Blue; Violet |
-| GR7-001 | [AERA-S-0349 — Black Flame](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0349) | Pyric | 2 | Red; Orange; Violet |
-| GR7-002 | [AERA-S-0350 — Frostfire](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0350) | Pyric | 3 | Red; Yellow; Blue |
-| GR7-003 | [AERA-S-0351 — Dreamfire](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0351) | Pyric | 4 | Red; Orange; Green; Blue; Violet |
-| GR7-004 | [AERA-S-0352 — Mirrorwalk](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0352) | Optical | 3 | Red; Green; Blue; Violet |
-| GR7-005 | [AERA-S-0353 — Hard Light](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0353) | Constructive | 3 | Orange; Yellow; Green; Blue |
-| GR7-006 | [AERA-S-0354 — Solid Mist](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0354) | Nebular | 3 | Orange; Yellow; Green; Blue |
-| GR7-007 | [AERA-S-0355 — Genesis Butterflies](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0355) | Collective | 4 | Red; Yellow; Blue; Violet |
-| GR7-008 | [AERA-S-0356 — Withering](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0356) | Biological | 4 | Red; Yellow; Blue; Violet |
-| GR7-009 | [AERA-S-0357 — Ravenous Flame](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0357) | Pyric | 4 | Red; Orange; Yellow; Green; Blue |
-| GR7-012 | [AERA-S-0358 — Liquid Aegis](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0358) | Fluidic | 4 | Orange; Yellow; Green; Blue |
-| GR7-013 | [AERA-S-0359 — Aegis Garden](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0359) | Botanical | 5 | Orange; Yellow; Green; Blue; Violet |
-| RH-001 | [AERA-S-0360 — Mend](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0360) | Biological | 1 | Orange; Green |
-| RH-002 | [AERA-S-0361 — Renewal](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0361) | Biological | 3 | Orange; Green; Blue |
-| RH-003 | [AERA-S-0362 — Rejuvenation](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0362) | Biological | 3 | Yellow; Blue; Violet |
-| RH-004 | [AERA-S-0363 — Regrowth](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0363) | Biological | 5 | Red; Yellow; Green; Blue; Violet |
-| RH-005 | [AERA-S-0364 — Scarless](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0364) | Biological | 2 | Yellow; Blue; Violet |
-| RH-006 | [AERA-S-0365 — Purification](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0365) | Biological | 3 | Yellow; Blue; Violet |
-| RH-007 | [AERA-S-0366 — Restorative Stasis](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0366) | Biological | 3 | Orange; Yellow; Green; Blue |
-| RH-008 | [AERA-S-0367 — Healing Bloom](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0367) | Botanical | 2 | Orange; Green; Blue |
-| RH-009 | [AERA-S-0368 — Healing Mist](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0368) | Nebular | 3 | Red; Green; Blue |
-| RH-010 | [AERA-S-0369 — Healing Rain](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0369) | Precipitation | 4 | Red; Yellow; Green; Blue; Violet |
-| RH-011 | [AERA-S-0370 — Healing Spring](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0370) | Fluidic | 3 | Red; Green; Blue |
-| RH-012 | [AERA-S-0371 — Restoration Garden](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0371) | Botanical | 5 | Red; Orange; Green; Blue; Violet |
-
-All twelve reviewed healing records RH-001–012 are included. RH-013–018 remain unreviewed candidates. Genesis Morphic is included under the explicit r08 decision despite its retained historical candidate label. Reflection Shield is the accepted continuation of INT-02, with GR-038 as its alias; it is rank 5 while ordinary Genesis Shield remains rank 4. Fall and the three named gardens are rank 5; both Orbit variants are rank 3.
-
-No rejected, retired or set-aside record is promoted. GR-085 has no entry or formal alias; its historical description is not reassigned to Fire Orb or Fire Projectile. Human casting, fabrication, common availability and recognition remain separate from the author-side catalogue.
+For exact definitions and authority, use [the current Resolution view](../RESOLUTION/RANKED_SHAPINGS.md), [r09 additions](../COMPLETENESS/NEW_OPERATIONS.md) and [full named-source ledger](../COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md).

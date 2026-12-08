@@ -1,0 +1,406 @@
+[
+  {
+    "key": "genesis_intake_regulation",
+    "name": "Genesis Intake Regulation",
+    "discipline": "Resolution",
+    "architecture": "Biological",
+    "rank": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "definition": "An organized receiving system adjusts or closes its Genesis intake in response to the state of its supported interior, and permits intake to resume after that state changes.",
+    "rationale": "The approved feedback function coordinates a collector with an internal condition. Rank 3 describes sustained biological regulation; the OGB configuration is a working choice informed by maintained Genesis and restorative anchoring, not a color-function derivation.",
+    "source_ids": [
+      "FA-011"
+    ],
+    "capability_bounds": "This regulates an existing compatible intake. It does not create energy, define a numerical capacity threshold or provide universal overload immunity.",
+    "existing_precedent_ids": [
+      "AERA-S-0012",
+      "AERA-S-0200"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0200",
+        "name": "Coherence Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied."
+  },
+  {
+    "key": "genesis_pulse_sensing",
+    "name": "Genesis Pulse Sensing",
+    "discipline": "Resolution",
+    "architecture": "Relational",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RYBV",
+    "basin_status": "Proposed basins",
+    "definition": "The organism expresses a local Genesis probe and compares a related returning disturbance with its own emitted pattern to guide subsequent sensing or movement.",
+    "rationale": "Emission, return and comparison form a coordinated relationship. Rank 3 and RYBV are working assignments informed by discrete Genesis nodes and directed connected interaction; the configuration does not assert that any color universally supplies sensing.",
+    "source_ids": [
+      "FA-016"
+    ],
+    "capability_bounds": "This is local active sensing with an organism-held reference. Its range, resolution, compatibility and interference limits remain specific to the realization.",
+    "existing_precedent_ids": [
+      "AERA-S-0003",
+      "AERA-S-0006"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0006",
+        "name": "Genesis Arc",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied."
+  },
+  {
+    "key": "genesis_reference_recognition",
+    "name": "Genesis Reference Recognition",
+    "discipline": "Resolution",
+    "architecture": "Relational",
+    "rank": 2,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "definition": "A receiving sensory arrangement compares a present Genesis configuration with a reference the organism previously acquired, producing a bounded recognition response.",
+    "rationale": "A current pattern and retained reference form the paired relationship. Rank 2 covers that restricted comparison. OGB is a chosen configuration for maintained reference interaction, using Genesis Anchor as an allocation precedent.",
+    "source_ids": [
+      "FA-019"
+    ],
+    "capability_bounds": "The reference is the organism's own acquired sensory pattern. This reads no other mind and grants no universal identity authentication, perfect recall or exact navigation.",
+    "existing_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied."
+  },
+  {
+    "key": "genesis_signature_decoy",
+    "name": "Genesis Signature Decoy",
+    "discipline": "Resolution",
+    "architecture": "Constructive",
+    "rank": 2,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "definition": "A compatible external carrier retains a limited Genesis feature resembling the source organism, temporarily presenting that feature where the organism is absent.",
+    "rationale": "The source feature is preserved in an external material configuration. This differs from visible Afterimage, because the target of deception is a compatible Genesis sense. Rank 2 and OGB are working assignments for a bounded retained signature rather than a complete duplicate.",
+    "source_ids": [
+      "FA-031"
+    ],
+    "capability_bounds": "Only selected detectable features are reproduced. It is not a living copy, a copy of all magic, complete energetic invisibility or guaranteed deception of every sense.",
+    "existing_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied."
+  },
+  {
+    "key": "genesis_reinforcement",
+    "name": "Genesis Reinforcement",
+    "discipline": "Resolution",
+    "architecture": "Constructive",
+    "rank": 3,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 4,
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "definition": "Genesis interaction supports the organization of an existing material or tissue, increasing its useful structural firmness, integrity or cohesion while that support is maintained. Source implementations include scale and limb tissue, a plant canopy and particles locally supported by a compatible root arrangement.",
+    "rationale": "The source cases reinforce existing scales, working tissue, a plant canopy or local material supported through roots. Rank 3 describes organized mechanical support, and the locked Shield allocation OYGB is used as a structural-interaction precedent. This is a distinct function, not a claim that Shield always strengthens its protected material.",
+    "source_ids": [
+      "FA-012",
+      "FA-024",
+      "FL-031",
+      "FL-032"
+    ],
+    "capability_bounds": "The existing material remains present. This does not create a free-standing Hard Light object, restore a wound, grant generic personal augmentation or guarantee persistence after separation.",
+    "existing_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied."
+  },
+  {
+    "key": "genesis_reactive_reinforcement",
+    "name": "Reactive Genesis Reinforcement",
+    "discipline": "Resolution",
+    "architecture": "Constructive",
+    "rank": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 4,
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "definition": "A supported material or tissue locally increases its firmness in response to an encountered contact, shifts the reinforced region with that contact and relaxes after the encounter.",
+    "rationale": "Rank 4 records the approved adaptive localization beyond sustained Reinforcement. The same OYGB set is retained as a working configuration; the increased rank does not require another basin.",
+    "source_ids": [
+      "FA-027"
+    ],
+    "capability_bounds": "The response is localized and conditional. It does not automatically absorb the incoming energy, make the entire organism rigid or prevent every injury.",
+    "existing_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied."
+  },
+  {
+    "key": "genesis_impact_distribution",
+    "name": "Genesis Impact Distribution",
+    "discipline": "Resolution",
+    "architecture": "Relational",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "basin_status": "Proposed basins",
+    "definition": "A connected Genesis arrangement coordinates several available bodily supports during contact so that a landing or similar physical disturbance is borne across them rather than concentrated at the first small joint.",
+    "rationale": "Rank 3 reflects coordinated support among multiple contacts. RGBV uses the current Link configuration as a working relational allocation. The identity concerns distribution, not simply a stronger surface.",
+    "source_ids": [
+      "FA-026"
+    ],
+    "capability_bounds": "Useful posture and receiving contacts remain necessary. The operation neither erases momentum nor establishes universal fall protection; its exact mechanical route remains open.",
+    "existing_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied."
+  },
+  {
+    "key": "genesis_support_regulation",
+    "name": "Genesis Support Regulation",
+    "discipline": "Resolution",
+    "architecture": "Biological",
+    "rank": 3,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 4,
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "definition": "A localized Genesis expression adjusts an organism's support relationship with its immediate surroundings to maintain a selected depth or supported state as its load or conditions change.",
+    "rationale": "The source establishes a regulated biological support function but does not select gravity, fluid pressure or another internal route. Rank 3 and OYGB are working configuration choices for sustained support, informed by the existing Shield structural-interaction allocation.",
+    "source_ids": [
+      "FA-023"
+    ],
+    "capability_bounds": "The approved case is a swimmer regulating its own depth. It does not establish free flight, general Gravity Manipulation, pressure creation or support in arbitrary surroundings.",
+    "existing_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied."
+  },
+  {
+    "key": "genesis_contact_hold",
+    "name": "Genesis Contact Hold",
+    "discipline": "Resolution",
+    "architecture": "Constructive",
+    "rank": 2,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "definition": "A temporary Genesis relationship maintains mechanical purchase between a contacting biological or compatible material surface and a suitable substrate, then releases for renewed placement.",
+    "rationale": "Rank 2 covers a controlled local mechanical relationship. OGB is chosen from the Genesis Anchor allocation as a configuration precedent, while the physical-purchase function is explicitly defined here rather than assumed from the existing row's name.",
+    "source_ids": [
+      "FA-022"
+    ],
+    "capability_bounds": "Compatibility, available support and applied forces limit the hold. This is not unlimited adhesion, remote imprisonment or a spatial lock that freezes arbitrary objects.",
+    "existing_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied."
+  }
+]

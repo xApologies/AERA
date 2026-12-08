@@ -1,3 +1,7 @@
+# Current scope — r09
+
+The method below remains applicable. The current Resolution dataset contains 92 operations; its original 43 records and basin sets are preserved. The additional 49 working assignments include their own rationales and precedent records. Genesis River is documented separately as Blue Genesis Expression. The historical r08 counts in the retained method refer to its original release.
+
 # Energy-basin assignments for the r08 Resolution catalogue
 
 ## What is assigned

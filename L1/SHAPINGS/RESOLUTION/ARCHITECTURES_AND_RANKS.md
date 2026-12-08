@@ -295,4 +295,4 @@ The architecture names and progression descriptions reproduce the framework acce
 
 ## Current catalogue navigation
 
-[Full ranked definitions](RANKED_SHAPINGS.md) · [Basin method](BASIN_ASSIGNMENT_METHOD.md) · [All twelve families and sixty progressions as JSON](data/Resolution_Architecture_Progressions.json) · [CSV projection](data/Resolution_Architecture_Progressions.csv). The examples above retain their individual dispositions; only the 43 accepted entries appear in the current master.
+[Full ranked definitions](RANKED_SHAPINGS.md) · [Basin method](BASIN_ASSIGNMENT_METHOD.md) · [All twelve families and sixty progressions as JSON](data/Resolution_Architecture_Progressions.json) · [CSV projection](data/Resolution_Architecture_Progressions.csv). The examples above retain their individual dispositions under the [r09 completion ledger](../COMPLETENESS/README.md). The current master has 92 Resolution operations, preserving all 43 r08 entries and adding 49 reconciled Resolution operations; Genesis River is separately Genesis Expression. These twelve families and sixty progression descriptions are unchanged.

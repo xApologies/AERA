@@ -1,0 +1,9 @@
+{
+  "base_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+  "fetched_origin_main": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+  "all_snapshot_git_bytes_match": true,
+  "snapshots_checked": 48,
+  "initial_working_tree_clean": true,
+  "id_remapping": {},
+  "initial_compatibility_issue": "Two clean-working-tree crosswalk CSVs used Windows-expanded line endings. Their content was verified equal to pinned Git bytes and normalized to those exact bytes before the all-target dry run. No newer semantic edits were overwritten."
+}

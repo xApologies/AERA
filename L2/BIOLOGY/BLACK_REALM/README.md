@@ -1,12 +1,13 @@
 # Black Realm pockets and biological research
 
-This optional L2 realization preserves the cumulative r05–r07 workshop with the scoped r08 catalogue and display clarifications. Black pockets use **all seven realm blueprints**, not Green alone. Green is the Resolution research frontier; observations of natural phenomena, native capabilities, experimental Shapings, established Shapings and intrinsic object identities remain different evidence categories. Nothing here adds an energy basin or replaces L0.
+This optional L2 realization preserves the cumulative biological workshop and the current r09 capability reconciliation. Black pockets use **all seven realm blueprints**, not Green alone. The 97 surviving biological capabilities were approved in r05; proposed anatomical and mathematical mechanisms remain distinct. Natural/environmental operation, named species, human mastery and intrinsic item identity are separate questions. Nothing here adds an energy basin or replaces L0.
 
 - [Full Black Realm framework](FRAMEWORK.md): finite pockets, White anchors, portal access, seven-realm blueprints, resources, research and unresolved cognition.
 - [Complete biological records](ORGANISM_REGISTER.md): 48 flora and 49 fauna, with every supplied behavior, proposed geometry, research use, material value and open question.
 - [Machine-readable JSON](data/ORGANISM_REGISTER.json) and [full-field CSV](data/ORGANISM_INDEX.csv): the same 97 records, preserving every original field plus explicit integration status and source mapping.
 - [Magical identities](../../MAGICAL_IDENTITIES/README.md): the 60 original identity records and the 70-name unapproved extension, kept separate from approved biology and from the canonical Shaping master.
-- [Resolution and other Shaping research](../../../L1/SHAPINGS/RESEARCH/README.md): r07 selected concepts, research proposals, aliases and rejected/retired dispositions.
+- [Biological capability crosswalk](../../../L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md): every approved profile linked to its current operation or ordinary-biological context.
+- [Catalogue completeness](../../../L1/SHAPINGS/COMPLETENESS/README.md) and [source reading views](../../../L1/SHAPINGS/RESEARCH/README.md): current identities, applications, modifiers, explicit deferrals and rejected history.
 
 ## Authority and scoped supersessions
 
@@ -23,7 +24,9 @@ The [r05 biological review](../../../provenance/black-realm-compendium-r07/sourc
 | Earlier blanket Butterfly rejection | Superseded only for functional target-seeking Genesis Butterflies. They are semi-autonomous energy manifestations with no independent consciousness, distinct from caster-controlled Motes. Moths are retired. |
 | Saturation | Butterfly accumulation and energy absorption, not automatic biological drain or field-access suppression; target acquisition and interception stage remain OPEN. |
 
-The approved 97 biological capabilities are not 97 established spells or manufactured items. Natural organisms, projected material biology, intrinsic artifact identities and human-reproducible Shapings remain separate. No race manufactures Genesis crystals: their formation is environmental. Standalone Chirality magic is prohibited, including native use and manufacture/use of standalone Chirality Cards and Bindings. The documented Chirality contribution within composite Resonance is distinct and is not automatically reclassified as standalone forbidden magic; this is not a general exemption for arbitrary composites. Jurisdiction, enforcement and implementation details remain OPEN. L0 structural Chirality terminology is unchanged. No new Card/Binding manufacture permission is supplied.
+All **97 surviving biological capabilities are approved**. The r05 decision and each record's `review_decision` override historical `Workshop candidate` status strings. R09 maps 94 profiles to existing or new catalogue functions, preserving the complete source-specific behavior. FA-041 development, FA-047 physical gardening and FA-048 decay remain ordinary biological contexts rather than invented extra spells. Those three are not excluded because humans cannot reproduce them. One profile may combine several functions, and several organisms may share one operation. Black biology is not automatically classified as Green; matching thermal, water, beam and other functions retain their actual disciplines.
+
+The new identities, ranks and basin recipes are author-authorized working classifications of these functions, not proofs of their anatomy or automatic human mastery. Existing native/Binding/Card distinctions remain. No race manufactures Genesis crystals: their formation is environmental. Standalone Chirality magic remains prohibited, including native use and standalone Card/Binding manufacture and use. The documented contribution within composite Resonance remains distinct without exempting arbitrary composites; jurisdiction and enforcement remain OPEN. L0 structural Chirality is unchanged, and no new manufacture permission is supplied.
 
 ## Preserved owners and unresolved scope
 

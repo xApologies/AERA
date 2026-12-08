@@ -1,0 +1,114 @@
+[
+  {
+    "element": "Air",
+    "architectures_to_review": [
+      "Shield",
+      "Plane",
+      "Dome"
+    ],
+    "review_origin": "AUTHOR_REQUESTED_REVIEW",
+    "status": "RESEARCH_ONLY",
+    "catalogue_rows_added": 0,
+    "rank": null,
+    "basins": null,
+    "required_review": "Validate compatibility, distinct material/flow behavior, source energy, defense mechanism and failure conditions independently; no universal permutation or equal defense assumption."
+  },
+  {
+    "element": "Water",
+    "architectures_to_review": [
+      "Shield",
+      "Plane",
+      "Dome"
+    ],
+    "review_origin": "ASSISTANT_PROPOSAL",
+    "status": "RESEARCH_ONLY",
+    "catalogue_rows_added": 0,
+    "rank": null,
+    "basins": null,
+    "required_review": "Validate compatibility, distinct material/flow behavior, source energy, defense mechanism and failure conditions independently; no universal permutation or equal defense assumption."
+  },
+  {
+    "element": "Fire",
+    "architectures_to_review": [
+      "Shield",
+      "Plane",
+      "Dome"
+    ],
+    "review_origin": "AUTHOR_REQUESTED_REVIEW",
+    "status": "RESEARCH_ONLY",
+    "catalogue_rows_added": 0,
+    "rank": null,
+    "basins": null,
+    "required_review": "Validate compatibility, distinct material/flow behavior, source energy, defense mechanism and failure conditions independently; no universal permutation or equal defense assumption."
+  },
+  {
+    "element": "Steam",
+    "architectures_to_review": [
+      "Shield",
+      "Plane",
+      "Dome"
+    ],
+    "review_origin": "ASSISTANT_PROPOSAL",
+    "status": "RESEARCH_ONLY",
+    "catalogue_rows_added": 0,
+    "rank": null,
+    "basins": null,
+    "required_review": "Validate compatibility, distinct material/flow behavior, source energy, defense mechanism and failure conditions independently; no universal permutation or equal defense assumption."
+  },
+  {
+    "element": "Mud",
+    "architectures_to_review": [
+      "Shield",
+      "Plane",
+      "Dome"
+    ],
+    "review_origin": "ASSISTANT_PROPOSAL",
+    "status": "RESEARCH_ONLY",
+    "catalogue_rows_added": 0,
+    "rank": null,
+    "basins": null,
+    "required_review": "Validate compatibility, distinct material/flow behavior, source energy, defense mechanism and failure conditions independently; no universal permutation or equal defense assumption."
+  },
+  {
+    "element": "Mercury",
+    "architectures_to_review": [
+      "Shield",
+      "Plane",
+      "Dome"
+    ],
+    "review_origin": "ASSISTANT_PROPOSAL",
+    "status": "RESEARCH_ONLY",
+    "catalogue_rows_added": 0,
+    "rank": null,
+    "basins": null,
+    "required_review": "Validate compatibility, distinct material/flow behavior, source energy, defense mechanism and failure conditions independently; no universal permutation or equal defense assumption."
+  },
+  {
+    "element": "Magma",
+    "architectures_to_review": [
+      "Shield",
+      "Plane",
+      "Dome"
+    ],
+    "review_origin": "ASSISTANT_PROPOSAL",
+    "status": "RESEARCH_ONLY",
+    "catalogue_rows_added": 0,
+    "rank": null,
+    "basins": null,
+    "required_review": "Validate compatibility, distinct material/flow behavior, source energy, defense mechanism and failure conditions independently; no universal permutation or equal defense assumption."
+  },
+  {
+    "element": "Sand",
+    "architectures_to_review": [
+      "Shield",
+      "Plane",
+      "Dome"
+    ],
+    "review_origin": "ASSISTANT_PROPOSAL",
+    "status": "RESEARCH_ONLY",
+    "catalogue_rows_added": 0,
+    "rank": null,
+    "basins": null,
+    "required_review": "Validate compatibility, distinct material/flow behavior, source energy, defense mechanism and failure conditions independently; no universal permutation or equal defense assumption."
+  }
+]

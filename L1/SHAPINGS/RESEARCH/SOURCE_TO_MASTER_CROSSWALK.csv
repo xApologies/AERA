@@ -1,135 +1,135 @@
-source_id,source_name,disposition,master_id,alias_target,resolved_target_master_id
-GR-001,Genesis Fall,canonical_shaping,AERA-S-0329,,
-GR-002A,Genesis Orbit — Kinetic,canonical_shaping,AERA-S-0330,,
-GR-002B,Genesis Orbit — Rupture,canonical_shaping,AERA-S-0331,,
-GR-003A,Genesis Bloom,candidate,,,
-GR-003B,Genesis Bloom — Eruption,canonical_shaping,AERA-S-0332,,
-GR-004,Genesis River,conventional_review,,,
-GR-005,Genesis Constellation,canonical_shaping,AERA-S-0333,,
-GR-006,Genesis Veil,candidate,,,
-GR-007,Genesis Arbor,candidate,,,
-GR-008,Genesis Spiral,candidate,,,
-GR-009,Genesis Lattice,candidate,,,
-GR-010,Genesis Cascade,candidate,,,
-GR-011,Genesis Echo,candidate,,,
-GR-012,Genesis Fractal,candidate,,,
-GR-013,Genesis Vortex,candidate,,,
-GR-014,Genesis Convergence,conventional_review,,,
-GR-015,Genesis Pulse,candidate,,,
-GR-016,Genesis Chains,alias,,AERA-S-0006,AERA-S-0006
-GR-017,Genesis Wings,conventional_review,,,
-GR-018,Genesis Bridge,candidate,,,
-GR-019,Genesis Stairway,rejected,,,
-GR-020,Genesis Hands,candidate,,,
-GR-021,Genesis Threads,candidate,,,
-GR-022,Genesis Cocoon,candidate,,,
-GR-023,Genesis Mirror,candidate,,,
-GR-024,Genesis Motes (Swarm),canonical_shaping,AERA-S-0334,,
-GR-025,Genesis Tide,candidate,,,
-GR-026,Genesis Fountain,candidate,,,
-GR-027,Genesis Comet,candidate,,,
-GR-028,Genesis Aurora,candidate,,,
-GR-029,Genesis Halo,non_shaping_system,,,
-GR-030,Genesis Rain,candidate,,,
-GR-031,Genesis Garden,canonical_shaping,AERA-S-0335,,
-GR-032,Genesis Drift,candidate,,,
-GR-033,Genesis Dew,candidate,,,
-GR-034,Genesis Weave,candidate,,,
-GR-035,Genesis Prism,candidate,,,
-GR-036,Genesis Nebula,candidate,,,
-GR-037,Genesis Cradle,candidate,,,
-GR-038,Genesis Reflection,alias,,INT-02,AERA-S-0345
-GR-039,Genesis Tapestry,candidate,,,
-GR-040,Genesis Migration,candidate,,,
-GR-041,Genesis Crystallization,rejected,,,
-GR-042,Genesis Serpent,candidate,,,
-GR-043,Genesis Pursuit,alias,,MOD-01,
-GR-044,Genesis Interception,rejected,,,
-GR-045,Genesis Rebound,candidate,,,
-GR-046,Genesis Suspension,conventional_review,,,
-GR-047,Genesis Replication,candidate,,,
-GR-048,Genesis Fusion,candidate,,,
-GR-049,Genesis Division,candidate,,,
-GR-050,Genesis Morphic,canonical_shaping,AERA-S-0336,,
-GR-051,Genesis Restoration,alias,,MOD-02,
-GR-052,Genesis Sphere Within,candidate,,,
-GR-053,Genesis Möbius,candidate,,,
-GR-054,Genesis Knot,conventional_review,,,
-GR-055,Genesis Labyrinth,candidate,,,
-GR-056,Genesis Pendulum,candidate,,,
-GR-057,Genesis Shell,candidate,,,
-GR-058,Genesis Interlace,candidate,,,
-GR-059,Genesis Inversion,candidate,,,
-GR-060,Genesis Resonant Array,conventional_review,,,
-GR-061,Genesis Unfolding,candidate,,,
-GR-062,Genesis Sculpting,candidate,,,
-GR-063,Genesis Animation,candidate,,,
-GR-064,Genesis Multiplicity,candidate,,,
-GR-065,Genesis Assimilation,candidate,,,
-GR-066,Genesis Differentiation,candidate,,,
-GR-067,Genesis Continuity,candidate,,,
-GR-068,Genesis Reconstitution,alias,,MOD-02,
-GR-069,Genesis Living Art,candidate,,,
-GR-070,Genesis Collective,candidate,,,
-GR-071,Genesis Realization,non_shaping_system,,,
-GR-072,Illusion,canonical_shaping,AERA-S-0337,,
-GR-073,Mirage,canonical_shaping,AERA-S-0338,,
-GR-074,Clone,candidate,,,
-GR-075,Afterimage,canonical_shaping,AERA-S-0339,,
-GR-076,Veiling,canonical_shaping,AERA-S-0340,,
-GR-077,Invisibility,canonical_shaping,AERA-S-0341,,
-GR-078,Disguise,canonical_shaping,AERA-S-0342,,
-GR-079,Genesis Pillar,conventional_review,,,
-GR-080,Saturation,alias,,GR7-007,AERA-S-0355
-GR-081,Entanglement,canonical_shaping,AERA-S-0343,,
-GR-082,Genesis Imprisonment,candidate,,,
-GR-083,Genesis Silence,candidate,,,
-GR-084,Genesis Meteor,candidate,,,
-GR-085,Genesis Fireball,rejected,,,
-INT-01,Genesis Dispel,canonical_shaping,AERA-S-0344,,
-INT-02,Genesis Reflection,canonical_shaping,AERA-S-0345,,
-INT-03,Genesis Drain,canonical_shaping,AERA-S-0346,,
-INT-04,Genesis Suppression,canonical_shaping,AERA-S-0347,,
-INT-05,Genesis Rupture,canonical_shaping,AERA-S-0348,,
-MOD-01,Pursuit,modifier,,,
-MOD-02,Reconstitution,modifier,,,
-MOD-03,Rupture,modifier,,,
-MOD-04,Propagation,modifier,,,
-GR7-001,Black Flame,canonical_shaping,AERA-S-0349,,
-GR7-002,Frostfire,canonical_shaping,AERA-S-0350,,
-GR7-003,Dreamfire,canonical_shaping,AERA-S-0351,,
-GR7-004,Mirrorwalk,canonical_shaping,AERA-S-0352,,
-GR7-005,Hard Light,canonical_shaping,AERA-S-0353,,
-GR7-006,Solid Mist,canonical_shaping,AERA-S-0354,,
-GR7-007,Genesis Butterflies,canonical_shaping,AERA-S-0355,,
-GR7-008,Withering,canonical_shaping,AERA-S-0356,,
-GR7-009,Ravenous Flame,canonical_shaping,AERA-S-0357,,
-GR7-010,Briar,candidate,,,
-GR7-011,Fracture,candidate,,,
-GR7-012,Liquid Aegis,canonical_shaping,AERA-S-0358,,
-GR7-013,Aegis Garden,canonical_shaping,AERA-S-0359,,
-GR7-014,Eruption Garden,alias,,GR-031,AERA-S-0335
-GR7-015,Living Shadow,rejected,,,
-GR7-016,Petrification,alias,,GR-081,AERA-S-0343
-GR7-017,Genesis Moths,alias,,GR7-007,AERA-S-0355
-GR7-018,Glassfire,candidate,,,
-GR7-019,Phantom Frost,rejected,,,
-GR7-020,Liquid Flame,candidate,,,
-RH-001,Mend,canonical_shaping,AERA-S-0360,,
-RH-002,Renewal,canonical_shaping,AERA-S-0361,,
-RH-003,Rejuvenation,canonical_shaping,AERA-S-0362,,
-RH-004,Regrowth,canonical_shaping,AERA-S-0363,,
-RH-005,Scarless,canonical_shaping,AERA-S-0364,,
-RH-006,Purification,canonical_shaping,AERA-S-0365,,
-RH-007,Restorative Stasis,canonical_shaping,AERA-S-0366,,
-RH-008,Healing Bloom,canonical_shaping,AERA-S-0367,,
-RH-009,Healing Mist,canonical_shaping,AERA-S-0368,,
-RH-010,Healing Rain,canonical_shaping,AERA-S-0369,,
-RH-011,Healing Spring,canonical_shaping,AERA-S-0370,,
-RH-012,Restoration Garden,canonical_shaping,AERA-S-0371,,
-RH-013,Blood Restoration,candidate,,,
-RH-014,Nerve Restoration,candidate,,,
-RH-015,Resuscitation,candidate,,,
-RH-016,Disease Purification,candidate,,,
-RH-017,Hemostasis,candidate,,,
-RH-018,Organ Restoration,candidate,,,
+source_id,source_name,disposition,master_id,alias_target,resolved_target_master_id,definition_owner,reason
+GR-001,Genesis Fall,canonical_shaping,AERA-S-0329,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0329,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.
+GR-002A,Genesis Orbit — Kinetic,canonical_shaping,AERA-S-0330,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0330,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.
+GR-002B,Genesis Orbit — Rupture,canonical_shaping,AERA-S-0331,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0331,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.
+GR-003A,Genesis Bloom,canonical_shaping,AERA-S-0372,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0372,The accepted Botanical progression explicitly includes a simple individual bloom. The generic bloom does not inherit healing or eruption from its separate functional variants.
+GR-003B,Genesis Bloom — Eruption,canonical_shaping,AERA-S-0332,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0332,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR-004,Genesis River,canonical_shaping,AERA-S-0373,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0373,"The r07 author decision expressly places River within Blue Genesis Expression. Its ordinary realization is a maintained flowing Field, so the conventional Field rank remains 3. Fluidic describes its appearance without assigning it to Resolution."
+GR-005,Genesis Constellation,canonical_shaping,AERA-S-0333,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0333,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.
+GR-006,Genesis Veil,application,,Genesis Plane;Genesis River,AERA-S-0002;AERA-S-0373,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-006,"Working composite application: Genesis River supplies the flowing expression and Genesis Plane supplies the boundary presentation. The source selects a flowing curtain, not optical concealment. Neither component alone is asserted to cover both properties."
+GR-007,Genesis Arbor,canonical_shaping,AERA-S-0374,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0374,"Multiple connected branches form a coordinated botanical organization. This does not automatically make a living tree or add healing, attacks, or energy sharing."
+GR-008,Genesis Spiral,application,,Genesis Morphic,AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-008,"Expanding or contracting spiral geometry is a named Morphic configuration, not a second identity-preserving transformation operator."
+GR-009,Genesis Lattice,canonical_shaping,AERA-S-0375,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0375,A three-dimensional connected framework fits complex constructive organization. The definition does not promise an impenetrable barrier or any unselected effect for its cells.
+GR-010,Genesis Cascade,canonical_shaping,AERA-S-0376,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0376,Coordinated distributed sequencing distinguishes the effect from a single emitted manifestation. It is not automatically the contact-explosive Garden cascade.
+GR-011,Genesis Echo,canonical_shaping,AERA-S-0377,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0377,"A coordinated repeated trajectory is the distinct function. This does not copy another practitioner, reproduce arbitrary magic, or create biological duplicates."
+GR-012,Genesis Fractal,canonical_shaping,AERA-S-0378,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0378,"Repeated structural reorganization across several scales supports a working rank of 4. The source describes recursive geometry, not an infinite supply or an infinite number of manifestations."
+GR-013,Genesis Vortex,application,,Genesis River,AERA-S-0373,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-013,"Circulating flow is the Vortex application of the new River flowing-field entry. No suction, gravity manipulation or dimensional vortex is inferred."
+GR-014,Genesis Convergence,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-014,"Multiple expressions can be brought together within an existing composite Card or Shaping system. This is a composition relationship, not another independent operation."
+GR-015,Genesis Pulse,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-015,"Periodic repeated release of compatible concentric manifestations is a cadence applied to supported Ring or Wave operations, not another master entry."
+GR-016,Genesis Chains,alias,,Genesis Arc,AERA-S-0006,L1/SHAPINGS/SHAPINGS_MASTER.csv,Explicit r06 author decision folds Chains into the existing Genesis Arc.
+GR-017,Genesis Wings,application,,Genesis Flight,AERA-S-0015,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-017,Wing-like presentation remains a Genesis Flight application. It does not add a fifth fundamental flight operation.
+GR-018,Genesis Bridge,application,,Hard Light,AERA-S-0353,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-018,A supported bridge arrangement uses Hard Light's mechanically resistant Genesis structure. Bridge shape alone does not create a separate operation or conjure a manufactured object.
+GR-019,Genesis Stairway,rejected,,,,,Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.
+GR-020,Genesis Hands,application,,Hard Light,AERA-S-0353,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-020,"Hand-like interaction is a configured Hard Light structure. No independent animate hand, biological organ or additional shape-only Shaping is created."
+GR-021,Genesis Threads,canonical_shaping,AERA-S-0379,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0379,"Controlled flexible structures fit Constructive rank 2. Cutting, biological stitching, energy conduction and restraint are not automatic additional functions."
+GR-022,Genesis Cocoon,canonical_shaping,AERA-S-0380,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0380,"A layered envelope has more organized internal structure than a single surface. It supplies no automatic regeneration, stasis, invulnerability or completed biological transformation."
+GR-023,Genesis Mirror,canonical_shaping,AERA-S-0381,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0381,"The source selects redirection for Mirror, whereas INT-02 selects absorption and re-emission. Keep those functions distinct rather than silently equating their mechanisms."
+GR-024,Genesis Motes (Swarm),canonical_shaping,AERA-S-0334,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0334,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR-025,Genesis Tide,application,,Genesis River,AERA-S-0373,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-025,Advancing and retreating flow is a Tide application of River. It does not control astronomical tides or grant another elemental discipline.
+GR-026,Genesis Fountain,canonical_shaping,AERA-S-0382,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0382,The organized ascent-and-descent pattern is the retained function. It does not manufacture ordinary water or inherit restorative effects.
+GR-027,Genesis Comet,application,,Genesis Projectile,AERA-S-0014,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-027,A moving Genesis formation with a luminous tail is a Projectile presentation. Tail appearance supplies no distinct additional function.
+GR-028,Genesis Aurora,application,,Genesis Morphic,AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-028,An evolving arrangement of suspended chromatic ribbons is retained as a Morphic presentation. It does not revive rejected Ribbon as an independent Shaping.
+GR-029,Genesis Halo,non_shaping_system,,,,L1/NEUROGENESIS/07_GENESIS_HALO.md,Genesis Halo is an external conduit governed in Neurogenesis.
+GR-030,Genesis Rain,canonical_shaping,AERA-S-0383,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0383,Distributed precipitation fits rank 3. Rain remains distinct from the authored rank-5 orb Fall and from specialized restorative Healing Rain.
+GR-031,Genesis Garden,canonical_shaping,AERA-S-0335,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0335,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR-032,Genesis Drift,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-032,A supported manifestation drifts independently of ambient wind. This is an application within the movement/Propagation modifier scope and does not approve every proposed Propagation use.
+GR-033,Genesis Dew,application,,Genesis Orb,AERA-S-0003,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-033,"Energy spheres deposited on vegetation are an Orb placement/accumulation application. No water production, biological nutrition or new harvesting law follows."
+GR-034,Genesis Weave,canonical_shaping,AERA-S-0384,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0384,"Coordinated assembly of strands is more than their individual existence. No manufactured garment, self-aware fabric or automatic enchantment is created by the definition."
+GR-035,Genesis Prism,canonical_shaping,AERA-S-0385,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0385,"Chromatic separation is the retained source function, now specified as a bounded expression-level operation. This does not rewrite a White singularity, alter its basin positions, or claim unrestricted control of the entire Genesis Field."
+GR-036,Genesis Nebula,canonical_shaping,AERA-S-0386,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0386,"Reorganization throughout a maintained volume supports rank 4. The source does not supply automatic concealment, movement obstruction, healing or biological intelligence."
+GR-037,Genesis Cradle,application,,Genesis Cocoon,AERA-S-0380,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-037,Containing smaller manifestations is a Cradle application of the layered Genesis Cocoon envelope; no additional restorative or nurturing effect was selected.
+GR-038,Genesis Reflection,alias,,Reflection Shield,AERA-S-0345,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0345,The old mirrored-geometry record is superseded by the functional Reflection record; do not count another Shaping.
+GR-039,Genesis Tapestry,application,,Genesis Plane;Genesis Morphic,AERA-S-0002;AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-039,Working composite application: a Plane supplies the patterned surface and Morphic supplies the evolution of its supported geometry. Artistic pattern does not establish a separate independent operator or revive rejected Canvas/Script identities.
+GR-040,Genesis Migration,application,,Genesis Collective,AERA-S-0393,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-040,Moving together is the Migration application of Genesis Collective. Coordination does not imply autonomous target acquisition or consciousness.
+GR-041,Genesis Crystallization,rejected,,,,,Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.
+GR-042,Genesis Serpent,rejected,,,,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-042,Serpent is only an animal-shaped geometry in the source. The prior exclusion of separate animal-shape identities remains in force; no independently selected Serpent function justifies a new operation.
+GR-043,Genesis Pursuit,alias,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-01,"Pursuit is a cross-architecture modifier, not an independent Shaping."
+GR-044,Genesis Interception,rejected,,,,,Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.
+GR-045,Genesis Rebound,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-045,"A compatible manifestation retains its organization through a change of direction after an interaction. The modifier does not imply lossless rebound, unlimited bounces or guaranteed compatibility."
+GR-046,Genesis Suspension,application,,Spatial Lock,AERA-S-0191,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-046,"Working application specification using the existing provisional Spatial Lock route: retain the position of an already supported Genesis expression relative to a selected local reference. The catalogue target does not itself prove this suspension mechanism. The mapping is a current technical proposal, not verified operator equivalence, arbitrary motion arrest or support of any physical load."
+GR-047,Genesis Replication,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-047,"Additional instances of a supported Genesis geometry require support for each instance. Treat this as a multiplicity/replication modifier, not resource creation or another standalone operation."
+GR-048,Genesis Fusion,canonical_shaping,AERA-S-0387,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0387,"Combining maintained expressions is a structural transformation. Compatibility and the resulting identity must be specified; the name does not grant arbitrary transmutation, unlimited absorption, or synthesis of any requested effect."
+GR-049,Genesis Division,canonical_shaping,AERA-S-0388,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0388,"Controlled partition of a manifestation is the retained geometric transformation. Division does not multiply matter, energy, resources or persons."
+GR-050,Genesis Morphic,canonical_shaping,AERA-S-0336,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336,R08 explicitly includes the identity-preserving geometry function as Genesis Morphic. The older candidate source status is historical; reproducible intrinsic item identities remain a separate question.
+GR-051,Genesis Restoration,alias,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-02,The described repair of a destabilized manifestation is Reconstitution; no general biological or object restoration is merged into this alias.
+GR-052,Genesis Sphere Within,application,,Genesis Orb;Genesis Morphic,AERA-S-0003;AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-052,Working composite application: supported Genesis Orbs provide the nested nodes; Morphic accounts for evolving geometry; the Multiplicity pattern records simultaneous support. Every instance must remain supported. The Orb entry alone is not claimed to provide the full nested evolving arrangement.
+GR-053,Genesis Möbius,application,,Genesis Morphic,AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-053,"The supplied circulating ribbon geometry is a Morphic presentation. No Möbius theorem, new spatial passage or special Black-realm power is inferred."
+GR-054,Genesis Knot,application,,Genesis Morphic,AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-054,"The selected knotted Genesis-manifold shape is a Morphic configuration. A knotted energy shape does not by itself change ambient space. The source reminder to reconcile Dimensional Geometry is retained: a future interpretation that changes spatial relationships would require its own supported implementation, and is not silently granted here."
+GR-055,Genesis Labyrinth,canonical_shaping,AERA-S-0389,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0389,"A reconfiguring boundary system fits rank 4. This is not mind manipulation, an infinite maze, a new dimension, or an automatic alteration of external space."
+GR-056,Genesis Pendulum,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-056,"A supported suspended manifestation follows an oscillating motion pattern. This remains a movement configuration, without a new consciousness, force law or independent master entry."
+GR-057,Genesis Shell,application,,Genesis Cocoon,AERA-S-0380,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-057,An enclosing outer geometry is a Shell application of Genesis Cocoon. The single-versus-layered presentation does not by itself add a new function.
+GR-058,Genesis Interlace,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-058,Compatible independent geometries overlap while retaining their separate identities. This composition modifier does not guarantee that arbitrary manifolds can coexist.
+GR-059,Genesis Inversion,application,,Genesis Morphic,AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-059,"Inward/outward reorganization is a Morphic transformation configuration, not Chirality inversion or unmaking."
+GR-060,Genesis Resonant Array,canonical_shaping,AERA-S-0390,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0390,"Coordinated nodes fit Relational rank 3. This is a structural oscillation pattern, not an alias for the named Resonance personal-augmentation composite and not new Chirality use."
+GR-061,Genesis Unfolding,application,,Genesis Morphic,AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-061,Unfolding is the compact-to-expanded application of Genesis Morphic. The named operation remains searchable without duplicating the same identity-preserving function.
+GR-062,Genesis Sculpting,application,,Genesis Morphic,AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-062,Shaping the geometry of an existing expression is the supplied Morphic function; the abstract action of sculpting is not another independent spell.
+GR-063,Genesis Animation,canonical_shaping,AERA-S-0391,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0391,"Organized moving structure fits rank 3. The scope is the manifested Genesis structure, not a general power to animate arbitrary corpses, objects or people."
+GR-064,Genesis Multiplicity,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-064,"Several supported manifestations are maintained concurrently as an application pattern. This does not waive personal-basin occupation, interface exclusivity, source energy or existing concurrency rules."
+GR-065,Genesis Assimilation,application,,Genesis Fusion,AERA-S-0387,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-065,Incorporating a compatible expression into a maintained host is an Assimilation application of Genesis Fusion. This mapping is limited to the supplied combination function; it grants neither universal absorption nor biological assimilation.
+GR-066,Genesis Differentiation,canonical_shaping,AERA-S-0392,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0392,Regional differentiation is a structural transformation beyond changing an outline. Each property must itself be admissible; the function is not permission to assign any imagined property without limits.
+GR-067,Genesis Continuity,application,,Genesis Morphic,AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-067,Preserving function through geometry change is already part of the identity-preserving Morphic definition.
+GR-068,Genesis Reconstitution,alias,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-02,"Reconstitution is a cross-architecture modifier, not a duplicate Shaping."
+GR-069,Genesis Living Art,application,,Genesis Morphic,AERA-S-0336,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-069,"Evolving artistic geometry is a Morphic presentation, not a new operator or an alteration of the separate Living Art prophecy."
+GR-070,Genesis Collective,canonical_shaping,AERA-S-0393,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0393,"Coordinated distributed organization fits Collective rank 3. It does not create minds, promise automatic targeting, or copy the specific damaging links of Constellation."
+GR-071,Genesis Realization,non_shaping_system,,,,L1/RESOLUTION.md,"Admissible realization is the foundational capability of the discipline, not another named Shaping."
+GR-072,Illusion,canonical_shaping,AERA-S-0337,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0337,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR-073,Mirage,canonical_shaping,AERA-S-0338,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0338,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR-074,Clone,application,,Illusion,AERA-S-0337,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-074,"The supplied nonphysical duplicate is an Illusion application. Physical interaction, independent consciousness and copying another being's magic remain unselected extensions."
+GR-075,Afterimage,canonical_shaping,AERA-S-0339,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0339,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR-076,Veiling,canonical_shaping,AERA-S-0340,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0340,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR-077,Invisibility,canonical_shaping,AERA-S-0341,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0341,"Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Keep accepted Invisibility distinct as whole-subject dynamic concealment, with Veiling as a surface-specific technique. This is a working functional distinction, not a mathematical proof of separate operators."
+GR-078,Disguise,canonical_shaping,AERA-S-0342,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0342,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR-079,Genesis Pillar,application,,Genesis Beam,AERA-S-0013,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-079,The supplied vertical energy projection is retained as a directional Genesis Beam application. A mechanically supporting column would instead use Hard Light; the name alone does not establish a separate pillar operation.
+GR-080,Saturation,alias,,Genesis Butterflies,AERA-S-0355,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0355,"Saturation is the collective accumulation/absorption application of Genesis Butterflies, not another independent Shaping."
+GR-081,Entanglement,canonical_shaping,AERA-S-0343,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0343,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR-082,Genesis Imprisonment,canonical_shaping,AERA-S-0394,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0394,The r07 decisions distinguish an enclosure from movement restraint. Rank 4 classifies the maintained containment function; it does not make the enclosure inescapable or a new pocket dimension.
+GR-083,Genesis Silence,canonical_shaping,AERA-S-0395,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0395,"Sustained acoustic attenuation fits a functional volume at rank 3. It is distinct from field-access Suppression, mind effects, invisibility and a guarantee that every sound vanishes."
+GR-084,Genesis Meteor,canonical_shaping,AERA-S-0396,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0396,"Retain the author-example identity as a specialized coherent descent under the completeness instruction. Rank 4 is a working placement, not a claim of celestial mass, a specified blast radius, or an author-locked impact law."
+GR-085,Genesis Fireball,rejected,,,,,"Retired formal name and historical description only. Fireball / Fire Ball is a colloquial nickname for Fire Orb or Fire Projectile, never a formal catalogue alias. Do not promote or rename the old multicolored description into either operation."
+INT-01,Genesis Dispel,canonical_shaping,AERA-S-0344,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0344,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+INT-02,Genesis Reflection,canonical_shaping,AERA-S-0345,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0345,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+INT-03,Genesis Drain,canonical_shaping,AERA-S-0346,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0346,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+INT-04,Genesis Suppression,canonical_shaping,AERA-S-0347,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0347,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+INT-05,Genesis Rupture,canonical_shaping,AERA-S-0348,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0348,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+MOD-01,Pursuit,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-01,"Retain modifier status; no independent rank, basin set, master count or automatic rank surcharge."
+MOD-02,Reconstitution,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-02,"Retain modifier status; no independent rank, basin set, master count or automatic rank surcharge."
+MOD-03,Rupture,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-03,"Retain modifier status; no independent rank, basin set, master count or automatic rank surcharge."
+MOD-04,Propagation,modifier,,,,L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-04,"Retain modifier status; no independent rank, basin set, master count or automatic rank surcharge."
+GR7-001,Black Flame,canonical_shaping,AERA-S-0349,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0349,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-002,Frostfire,canonical_shaping,AERA-S-0350,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0350,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-003,Dreamfire,canonical_shaping,AERA-S-0351,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0351,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-004,Mirrorwalk,canonical_shaping,AERA-S-0352,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0352,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-005,Hard Light,canonical_shaping,AERA-S-0353,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0353,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-006,Solid Mist,canonical_shaping,AERA-S-0354,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0354,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-007,Genesis Butterflies,canonical_shaping,AERA-S-0355,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0355,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-008,Withering,canonical_shaping,AERA-S-0356,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0356,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-009,Ravenous Flame,canonical_shaping,AERA-S-0357,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0357,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-010,Briar,canonical_shaping,AERA-S-0397,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0397,The user expressed interest and deferred detailed Briar work; the current completeness instruction supplies this working retained function. Multiple coordinated growths fit rank 3 without claiming prior individual rank approval.
+GR7-011,Fracture,canonical_shaping,AERA-S-0398,,,L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0398,The user identified Fracture as interesting; the current completeness instruction now records a bounded working function and rank. It remains distinct from universal unmaking and does not relabel Orange Decoherence as Resolution.
+GR7-012,Liquid Aegis,canonical_shaping,AERA-S-0358,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0358,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-013,Aegis Garden,canonical_shaping,AERA-S-0359,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0359,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+GR7-014,Eruption Garden,alias,,Genesis Garden,AERA-S-0335,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0335,Eruption Garden names the existing contact-triggered Garden cascade.
+GR7-015,Living Shadow,rejected,,,,,Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.
+GR7-016,Petrification,alias,,Entanglement,AERA-S-0343,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0343,Petrification names the accepted movement restraint of Entanglement; it does not turn tissue to stone.
+GR7-017,Genesis Moths,alias,,Genesis Butterflies,AERA-S-0355,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0355,The retired Moths term is retained only as a source crosswalk to Genesis Butterflies.
+GR7-018,Glassfire,explicitly_deferred,,,,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr7-018,Glassfire was explicitly set aside and no replacement function was selected.
+GR7-019,Phantom Frost,rejected,,,,,Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.
+GR7-020,Liquid Flame,explicitly_deferred,,,,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr7-020,Liquid Flame was explicitly unreviewed; general completion of the agreed catalogue does not supply a later selection for this extension.
+RH-001,Mend,canonical_shaping,AERA-S-0360,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0360,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-002,Renewal,canonical_shaping,AERA-S-0361,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0361,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-003,Rejuvenation,canonical_shaping,AERA-S-0362,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0362,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-004,Regrowth,canonical_shaping,AERA-S-0363,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0363,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-005,Scarless,canonical_shaping,AERA-S-0364,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0364,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-006,Purification,canonical_shaping,AERA-S-0365,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0365,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-007,Restorative Stasis,canonical_shaping,AERA-S-0366,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0366,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-008,Healing Bloom,canonical_shaping,AERA-S-0367,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0367,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-009,Healing Mist,canonical_shaping,AERA-S-0368,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0368,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-010,Healing Rain,canonical_shaping,AERA-S-0369,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0369,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-011,Healing Spring,canonical_shaping,AERA-S-0370,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0370,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-012,Restoration Garden,canonical_shaping,AERA-S-0371,,,L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0371,Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+RH-013,Blood Restoration,explicitly_deferred,,,,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-013,The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.
+RH-014,Nerve Restoration,explicitly_deferred,,,,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-014,The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.
+RH-015,Resuscitation,explicitly_deferred,,,,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-015,The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.
+RH-016,Disease Purification,explicitly_deferred,,,,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-016,The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.
+RH-017,Hemostasis,explicitly_deferred,,,,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-017,The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.
+RH-018,Organ Restoration,explicitly_deferred,,,,L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-018,The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.

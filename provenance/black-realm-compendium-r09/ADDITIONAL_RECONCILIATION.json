@@ -1,0 +1,44 @@
+[
+  {
+    "path": "L1/INTERFACES/00_READ_FIRST.md",
+    "baseline_sha256": "88ea07f589499e9e5661b303815990335e834b6b491d105ce9ad169ff241069b",
+    "integrated_sha256": "7cc2d4298d7ed93f8c840f05a9f52ebcf07005a8383569369838ea2c2760d6ab",
+    "reason": "Reconcile current count/coverage guidance outside the supplied overlay; original canon and historical scope preserved."
+  },
+  {
+    "path": "L1/INTERFACES/03_GENESIS_CARDS.md",
+    "baseline_sha256": "5ee31984f9db94401cffb839c16b0f4dd468fe16d6a279a68e5aa073262ba2c9",
+    "integrated_sha256": "722d6cd3df42bd96e49bb4a5b6cb61ca5bf8ec4cad9035fb00d868fd46deaefd",
+    "reason": "Reconcile current count/coverage guidance outside the supplied overlay; original canon and historical scope preserved."
+  },
+  {
+    "path": "L2/MAGICAL_IDENTITIES/README.md",
+    "baseline_sha256": "f4c1ea83b12c5c688dff51b45ac595006a0f88331232764c72f1a734dad2dbf1",
+    "integrated_sha256": "16b815b2fd131689e70de00927bd57553120ead1ce53a6058158f5a07ca9f801",
+    "reason": "Reconcile current count/coverage guidance outside the supplied overlay; original canon and historical scope preserved."
+  },
+  {
+    "path": "L1/SHAPINGS/RESOLUTION/ARCHITECTURES_AND_RANKS.md",
+    "baseline_sha256": "608c29cc965d7fe7031ecc0a417bb80e668d1d50ccb9e0400a6dd0688099777a",
+    "integrated_sha256": "784f2b60ffa835d77a10b93a9eb1ddc65bc202e0e82098a941bf90a118cb2cd3",
+    "reason": "Reconcile current count/coverage guidance outside the supplied overlay; original canon and historical scope preserved."
+  },
+  {
+    "path": "L2/README.md",
+    "baseline_sha256": "9135c805dd49dd89026c3660af26b4c30d70d5091a07b5ca1311ae4f824a96e1",
+    "integrated_sha256": "900ec2e2e4f049009d34de848d0bb43b4b3130df0cdf49411e763925535fc515",
+    "reason": "Reconcile current count/coverage guidance outside the supplied overlay; original canon and historical scope preserved."
+  },
+  {
+    "path": "L1/SHAPINGS/RESEARCH/POST_R07_CANDIDATE_QUEUE.md",
+    "baseline_sha256": "86ce3431a08d50d85c482c58b241b5802208f56690fc1db493894421d9dd0f16",
+    "integrated_sha256": "b002a215342c0e21d6f15ace1333de012d6ac85d045c9ce318f4ca4906ed8c1a",
+    "reason": "Reconcile current count/coverage guidance outside the supplied overlay; original canon and historical scope preserved."
+  },
+  {
+    "path": "L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md",
+    "baseline_sha256": "c9fd6dfca13fd75b21b49f91ec03887afaac1efee88aa955ab44756ed5f89009",
+    "integrated_sha256": "38ef5b0834c0cf5eed7426669fa302a527a212f32aa1307d10ec2693fe6e48c0",
+    "reason": "Update older Suspension/Knot routing summary to the exact scoped r09 application dispositions; retain all ten unapproved MI dimensional proposals."
+  }
+]

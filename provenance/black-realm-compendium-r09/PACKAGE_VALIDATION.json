@@ -1,0 +1,3748 @@
+{
+  "revision": "r09",
+  "result": "PASS",
+  "checks_passed": 907,
+  "checks_total": 907,
+  "errors": [],
+  "counts": {
+    "revision": "r09",
+    "prepared_date": "2026-12-08",
+    "repository": "xApologies/AERA",
+    "baseline_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "baseline_master_rows": 371,
+    "baseline_master_sha256": "6db68d9baa09d76c614acfe304e85fa9ff5be770b2ed3a852bb0eb83418eae0c",
+    "master_rows_added": 50,
+    "master_rows_after": 421,
+    "master_kinds_after": {
+      "Individual": 311,
+      "Summon": 106,
+      "Prime": 4
+    },
+    "master_disciplines_after": {
+      "Genesis Expression": 16,
+      "Elemental Transduction": 170,
+      "Dimensional Geometry": 11,
+      "Coherence": 5,
+      "Decoherence": 5,
+      "Chirality": 11,
+      "Resonance": 1,
+      "Summoning": 110,
+      "Resolution": 92
+    },
+    "expected_master_sha256_after": "4341a5af3b52bc5f55b732ec7d5d4f58a355b7eee76bacb24df5ca7ca0d6e942",
+    "new_named_operations": 27,
+    "new_biological_operations": 23,
+    "existing_r08_additions_preserved": 43,
+    "resolution_operations_after": 92,
+    "resolution_architecture_families": 12,
+    "resolution_architecture_rank_steps": 60,
+    "named_source_records": 134,
+    "named_source_dispositions": {
+      "canonical_shaping": 70,
+      "application": 26,
+      "modifier": 12,
+      "alias": 9,
+      "rejected": 7,
+      "non_shaping_system": 2,
+      "explicitly_deferred": 8
+    },
+    "approved_organism_profiles": 97,
+    "flora_profiles": 48,
+    "fauna_profiles": 49,
+    "organism_profiles_with_catalogue_links": 94,
+    "organism_dispositions": {
+      "new_shaping": 79,
+      "existing_shaping_application": 15,
+      "biological_process": 3
+    },
+    "ordinary_biological_process_ids": [
+      "FA-041",
+      "FA-047",
+      "FA-048"
+    ],
+    "explicitly_deferred_named_ids": [
+      "GR7-018",
+      "GR7-020",
+      "RH-013",
+      "RH-014",
+      "RH-015",
+      "RH-016",
+      "RH-017",
+      "RH-018"
+    ],
+    "provisional_magical_identity_records": 130,
+    "later_unapproved_name_only_queue": 20,
+    "unapproved_records_are_not_additions": true,
+    "historical_master_counts": {
+      "before_r08": 328,
+      "after_r08": 371,
+      "superseded_legacy_master": 1245
+    },
+    "counts_are_computed_from_records": true,
+    "remote_repository_modified_by_package_creation": false
+  },
+  "checks": [
+    {
+      "check": "Pinned baseline: 371 rows",
+      "passed": true
+    },
+    {
+      "check": "Preserve all baseline master bytes as exact prefix",
+      "passed": true
+    },
+    {
+      "check": "Preserve all 371 baseline rows and metadata",
+      "passed": true
+    },
+    {
+      "check": "Exactly 50 additive master rows",
+      "passed": true
+    },
+    {
+      "check": "Full master preview equals repository overlay",
+      "passed": true
+    },
+    {
+      "check": "Unique IDs and canonical names",
+      "passed": true
+    },
+    {
+      "check": "New IDs are contiguous and exclusively appended",
+      "passed": true
+    },
+    {
+      "check": "Master remains the original 11-column schema",
+      "passed": true
+    },
+    {
+      "check": "Exact master count and kinds",
+      "passed": true
+    },
+    {
+      "check": "Master hashes match computed records",
+      "passed": true
+    },
+    {
+      "check": "Master disciplines match count report",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0372 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0372 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0372 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0372 exact precedent AERA-S-0002",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0373 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0373 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0373 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0373 exact precedent AERA-S-0007",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0374 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0374 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0374 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0374 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0375 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0375 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0375 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0375 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0376 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0376 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0376 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0376 exact precedent AERA-S-0014",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0377 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0377 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0377 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0377 exact precedent AERA-S-0008",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0378 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0378 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0378 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0378 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0379 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0379 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0379 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0379 exact precedent AERA-S-0002",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0379 exact precedent AERA-S-0008",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0380 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0380 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0380 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0380 exact precedent AERA-S-0009",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0381 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0381 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0381 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0381 exact precedent AERA-S-0010",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0381 exact precedent AERA-S-0345",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0382 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0382 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0382 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0382 exact precedent AERA-S-0014",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0382 exact precedent AERA-S-0329",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0383 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0383 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0383 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0383 exact precedent AERA-S-0329",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0383 exact precedent AERA-S-0014",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0384 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0384 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0384 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0384 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0385 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0385 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0385 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0385 exact precedent AERA-S-0007",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0385 exact precedent AERA-S-0014",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0386 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0386 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0386 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0386 exact precedent AERA-S-0007",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0387 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0387 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0387 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0387 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0387 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0388 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0388 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0388 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0388 exact precedent AERA-S-0008",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0389 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0389 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0389 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0389 exact precedent AERA-S-0009",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0389 exact precedent AERA-S-0010",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0390 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0390 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0390 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0390 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0391 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0391 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0391 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0391 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0391 exact precedent AERA-S-0353",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0392 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0392 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0392 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0392 exact precedent AERA-S-0010",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0392 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0393 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0393 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0393 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0393 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0393 exact precedent AERA-S-0334",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0394 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0394 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0394 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0394 exact precedent AERA-S-0009",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0394 exact precedent AERA-S-0010",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0395 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0395 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0395 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0395 exact precedent AERA-S-0007",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0396 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0396 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0396 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0396 exact precedent AERA-S-0014",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0396 exact precedent AERA-S-0329",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0397 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0397 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0397 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0397 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0397 exact precedent AERA-S-0343",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0398 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0398 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0398 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0398 exact precedent AERA-S-0202",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0399 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0399 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0399 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0399 exact precedent AERA-S-0007",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0400 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0400 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0400 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0400 exact precedent AERA-S-0002",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0401 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0401 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0401 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0401 exact precedent AERA-S-0363",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0402 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0402 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0402 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0402 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0403 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0403 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0403 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0403 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0404 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0404 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0404 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0404 exact precedent AERA-S-0010",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0405 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0405 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0405 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0405 exact precedent AERA-S-0197",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0406 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0406 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0406 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0406 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0407 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0407 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0407 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0407 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0408 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0408 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0408 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0408 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0409 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0409 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0409 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0409 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0410 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0410 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0410 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0410 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0411 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0411 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0411 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0411 exact precedent AERA-S-0346",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0412 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0412 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0412 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0412 exact precedent AERA-S-0197",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0413 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0413 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0413 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0413 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0413 exact precedent AERA-S-0200",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0414 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0414 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0414 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0414 exact precedent AERA-S-0003",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0414 exact precedent AERA-S-0006",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0415 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0415 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0415 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0415 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0416 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0416 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0416 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0416 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0417 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0417 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0417 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0417 exact precedent AERA-S-0010",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0418 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0418 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0418 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0418 exact precedent AERA-S-0010",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0419 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0419 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0419 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0419 exact precedent AERA-S-0011",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0420 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0420 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0420 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0420 exact precedent AERA-S-0010",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0421 rank and basin structure",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0421 master/specification agreement",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0421 explicit authority and rationale",
+      "passed": true
+    },
+    {
+      "check": "AERA-S-0421 exact precedent AERA-S-0012",
+      "passed": true
+    },
+    {
+      "check": "River keeps Blue Genesis Expression Field rank 3 OGBV",
+      "passed": true
+    },
+    {
+      "check": "No formal Fireball name",
+      "passed": true
+    },
+    {
+      "check": "All 43 r08 structured definitions unchanged",
+      "passed": true
+    },
+    {
+      "check": "Resolution index has exactly the 92 master identities",
+      "passed": true
+    },
+    {
+      "check": "All r08 basin assignment records unchanged",
+      "passed": true
+    },
+    {
+      "check": "Every Resolution operation has basin assignment",
+      "passed": true
+    },
+    {
+      "check": "Twelve adopted architectures and 60 numerical rank steps",
+      "passed": true
+    },
+    {
+      "check": "Architecture progressions not altered by overlay",
+      "passed": true
+    },
+    {
+      "check": "New Resolution operations use accepted architecture families",
+      "passed": true
+    },
+    {
+      "check": "Author-selected ranks retained",
+      "passed": true
+    },
+    {
+      "check": "All 134 named source IDs retained exactly",
+      "passed": true
+    },
+    {
+      "check": "Original named text and historical decisions unchanged",
+      "passed": true
+    },
+    {
+      "check": "Every named disposition agrees with current register",
+      "passed": true
+    },
+    {
+      "check": "All 70 canonical sources use the established reading visibility",
+      "passed": true
+    },
+    {
+      "check": "Named disposition totals reconcile",
+      "passed": true
+    },
+    {
+      "check": "Only eight explicit named deferrals remain",
+      "passed": true
+    },
+    {
+      "check": "No approved source hidden behind a generic candidate disposition",
+      "passed": true
+    },
+    {
+      "check": "GR-001 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-001 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-002A current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-002A has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-002B current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-002B has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-003A current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-003A has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-003B current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-003B has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-004 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-004 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-005 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-005 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-006 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-006 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-007 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-007 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-008 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-008 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-009 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-009 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-010 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-010 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-011 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-011 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-012 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-012 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-013 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-013 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-014 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-015 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-016 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-017 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-017 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-018 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-018 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-019 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-019 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "GR-020 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-020 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-021 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-021 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-022 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-022 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-023 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-023 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-024 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-024 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-025 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-025 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-026 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-026 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-027 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-027 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-028 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-028 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-029 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-030 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-030 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-031 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-031 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-032 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-033 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-033 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-034 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-034 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-035 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-035 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-036 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-036 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-037 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-037 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-038 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-039 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-039 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-040 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-040 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-041 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-041 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "GR-042 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-042 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "GR-043 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-044 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-044 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "GR-045 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-046 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-046 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-047 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-048 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-048 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-049 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-049 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-050 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-050 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-051 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-052 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-052 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-053 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-053 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-054 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-054 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-055 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-055 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-056 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-057 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-057 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-058 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-059 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-059 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-060 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-060 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-061 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-061 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-062 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-062 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-063 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-063 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-064 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-065 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-065 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-066 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-066 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-067 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-067 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-068 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-069 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-069 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-070 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-070 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-071 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-072 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-072 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-073 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-073 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-074 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-074 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-075 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-075 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-076 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-076 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-077 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-077 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-078 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-078 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-079 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-079 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-080 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-081 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-081 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-082 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-082 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-083 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-083 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-084 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-084 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR-085 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR-085 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "INT-01 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "INT-01 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "INT-02 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "INT-02 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "INT-03 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "INT-03 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "INT-04 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "INT-04 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "INT-05 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "INT-05 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "MOD-01 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "MOD-02 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "MOD-03 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "MOD-04 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-001 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-001 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-002 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-002 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-003 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-003 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-004 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-004 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-005 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-005 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-006 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-006 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-007 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-007 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-008 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-008 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-009 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-009 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-010 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-010 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-011 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-011 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-012 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-012 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-013 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-013 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "GR7-014 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-015 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-015 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "GR7-016 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-017 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-018 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-018 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "GR7-019 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-019 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "GR7-020 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "GR7-020 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "RH-001 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-001 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-002 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-002 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-003 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-003 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-004 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-004 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-005 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-005 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-006 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-006 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-007 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-007 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-008 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-008 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-009 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-009 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-010 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-010 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-011 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-011 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-012 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-012 has catalogue destination",
+      "passed": true
+    },
+    {
+      "check": "RH-013 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-013 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "RH-014 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-014 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "RH-015 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-015 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "RH-016 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-016 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "RH-017 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-017 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "RH-018 current disposition and reason",
+      "passed": true
+    },
+    {
+      "check": "RH-018 exclusion not silently promoted",
+      "passed": true
+    },
+    {
+      "check": "Fireball remains rejected historical record",
+      "passed": true
+    },
+    {
+      "check": "No formal Fireball alias",
+      "passed": true
+    },
+    {
+      "check": "Composite Tapestry preserves surface and evolution",
+      "passed": true
+    },
+    {
+      "check": "Nested spheres preserve evolution and multiplicity",
+      "passed": true
+    },
+    {
+      "check": "Composite applications have component recipes, not a misleading singular rank",
+      "passed": true
+    },
+    {
+      "check": "Veil preserves boundary plus flow",
+      "passed": true
+    },
+    {
+      "check": "Knot does not assume ambient spatial manipulation",
+      "passed": true
+    },
+    {
+      "check": "Exactly 97 approved organism profiles retained",
+      "passed": true
+    },
+    {
+      "check": "All original organism fields byte-equivalent as strings/data",
+      "passed": true
+    },
+    {
+      "check": "All 97 source approvals preserved",
+      "passed": true
+    },
+    {
+      "check": "All approved behaviors copied exactly",
+      "passed": true
+    },
+    {
+      "check": "Exactly 48 flora and 49 fauna",
+      "passed": true
+    },
+    {
+      "check": "94 profiles mapped and only 3 ordinary processes",
+      "passed": true
+    },
+    {
+      "check": "All biological dispositions counted",
+      "passed": true
+    },
+    {
+      "check": "FL-001 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-001 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-001 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-002 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-002 reverse source link collector_cultivation",
+      "passed": true
+    },
+    {
+      "check": "FL-002 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-002 reverse source link genesis_transfer",
+      "passed": true
+    },
+    {
+      "check": "FL-003 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-003 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-003 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-004 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-004 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-004 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-005 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-005 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-005 reverse source link genesis_connection",
+      "passed": true
+    },
+    {
+      "check": "FL-005 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-006 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-006 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-006 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-007 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-007 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-007 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-008 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-008 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-008 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-010 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-010 reverse source link genesis_reserve",
+      "passed": true
+    },
+    {
+      "check": "FL-010 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-011 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-011 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-011 reverse source link genesis_reserve",
+      "passed": true
+    },
+    {
+      "check": "FL-012 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-012 reverse source link genesis_routing",
+      "passed": true
+    },
+    {
+      "check": "FL-013 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-013 reverse source link genesis_routing",
+      "passed": true
+    },
+    {
+      "check": "FL-014 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-014 reverse source link genesis_transfer",
+      "passed": true
+    },
+    {
+      "check": "FL-015 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-015 reverse source link genesis_routing",
+      "passed": true
+    },
+    {
+      "check": "FL-016 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-016 reverse source link genesis_buffering",
+      "passed": true
+    },
+    {
+      "check": "FL-016 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-017 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-017 reverse source link genesis_buffering",
+      "passed": true
+    },
+    {
+      "check": "FL-017 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-018 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-018 reverse source link genesis_reserve",
+      "passed": true
+    },
+    {
+      "check": "FL-018 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-019 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-019 reverse source link genesis_detection",
+      "passed": true
+    },
+    {
+      "check": "FL-020 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-020 reverse source link genesis_detection",
+      "passed": true
+    },
+    {
+      "check": "FL-021 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-021 reverse source link genesis_pattern_imprint",
+      "passed": true
+    },
+    {
+      "check": "FL-021 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-022 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-022 reverse source link genesis_signal",
+      "passed": true
+    },
+    {
+      "check": "FL-023 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-023 reverse source link genesis_collective",
+      "passed": true
+    },
+    {
+      "check": "FL-024 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-024 reverse source link compatible_guidance",
+      "passed": true
+    },
+    {
+      "check": "FL-025 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-025 reverse source link genesis_signal",
+      "passed": true
+    },
+    {
+      "check": "FL-026 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-026 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-027 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-027 reverse source link genesis_routing",
+      "passed": true
+    },
+    {
+      "check": "FL-028 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-028 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-029 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-029 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-030 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-030 reverse source link genesis_detection",
+      "passed": true
+    },
+    {
+      "check": "FL-031 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-031 reverse source link genesis_reinforcement",
+      "passed": true
+    },
+    {
+      "check": "FL-032 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-032 reverse source link genesis_reinforcement",
+      "passed": true
+    },
+    {
+      "check": "FL-033 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-034 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-034 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-035 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-036 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-037 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-039 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-039 reverse source link genesis_collective",
+      "passed": true
+    },
+    {
+      "check": "FL-040 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-041 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-042 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-042 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-043 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-043 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-043 reverse source link genesis_connection",
+      "passed": true
+    },
+    {
+      "check": "FL-044 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-044 reverse source link genesis_siphon",
+      "passed": true
+    },
+    {
+      "check": "FL-045 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-045 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-046 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-046 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-046 reverse source link genesis_connection",
+      "passed": true
+    },
+    {
+      "check": "FL-047 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-047 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FL-047 reverse source link energy_parcel",
+      "passed": true
+    },
+    {
+      "check": "FL-048 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-048 reverse source link genesis_pattern_imprint",
+      "passed": true
+    },
+    {
+      "check": "FL-048 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-049 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-049 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FL-050 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FL-050 reverse source link genesis_connection",
+      "passed": true
+    },
+    {
+      "check": "FL-050 reverse source link genesis_routing",
+      "passed": true
+    },
+    {
+      "check": "FL-050 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FA-001 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-001 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FA-001 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FA-002 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-002 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FA-003 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-003 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FA-005 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-005 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FA-006 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-006 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FA-007 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-007 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FA-007 reverse source link genesis_reserve",
+      "passed": true
+    },
+    {
+      "check": "FA-008 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-008 reverse source link genesis_routing",
+      "passed": true
+    },
+    {
+      "check": "FA-009 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-009 reverse source link genesis_routing",
+      "passed": true
+    },
+    {
+      "check": "FA-010 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-010 reverse source link genesis_buffering",
+      "passed": true
+    },
+    {
+      "check": "FA-011 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-011 reverse source link genesis_intake_regulation",
+      "passed": true
+    },
+    {
+      "check": "FA-012 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-012 reverse source link genesis_reinforcement",
+      "passed": true
+    },
+    {
+      "check": "FA-014 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-014 reverse source link genesis_detection",
+      "passed": true
+    },
+    {
+      "check": "FA-015 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-015 reverse source link genesis_detection",
+      "passed": true
+    },
+    {
+      "check": "FA-016 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-016 reverse source link genesis_pulse_sensing",
+      "passed": true
+    },
+    {
+      "check": "FA-017 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-017 reverse source link genesis_detection",
+      "passed": true
+    },
+    {
+      "check": "FA-018 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-018 reverse source link genesis_detection",
+      "passed": true
+    },
+    {
+      "check": "FA-019 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-019 reverse source link genesis_reference_recognition",
+      "passed": true
+    },
+    {
+      "check": "FA-020 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-020 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FA-020 reverse source link genesis_detection",
+      "passed": true
+    },
+    {
+      "check": "FA-021 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-022 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-022 reverse source link genesis_contact_hold",
+      "passed": true
+    },
+    {
+      "check": "FA-023 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-023 reverse source link genesis_support_regulation",
+      "passed": true
+    },
+    {
+      "check": "FA-024 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-024 reverse source link genesis_reinforcement",
+      "passed": true
+    },
+    {
+      "check": "FA-025 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-026 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-026 reverse source link genesis_impact_distribution",
+      "passed": true
+    },
+    {
+      "check": "FA-027 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-027 reverse source link genesis_reactive_reinforcement",
+      "passed": true
+    },
+    {
+      "check": "FA-028 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-029 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-030 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-031 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-031 reverse source link genesis_signature_decoy",
+      "passed": true
+    },
+    {
+      "check": "FA-032 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-032 reverse source link genesis_connection",
+      "passed": true
+    },
+    {
+      "check": "FA-033 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-034 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-035 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-035 reverse source link genesis_signal",
+      "passed": true
+    },
+    {
+      "check": "FA-035 reverse source link genesis_pattern_imprint",
+      "passed": true
+    },
+    {
+      "check": "FA-036 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-036 reverse source link genesis_signal",
+      "passed": true
+    },
+    {
+      "check": "FA-037 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-037 reverse source link genesis_collective",
+      "passed": true
+    },
+    {
+      "check": "FA-038 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-038 reverse source link genesis_connection",
+      "passed": true
+    },
+    {
+      "check": "FA-039 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-039 reverse source link genesis_collective",
+      "passed": true
+    },
+    {
+      "check": "FA-040 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-040 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FA-041 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-041 ordinary-process reason",
+      "passed": true
+    },
+    {
+      "check": "FA-042 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-042 reverse source link genesis_connection",
+      "passed": true
+    },
+    {
+      "check": "FA-043 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-043 reverse source link genesis_pattern_imprint",
+      "passed": true
+    },
+    {
+      "check": "FA-044 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-045 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-045 reverse source link genesis_collection",
+      "passed": true
+    },
+    {
+      "check": "FA-045 reverse source link genesis_connection",
+      "passed": true
+    },
+    {
+      "check": "FA-046 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-046 reverse source link genesis_connection",
+      "passed": true
+    },
+    {
+      "check": "FA-046 reverse source link genesis_pattern_imprint",
+      "passed": true
+    },
+    {
+      "check": "FA-047 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-047 ordinary-process reason",
+      "passed": true
+    },
+    {
+      "check": "FA-048 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-048 ordinary-process reason",
+      "passed": true
+    },
+    {
+      "check": "FA-049 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-049 reverse source link genesis_signal",
+      "passed": true
+    },
+    {
+      "check": "FA-049 reverse source link genesis_luminescence",
+      "passed": true
+    },
+    {
+      "check": "FA-050 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-051 complete current mapping",
+      "passed": true
+    },
+    {
+      "check": "FA-051 reverse source link genesis_siphon",
+      "passed": true
+    },
+    {
+      "check": "Every new operation has source coverage",
+      "passed": true
+    },
+    {
+      "check": "Every operation source ID exists",
+      "passed": true
+    },
+    {
+      "check": "Cultivation preserved separately from erupting Gardens",
+      "passed": true
+    },
+    {
+      "check": "Returned pulse and signature decoy are explicit functions",
+      "passed": true
+    },
+    {
+      "check": "Detached nectar reserve has its own material function",
+      "passed": true
+    },
+    {
+      "check": "Routing and physical healing remain distinct",
+      "passed": true
+    },
+    {
+      "check": "Thorn geometry does not imply hard-light strength",
+      "passed": true
+    },
+    {
+      "check": "Cleaning leaf retains its collection function",
+      "passed": true
+    },
+    {
+      "check": "Removed biological profiles stay absent",
+      "passed": true
+    },
+    {
+      "check": "Portable/repository agreement New_Operations_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Portable/repository agreement Named_Source_Reconciliation_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Portable/repository agreement Biological_Capability_Crosswalk_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Portable/repository agreement CATALOGUE_COUNTS_r09.json",
+      "passed": true
+    },
+    {
+      "check": "130 provisional item records retained in source",
+      "passed": true
+    },
+    {
+      "check": "Item data not automatically promoted or rewritten",
+      "passed": true
+    },
+    {
+      "check": "Reference decimals preserved",
+      "passed": true
+    },
+    {
+      "check": "L0 mathematical reference not changed",
+      "passed": true
+    },
+    {
+      "check": "All 92 r08 files retained without additions inside the baseline",
+      "passed": true
+    },
+    {
+      "check": "Every r08 file has its original bytes",
+      "passed": true
+    },
+    {
+      "check": "Every inspected source matches pinned Git blob",
+      "passed": true
+    },
+    {
+      "check": "Immutable r09 source copy New_Operations_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Immutable r09 source copy Named_Source_Reconciliation_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Immutable r09 source copy Biological_Capability_Crosswalk_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Immutable r09 source copy Master_Catalogue_Additions_r09.csv",
+      "passed": true
+    },
+    {
+      "check": "Recorded local integration checks passed",
+      "passed": true
+    },
+    {
+      "check": "Recorded integration covers the full final overlay",
+      "passed": true
+    },
+    {
+      "check": "Every overlay file included in change plan",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path .gitattributes",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash .gitattributes",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash .gitattributes",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path AGENTS.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash AGENTS.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash AGENTS.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path CONSTITUTION.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash CONSTITUTION.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash CONSTITUTION.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path FRAMEWORK_INDEX.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash FRAMEWORK_INDEX.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash FRAMEWORK_INDEX.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/OPERATIONS.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/OPERATIONS.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/OPERATIONS.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/README.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/README.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/README.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/RESOLUTION.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/RESOLUTION.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/RESOLUTION.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/CATALOGUE_RULES.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/CATALOGUE_RULES.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/CATALOGUE_RULES.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/COMPLETENESS/README.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/COMPLETENESS/README.md",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository L1/SHAPINGS/COMPLETENESS/README.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/COMPLETENESS/data/Biological_Capability_Crosswalk.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/COMPLETENESS/data/Biological_Capability_Crosswalk.json",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository L1/SHAPINGS/COMPLETENESS/data/Biological_Capability_Crosswalk.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/COMPLETENESS/data/Catalogue_Counts.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/COMPLETENESS/data/Catalogue_Counts.json",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository L1/SHAPINGS/COMPLETENESS/data/Catalogue_Counts.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/COMPLETENESS/data/Named_Source_Reconciliation.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/COMPLETENESS/data/Named_Source_Reconciliation.json",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository L1/SHAPINGS/COMPLETENESS/data/Named_Source_Reconciliation.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/COMPLETENESS/data/New_Operations.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/COMPLETENESS/data/New_Operations.json",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository L1/SHAPINGS/COMPLETENESS/data/New_Operations.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/README.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/README.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/README.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESEARCH/README.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESEARCH/README.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESEARCH/README.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESOLUTION/README.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESOLUTION/README.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESOLUTION/README.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L1/SHAPINGS/TERMINOLOGY.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L1/SHAPINGS/TERMINOLOGY.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L1/SHAPINGS/TERMINOLOGY.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L2/BIOLOGY/BLACK_REALM/README.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L2/BIOLOGY/BLACK_REALM/README.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L2/BIOLOGY/BLACK_REALM/README.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path NEXT_THREAD_HANDOFF.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash NEXT_THREAD_HANDOFF.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash NEXT_THREAD_HANDOFF.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path README.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash README.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash README.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/DECISION_LEDGER.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/DECISION_LEDGER.md",
+      "passed": true
+    },
+    {
+      "check": "Expected old hash provenance/DECISION_LEDGER.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/black-realm-compendium-r09/Baseline_r08_Inventory.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/black-realm-compendium-r09/Baseline_r08_Inventory.json",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository provenance/black-realm-compendium-r09/Baseline_r08_Inventory.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/black-realm-compendium-r09/CATALOGUE_COUNTS_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/black-realm-compendium-r09/CATALOGUE_COUNTS_r09.json",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository provenance/black-realm-compendium-r09/CATALOGUE_COUNTS_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/black-realm-compendium-r09/COMPLETENESS_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/black-realm-compendium-r09/COMPLETENESS_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository provenance/black-realm-compendium-r09/COMPLETENESS_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/black-realm-compendium-r09/README.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/black-realm-compendium-r09/README.md",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository provenance/black-realm-compendium-r09/README.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/black-realm-compendium-r09/Source_Snapshot_Inventory.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/black-realm-compendium-r09/Source_Snapshot_Inventory.json",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository provenance/black-realm-compendium-r09/Source_Snapshot_Inventory.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/black-realm-compendium-r09/sources/Data/Biological_Capability_Crosswalk_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/black-realm-compendium-r09/sources/Data/Biological_Capability_Crosswalk_r09.json",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository provenance/black-realm-compendium-r09/sources/Data/Biological_Capability_Crosswalk_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/black-realm-compendium-r09/sources/Data/Master_Catalogue_Additions_r09.csv",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/black-realm-compendium-r09/sources/Data/Master_Catalogue_Additions_r09.csv",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository provenance/black-realm-compendium-r09/sources/Data/Master_Catalogue_Additions_r09.csv",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/black-realm-compendium-r09/sources/Data/Named_Source_Reconciliation_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/black-realm-compendium-r09/sources/Data/Named_Source_Reconciliation_r09.json",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository provenance/black-realm-compendium-r09/sources/Data/Named_Source_Reconciliation_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Safe overlay path provenance/black-realm-compendium-r09/sources/Data/New_Operations_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Overlay payload hash provenance/black-realm-compendium-r09/sources/Data/New_Operations_r09.json",
+      "passed": true
+    },
+    {
+      "check": "New path absent from pinned repository provenance/black-realm-compendium-r09/sources/Data/New_Operations_r09.json",
+      "passed": true
+    },
+    {
+      "check": "Current context and catalogue owners updated",
+      "passed": true
+    },
+    {
+      "check": "Current root and catalogue identify 421 total",
+      "passed": true
+    },
+    {
+      "check": "All current overlay Markdown links resolve to repository files",
+      "passed": true
+    },
+    {
+      "check": "Manifest covers every payload file",
+      "passed": true
+    },
+    {
+      "check": "Every manifest hash matches",
+      "passed": true
+    }
+  ],
+  "scope": "Local package contents and semantic source coverage; does not assert remote integration.",
+  "execution_compatibility": {
+    "platform": "Windows",
+    "original_validator_sha256": "03f02c39ac85717e3a12944447dc611e95f2d4250248bec0a40bc1c699987ee1",
+    "changes": [
+      {
+        "before": "str(p.relative_to(root/'Baseline_r08'))",
+        "after": "p.relative_to(root/'Baseline_r08').as_posix()",
+        "occurrences": 1
+      },
+      {
+        "before": "str(p.relative_to(ov))",
+        "after": "p.relative_to(ov).as_posix()",
+        "occurrences": 1
+      },
+      {
+        "before": "str(f.relative_to(ov))",
+        "after": "f.relative_to(ov).as_posix()",
+        "occurrences": 1
+      },
+      {
+        "before": "str(rel.parent)",
+        "after": "rel.parent.as_posix()",
+        "occurrences": 1
+      },
+      {
+        "before": "str(p.relative_to(root))",
+        "after": "p.relative_to(root).as_posix()",
+        "occurrences": 2
+      }
+    ],
+    "source_modified": false,
+    "assertions_changed": false
+  }
+}

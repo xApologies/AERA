@@ -62,5 +62,5 @@ These are optional source-derived expansions. Diamond density conversions and ri
 ## Black Realm compendium — cumulative r07
 
 - [Black seven-realm framework and complete biological register](BIOLOGY/BLACK_REALM/README.md) — optional setting implementation, source-qualified organisms and preserved realm blueprints.
-- [Magical identities](MAGICAL_IDENTITIES/README.md) — 60 original identity records, 70 unapproved candidate names, four flight aliases and links to the unchanged standard catalogue.
+- [Magical identities](MAGICAL_IDENTITIES/README.md) — 60 original identity records, 70 unapproved candidate names, four flight aliases and links to the single current Shaping master.
 - [Current Resolution discipline](../L1/RESOLUTION.md) — separate from intrinsic properties, natural observations and automatic human mastery.

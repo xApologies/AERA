@@ -1,0 +1,18 @@
+{
+  "revision": "r09",
+  "baseline": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+  "mode": "working_tree",
+  "result": "PASS",
+  "checks_run": 979,
+  "failed_checks": [],
+  "included_package_checks": 907,
+  "supplied_integration_target_files": 55,
+  "catalogue_counts": {
+    "total": 421,
+    "Individual": 311,
+    "Summon": 106,
+    "Prime": 4,
+    "Resolution": 92
+  },
+  "scope": "Actual source integrity, source-to-master coverage, definitions, preservation and scoped changes; no claim of mathematical closure or remote publication"
+}

@@ -1,0 +1,71 @@
+{
+  "result": "PASS",
+  "scope": "Isolated Git fixture containing all 48 exact inspected files, including actual repository attributes; validates all 55 prepared overlay changes and guarded application. Does not run unrelated repository workflows or assert a remote push.",
+  "tests": [
+    {
+      "test": "default check does not write",
+      "passed": true,
+      "result": {
+        "result": "compatible_check_only",
+        "files_to_write": 55,
+        "already_applied": 0,
+        "instruction": "Review the package and diff plan, then repeat with --apply."
+      }
+    },
+    {
+      "test": "newer target blocks all writes",
+      "passed": true,
+      "result": {
+        "result": "blocked_no_writes",
+        "changed_targets": [
+          "README.md"
+        ],
+        "instruction": "Reconcile these files against the current checkout using the addition register and completion ledger. Do not overwrite newer work."
+      }
+    },
+    {
+      "test": "apply complete overlay",
+      "passed": true,
+      "result": {
+        "result": "applied",
+        "files_written": 55,
+        "already_applied": 0,
+        "commit_or_push_performed": false,
+        "next": "Inspect git diff, run the integration checks, and follow the authorized repository delivery workflow."
+      }
+    },
+    {
+      "test": "actual resulting checkout passes integration checker",
+      "passed": true,
+      "result": {
+        "result": "PASS",
+        "files_checked": 55,
+        "master_count": 421,
+        "named_records": 134,
+        "organism_profiles": 97,
+        "errors": [],
+        "remote_commit_verified": false
+      }
+    },
+    {
+      "test": "second application is idempotent",
+      "passed": true,
+      "result": {
+        "result": "already_applied",
+        "files_written": 0,
+        "already_applied": 55,
+        "commit_or_push_performed": false
+      }
+    },
+    {
+      "test": "git diff --check including new files and actual repository attributes",
+      "passed": true,
+      "result": ""
+    },
+    {
+      "test": "staged Git bytes match every planned payload",
+      "passed": true,
+      "result": []
+    }
+  ]
+}

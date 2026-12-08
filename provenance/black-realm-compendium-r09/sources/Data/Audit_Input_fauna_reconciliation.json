@@ -1,0 +1,842 @@
+[
+  {
+    "source_id": "FA-001",
+    "title": "The frilled grazer that gathers energy while resting",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "The open frill gathers compatible ambient Genesis energy and displays fine luminous veins. Folding the frill is its biological intake mode; this does not require a separate spell for each posture.",
+    "capability_bounds": "The downstream use of the intake remains unspecified. Glow is not a calibrated energy gauge.",
+    "approved_behavior": "A small grazing animal settles in a quiet place and spreads a frill around its neck. Fine lines within the frill gradually brighten. After resting, it folds the frill and resumes feeding; the fine glow fades as the collecting arrangement closes.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-001"
+  },
+  {
+    "source_id": "FA-002",
+    "title": "The snail that collects through contact",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_collection"
+    ],
+    "mapping_reason": "Contact-dependent collection is an explicit mode of Genesis Collection: the foot and compatible stone together establish the intake relationship. The stone remains intact.",
+    "capability_bounds": "The approved result does not decide whether tissue, secretion or surface identity establishes compatibility, and does not consume arbitrary matter.",
+    "approved_behavior": "This snail pauses on certain stones and extends a broad, soft foot over their surface. A faint line of Genesis expression forms exactly where the foot meets the stone. It leaves the stone physically intact when it moves on.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-002"
+  },
+  {
+    "source_id": "FA-003",
+    "title": "The fan-gilled swimmer that gathers from passing expression",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_collection"
+    ],
+    "mapping_reason": "The gill fans gather passing compatible expression and pass it inward. This is collection adapted to orientation and surroundings, rather than automatically Drain of another active Shaping.",
+    "capability_bounds": "Moving water is the observed circumstance; its exact causal role remains open.",
+    "approved_behavior": "A small swimmer holds delicate gill fans across a moving current. Pulses of Genesis expression appear along the fans and then pass into its body. In still water it repositions rather than displaying an identical intake pattern everywhere.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-003"
+  },
+  {
+    "source_id": "FA-005",
+    "title": "The insect that gathers expression left on surfaces",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_collection"
+    ],
+    "mapping_reason": "The combs gather compatible residual expression from surfaces after an event. Residual intake is a source mode of Collection, distinct from intercepting a presently active foreign manifold.",
+    "capability_bounds": "Not every Shaping leaves usable residue; the insect neither consumes the whole substrate nor automatically removes an enchantment.",
+    "approved_behavior": "After an active Genesis event has passed, small insects visit the affected surface and run comb-like mouthparts across it. Faint lines appear in their abdomens. The insects ignore many ordinary stains and do not consume the whole underlying object.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-005"
+  },
+  {
+    "source_id": "FA-006",
+    "title": "The burrower that opens its collector in pulses",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_collection"
+    ],
+    "mapping_reason": "Collection depends on a repeating crown-opening sequence. A pulsed biological implementation remains Collection and is not promoted as a separate spell solely for its timing.",
+    "capability_bounds": "The intake pauses when the animal is frightened; no fixed cycle duration or intake rate is assigned.",
+    "approved_behavior": "A burrowing animal exposes a small crown above the soil, opens it briefly, then withdraws it. Its internal glow rises in separate pulses even when the surrounding conditions appear continuous. A frightened animal stops the sequence.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-006"
+  },
+  {
+    "source_id": "FA-007",
+    "title": "The beetle with a reserve abdomen",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_reserve"
+    ],
+    "mapping_reason": "The beetle separates intermittent intake from a retained internal reserve and later use. Collection and Reserve cover the two distinct functional stages.",
+    "capability_bounds": "Brightness does not measure capacity, and an exhausted chamber is not necessarily damaged or destroyed.",
+    "approved_behavior": "A beetle gathers Genesis energy intermittently, then carries a slowly changing pattern in a swollen abdominal chamber. The chamber grows dimmer when a particular bodily expression is active. Resting between those events allows the pattern to rebuild.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-007"
+  },
+  {
+    "source_id": "FA-008",
+    "title": "The long-bodied animal whose channels survive bending",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [
+      "AERA-S-0336"
+    ],
+    "new_operation_keys": [
+      "genesis_routing"
+    ],
+    "mapping_reason": "Routing covers energy moving among alternate living channels while the animal bends. Genesis Morphic supplies the already catalogued identity-preserving geometric-continuity comparison for the active manifestation; the body itself is not magically transformed.",
+    "capability_bounds": "The source does not decide whether alternative paths already exist or are continually realized anew.",
+    "approved_behavior": "Lines of Genesis expression run through a flexible, many-jointed animal. When it coils or folds sharply, the lines continue around its joints instead of disappearing at every bend. Some routes shorten while neighboring routes become more pronounced.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-008"
+  },
+  {
+    "source_id": "FA-009",
+    "title": "The animal that shares intake between several organs",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_routing"
+    ],
+    "mapping_reason": "An intake supply is allocated among different active organs as behavior changes. This is the shared Routing operation, with anatomy providing its available destinations.",
+    "capability_bounds": "No larger supply is created by allocation, and no central mind or controlling organ is presumed.",
+    "approved_behavior": "A small quadruped shows a brighter intake pattern after resting near suitable Genesis expression. Instead of one organ receiving the whole increase, separate lines brighten toward its legs, sensory crest, and belly. Which route receives more changes with its behavior.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-009"
+  },
+  {
+    "source_id": "FA-010",
+    "title": "The animal that buffers sudden intake",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_buffering"
+    ],
+    "mapping_reason": "The chain of chambers spreads an irregular intake event over successive transfers. Buffering is the selected temporal function and is distinct from merely storing more energy.",
+    "capability_bounds": "The animal can reject or retreat from unsuitable intake; the response to overlapping excessive pulses remains unspecified.",
+    "approved_behavior": "When its collecting surface encounters a brief strong expression, a chain of small chambers lights in sequence. The rest of its body responds more gradually. The animal can still retreat if the incoming event is unsuitable or exceeds what it can accommodate.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-010"
+  },
+  {
+    "source_id": "FA-011",
+    "title": "The grazer that closes its intake when it is full",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_intake_regulation"
+    ],
+    "mapping_reason": "The state of the interior closes the collecting ridges and permits them to reopen after use. This feedback between internal condition and intake is distinct from a collector that is merely folded by ordinary movement.",
+    "capability_bounds": "The selected function is regulation; no universal capacity threshold, diagnostic variable or automatic immunity to overload is invented.",
+    "approved_behavior": "A grazer initially opens its collecting ridges widely. As an internal pattern becomes established, the ridges fold and the animal stops gathering even though suitable surroundings remain available. After it uses some of the collected energy, the ridges reopen.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-011"
+  },
+  {
+    "source_id": "FA-012",
+    "title": "Genesis-Reinforced Scales",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_reinforcement"
+    ],
+    "mapping_reason": "Genesis-supported reinforcement increases the structural integrity of existing scales without waiting for impact. This is sustained material reinforcement, distinct from an external Shield and from FA-027 reactive skin.",
+    "capability_bounds": "Detached persistence, vaen status, supply and duration are not assumed.",
+    "approved_behavior": "The organism utilizes Genesis energy to reinforce its natural scales, increasing their structural integrity and resistance to physical damage. Reinforcement does not require an incoming impact to activate it, distinguishing this capability from FA-027 Reactive Skin.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Author revision — reinforcement replaces rejected energy-shedding mechanism",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-012"
+  },
+  {
+    "source_id": "FA-014",
+    "title": "The antenna-bearing browser that finds a favorable direction",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_detection"
+    ],
+    "mapping_reason": "The animal compares responses from two antennae to find a direction suitable for its own collection. Directional comparison is an application of the shared Detection operation.",
+    "capability_bounds": "Favorable conditions for this animal do not establish safety for humans or reveal every property of the field.",
+    "approved_behavior": "A browsing animal holds two branching antennae apart and slowly turns its head. It chooses a direction before its collector opens. The two antennae show different responses until it settles on a position where the responses become more similar.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-014"
+  },
+  {
+    "source_id": "FA-015",
+    "title": "The whiskered animal that feels an approaching boundary",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_detection"
+    ],
+    "mapping_reason": "Extended whiskers detect a nearby transition before the body crosses it. Detection includes spatially distributed sampling of a boundary.",
+    "capability_bounds": "The source does not decide whether the detected transition is field geometry, material difference or their relationship.",
+    "approved_behavior": "Before crossing an abrupt change in local Genesis conditions, a small animal slows and sweeps long whiskers ahead. The whiskers bend or glow along different portions. The animal may choose an easier crossing point only a short distance away.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-015"
+  },
+  {
+    "source_id": "FA-016",
+    "title": "The burrow hunter that recognizes the return of its own pulse",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_pulse_sensing"
+    ],
+    "mapping_reason": "The animal produces a probe and recognizes a related returned disturbance. Active probing with a reference to its own emitted pattern is a distinct function beyond passive ambient Detection.",
+    "capability_bounds": "It is local sensing, not omniscience, perfect mapping or guaranteed penetration through every material.",
+    "approved_behavior": "A burrow hunter briefly expresses a faint pattern from its snout, then pauses. It changes direction when a related disturbance returns through its surroundings. It probes again as it advances, gradually choosing a route through the nearby passage.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-016"
+  },
+  {
+    "source_id": "FA-017",
+    "title": "The eyed animal that separates overlapping expressions",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_detection"
+    ],
+    "mapping_reason": "Different receptive regions discriminate among overlapping Genesis expressions. This is selective Detection rather than a separate spell for every sensed configuration.",
+    "capability_bounds": "The discriminated features remain bounded by the animal's organs; no exhaustive spectral identification is asserted.",
+    "approved_behavior": "An animal looks toward a location where several Genesis expressions overlap and responds differently as it turns specialized portions of its eyes toward the scene. Ordinary visible appearance alone does not account for every change in its behavior.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-017"
+  },
+  {
+    "source_id": "FA-018",
+    "title": "The shell-dweller that senses strain in its own shelter",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_detection"
+    ],
+    "mapping_reason": "Changes in a maintained Genesis relationship reveal strain or developing damage in the animal's shell. This is a local self-monitoring application of Detection.",
+    "capability_bounds": "The operation detects change and can guide behavior; automatic repair is not part of this entry.",
+    "approved_behavior": "A shelled animal responds to a developing crack before the damage becomes obvious from outside. Fine Genesis lines gather around the affected region, and the animal changes its movement or retreats to avoid placing further strain there.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-018"
+  },
+  {
+    "source_id": "FA-019",
+    "title": "The migrant that recognizes a familiar field pattern",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_reference_recognition"
+    ],
+    "mapping_reason": "The sensory system compares a current Genesis arrangement with a biological reference acquired from a familiar setting. Recognition of a stored reference is more specific than merely detecting present expression.",
+    "capability_bounds": "The reference belongs to the organism itself. No other mind is read and no infallible location or identity certification is granted.",
+    "approved_behavior": "A seasonal migrant returns toward a familiar region after spending time elsewhere. Near several apparently similar sites, it pauses and chooses one. A small sensory organ changes expression differently when it encounters the familiar setting.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-019"
+  },
+  {
+    "source_id": "FA-020",
+    "title": "The predator that quiets its own expression while listening",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_luminescence",
+      "genesis_detection"
+    ],
+    "mapping_reason": "The selected observation combines reduced visible self-expression with detection of faint activity. Luminescence in a quieter mode and Detection account for those functions without inventing blanket energetic stealth.",
+    "capability_bounds": "Stillness and reduced glow do not prove suppression of every energetic signature or interference with another being's field access.",
+    "approved_behavior": "Before investigating faint activity, a predator becomes still and reduces its own visible Genesis expression. It resumes ordinary movement after choosing a direction. The pause seems to improve detection of something that was previously difficult to distinguish.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-020"
+  },
+  {
+    "source_id": "FA-021",
+    "title": "The glider that supports a membrane through the field",
+    "approved": true,
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0015"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Genesis Flight is the existing field-interaction support category. This animal expresses only a membrane-assisted glide and turn within that category; ordinary aerodynamic gliding remains part of its motion.",
+    "capability_bounds": "The mapping does not give the glider unlimited hover, full free flight or the whole standard Flight repertoire.",
+    "approved_behavior": "A small gliding animal spreads a broad membrane whose fine Genesis pattern changes during descent. It sustains a shallow glide, then brightens one edge as it turns around a branch. Folded portions become quiet while the open membrane remains active.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-021"
+  },
+  {
+    "source_id": "FA-022",
+    "title": "The climber whose feet establish temporary purchase",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_contact_hold"
+    ],
+    "mapping_reason": "A temporary Genesis-supported relationship makes a foot hold to a compatible surface and then release. A new bounded Contact Hold is recorded because the current bare Genesis Anchor row does not establish physical adhesion as its function.",
+    "capability_bounds": "Contacts remain load- and compatibility-dependent; lifting one foot need not release every other foot.",
+    "approved_behavior": "A climbing animal places its foot on a difficult surface and holds with little visible gripping. When it lifts the foot, the contact releases cleanly. Different toes can establish and release their contact in a sequence as the animal moves.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-022"
+  },
+  {
+    "source_id": "FA-023",
+    "title": "The swimmer that adjusts support inside its body",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_support_regulation"
+    ],
+    "mapping_reason": "A localized internal Genesis expression regulates the swimmer's support and depth as load or conditions change. The selected function is catalogued without prematurely choosing gravity, fluid pressure or a specific internal mechanism.",
+    "capability_bounds": "This does not grant flight, unrestricted gravity control or an arbitrary pressure field.",
+    "approved_behavior": "A swimmer holds a preferred depth while an internal organ subtly changes expression. When it carries extra food or moves into different conditions, the organ responds before the animal changes its overall body shape. The effect is local to its own support.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-023"
+  },
+  {
+    "source_id": "FA-024",
+    "title": "The soft-bodied crawler that stiffens a working limb",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_reinforcement"
+    ],
+    "mapping_reason": "Existing soft tissue receives temporary Genesis-supported firmness in a working limb. This is a localized biological application of material Reinforcement rather than creation of an independent Hard Light object.",
+    "capability_bounds": "Other limbs can remain flexible; the source does not choose direct shape support versus reinforcement of an ordinarily assumed shape.",
+    "approved_behavior": "Most of this crawler remains soft. When it reaches across a gap or pushes against an obstacle, one limb develops a firm Genesis-supported shape and relaxes again afterward. Other limbs may continue ordinary flexible movement at the same time.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-024"
+  },
+  {
+    "source_id": "FA-025",
+    "title": "The burrower that eases the soil immediately around it",
+    "approved": true,
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0039"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Earth Manipulation covers the limited alteration of how nearby workable soil yields. This natural application is explicitly restricted to the immediate passage and compatible ground.",
+    "capability_bounds": "The burrower turns away from dense stone. The exact granular, frictional or supporting mechanism remains open.",
+    "approved_behavior": "A small burrower advances through suitable ground while a narrow zone around its body changes how it yields. The animal leaves an ordinary disturbed passage. At a dense stone it turns, searches along the edge, and resumes where the ground becomes workable.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-025"
+  },
+  {
+    "source_id": "FA-026",
+    "title": "The leaper that redirects its landing through several limbs",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_impact_distribution"
+    ],
+    "mapping_reason": "A short-lived connected Genesis pattern spreads a landing across limbs and torso. This coordinated distribution of physical support is distinct from making one surface stronger or simply intercepting the impact with a Shield.",
+    "capability_bounds": "It does not annihilate momentum, remove all injury risk or replace the need for useful posture and contact.",
+    "approved_behavior": "When a leaping animal lands awkwardly, a brief Genesis pattern moves from the first contacting limb into neighboring limbs and its torso. Its body spreads the landing rather than making one small joint absorb the entire disturbance.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-026"
+  },
+  {
+    "source_id": "FA-027",
+    "title": "The animal whose skin reinforces where it is pressed",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_reactive_reinforcement"
+    ],
+    "mapping_reason": "Skin firms locally at an encountered contact, follows the contact and later softens. Its responsive localization distinguishes it from the sustained reinforcement selected for FA-012.",
+    "capability_bounds": "The response does not itself establish energy absorption or its energy source; the rest of the skin stays flexible.",
+    "approved_behavior": "A flexible-skinned animal develops a firmer patch where something presses or strikes it. The patch follows the contact and gradually softens after the encounter. The rest of the skin remains flexible rather than turning into permanent armor.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-027"
+  },
+  {
+    "source_id": "FA-028",
+    "title": "The animal that changes where surplus heat leaves its body",
+    "approved": true,
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0095"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Thermal Manipulation is the existing category for directing or expressing warmth at a suitable releasing surface. The source is a limited physiological heat-disposal application.",
+    "capability_bounds": "Heat reaches the surroundings. The precise balance of transport, transduction and ordinary bodily cooling remains open.",
+    "approved_behavior": "After vigorous activity, Genesis lines brighten along an animal’s crest or throat folds while other regions settle. The exposed structure releases warmth to the surroundings. The animal opens the folds while resting and closes them as its usual pattern returns.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-028"
+  },
+  {
+    "source_id": "FA-029",
+    "title": "The small animal that shelters itself behind a brief field surface",
+    "approved": true,
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0010"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "The brief target-associated protective surface fits the existing Genesis Shield. The animal's curled posture is its biological implementation and limits the protective geometry.",
+    "capability_bounds": "This remains a short defensive surface, not permanent armor or immunity to all incoming effects.",
+    "approved_behavior": "When startled, an animal curls up and produces a faint surface just beyond its back and shoulders. The surface lasts through a short defensive interval and then disappears. It shifts slightly as the animal settles into a tighter curl.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-029"
+  },
+  {
+    "source_id": "FA-030",
+    "title": "The furred animal that disrupts its own outline",
+    "approved": true,
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0342"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Disguise already covers altered outward appearance without biological or mental alteration. The natural fur application disrupts the visible outline in suitable surroundings; it does not require a new optical identity.",
+    "capability_bounds": "Movement and unsuitable backgrounds reveal it. This is not complete Invisibility and does not assume opposite-surface reproduction as Veiling's mechanism.",
+    "approved_behavior": "At rest among suitable surroundings, an animal’s Genesis-active fur makes its edge difficult to distinguish. Movement or an unsuitable background reveals it more clearly. The effect obscures a boundary rather than producing an independent living duplicate.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-030"
+  },
+  {
+    "source_id": "FA-031",
+    "title": "The animal that leaves a misleading Genesis trace",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_signature_decoy"
+    ],
+    "mapping_reason": "An external deposit presents a limited Genesis feature resembling the animal and can divert a pursuer using that sense. This is a signature decoy rather than the already catalogued visible Afterimage.",
+    "capability_bounds": "Only the carried feature is deceptive; other senses can reveal the animal and the trace is temporary.",
+    "approved_behavior": "A fleeing animal deposits a small secretion that briefly carries an expression similar to one associated with its body. A pursuer relying on that particular sense may investigate the deposit while the animal moves away. Other senses can still reveal the deception.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-031"
+  },
+  {
+    "source_id": "FA-032",
+    "title": "The web-spinner whose strands hold a field arrangement",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_connection"
+    ],
+    "mapping_reason": "The completed web supports a Genesis arrangement dependent on its strands and junctions. Connection records that selected organizational relationship without inventing the web's still-unselected defensive, sensory or offensive purpose.",
+    "capability_bounds": "Cutting a particular connection changes the expression. A loose thread is not assumed to reproduce the intact web's relationship.",
+    "approved_behavior": "An animal spins a physical web. Once several strands meet, a faint Genesis pattern appears across portions of the completed structure. Cutting one particular connection changes the larger expression even though most of the silk remains.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-032"
+  },
+  {
+    "source_id": "FA-033",
+    "title": "The animal that supports a wound while tissue regrows",
+    "approved": true,
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0366"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Restorative Stasis already provides temporary Genesis support across damaged biological structure. Ordinary tissue regrowth continues over time as that support recedes.",
+    "capability_bounds": "This does not additionally select magical Regrowth, instant healing or creation of missing biological matter.",
+    "approved_behavior": "After an ordinary injury, a temporary Genesis pattern spans the damaged region and helps the animal continue limited movement. New tissue develops over time. The temporary support diminishes as the physical wound closes.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-033"
+  },
+  {
+    "source_id": "FA-034",
+    "title": "The spined animal with a localized warning expression",
+    "approved": true,
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0095"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Thermal Manipulation covers the localized warming at spine tips. This approved biological/material realization includes the small contact-triggered warming response of a naturally shed spine after recovery into White.",
+    "capability_bounds": "The limited persistent material behavior does not establish vaen status, unlimited supply or heating of the animal's surrounding tissues.",
+    "approved_behavior": "When crowded, an animal raises a ring of spines. Genesis expression gathers near their tips, making contact uncomfortably warm. The warning remains concentrated at the points while the tissue around their bases stays at its ordinary condition.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-034"
+  },
+  {
+    "source_id": "FA-035",
+    "title": "The forager that marks a temporary route",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_signal",
+      "genesis_pattern_imprint"
+    ],
+    "mapping_reason": "The forager leaves a limited external Genesis signal that persists briefly in a material mark. Signal describes the communication and Pattern Imprint the bounded retained configuration.",
+    "capability_bounds": "The marks do not transmit thoughts, guarantee route safety or establish an omniscient colony.",
+    "approved_behavior": "A foraging animal leaves short-lived Genesis-active marks along a route. Members of its group pause at those marks and choose a direction. As the marks fade or change, old routes stop drawing the same response.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-035"
+  },
+  {
+    "source_id": "FA-036",
+    "title": "The flock that relays an alarm through visible neighbors",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_signal"
+    ],
+    "mapping_reason": "Visible Genesis signals are relayed through neighboring animals' perception and ordinary responses. Signal supplies the magical expression; the relay does not require a universal instantaneous network.",
+    "capability_bounds": "Obstacles, missing members and delays can interrupt the alarm. The transmitted detail is not assumed to include an exact threat identity or location.",
+    "approved_behavior": "One animal notices a threat and changes a Genesis pattern on its flank. Nearby animals that perceive the signal make their own response, which may reach farther members. Obstacles and scattered individuals interrupt or delay the spreading alarm.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-036"
+  },
+  {
+    "source_id": "FA-037",
+    "title": "The shoal that forms a shared sheltering expression",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [
+      "AERA-S-0009"
+    ],
+    "new_operation_keys": [
+      "genesis_collective"
+    ],
+    "mapping_reason": "Genesis Dome supplies the sheltered-region output, while coordinated independent contributors provide the new collective organization. This preserves an animal collective without renaming it a Botanical Aegis Garden.",
+    "capability_bounds": "The sheltered region depends on positions, orientation and participating members; no member gains the entire group output alone.",
+    "approved_behavior": "A group of small swimmers gathers into a particular arrangement around its young. Each animal contributes a modest expression. Only the coordinated group produces a useful sheltered region, and gaps or poorly placed members alter that protection.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-037"
+  },
+  {
+    "source_id": "FA-038",
+    "title": "The paired animals whose patterns remain related",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_connection"
+    ],
+    "mapping_reason": "The approved paired-pattern correspondence belongs to a bounded Genesis relationship. Connection is used as the working organizational category without claiming that the correspondence already proves communication or a direct causal link.",
+    "capability_bounds": "Distance, message capacity and direction are unselected. Common environmental response remains a possible mechanism.",
+    "approved_behavior": "Two animals that developed together show a repeatable relationship between small Genesis markings. A change in one may correspond to a limited change in the other under particular conditions. The observation does not automatically reveal messages, distance, or direction.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-038"
+  },
+  {
+    "source_id": "FA-039",
+    "title": "The nest colony that directs attention to one place",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [
+      "AERA-S-0001"
+    ],
+    "new_operation_keys": [
+      "genesis_collective"
+    ],
+    "mapping_reason": "Genesis Burst supplies the brief pressure-like pulse at the nest entrance. Collective coordination supplies the common location and synchronized contribution of nearby animals.",
+    "capability_bounds": "The effect is local and modest; distant members remain uninvolved and do not automatically know about the intruder.",
+    "approved_behavior": "Several small colony animals stop what they are doing and orient toward the same disturbance. Their separate sensory crests contribute to a brief pressure-like Genesis pulse at the nest entrance, startling a nearby intruder. Distant members continue their ordinary activity.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-039"
+  },
+  {
+    "source_id": "FA-040",
+    "title": "The egg whose shell gathers for development",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_collection"
+    ],
+    "mapping_reason": "The shell provides an external collecting or organizing interface for a developing organism. This is a developmental application of Collection, not a separate invented gestation spell.",
+    "capability_bounds": "The source does not settle whether the interaction supplements energy or supplies a condition essential to this species.",
+    "approved_behavior": "An egg displays a subtle Genesis pattern across its shell. The pattern changes as the embryo develops, even when no parent is directly supplying an active expression. Development slows or changes if the egg is moved into unsuitable surroundings.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-040"
+  },
+  {
+    "source_id": "FA-041",
+    "title": "The animal that keeps a capability through metamorphosis",
+    "approved": true,
+    "decision": "biological_process",
+    "target_existing_ids": [],
+    "new_operation_keys": [],
+    "mapping_reason": "This approved trait is biological metamorphosis with persistence or re-establishment of a related Genesis capability across developmental stages. It does not describe an additional operation that transforms another target or instantaneously changes a body plan.",
+    "capability_bounds": "Retain the trait and the inactive intermediate stage in the organism catalogue. Do not invent magical metamorphosis, copy an unknown juvenile ability or label the trait unapproved.",
+    "approved_behavior": "A juvenile animal expresses a small Genesis capability through one body plan. During metamorphosis, that visible arrangement disappears. The adult later expresses a related capability through different organs, with an intermediate stage in which the function is reduced or absent.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-041"
+  },
+  {
+    "source_id": "FA-042",
+    "title": "The parent that supplies a brood through separate contacts",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_connection"
+    ],
+    "mapping_reason": "A parent establishes several separable Genesis contacts whose states vary with their recipients. Connection covers the approved independent interfaces without deciding what each contact transfers.",
+    "capability_bounds": "Usable energy, stabilization and developmental pattern are alternative proposed contributions; none is silently selected as the sole mechanism.",
+    "approved_behavior": "A parent settles over a clutch and establishes small Genesis contacts with several young. Individual contacts brighten differently as the young develop. One offspring can detach without every other connection failing.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-042"
+  },
+  {
+    "source_id": "FA-043",
+    "title": "The dormant animal that keeps only a minimal Genesis pattern",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_pattern_imprint"
+    ],
+    "mapping_reason": "A bounded minimal operative Genesis configuration remains through dormancy. Pattern Imprint is used in the shared sense of preserving a configuration in biological material, while ordinary biological reawakening expands activity again.",
+    "capability_bounds": "The retained pattern remains active; it is not automatically a stored energy reserve, a complete executable program, suspended time or resurrection.",
+    "approved_behavior": "During an inactive season, an animal curls into a compact form and loses most visible expression. A small persistent pattern remains deep in its body. When suitable conditions return, activity spreads outward from that region in a consistent sequence.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-043"
+  },
+  {
+    "source_id": "FA-044",
+    "title": "The growing animal that adjusts a geometry to its changing size",
+    "approved": true,
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0336"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Genesis Morphic already covers a functioning Genesis arrangement changing geometry while its operative identity persists. The natural case is developmental adjustment of the expression as the animal grows, not magical growth of the animal itself.",
+    "capability_bounds": "The geometry need not scale uniformly. No new capability or simple proportional improvement is assumed at every increase in size.",
+    "approved_behavior": "As an animal grows, its characteristic Genesis expression remains functional but does not simply enlarge in every direction. Some branches divide, some connections shift, and new portions become active only after particular bodily changes.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-044"
+  },
+  {
+    "source_id": "FA-045",
+    "title": "The animal whose collector depends on a resident partner",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_connection"
+    ],
+    "mapping_reason": "The host and resident partner together establish a collector. Collection covers intake and Connection the required relationship between living contributors.",
+    "capability_bounds": "An isolated host or isolated partner is not guaranteed to reproduce the complete capability; species exclusivity is unselected.",
+    "approved_behavior": "An animal carries a small living colony in a protected chamber or on a specialized body surface. Its characteristic Genesis collection weakens when that partner is absent and returns when a compatible partnership is established again.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-045"
+  },
+  {
+    "source_id": "FA-046",
+    "title": "The pollinator that carries a temporary Genesis connection",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_connection",
+      "genesis_pattern_imprint"
+    ],
+    "mapping_reason": "The pollinator temporarily carries a limited Genesis relation or pattern between compatible living sites. Connection and Pattern Imprint cover its persistence through separated contacts without claiming a large energy reserve.",
+    "capability_bounds": "The ecological purpose remains unselected, and the carried configuration is not the flower's entire capability.",
+    "approved_behavior": "A pollinating animal visits a Genesis-active flower and departs carrying a faint pattern on a specialized body region. At a compatible next flower, the pattern changes or passes into a new interaction. Visiting ordinary flowers need not produce the same event.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-046"
+  },
+  {
+    "source_id": "FA-047",
+    "title": "The gardener that maintains a useful living arrangement",
+    "approved": true,
+    "decision": "biological_process",
+    "target_existing_ids": [],
+    "new_operation_keys": [],
+    "mapping_reason": "The approved activity is ordinary physical tending that maintains the geometry and conditions of Genesis-active growth. The animal's pruning, debris-moving and gap-preserving actions are not themselves a newly specified Shaping.",
+    "capability_bounds": "The maintained plant expression remains part of the approved ecology. This does not grant Nyx's flower manifestation, plant creation or conscious understanding of sigils.",
+    "approved_behavior": "A small animal tends a patch of Genesis-active growth by moving debris, pruning some parts, and leaving particular openings. The patch expresses differently after neglect. The animal benefits from that maintained expression without necessarily understanding its geometry.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-047"
+  },
+  {
+    "source_id": "FA-048",
+    "title": "The decomposer that loosens an expression as matter breaks down",
+    "approved": true,
+    "decision": "biological_process",
+    "target_existing_ids": [],
+    "new_operation_keys": [],
+    "mapping_reason": "The approved activity is biological decomposition that changes the material supporting Genesis expression. The source describes successive revealed, lost or released relationships as the material decays, not an additional active field-dismantling operation by the animal.",
+    "capability_bounds": "Preserve the decomposer and the accepted material-response phenomenon in the biology register. Do not infer universal Binding destruction, harvesting from every corpse or automatic vaen production.",
+    "approved_behavior": "A small decomposer works through dead Genesis-active material. Different stages of decay show different remaining expressions. The organism’s activity may reveal or release a temporary interaction that was inaccessible while the original tissue remained intact.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-048"
+  },
+  {
+    "source_id": "FA-049",
+    "title": "The molting animal that leaves an expressive cast",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_signal",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "The retained cast converts a pressure event into a localized traveling luminous response. Signal and Luminescence cover that repeatable material expression, including its approved persistence after recovery into White.",
+    "capability_bounds": "The cast remains a material implementation with unknown supply and duration. It does not prove stored energy, detached consciousness or a new species of summon.",
+    "approved_behavior": "After molting, an animal leaves a cast with fine Genesis lines across its surface. Pressing one part of the empty cast makes a line brighten toward a nearby junction. In this candidate, that modest pressure response survives transport into White and can be examined after the animal has gone.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-049"
+  },
+  {
+    "source_id": "FA-050",
+    "title": "The animal whose secreted shelter matures after placement",
+    "approved": true,
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0026"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Water Field supplies the working classification of a maintained moisture-regulating region. The secretion, layering and intact junctions form its natural material interface, which remains functional in White with suitable moisture.",
+    "capability_bounds": "This is regulation of available water, not creation of water or an ability assigned to disconnected scraped material. The exact transfer mechanism remains open.",
+    "approved_behavior": "An animal lays down a secretion to build a shelter. Newly placed material is soft and faintly expressive. After several layers are joined, the interior stays damp while exposed surfaces outside the shelter dry. Opening a break through certain junctions interrupts that regulation.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-050"
+  },
+  {
+    "source_id": "FA-051",
+    "title": "The parasite that diverts a small share of its host’s expression",
+    "approved": true,
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "new_operation_keys": [
+      "genesis_siphon"
+    ],
+    "mapping_reason": "An attached parasite diverts a limited share of a host-maintained Genesis expression. Siphon is distinct from the existing Drain entry's extraction from passing active manifolds and from ordinary biological life-drain.",
+    "capability_bounds": "Compatible attachment is required. The source does not settle diversion of routed energy versus recruitment of the host geometry into altered collection.",
+    "approved_behavior": "A small external parasite attaches near one of a host animal’s active Genesis structures. The parasite gradually develops a related internal pattern while the host’s expression becomes weaker or less regular. Removing the parasite lets the host’s usual pattern recover if no lasting injury remains.",
+    "approval_authority": "Author approved capability; proposed mechanisms remain open",
+    "legacy_status": "Workshop candidate",
+    "classification_status": "Working functional reconciliation; approved capability retained",
+    "source_path": "Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-051"
+  }
+]

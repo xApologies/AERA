@@ -1,0 +1,1591 @@
+{
+  "archive_filename": "AERA_Black_Realm_Compendium_r09.zip",
+  "archive_sha256": "3f4d659995fcd1bd563412f06c0fdfe2ef8266d60e2d1631585ac0bc905012de",
+  "archive_size_bytes": 3288275,
+  "zip_crc_passed": true,
+  "member_count": 226,
+  "members": [
+    {
+      "package_path": "AUTHOR_DECISIONS_r09.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md",
+      "sha256": "09a5e7875a06312537bd761510e3a4c4033b88f31a7a5ddc6507136837fed9d8",
+      "size_bytes": 7794,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "BIOLOGICAL_CAPABILITY_CROSSWALK.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/BIOLOGICAL_CAPABILITY_CROSSWALK.md",
+      "sha256": "d9303aada3bf0ff8bf1256f7eabad94d55b085d8d8a95b229e115948acfb6186",
+      "size_bytes": 95042,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Baseline_r08/AUTHOR_DECISIONS_r08.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/AUTHOR_DECISIONS_r08.md",
+      "sha256": "51d1a2c51f5d8e4d2919462f3419603148185b35b147ba5d6a4b07a30e1ca63a",
+      "size_bytes": 10691,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/BASIN_ASSIGNMENT_METHOD.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/BASIN_ASSIGNMENT_METHOD.md",
+      "sha256": "5b0ae9847512ba7a24ae55b9b7ba1b8255ec6e285969e4c467ac9d7bce14d95d",
+      "size_bytes": 7943,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/AUTHOR_DECISIONS_r07.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/AUTHOR_DECISIONS_r07.md",
+      "sha256": "f4df8c3fc8df4b2fe64a55eb06a44eeceed746d94c0ea85dfb97da95ee6cc88f",
+      "size_bytes": 2851,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/AUTHOR_DECISIONS_r06.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/AUTHOR_DECISIONS_r06.md",
+      "sha256": "7aa0b3d5ad05aef95b9b9acb08137671309d73bc0f2edb9f25eaba1686cbdacd",
+      "size_bytes": 2560,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/AERA_Black_Realm_Framework_r05.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/AERA_Black_Realm_Framework_r05.md",
+      "sha256": "e714d33b647ea41313d2eaa9502b863fe5973c3237bd06a3a0b6bdc128111307",
+      "size_bytes": 29642,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/AERA_Magical_Effects_Compendium_r05.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/AERA_Magical_Effects_Compendium_r05.md",
+      "sha256": "82ccdf233b8fa6885efe6a244127350ffb7226b5d16946c859ecd00f18d6bd82",
+      "size_bytes": 166030,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/AUTHOR_DECISIONS.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/AUTHOR_DECISIONS.md",
+      "sha256": "91fb01effca88c81b378fa574ca1ff04f070d52ff4d8e6008dd88415d163e88c",
+      "size_bytes": 634,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r02.zip",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r02.zip",
+      "sha256": "620725bcf1bf57e81f7082a083e318f2a9f9c4dd14e94c71be41b91dca845b72",
+      "size_bytes": 505783,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip",
+      "sha256": "bb93253fc2fa8c9c5e91f4d062d6ad65c1b986d11c930ee159f26c7e853603a3",
+      "size_bytes": 912968,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Archive/AERA_Magical_Effects_Compendium_r01.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/AERA_Magical_Effects_Compendium_r01.md",
+      "sha256": "70ec8e9a430c9848c710c5e089eb1d82a71a8768dba99b684ada23cefbba90d2",
+      "size_bytes": 11671,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Archive/MASTER_2.pdf",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/MASTER_2.pdf",
+      "sha256": "beaf68d1fc739b9129b3bce853d8d0aa76824e1d75fd1053534f753372d87275",
+      "size_bytes": 306762,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Archive/README.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/README.md",
+      "sha256": "16780b59d46e075c2ab686e555bc451656ea5f36b735a7b61c45439c328014f1",
+      "size_bytes": 688,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.csv",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.csv",
+      "sha256": "bb4fe35599b41621ce212bf6d16125114545caeb2bd72b9578721f2702ddb791",
+      "size_bytes": 43838,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json",
+      "sha256": "dbc08e18e038f47dd0e13b071fdf4810b4a1d31550304fa9dbb573f0724a4b14",
+      "size_bytes": 108555,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json",
+      "sha256": "7aee7b50bcf6d1ee407e8d5db476afdedea2115a058ea495e54b645724fb6ada",
+      "size_bytes": 144840,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Index_r05.csv",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Organism_Index_r05.csv",
+      "sha256": "e0973d51df6447b50c76918232f24599c1552710020959b50136cf9d5c913d52",
+      "size_bytes": 125800,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Executable.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Executable.md",
+      "sha256": "951945f9f66ab502f9ec8960d37b81a21a3889867ca9ca03f90bbdfdb4103405",
+      "size_bytes": 790,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Magical_Identities_r05.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Magical_Identities_r05.md",
+      "sha256": "ea31c4ce0dc993fc12eb893014cce6832ec20416c86c46bb71427374e1bac09a",
+      "size_bytes": 28507,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Manifest_r05.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Manifest_r05.json",
+      "sha256": "0c6fb1e4a06409ed869cad9fe69242dccd67030c2d83a1a848e24c71abd07e94",
+      "size_bytes": 2749,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/README.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/README.md",
+      "sha256": "34b13532ce9463aaf0a57cb2b52d7f2ff8f08fac9e0ebfe77a92bcb86307a76c",
+      "size_bytes": 422,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/ALCHEMY_VAEN.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/ALCHEMY_VAEN.md",
+      "sha256": "1b8f4cec0a569309cbe012bd60257bf998fc8bf204e2606914b0a096cd40ec99",
+      "size_bytes": 7779,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/CHROMATIC_EXISTENCE.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/CHROMATIC_EXISTENCE.md",
+      "sha256": "17dc8ff5acc7a218601dd1cf0a99a99a74a661405356a1779336e6dffbfd1639",
+      "size_bytes": 3624,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/DUNGEONS.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/DUNGEONS.md",
+      "sha256": "f7cb7bd2a09ba38ec92c26ce0374ed0849eb6ba8eaecab7928cb79d2e105bf3f",
+      "size_bytes": 5792,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_CONFIGURATIONS.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_CONFIGURATIONS.md",
+      "sha256": "4f015ae309fb7a2ce24e519244df5b68b89a85490b6d36fc1e40112e237ce24c",
+      "size_bytes": 2309,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_ENERGY_SOURCES.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_ENERGY_SOURCES.md",
+      "sha256": "5517b9c4a94dd02c80f2630b23e6048a8c1d23670dbd771ed72b2d5227606c6d",
+      "size_bytes": 2045,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/GENESIS_BIOLOGY.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/GENESIS_BIOLOGY.md",
+      "sha256": "190e9dae513d8f9491385287c3bec6b689d46254738969dc75453751c122cbdf",
+      "size_bytes": 8287,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/NATIVE_TRANSDUCTION_ASSIGNMENTS.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/NATIVE_TRANSDUCTION_ASSIGNMENTS.md",
+      "sha256": "e704097f7cad04a9045925dcb237ddc52655d4731818ad8b3fe9a50d431799cd",
+      "size_bytes": 4226,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/SPRITES.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/SPRITES.md",
+      "sha256": "03d769b15f7327709cb46e1c779d7218989c93a1bd7bc5c13645b1d2c66798ca",
+      "size_bytes": 3577,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/MK163/GREEN_FAUNA_REGISTER.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/MK163/GREEN_FAUNA_REGISTER.md",
+      "sha256": "d4fc4e7a134a587d55bf78c7a39c5ead450d715f5272382a6e4770d54541b604",
+      "size_bytes": 3338,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/MK163/GREEN_FLORA_REGISTER.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/MK163/GREEN_FLORA_REGISTER.md",
+      "sha256": "921db16a71521c547eab9776dbed3ea0cb714c61b9131647c21aa4a78e113377",
+      "size_bytes": 4113,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/MK163/NYX.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/MK163/NYX.md",
+      "sha256": "b59c9c548157ee2d1925443e91e31d49f522fc0d06664a0ebadf82b631b66f1b",
+      "size_bytes": 19520,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Data/Resolution_and_Modifiers_r06.csv",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Data/Resolution_and_Modifiers_r06.csv",
+      "sha256": "292ead84a6bafd1d50430eabdd384149c1a8cbdc211789836d806445f53b6630",
+      "size_bytes": 9492,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Data/Resolution_and_Modifiers_r06.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Data/Resolution_and_Modifiers_r06.json",
+      "sha256": "a34b4b357a0d26f9e5f46bb82de76da59d685fbf1d678cfbf3db3dbb6e79b828",
+      "size_bytes": 16556,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Executable.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Executable.md",
+      "sha256": "a08e8512e86be14db6e9ebb81453b8836035ad976df963db733c844ee4350884",
+      "size_bytes": 1408,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Magical_Identity_Candidate_Index.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md",
+      "sha256": "84b728b08724e5cd587d9dbb7c62580fb657e7dd682a76e425dba4cf6a1dc0c4",
+      "size_bytes": 2241,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Manifest_r06.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Manifest_r06.json",
+      "sha256": "8249272f1255250c207e2371688b5a0695a6fce4b0529ebb3349d192fe2ef2c1",
+      "size_bytes": 3895,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/README.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/README.md",
+      "sha256": "2ae0074236b54660f1a026446802630128c46511188ae529a9c0f6293edeaae8",
+      "size_bytes": 397,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Baseline_r06/Resolution_and_Modifiers_r06.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md",
+      "sha256": "b50a647e3135cef5040f804223820f776a5dd35b9082a4d3af5f788107f6125e",
+      "size_bytes": 11117,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.csv",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Data/Working_Register_r07.csv",
+      "sha256": "167914c4e6e0147280d1d7a41f1ca3f4c600140c801118e451ad6b21831b6b5f",
+      "size_bytes": 14265,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Data/Working_Register_r07.json",
+      "sha256": "00110d389d6bdfdbf136a62603efc034da7d0294f27d1a4c0814bcd0bb22f34e",
+      "size_bytes": 24133,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Executable.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Executable.md",
+      "sha256": "1e79e395c10206317a3a71f14d0bd927097f15a8dd7469252e00f62ce3158263",
+      "size_bytes": 2979,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/MANIFEST.json",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/MANIFEST.json",
+      "sha256": "0ff037fe252224359d8b29b8cdbafe5d88276c48335c8e2613b76043b6d03a3f",
+      "size_bytes": 5126,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Mathematical_and_Narrative_Provenance.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Mathematical_and_Narrative_Provenance.md",
+      "sha256": "8676de0361383fe63904374fe2410ce791c0e9979812586b2fbdc80e302535ea",
+      "size_bytes": 1664,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/README.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/README.md",
+      "sha256": "1065c8e471147dd5b09eb7e09d2bd0bd77b3fcc94e6da34d0a9b03a4bf75c181",
+      "size_bytes": 242,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Baseline_r07/Working_Register_r07.md",
+      "repository_path": "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md",
+      "sha256": "c8c5c557c847dfe21e267089dc1b1dd0ae8956f74f34dc6fa5e977d74f9da748",
+      "size_bytes": 16502,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/CHANGELOG_r08.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/CHANGELOG_r08.md",
+      "sha256": "e70c2e174baae9da97ce10197d1527a847c503f578bfae987a620e5f49a813c1",
+      "size_bytes": 1202,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Codex_Prompt.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Codex_Prompt.md",
+      "sha256": "12d289adeeddae94e66980ebb3f35e7e275236c2c1605fdbd64e0e6067eaa1e9",
+      "size_bytes": 931,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Baseline_r07_Member_Inventory.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Baseline_r07_Member_Inventory.json",
+      "sha256": "b30cf1836bd2fdfb4673f42d655e690fad5d5ac220b57d45800bddb3110591e4",
+      "size_bytes": 13916,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Basin_Assignments_r08.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Basin_Assignments_r08.json",
+      "sha256": "d3990347c43c85cd7f24dbd233b03c9b2bffbc9dd338c292f497364ffa8e85ad",
+      "size_bytes": 67947,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/CATALOGUE_COUNTS_r08.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/CATALOGUE_COUNTS_r08.json",
+      "sha256": "19784f5da093a63d48b60956c786be87326ecef32712cbfe53920a16eabdc6a3",
+      "size_bytes": 1199,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Master_Catalogue_Additions_r08.csv",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Master_Catalogue_Additions_r08.csv",
+      "sha256": "8832aaad5c9ab42fea4c2e174a4e5b024c28dc306ab2481a591e3bb5fba198b2",
+      "size_bytes": 16676,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Name_Aliases_and_Applications_r08.csv",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Name_Aliases_and_Applications_r08.csv",
+      "sha256": "0a0c77c6e4320b73722a4df173e70517f1fd28286298d64190fd87d8dca2c28c",
+      "size_bytes": 1082,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Protected_Basin_Reference_Strings.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Protected_Basin_Reference_Strings.json",
+      "sha256": "273f9ad328dede2368b687c0e78c1e864c1095eac9391200033feb3769a7b348",
+      "size_bytes": 510,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Ranked_Shapings_r08.csv",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Ranked_Shapings_r08.csv",
+      "sha256": "945f605d7e6e471efb4600a1110599785dd1ea61f3d564c874877cd227bd59b4",
+      "size_bytes": 29913,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Ranked_Shapings_r08.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Ranked_Shapings_r08.json",
+      "sha256": "eafee0b995eaf4657e2d7eaf99cf034782c575c78a95d8aea3ffe8f7f479d9f0",
+      "size_bytes": 107016,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Repository_Source_Inventory.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Repository_Source_Inventory.json",
+      "sha256": "cc26e46253a9552a56a211ff105e4dfe398e04edefd5d092780831458cc1d7cc",
+      "size_bytes": 7883,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Resolution_Architecture_Progressions_r08.csv",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Resolution_Architecture_Progressions_r08.csv",
+      "sha256": "e9e9afc63fa6005a278125671584e25dc2a1959c88a84693d933d83629608479",
+      "size_bytes": 12439,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Resolution_Architecture_Progressions_r08.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Resolution_Architecture_Progressions_r08.json",
+      "sha256": "80448e4e106d1340f4cf151a38069430a1d136d2ca44d66816511cf2430eb229",
+      "size_bytes": 8524,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/SHAPINGS_MASTER_preview.csv",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/SHAPINGS_MASTER_preview.csv",
+      "sha256": "6db68d9baa09d76c614acfe304e85fa9ff5be770b2ed3a852bb0eb83418eae0c",
+      "size_bytes": 65360,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Source_Dispositions_r08.csv",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Source_Dispositions_r08.csv",
+      "sha256": "88c35fa8f3bbef0c353f5bdf996043b05cf31526b7f777498c0068ec6f562d57",
+      "size_bytes": 31937,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Source_Dispositions_r08.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Source_Dispositions_r08.json",
+      "sha256": "fa1b30b7fa8cb2373d2f1c1b28257575bd769124a5094c130f16d748132df778",
+      "size_bytes": 121814,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Data/Source_to_Master_Crosswalk_r08.csv",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Data/Source_to_Master_Crosswalk_r08.csv",
+      "sha256": "8b968bcf40dff6690062927b842618545555814ef3c3fc10ae1d3de50836211d",
+      "size_bytes": 5956,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Executable.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Executable.md",
+      "sha256": "f3ef6d02eff86d095aa313c965d63ed938a040669bdab773ee5b04dbefdcfe71",
+      "size_bytes": 12722,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/MANIFEST.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/MANIFEST.json",
+      "sha256": "623a339a32248c1d58c7d1f40cccd54eec2e16fdc1600c3f53ad2755c250b2fe",
+      "size_bytes": 17298,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Post_r07_Candidate_Queue.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Post_r07_Candidate_Queue.md",
+      "sha256": "5dce5ccba221842746104eb1c1e3a7a5b192c66f09c4c623eacf925ba14f80c7",
+      "size_bytes": 743,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/RANKED_SHAPINGS_r08.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/RANKED_SHAPINGS_r08.md",
+      "sha256": "034dd00121555275adf43d0c02d3a9be74b9a5b9c57558c4bee2594378c1936c",
+      "size_bytes": 54148,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/README.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/README.md",
+      "sha256": "4e7a11d249d19da38ae3fc212714300b1d0ff0104287b3feecb89f23aec6dc81",
+      "size_bytes": 3430,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/RESOLUTION_ARCHITECTURES_AND_RANKS.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/RESOLUTION_ARCHITECTURES_AND_RANKS.md",
+      "sha256": "0a349109840d12f0cef5a3641f955cc2619c6f07a98f50f75cb313a81abe7346",
+      "size_bytes": 19986,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Repository_Integration_Map.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Repository_Integration_Map.md",
+      "sha256": "bf14ebc69de80aa569d3312195f553bb08193820f937f61d8f389ea37ae17abc",
+      "size_bytes": 5098,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/SOURCE_REGISTER.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/SOURCE_REGISTER.md",
+      "sha256": "650118fa13cd101a585c1a764e5c236939d0da1313b9b3f611810161b9fecc57",
+      "size_bytes": 3645,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Dispositions_r08.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Dispositions_r08.md",
+      "sha256": "67bfb0f9e0efc70ca161a603fc45b188445036043a8e85266101f0b319ededf2",
+      "size_bytes": 27984,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/AGENTS.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/AGENTS.md",
+      "sha256": "5de09f454d4cf55a82e3f96b9f59468d7ab3791d27c27a6ba36090ba43689dd4",
+      "size_bytes": 3177,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/CONSTITUTION.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/CONSTITUTION.md",
+      "sha256": "72307e772b1898ac0138bb4e348eb03e7682754829c528b889a22cbac6f0495c",
+      "size_bytes": 13445,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/FRAMEWORK_INDEX.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/FRAMEWORK_INDEX.md",
+      "sha256": "9df2b5ff7e9f56ca6a4d509f11d158399755a573e8002544935c005fe644249d",
+      "size_bytes": 11120,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/HEAD.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/HEAD.json",
+      "sha256": "16810a4c351c253225f8654e1c509e2ec5a34e8329c7e58e4756dc9685aae00c",
+      "size_bytes": 365,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L0/CHROMATIC_EXISTENCE.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L0/CHROMATIC_EXISTENCE.md",
+      "sha256": "17dc8ff5acc7a218601dd1cf0a99a99a74a661405356a1779336e6dffbfd1639",
+      "size_bytes": 3624,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/GENESIS_ACCESS.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/GENESIS_ACCESS.md",
+      "sha256": "5ecf2f7d0e14f62a286ee59e1bdaaa50e78672dc8c0afa55a8886df63568a16a",
+      "size_bytes": 5039,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/OPERATIONS.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/OPERATIONS.md",
+      "sha256": "54e6e1fe6ffc9d80dfd7adbc1fb5e0c4701268cb109ebd56aedcc2877379e865",
+      "size_bytes": 4518,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/RESOLUTION.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/RESOLUTION.md",
+      "sha256": "f2aba17039c165df75f84dfb015cb04c6f60e4fd20849af192ca8e046d948549",
+      "size_bytes": 8479,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "sha256": "04b426716324209c8f3a9492b1da1c536e3a8032717a5eb3ec785e4c61b7ce73",
+      "size_bytes": 5012,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "sha256": "f2ff483d50c2fc0b32dd25bc673acc5d4d03a329c24976338450d63c0a580358",
+      "size_bytes": 9300,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "sha256": "544b0b14ddfbbdafb51fc563635fe58b27c77d0f88a6c3b29387aec26cde20d3",
+      "size_bytes": 2919,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MANIFOLD_INTERFERENCE.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MANIFOLD_INTERFERENCE.md",
+      "sha256": "d15c928da585ecfcb718de6dbac131313dd9884b83e9dfcad45117ee91648d14",
+      "size_bytes": 4166,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "sha256": "02497b20fc1b5a31088bca53e0cfd96cfe2497da90420699603e795268ca1ed1",
+      "size_bytes": 3430,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "sha256": "208aa5f4a76061e21f5e6fcb7355e49a8691d4992f34866704009f6a30a3c753",
+      "size_bytes": 25491,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "sha256": "4a1ed266078ca8e5fbaedaa68e6fdea7849bd266f9d528dd3cf26f4d7e40ef9b",
+      "size_bytes": 183570,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+      "size_bytes": 48778,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/TERMINOLOGY.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/TERMINOLOGY.md",
+      "sha256": "285a9d23da2839b6d34b232dd65061cc538e6a190a983183f736886bce19eed5",
+      "size_bytes": 1928,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/README.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/README.md",
+      "sha256": "e1a95bf10587ca9c8b1189a4871a0cb3461be924695d70441fa7016c053d5283",
+      "size_bytes": 9612,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/Source_Snapshots/AERA/provenance/DECISION_LEDGER.md",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/provenance/DECISION_LEDGER.md",
+      "sha256": "cc9b24442fbd70fb13cd90d426552c406ebf929a47001afac4848c5993e049d6",
+      "size_bytes": 13311,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/VALIDATION.json",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/VALIDATION.json",
+      "sha256": "eba547a4e53d7c699417e5281bfa82d1f17795b28298a6b8dd61a966caa6647a",
+      "size_bytes": 428,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "Baseline_r08/validate_package.py",
+      "repository_path": "provenance/black-realm-compendium-r08/sources/validate_package.py",
+      "sha256": "fcc16f0eafd3d6fd9610b68c59084baf5d375b935e0cee2f742a6baea6a4cd85",
+      "size_bytes": 12079,
+      "preservation": "reuse_exact_accumulated_r08_source"
+    },
+    {
+      "package_path": "CHANGELOG.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/CHANGELOG.md",
+      "sha256": "d3462985fbaa63a762677ee5ee43a9a5f89e8418113dfd3e77a3f866d8e2321f",
+      "size_bytes": 795,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "COMPLETENESS_REPORT.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/COMPLETENESS_REPORT.md",
+      "sha256": "d81ce83213018dff7e7166613e0756fdfe271af1ec8c8514230b235baef2e64a",
+      "size_bytes": 6180,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Codex_Prompt.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Codex_Prompt.md",
+      "sha256": "ae05317534b4b40fdfcff2ee5b4a9f9a3d4a6901bece3c8b834c2fe328d22b8c",
+      "size_bytes": 883,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Audit_Input_fauna_operations.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Audit_Input_fauna_operations.json",
+      "sha256": "8105a38a9976eb56288d951601a157c93ca00cfba46d3cd4c1244e722ae337c8",
+      "size_bytes": 18267,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Audit_Input_fauna_reconciliation.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Audit_Input_fauna_reconciliation.json",
+      "sha256": "4386febd868abfc83f0af6097cf0b83be42d59cf4666a84a111beb3baf7395c0",
+      "size_bytes": 61013,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Audit_Input_flora_operations.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Audit_Input_flora_operations.json",
+      "sha256": "7df6d4e6c6b0e52add69dd4aa9613651b4cd06e672cb2e27943522a3c0ecc14a",
+      "size_bytes": 45659,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Audit_Input_flora_reconciliation.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Audit_Input_flora_reconciliation.json",
+      "sha256": "e6204adbb4c69bfc1c407ccc08d9fd14df53cadfa9d1e24a353dcf062af1e27f",
+      "size_bytes": 77724,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Audit_Input_named_operations.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Audit_Input_named_operations.json",
+      "sha256": "2aefb5ca035094b59308be92233f9eddd38eecc6423176cc1984d52fb0ce5f9c",
+      "size_bytes": 76707,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Audit_Input_named_reconciliation.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Audit_Input_named_reconciliation.json",
+      "sha256": "035fa4abc54d41c3130153898aacc67447a52969a7a279537806910e1a88d27d",
+      "size_bytes": 60761,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Baseline_r08_Inventory.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Baseline_r08_Inventory.json",
+      "sha256": "12ba9f48852dc6e1be2c7d93e2e0b757f5ae71080e638b1e08b123a541286c80",
+      "size_bytes": 16984,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Biological_Capability_Crosswalk_r09.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Biological_Capability_Crosswalk_r09.json",
+      "sha256": "19cb465b0577d496245108345d19c5afb26d5a4d252c0c5fd747a1a6321138c5",
+      "size_bytes": 172054,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Data/CATALOGUE_COUNTS_r09.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/CATALOGUE_COUNTS_r09.json",
+      "sha256": "55a9b15de9518195834dc4d139e02b4349214810749c4a217f6c141cdb61408d",
+      "size_bytes": 2109,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/INTEGRATION_VALIDATION.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/INTEGRATION_VALIDATION.json",
+      "sha256": "28fa6deb6840547bc20f8ed0bf74fde08c610a10d1229eaffdaaa28857d79eef",
+      "size_bytes": 2151,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Master_Catalogue_Additions_r09.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Master_Catalogue_Additions_r09.csv",
+      "sha256": "3481b6a398c02ebde84e02c06227806af1d08638397c408990c01b8e78006995",
+      "size_bytes": 29800,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Data/Named_Source_Reconciliation_r09.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Named_Source_Reconciliation_r09.json",
+      "sha256": "840c2221ecb1d0e29e761b984cf4d65f195d99b201e63501e9d580050ef4918e",
+      "size_bytes": 135132,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Data/New_Operations_r09.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/New_Operations_r09.json",
+      "sha256": "00f04049250caecc1a095008dfb68f1ba52f4396ca5a0f82f19f398eb927746d",
+      "size_bytes": 191165,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Data/Overlay_Change_Plan.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Overlay_Change_Plan.json",
+      "sha256": "6cb48def70405608cb84031996aa72bff9c77a18b0aa4c4b8229362391cf2813",
+      "size_bytes": 15665,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Repository_Tree_at_Baseline.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Repository_Tree_at_Baseline.json",
+      "sha256": "a9b92889c39d0de6b1a5b51c95b61bd27fabd752aa8dc1e64e130d15bf33244c",
+      "size_bytes": 86028,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/SHAPINGS_MASTER_preview.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/SHAPINGS_MASTER_preview.csv",
+      "sha256": "4341a5af3b52bc5f55b732ec7d5d4f58a355b7eee76bacb24df5ca7ca0d6e942",
+      "size_bytes": 95066,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Data/Source_Snapshot_Inventory.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Source_Snapshot_Inventory.json",
+      "sha256": "9943c431d784d0c4a273ad69dcf2de0c5cf77b0893d154c34716ad3bf0ae4746",
+      "size_bytes": 11557,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Executable.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Executable.md",
+      "sha256": "9ce9fff73c9043623e681edcebc9ee6e1dbfe5be9bf8b7f11283f158483d36e9",
+      "size_bytes": 6701,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "MANIFEST.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/MANIFEST.json",
+      "sha256": "a05d17d0b91bc03cd6ab46e2401f50d450ab28ef359eab8383f7f712f1f3f7f0",
+      "size_bytes": 43210,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "NAMED_SOURCE_RECONCILIATION.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/NAMED_SOURCE_RECONCILIATION.md",
+      "sha256": "b19fed18537ac63f94fffd11767bc28d3554a66a77e7583e2f27b925ec97c7c0",
+      "size_bytes": 92486,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "NEW_SHAPINGS_r09.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/NEW_SHAPINGS_r09.md",
+      "sha256": "8921873d1ea22b890e8590ef05589444e9349c85ca57cfc280cd91b188df6701",
+      "size_bytes": 111206,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/README.md",
+      "sha256": "b4992e3fab086c4802055a65203757ff465450183f002e3dcaba9f47772cbc86",
+      "size_bytes": 2120,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/.gitattributes",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/.gitattributes",
+      "sha256": "741064411c7fb1bff173539ccb585b8e59674303cebd385e86aed2ad4b303f2c",
+      "size_bytes": 1111,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/AGENTS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/AGENTS.md",
+      "sha256": "53c543fd9c800d574fe98c6b7731e173b6620b68d56457a7517a718b5f0ffe32",
+      "size_bytes": 5707,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/CONSTITUTION.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/CONSTITUTION.md",
+      "sha256": "efd397e6349531853f9d2c73782dbb77119afe8f646ec16e25809b810d940e16",
+      "size_bytes": 18448,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/FRAMEWORK_INDEX.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/FRAMEWORK_INDEX.md",
+      "sha256": "33e3a9d44c54ad1c66179e8173f32e155fd8453d4ed3b254fd61e7ddffcb500d",
+      "size_bytes": 12680,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/OPERATIONS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/OPERATIONS.md",
+      "sha256": "8a11cf35b4e93db8824964a8224411458cf9418fb3e55c29f0d6aed7022b716d",
+      "size_bytes": 5658,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/README.md",
+      "sha256": "769d64c185ff41055026777b8a85f3d3a38a8ea184fff787ede2ada825360f93",
+      "size_bytes": 4978,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/RESOLUTION.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/RESOLUTION.md",
+      "sha256": "65a7f15790f07cdde751cade026f4c306ec141565b8063146a58ee2d08e5d7e5",
+      "size_bytes": 13592,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "sha256": "a7e8fef6e6b0d925bfec5bc9c12f83e5efd0a1d28474c79b467328c0c5d18d72",
+      "size_bytes": 8027,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "sha256": "c9041043f518a1a74359185ba73f9851f23b0c522086f9dfa0a9b2b16c1e6a95",
+      "size_bytes": 12193,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/BIOLOGICAL_CAPABILITY_CROSSWALK.md",
+      "sha256": "d9303aada3bf0ff8bf1256f7eabad94d55b085d8d8a95b229e115948acfb6186",
+      "size_bytes": 95042,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/NAMED_SOURCE_RECONCILIATION.md",
+      "sha256": "b19fed18537ac63f94fffd11767bc28d3554a66a77e7583e2f27b925ec97c7c0",
+      "size_bytes": 92486,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md",
+      "sha256": "3d06d76fd4e9782f4ddeba92ea0552efda7666e6fa97d6e79533da0dade96ae5",
+      "size_bytes": 111409,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/COMPLETENESS/README.md",
+      "sha256": "f0ade055b858790f3f75c69fd6927f42ebc786d088e1aeb85b90ad2fda2410c9",
+      "size_bytes": 1764,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/data/Biological_Capability_Crosswalk.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Biological_Capability_Crosswalk_r09.json",
+      "sha256": "19cb465b0577d496245108345d19c5afb26d5a4d252c0c5fd747a1a6321138c5",
+      "size_bytes": 172054,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/data/Catalogue_Counts.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/CATALOGUE_COUNTS_r09.json",
+      "sha256": "55a9b15de9518195834dc4d139e02b4349214810749c4a217f6c141cdb61408d",
+      "size_bytes": 2109,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/data/Named_Source_Reconciliation.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Named_Source_Reconciliation_r09.json",
+      "sha256": "840c2221ecb1d0e29e761b984cf4d65f195d99b201e63501e9d580050ef4918e",
+      "size_bytes": 135132,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/data/New_Operations.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/New_Operations_r09.json",
+      "sha256": "00f04049250caecc1a095008dfb68f1ba52f4396ca5a0f82f19f398eb927746d",
+      "size_bytes": 191165,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "sha256": "dc2340c1a099318880b527f2a204ef2e49ed7126db8b3f562451db267aa64a43",
+      "size_bytes": 4955,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/README.md",
+      "sha256": "61440b13151031802cdb8f8f92607bc78120ee8d5384e1dfd072aa7b0a41b893",
+      "size_bytes": 6135,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "sha256": "a2b00d897863f572047fa2aecc297b0214bcc1d8867671a3e2ca1e5cc8067cd6",
+      "size_bytes": 96053,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "sha256": "e65e2125bb874b5c5ded74c3ba47a2438bcd58ad4fdd6ac37b1a6c1c9a0657df",
+      "size_bytes": 1041,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "sha256": "fa017795eef68643625a268c7b0fb9e8ebcb3a033d97526ddf82cab12cf7e522",
+      "size_bytes": 1937,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "sha256": "51754bfdf11d7f2858466f58dc00cc69546f4aa3f78878771feecaa13b695408",
+      "size_bytes": 5609,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "sha256": "a9047cb3812e18eadd1cad42062099556eed53e100f0410751f252993b9c9f77",
+      "size_bytes": 7490,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "sha256": "753f617ab7e45d72531319fe82272eacfebbe8cba11f9519feae15cd09b58071",
+      "size_bytes": 9359,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESEARCH/README.md",
+      "sha256": "39fd18f0dc2f273df516b86d121a185077a829f4b9db234bf8f337aa24db6269",
+      "size_bytes": 1567,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "sha256": "95e82ebe532658b6b286795b2b60978e33dd9d46298d000af5e5be5530702abf",
+      "size_bytes": 4868,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "sha256": "d3d230fe02f697730918ef29c678216231167d26f5881be610210988bb3c761a",
+      "size_bytes": 35550,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "sha256": "e8afd449094b1ca8ab76a8b00077587eefd03102bfdca03b2f243dde2f60d66c",
+      "size_bytes": 712766,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "sha256": "288298dae35d8f9c357221c1136fae3516b0120a754c77b5c2e77c38f9ff55d4",
+      "size_bytes": 8815,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "sha256": "d29b49e2415ee10e30a6abcdd9a9e344f68b682f081ee754edeef194ffe67e2e",
+      "size_bytes": 62309,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESOLUTION/README.md",
+      "sha256": "121002d500e420abe4682baf4bc57666b72eb1b209ffcec5579da0e4f17ae681",
+      "size_bytes": 1384,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "sha256": "0c1a1444bd8e0f490492dbaf346d9811c233c6f891d0d9cb963154020964403b",
+      "size_bytes": 150791,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "sha256": "ae03d91f48f6216a3223f1e99f09db51860654b61c77b9dadbc536a8bf7f7d62",
+      "size_bytes": 78571,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "sha256": "a168d8f179fa05477f8e7306dfc00b4f2b8f6ff1e5a272b27c7da665b1dacf7b",
+      "size_bytes": 295130,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/SHAPINGS_MASTER_preview.csv",
+      "sha256": "4341a5af3b52bc5f55b732ec7d5d4f58a355b7eee76bacb24df5ca7ca0d6e942",
+      "size_bytes": 95066,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L1/SHAPINGS/TERMINOLOGY.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/TERMINOLOGY.md",
+      "sha256": "ec738e2639978045c569078a68b751558c5bf33f7aca8edb4fd5b92dd11c37d2",
+      "size_bytes": 2125,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "sha256": "7a4947d2b27c90419fb007480ddb17bc20b8815fc1951c97b47520c4eee9b23e",
+      "size_bytes": 35974,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "sha256": "f9e74738f2a8e282e2a679bc6eeec885bb77952ea5b100bc95a11f325f214fe8",
+      "size_bytes": 187455,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L2/BIOLOGY/BLACK_REALM/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L2/BIOLOGY/BLACK_REALM/README.md",
+      "sha256": "fa452b9fd94f85e8b626174ef669d9028e28007c81866d3d0e194c77d66db924",
+      "size_bytes": 6311,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "sha256": "6359a35148293fe8f1b3fa1a4d6961c9ab0e7f2e2c069e8aa7c9d73ca12e1a37",
+      "size_bytes": 234134,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "sha256": "70d7b3971a52c96c32021637c2e24bd4e707e9bc2129bcb7f164b888263be516",
+      "size_bytes": 280559,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/NEXT_THREAD_HANDOFF.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/NEXT_THREAD_HANDOFF.md",
+      "sha256": "7fdc71229f28f3b3f4291b367fc98572b777de8e21f89e10cfd3c452ed5f8e42",
+      "size_bytes": 21882,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/README.md",
+      "sha256": "b8924f222f17e6e438170e9a7ccee595189c6d74e67881e959723c2a52b54958",
+      "size_bytes": 11509,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/DECISION_LEDGER.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/provenance/DECISION_LEDGER.md",
+      "sha256": "acb3d11df3981949b6c293c6a17b340ca40b62b962939eb5424e492b87d210ca",
+      "size_bytes": 20274,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/black-realm-compendium-r09/Baseline_r08_Inventory.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Baseline_r08_Inventory.json",
+      "sha256": "12ba9f48852dc6e1be2c7d93e2e0b757f5ae71080e638b1e08b123a541286c80",
+      "size_bytes": 16984,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/black-realm-compendium-r09/CATALOGUE_COUNTS_r09.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/CATALOGUE_COUNTS_r09.json",
+      "sha256": "55a9b15de9518195834dc4d139e02b4349214810749c4a217f6c141cdb61408d",
+      "size_bytes": 2109,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/black-realm-compendium-r09/COMPLETENESS_REPORT.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/COMPLETENESS_REPORT.md",
+      "sha256": "d81ce83213018dff7e7166613e0756fdfe271af1ec8c8514230b235baef2e64a",
+      "size_bytes": 6180,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/black-realm-compendium-r09/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/provenance/black-realm-compendium-r09/README.md",
+      "sha256": "9234f4f8e1f5e337f182c0e12c73aa791a37fd0b3c1b3ad18e6579f7727f1b96",
+      "size_bytes": 1238,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/black-realm-compendium-r09/Source_Snapshot_Inventory.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Source_Snapshot_Inventory.json",
+      "sha256": "9943c431d784d0c4a273ad69dcf2de0c5cf77b0893d154c34716ad3bf0ae4746",
+      "size_bytes": 11557,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md",
+      "sha256": "09a5e7875a06312537bd761510e3a4c4033b88f31a7a5ddc6507136837fed9d8",
+      "size_bytes": 7794,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/black-realm-compendium-r09/sources/Data/Biological_Capability_Crosswalk_r09.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Biological_Capability_Crosswalk_r09.json",
+      "sha256": "19cb465b0577d496245108345d19c5afb26d5a4d252c0c5fd747a1a6321138c5",
+      "size_bytes": 172054,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/black-realm-compendium-r09/sources/Data/Master_Catalogue_Additions_r09.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Master_Catalogue_Additions_r09.csv",
+      "sha256": "3481b6a398c02ebde84e02c06227806af1d08638397c408990c01b8e78006995",
+      "size_bytes": 29800,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/black-realm-compendium-r09/sources/Data/Named_Source_Reconciliation_r09.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/Named_Source_Reconciliation_r09.json",
+      "sha256": "840c2221ecb1d0e29e761b984cf4d65f195d99b201e63501e9d580050ef4918e",
+      "size_bytes": 135132,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Repository_Overlay/provenance/black-realm-compendium-r09/sources/Data/New_Operations_r09.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Data/New_Operations_r09.json",
+      "sha256": "00f04049250caecc1a095008dfb68f1ba52f4396ca5a0f82f19f398eb927746d",
+      "size_bytes": 191165,
+      "preservation": "reuse_identical_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/.gitattributes",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/.gitattributes",
+      "sha256": "bffd417c867fbdaf04c02c1f482b9cd069f9666293724f9785cb4d6e774ac673",
+      "size_bytes": 995,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/AGENTS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/AGENTS.md",
+      "sha256": "9c8449cc142e5e4553afcc0e265b08ea82271c183158c35b2e3a4f3975405e10",
+      "size_bytes": 4959,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/CONSTITUTION.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/CONSTITUTION.md",
+      "sha256": "8c48f4a27df599516b02d57d97b15dedec45b51ba9200f5e81c05a4e3955fe44",
+      "size_bytes": 17512,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/FRAMEWORK_INDEX.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/FRAMEWORK_INDEX.md",
+      "sha256": "36b68d107704897a5d594fdb7199303148e7c470559e9f654d395bc316652120",
+      "size_bytes": 12172,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L0/CHROMATIC_EXISTENCE.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L0/CHROMATIC_EXISTENCE.md",
+      "sha256": "14cc242d36ce7352e2ef0ab15d14d23720627b955add30922f72087ad206609a",
+      "size_bytes": 4539,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/OPERATIONS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/OPERATIONS.md",
+      "sha256": "85b84d2f41fe041cec820ab3da2044e34a1fa9c244bd692f056335c9de858341",
+      "size_bytes": 5679,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/README.md",
+      "sha256": "649bfc0fe3e4a6ecf270d830e4e8b8ecd3e66bc29cf16c414732e6c2988b15df",
+      "size_bytes": 4198,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/RESOLUTION.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/RESOLUTION.md",
+      "sha256": "e734f00f58929eec04412b91a873e34c6d5b698fd77ee2d2775503c729a8dd00",
+      "size_bytes": 12264,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "sha256": "de1bf7610455bc7935791118378840c05a02727b5b1478ffcd5587606584bde8",
+      "size_bytes": 7291,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "sha256": "3cb606abcdb02d5edeae4c3706d3fe669b015c7a421bb888f60f1d754ed4611a",
+      "size_bytes": 11838,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "sha256": "613d5fba5e1dfad6561e64771f91e932fcaaac528e84c7374d8d84daf9401800",
+      "size_bytes": 4747,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/README.md",
+      "sha256": "207d5d08c2081675f59601eeabf31ab2002e9eca5bfcb1e859736f7dd56b3f69",
+      "size_bytes": 4844,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "sha256": "bf0ff7e8c90ef0d37e44eef9f547aa81a1b41282db994cc5356c8ef3d5777cde",
+      "size_bytes": 59304,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "sha256": "f2476df0eec54eff48aefb2eefae8f9e909cab5e401ce192ad0596303b39b6b4",
+      "size_bytes": 10530,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "sha256": "2562eeab21f225570e79641c2d700ad338c20e0bd009eb2712c672c864846317",
+      "size_bytes": 24825,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "sha256": "26c43c6b6af25125a8990b74423c7f71fabf485f4bd76a2baa3d2971bbbc7727",
+      "size_bytes": 3087,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md",
+      "sha256": "c9fd6dfca13fd75b21b49f91ec03887afaac1efee88aa955ab44756ed5f89009",
+      "size_bytes": 2578,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ELEMENTAL_SHIELDING.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ELEMENTAL_SHIELDING.json",
+      "sha256": "a7d14ba11385291ea4ad4d2678e63fd511e9d777a4a7c47f5d4b36ed9d2c1b12",
+      "size_bytes": 3745,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ELEMENTAL_SHIELDING.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ELEMENTAL_SHIELDING.md",
+      "sha256": "8ec343ecb65c26c5f769ef5ae0607c5bb43868dec971b425aaaddf6610496fd4",
+      "size_bytes": 2451,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MANIFOLD_INTERFERENCE.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MANIFOLD_INTERFERENCE.md",
+      "sha256": "500abc396f57d7d5da376a45eb94e38e403c0cab916a9a856aa52e4e3c0ad6e1",
+      "size_bytes": 2293,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "sha256": "2bec50712db196e76b0bbd2a03e0d429abfeec15be3b559b2e25a1077d51d782",
+      "size_bytes": 3265,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "sha256": "a48d7545de61b1c1952a1512007c31249dc138b4000346001532980195fa2ae5",
+      "size_bytes": 1075,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/POST_R07_CANDIDATE_QUEUE.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/POST_R07_CANDIDATE_QUEUE.md",
+      "sha256": "86ce3431a08d50d85c482c58b241b5802208f56690fc1db493894421d9dd0f16",
+      "size_bytes": 1162,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/README.md",
+      "sha256": "b6d7067a5af35a1568e78ece0b534bfbb82bd52b63c64a3ca6ded41d88dd72bc",
+      "size_bytes": 6609,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "sha256": "2382bed079dc0499562e1df0f7d9f91229394cb6e0401c2f874ec15b131bef19",
+      "size_bytes": 7364,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "sha256": "93fdd068612747e1e12922f08f161bb3228571040ace72d2d230c4bf8d7e5d45",
+      "size_bytes": 5821,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "sha256": "36de2c7f6b28205f3509680b3adf67424c77b7b0941b7475bf905d8da7a43c17",
+      "size_bytes": 490579,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/ARCHITECTURES_AND_RANKS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/ARCHITECTURES_AND_RANKS.md",
+      "sha256": "608c29cc965d7fe7031ecc0a417bb80e668d1d50ccb9e0400a6dd0688099777a",
+      "size_bytes": 20481,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "sha256": "678bc0fde350e1cf0b4391256a8b186e970b6c7952acc408525386800bc25f15",
+      "size_bytes": 8406,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "sha256": "8c887aeccd73850cbfbfaac78bb1582c8f064d248da18027adb57cd5cd44d148",
+      "size_bytes": 55242,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/README.md",
+      "sha256": "1f490be69808f7d074251b22c48d9e0ff1d32918de9a34ed4668cdc4b04e2b47",
+      "size_bytes": 7192,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "sha256": "d3990347c43c85cd7f24dbd233b03c9b2bffbc9dd338c292f497364ffa8e85ad",
+      "size_bytes": 67947,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "sha256": "945f605d7e6e471efb4600a1110599785dd1ea61f3d564c874877cd227bd59b4",
+      "size_bytes": 29913,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "sha256": "eafee0b995eaf4657e2d7eaf99cf034782c575c78a95d8aea3ffe8f7f479d9f0",
+      "size_bytes": 107016,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Resolution_Architecture_Progressions.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Resolution_Architecture_Progressions.csv",
+      "sha256": "e9e9afc63fa6005a278125671584e25dc2a1959c88a84693d933d83629608479",
+      "size_bytes": 12439,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Resolution_Architecture_Progressions.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Resolution_Architecture_Progressions.json",
+      "sha256": "80448e4e106d1340f4cf151a38069430a1d136d2ca44d66816511cf2430eb229",
+      "size_bytes": 8524,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "sha256": "6db68d9baa09d76c614acfe304e85fa9ff5be770b2ed3a852bb0eb83418eae0c",
+      "size_bytes": 65360,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L1/SHAPINGS/TERMINOLOGY.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L1/SHAPINGS/TERMINOLOGY.md",
+      "sha256": "46a375d455e74ce49ae6b79295f6ca243d25c3236f1d97bbe38ce8fdbf814ae0",
+      "size_bytes": 2184,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "sha256": "071244bdab5922dbd70f884020bc48360a6b072b7be92d27ecf11b34358c4826",
+      "size_bytes": 35047,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "sha256": "20d340243c19dd39f93444ede3d56d6d04ff8fd7a735893d4671009a3397edbe",
+      "size_bytes": 149886,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/README.md",
+      "sha256": "50155db4e0ad326fb3ea5a5e44b3cd28af1fa3e4fb9cb62885ad0ebe4f9dc830",
+      "size_bytes": 5480,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "sha256": "116d4b258a4bbb62f713e19808899dba99bee3ab816cf93ecf19b8f68ff6c9df",
+      "size_bytes": 166076,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "sha256": "f146f5d8e4790eeaae79d762e9f4bf27272857522d7507015562f13e087c74a7",
+      "size_bytes": 192445,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L2/MAGICAL_IDENTITIES/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L2/MAGICAL_IDENTITIES/README.md",
+      "sha256": "f4c1ea83b12c5c688dff51b45ac595006a0f88331232764c72f1a734dad2dbf1",
+      "size_bytes": 5989,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/L2/MAGICAL_IDENTITIES/data/MAGICAL_IDENTITIES.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/L2/MAGICAL_IDENTITIES/data/MAGICAL_IDENTITIES.json",
+      "sha256": "e573ff99c67b069ba1cc1f466848f0a3a37195b47951d8898ea195a50268e9fd",
+      "size_bytes": 117195,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/NEXT_THREAD_HANDOFF.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/NEXT_THREAD_HANDOFF.md",
+      "sha256": "8d294e06c6fc49169155ec148e7beb7d3352efe3ab276451dd3a2cad4ce7eaf5",
+      "size_bytes": 20914,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/README.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/README.md",
+      "sha256": "aad874ce3d93942193f61a4c1b72e9c5f0b71a23fb1dd7b7d4f084633efca3a4",
+      "size_bytes": 11121,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "Source_Snapshots/AERA/provenance/DECISION_LEDGER.md",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/Source_Snapshots/AERA/provenance/DECISION_LEDGER.md",
+      "sha256": "985a4782c3d2ac695d0f034aa4979365a6aa55fd59ee2bae8d6ae0b22fe5438d",
+      "size_bytes": 16392,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "VALIDATION.json",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/VALIDATION.json",
+      "sha256": "a6b52a9d5e573c45bb9537faa2967f4a246f124e1b053d61101b8dc6e9a3e6bc",
+      "size_bytes": 89877,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "apply_update.py",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/apply_update.py",
+      "sha256": "a6f4f0658478d9f0050a46774d7f4613965d47c4e294ddf558559f1314f4c5c2",
+      "size_bytes": 4512,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "validate_integration.py",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/validate_integration.py",
+      "sha256": "33c8af478e278983d345d50e8b6a46b6d439007425751db6ed7a0161144e4b3e",
+      "size_bytes": 2345,
+      "preservation": "preserve_exact_r09_source"
+    },
+    {
+      "package_path": "validate_package.py",
+      "repository_path": "provenance/black-realm-compendium-r09/sources/validate_package.py",
+      "sha256": "03f02c39ac85717e3a12944447dc611e95f2d4250248bec0a40bc1c699987ee1",
+      "size_bytes": 20155,
+      "preservation": "preserve_exact_r09_source"
+    }
+  ]
+}

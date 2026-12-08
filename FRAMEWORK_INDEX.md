@@ -74,17 +74,17 @@ The [Aenith / Aineth / Ain lexicon](L2/LANGUAGE/AENITH_AINETH_AIN.md) locks the 
 
 ## Natural vaen and current native capabilities
 
-[Genesis expression versus vaen identity](L2/ALCHEMY_VAEN.md); [December 5 native assignments](L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md). Elemental Transduction is now Yellow/Primordial; Red/Dragon keeps Dimensional Geometry and Chirality with a third specialization OPEN. Orange restoration belongs to Coherence. Distinguish native allocations from structural emphases, energy colors and the generic L1 taxonomy; Resolution remains distinct and now has the r08 ranked catalogue section. Native Chirality capability does not exempt standalone use from the current prohibition.
+[Genesis expression versus vaen identity](L2/ALCHEMY_VAEN.md); [December 5 native assignments](L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md). Elemental Transduction is now Yellow/Primordial; Red/Dragon keeps Dimensional Geometry and Chirality with a third specialization OPEN. Orange restoration belongs to Coherence. Distinguish native allocations from structural emphases, energy colors and the generic L1 taxonomy; Resolution remains distinct and now has the r09 completeness reconciliation alongside its ranked catalogue section. Native Chirality capability does not exempt standalone use from the current prohibition.
 
 ## Upstream reconciliation — 2026-11-25
 
 - [White Genesis Collapse](L1/NEUROGENESIS/05_WHITE_GENESIS_COLLAPSE.md) and [bodily augmentation](L1/NEUROGENESIS/06_BODILY_AUGMENTATION.md) — distinct trained applications with unchanged foundations.
-- [Single Shaping master catalogue](L1/SHAPINGS/README.md) and [authority/open records](L1/SHAPINGS/AUTHORITY_AND_OPEN.md) — current 371-row catalogue, comprising the preserved 328-row replacement plus 43 approved Resolution additions; the prior 1,245-row source catalogue remains historical. Approved function, working ranks and proposed recipes have separate authority.
+- [Single Shaping master catalogue](L1/SHAPINGS/README.md) and [authority/open records](L1/SHAPINGS/AUTHORITY_AND_OPEN.md) — current 421-row catalogue, preserving the 371-row r08 baseline and adding 50 functionally reconciled Individual operations; the prior 1,245-row source catalogue remains historical. Approved function, working ranks and proposed recipes have separate authority.
 - [Binding supply and CSR](L1/INTERFACES/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md) — shared O/Y/B/V requirements, distinct Binding bandwidth and Card exclusivity.
 - [Enhanced weapons](L2/TECHNOLOGY/GENESIS_ENHANCED_WEAPONS.md) and [expedition equipment](L2/TECHNOLOGY/CSR_AND_DIMENSIONAL_EXPEDITION_EQUIPMENT.md) — optional L2 applications, with engineering and local economics qualified.
 - [Integration report and remaining audit backlog](provenance/upstream-reconciliation-001/INTEGRATION_REPORT.md).
 
-## Current Black Realm, Resolution catalogue and research — r08
+## Current Black Realm, catalogue completeness and research — r09
 
 | Question | Current owner |
 |---|---|
@@ -96,6 +96,9 @@ The [Aenith / Aineth / Ain lexicon](L2/LANGUAGE/AENITH_AINETH_AIN.md) locks the 
 | Which biological records and Black-realm blueprints are preserved? | [Black framework and organisms](L2/BIOLOGY/BLACK_REALM/README.md) |
 | Which identities are intrinsic examples or unapproved candidate names? | [Magical identities](L2/MAGICAL_IDENTITIES/README.md) |
 | How does Halo differ from aen and Collapse? | [Halo owner](L1/NEUROGENESIS/07_GENESIS_HALO.md) |
-| What currently supersedes the r07 freeze and routing? | [r08 author decisions](provenance/black-realm-compendium-r08/sources/AUTHOR_DECISIONS_r08.md) |
+| What completes the earlier catalogue subset? | [Completeness owner](L1/SHAPINGS/COMPLETENESS/README.md) and [r09 author decisions](provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md) |
+| Which fifty operations are added and why? | [New operations](L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md) |
+| Where does every named source identity belong? | [134-record reconciliation](L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md) |
+| Where do all 97 approved biological profiles lead? | [Biological capability crosswalk](L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md) |
 | What are the exact authored basin display strings? | [Chromatic existence](L0/CHROMATIC_EXISTENCE.md) |
 | What was tested or left OPEN in the earlier cumulative import? | [Historical r07 integration report](provenance/black-realm-compendium-r07/INTEGRATION_REPORT.md) |

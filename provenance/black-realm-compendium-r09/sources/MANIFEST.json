@@ -1,0 +1,1131 @@
+{
+  "revision": "r09",
+  "file_count": 224,
+  "exclusions": [
+    "MANIFEST.json",
+    "VALIDATION.json"
+  ],
+  "baseline_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+  "files": [
+    {
+      "path": "AUTHOR_DECISIONS_r09.md",
+      "bytes": 7794,
+      "sha256": "09a5e7875a06312537bd761510e3a4c4033b88f31a7a5ddc6507136837fed9d8"
+    },
+    {
+      "path": "BIOLOGICAL_CAPABILITY_CROSSWALK.md",
+      "bytes": 95042,
+      "sha256": "d9303aada3bf0ff8bf1256f7eabad94d55b085d8d8a95b229e115948acfb6186"
+    },
+    {
+      "path": "Baseline_r08/AUTHOR_DECISIONS_r08.md",
+      "bytes": 10691,
+      "sha256": "51d1a2c51f5d8e4d2919462f3419603148185b35b147ba5d6a4b07a30e1ca63a"
+    },
+    {
+      "path": "Baseline_r08/BASIN_ASSIGNMENT_METHOD.md",
+      "bytes": 7943,
+      "sha256": "5b0ae9847512ba7a24ae55b9b7ba1b8255ec6e285969e4c467ac9d7bce14d95d"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/AUTHOR_DECISIONS_r07.md",
+      "bytes": 2851,
+      "sha256": "f4df8c3fc8df4b2fe64a55eb06a44eeceed746d94c0ea85dfb97da95ee6cc88f"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/AUTHOR_DECISIONS_r06.md",
+      "bytes": 2560,
+      "sha256": "7aa0b3d5ad05aef95b9b9acb08137671309d73bc0f2edb9f25eaba1686cbdacd"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/AERA_Black_Realm_Framework_r05.md",
+      "bytes": 29642,
+      "sha256": "e714d33b647ea41313d2eaa9502b863fe5973c3237bd06a3a0b6bdc128111307"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/AERA_Magical_Effects_Compendium_r05.md",
+      "bytes": 166030,
+      "sha256": "82ccdf233b8fa6885efe6a244127350ffb7226b5d16946c859ecd00f18d6bd82"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/AUTHOR_DECISIONS.md",
+      "bytes": 634,
+      "sha256": "91fb01effca88c81b378fa574ca1ff04f070d52ff4d8e6008dd88415d163e88c"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r02.zip",
+      "bytes": 505783,
+      "sha256": "620725bcf1bf57e81f7082a083e318f2a9f9c4dd14e94c71be41b91dca845b72"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip",
+      "bytes": 912968,
+      "sha256": "bb93253fc2fa8c9c5e91f4d062d6ad65c1b986d11c930ee159f26c7e853603a3"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Archive/AERA_Magical_Effects_Compendium_r01.md",
+      "bytes": 11671,
+      "sha256": "70ec8e9a430c9848c710c5e089eb1d82a71a8768dba99b684ada23cefbba90d2"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Archive/MASTER_2.pdf",
+      "bytes": 306762,
+      "sha256": "beaf68d1fc739b9129b3bce853d8d0aa76824e1d75fd1053534f753372d87275"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Archive/README.md",
+      "bytes": 688,
+      "sha256": "16780b59d46e075c2ab686e555bc451656ea5f36b735a7b61c45439c328014f1"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.csv",
+      "bytes": 43838,
+      "sha256": "bb4fe35599b41621ce212bf6d16125114545caeb2bd72b9578721f2702ddb791"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json",
+      "bytes": 108555,
+      "sha256": "dbc08e18e038f47dd0e13b071fdf4810b4a1d31550304fa9dbb573f0724a4b14"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json",
+      "bytes": 144840,
+      "sha256": "7aee7b50bcf6d1ee407e8d5db476afdedea2115a058ea495e54b645724fb6ada"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Index_r05.csv",
+      "bytes": 125800,
+      "sha256": "e0973d51df6447b50c76918232f24599c1552710020959b50136cf9d5c913d52"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Executable.md",
+      "bytes": 790,
+      "sha256": "951945f9f66ab502f9ec8960d37b81a21a3889867ca9ca03f90bbdfdb4103405"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Magical_Identities_r05.md",
+      "bytes": 28507,
+      "sha256": "ea31c4ce0dc993fc12eb893014cce6832ec20416c86c46bb71427374e1bac09a"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Manifest_r05.json",
+      "bytes": 2749,
+      "sha256": "0c6fb1e4a06409ed869cad9fe69242dccd67030c2d83a1a848e24c71abd07e94"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/README.md",
+      "bytes": 422,
+      "sha256": "34b13532ce9463aaf0a57cb2b52d7f2ff8f08fac9e0ebfe77a92bcb86307a76c"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/ALCHEMY_VAEN.md",
+      "bytes": 7779,
+      "sha256": "1b8f4cec0a569309cbe012bd60257bf998fc8bf204e2606914b0a096cd40ec99"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/CHROMATIC_EXISTENCE.md",
+      "bytes": 3624,
+      "sha256": "17dc8ff5acc7a218601dd1cf0a99a99a74a661405356a1779336e6dffbfd1639"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/DUNGEONS.md",
+      "bytes": 5792,
+      "sha256": "f7cb7bd2a09ba38ec92c26ce0374ed0849eb6ba8eaecab7928cb79d2e105bf3f"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_CONFIGURATIONS.md",
+      "bytes": 2309,
+      "sha256": "4f015ae309fb7a2ce24e519244df5b68b89a85490b6d36fc1e40112e237ce24c"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_ENERGY_SOURCES.md",
+      "bytes": 2045,
+      "sha256": "5517b9c4a94dd02c80f2630b23e6048a8c1d23670dbd771ed72b2d5227606c6d"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/GENESIS_BIOLOGY.md",
+      "bytes": 8287,
+      "sha256": "190e9dae513d8f9491385287c3bec6b689d46254738969dc75453751c122cbdf"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/NATIVE_TRANSDUCTION_ASSIGNMENTS.md",
+      "bytes": 4226,
+      "sha256": "e704097f7cad04a9045925dcb237ddc52655d4731818ad8b3fe9a50d431799cd"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/AERA/SPRITES.md",
+      "bytes": 3577,
+      "sha256": "03d769b15f7327709cb46e1c779d7218989c93a1bd7bc5c13645b1d2c66798ca"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/MK163/GREEN_FAUNA_REGISTER.md",
+      "bytes": 3338,
+      "sha256": "d4fc4e7a134a587d55bf78c7a39c5ead450d715f5272382a6e4770d54541b604"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/MK163/GREEN_FLORA_REGISTER.md",
+      "bytes": 4113,
+      "sha256": "921db16a71521c547eab9776dbed3ea0cb714c61b9131647c21aa4a78e113377"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/References/MK163/NYX.md",
+      "bytes": 19520,
+      "sha256": "b59c9c548157ee2d1925443e91e31d49f522fc0d06664a0ebadf82b631b66f1b"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Data/Resolution_and_Modifiers_r06.csv",
+      "bytes": 9492,
+      "sha256": "292ead84a6bafd1d50430eabdd384149c1a8cbdc211789836d806445f53b6630"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Data/Resolution_and_Modifiers_r06.json",
+      "bytes": 16556,
+      "sha256": "a34b4b357a0d26f9e5f46bb82de76da59d685fbf1d678cfbf3db3dbb6e79b828"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Executable.md",
+      "bytes": 1408,
+      "sha256": "a08e8512e86be14db6e9ebb81453b8836035ad976df963db733c844ee4350884"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Magical_Identity_Candidate_Index.md",
+      "bytes": 2241,
+      "sha256": "84b728b08724e5cd587d9dbb7c62580fb657e7dd682a76e425dba4cf6a1dc0c4"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Manifest_r06.json",
+      "bytes": 3895,
+      "sha256": "8249272f1255250c207e2371688b5a0695a6fce4b0529ebb3349d192fe2ef2c1"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/README.md",
+      "bytes": 397,
+      "sha256": "2ae0074236b54660f1a026446802630128c46511188ae529a9c0f6293edeaae8"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Baseline_r06/Resolution_and_Modifiers_r06.md",
+      "bytes": 11117,
+      "sha256": "b50a647e3135cef5040f804223820f776a5dd35b9082a4d3af5f788107f6125e"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.csv",
+      "bytes": 14265,
+      "sha256": "167914c4e6e0147280d1d7a41f1ca3f4c600140c801118e451ad6b21831b6b5f"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json",
+      "bytes": 24133,
+      "sha256": "00110d389d6bdfdbf136a62603efc034da7d0294f27d1a4c0814bcd0bb22f34e"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Executable.md",
+      "bytes": 2979,
+      "sha256": "1e79e395c10206317a3a71f14d0bd927097f15a8dd7469252e00f62ce3158263"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/MANIFEST.json",
+      "bytes": 5126,
+      "sha256": "0ff037fe252224359d8b29b8cdbafe5d88276c48335c8e2613b76043b6d03a3f"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Mathematical_and_Narrative_Provenance.md",
+      "bytes": 1664,
+      "sha256": "8676de0361383fe63904374fe2410ce791c0e9979812586b2fbdc80e302535ea"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/README.md",
+      "bytes": 242,
+      "sha256": "1065c8e471147dd5b09eb7e09d2bd0bd77b3fcc94e6da34d0a9b03a4bf75c181"
+    },
+    {
+      "path": "Baseline_r08/Baseline_r07/Working_Register_r07.md",
+      "bytes": 16502,
+      "sha256": "c8c5c557c847dfe21e267089dc1b1dd0ae8956f74f34dc6fa5e977d74f9da748"
+    },
+    {
+      "path": "Baseline_r08/CHANGELOG_r08.md",
+      "bytes": 1202,
+      "sha256": "e70c2e174baae9da97ce10197d1527a847c503f578bfae987a620e5f49a813c1"
+    },
+    {
+      "path": "Baseline_r08/Codex_Prompt.md",
+      "bytes": 931,
+      "sha256": "12d289adeeddae94e66980ebb3f35e7e275236c2c1605fdbd64e0e6067eaa1e9"
+    },
+    {
+      "path": "Baseline_r08/Data/Baseline_r07_Member_Inventory.json",
+      "bytes": 13916,
+      "sha256": "b30cf1836bd2fdfb4673f42d655e690fad5d5ac220b57d45800bddb3110591e4"
+    },
+    {
+      "path": "Baseline_r08/Data/Basin_Assignments_r08.json",
+      "bytes": 67947,
+      "sha256": "d3990347c43c85cd7f24dbd233b03c9b2bffbc9dd338c292f497364ffa8e85ad"
+    },
+    {
+      "path": "Baseline_r08/Data/CATALOGUE_COUNTS_r08.json",
+      "bytes": 1199,
+      "sha256": "19784f5da093a63d48b60956c786be87326ecef32712cbfe53920a16eabdc6a3"
+    },
+    {
+      "path": "Baseline_r08/Data/Master_Catalogue_Additions_r08.csv",
+      "bytes": 16676,
+      "sha256": "8832aaad5c9ab42fea4c2e174a4e5b024c28dc306ab2481a591e3bb5fba198b2"
+    },
+    {
+      "path": "Baseline_r08/Data/Name_Aliases_and_Applications_r08.csv",
+      "bytes": 1082,
+      "sha256": "0a0c77c6e4320b73722a4df173e70517f1fd28286298d64190fd87d8dca2c28c"
+    },
+    {
+      "path": "Baseline_r08/Data/Protected_Basin_Reference_Strings.json",
+      "bytes": 510,
+      "sha256": "273f9ad328dede2368b687c0e78c1e864c1095eac9391200033feb3769a7b348"
+    },
+    {
+      "path": "Baseline_r08/Data/Ranked_Shapings_r08.csv",
+      "bytes": 29913,
+      "sha256": "945f605d7e6e471efb4600a1110599785dd1ea61f3d564c874877cd227bd59b4"
+    },
+    {
+      "path": "Baseline_r08/Data/Ranked_Shapings_r08.json",
+      "bytes": 107016,
+      "sha256": "eafee0b995eaf4657e2d7eaf99cf034782c575c78a95d8aea3ffe8f7f479d9f0"
+    },
+    {
+      "path": "Baseline_r08/Data/Repository_Source_Inventory.json",
+      "bytes": 7883,
+      "sha256": "cc26e46253a9552a56a211ff105e4dfe398e04edefd5d092780831458cc1d7cc"
+    },
+    {
+      "path": "Baseline_r08/Data/Resolution_Architecture_Progressions_r08.csv",
+      "bytes": 12439,
+      "sha256": "e9e9afc63fa6005a278125671584e25dc2a1959c88a84693d933d83629608479"
+    },
+    {
+      "path": "Baseline_r08/Data/Resolution_Architecture_Progressions_r08.json",
+      "bytes": 8524,
+      "sha256": "80448e4e106d1340f4cf151a38069430a1d136d2ca44d66816511cf2430eb229"
+    },
+    {
+      "path": "Baseline_r08/Data/SHAPINGS_MASTER_preview.csv",
+      "bytes": 65360,
+      "sha256": "6db68d9baa09d76c614acfe304e85fa9ff5be770b2ed3a852bb0eb83418eae0c"
+    },
+    {
+      "path": "Baseline_r08/Data/Source_Dispositions_r08.csv",
+      "bytes": 31937,
+      "sha256": "88c35fa8f3bbef0c353f5bdf996043b05cf31526b7f777498c0068ec6f562d57"
+    },
+    {
+      "path": "Baseline_r08/Data/Source_Dispositions_r08.json",
+      "bytes": 121814,
+      "sha256": "fa1b30b7fa8cb2373d2f1c1b28257575bd769124a5094c130f16d748132df778"
+    },
+    {
+      "path": "Baseline_r08/Data/Source_to_Master_Crosswalk_r08.csv",
+      "bytes": 5956,
+      "sha256": "8b968bcf40dff6690062927b842618545555814ef3c3fc10ae1d3de50836211d"
+    },
+    {
+      "path": "Baseline_r08/Executable.md",
+      "bytes": 12722,
+      "sha256": "f3ef6d02eff86d095aa313c965d63ed938a040669bdab773ee5b04dbefdcfe71"
+    },
+    {
+      "path": "Baseline_r08/MANIFEST.json",
+      "bytes": 17298,
+      "sha256": "623a339a32248c1d58c7d1f40cccd54eec2e16fdc1600c3f53ad2755c250b2fe"
+    },
+    {
+      "path": "Baseline_r08/Post_r07_Candidate_Queue.md",
+      "bytes": 743,
+      "sha256": "5dce5ccba221842746104eb1c1e3a7a5b192c66f09c4c623eacf925ba14f80c7"
+    },
+    {
+      "path": "Baseline_r08/RANKED_SHAPINGS_r08.md",
+      "bytes": 54148,
+      "sha256": "034dd00121555275adf43d0c02d3a9be74b9a5b9c57558c4bee2594378c1936c"
+    },
+    {
+      "path": "Baseline_r08/README.md",
+      "bytes": 3430,
+      "sha256": "4e7a11d249d19da38ae3fc212714300b1d0ff0104287b3feecb89f23aec6dc81"
+    },
+    {
+      "path": "Baseline_r08/RESOLUTION_ARCHITECTURES_AND_RANKS.md",
+      "bytes": 19986,
+      "sha256": "0a349109840d12f0cef5a3641f955cc2619c6f07a98f50f75cb313a81abe7346"
+    },
+    {
+      "path": "Baseline_r08/Repository_Integration_Map.md",
+      "bytes": 5098,
+      "sha256": "bf14ebc69de80aa569d3312195f553bb08193820f937f61d8f389ea37ae17abc"
+    },
+    {
+      "path": "Baseline_r08/SOURCE_REGISTER.md",
+      "bytes": 3645,
+      "sha256": "650118fa13cd101a585c1a764e5c236939d0da1313b9b3f611810161b9fecc57"
+    },
+    {
+      "path": "Baseline_r08/Source_Dispositions_r08.md",
+      "bytes": 27984,
+      "sha256": "67bfb0f9e0efc70ca161a603fc45b188445036043a8e85266101f0b319ededf2"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/AGENTS.md",
+      "bytes": 3177,
+      "sha256": "5de09f454d4cf55a82e3f96b9f59468d7ab3791d27c27a6ba36090ba43689dd4"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/CONSTITUTION.md",
+      "bytes": 13445,
+      "sha256": "72307e772b1898ac0138bb4e348eb03e7682754829c528b889a22cbac6f0495c"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/FRAMEWORK_INDEX.md",
+      "bytes": 11120,
+      "sha256": "9df2b5ff7e9f56ca6a4d509f11d158399755a573e8002544935c005fe644249d"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/HEAD.json",
+      "bytes": 365,
+      "sha256": "16810a4c351c253225f8654e1c509e2ec5a34e8329c7e58e4756dc9685aae00c"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L0/CHROMATIC_EXISTENCE.md",
+      "bytes": 3624,
+      "sha256": "17dc8ff5acc7a218601dd1cf0a99a99a74a661405356a1779336e6dffbfd1639"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/GENESIS_ACCESS.md",
+      "bytes": 5039,
+      "sha256": "5ecf2f7d0e14f62a286ee59e1bdaaa50e78672dc8c0afa55a8886df63568a16a"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/OPERATIONS.md",
+      "bytes": 4518,
+      "sha256": "54e6e1fe6ffc9d80dfd7adbc1fb5e0c4701268cb109ebd56aedcc2877379e865"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/RESOLUTION.md",
+      "bytes": 8479,
+      "sha256": "f2aba17039c165df75f84dfb015cb04c6f60e4fd20849af192ca8e046d948549"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "bytes": 5012,
+      "sha256": "04b426716324209c8f3a9492b1da1c536e3a8032717a5eb3ec785e4c61b7ce73"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "bytes": 9300,
+      "sha256": "f2ff483d50c2fc0b32dd25bc673acc5d4d03a329c24976338450d63c0a580358"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "bytes": 2919,
+      "sha256": "544b0b14ddfbbdafb51fc563635fe58b27c77d0f88a6c3b29387aec26cde20d3"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MANIFOLD_INTERFERENCE.md",
+      "bytes": 4166,
+      "sha256": "d15c928da585ecfcb718de6dbac131313dd9884b83e9dfcad45117ee91648d14"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "bytes": 3430,
+      "sha256": "02497b20fc1b5a31088bca53e0cfd96cfe2497da90420699603e795268ca1ed1"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "bytes": 25491,
+      "sha256": "208aa5f4a76061e21f5e6fcb7355e49a8691d4992f34866704009f6a30a3c753"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "bytes": 183570,
+      "sha256": "4a1ed266078ca8e5fbaedaa68e6fdea7849bd266f9d528dd3cf26f4d7e40ef9b"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "bytes": 48778,
+      "sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/L1/SHAPINGS/TERMINOLOGY.md",
+      "bytes": 1928,
+      "sha256": "285a9d23da2839b6d34b232dd65061cc538e6a190a983183f736886bce19eed5"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/README.md",
+      "bytes": 9612,
+      "sha256": "e1a95bf10587ca9c8b1189a4871a0cb3461be924695d70441fa7016c053d5283"
+    },
+    {
+      "path": "Baseline_r08/Source_Snapshots/AERA/provenance/DECISION_LEDGER.md",
+      "bytes": 13311,
+      "sha256": "cc9b24442fbd70fb13cd90d426552c406ebf929a47001afac4848c5993e049d6"
+    },
+    {
+      "path": "Baseline_r08/VALIDATION.json",
+      "bytes": 428,
+      "sha256": "eba547a4e53d7c699417e5281bfa82d1f17795b28298a6b8dd61a966caa6647a"
+    },
+    {
+      "path": "Baseline_r08/validate_package.py",
+      "bytes": 12079,
+      "sha256": "fcc16f0eafd3d6fd9610b68c59084baf5d375b935e0cee2f742a6baea6a4cd85"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 795,
+      "sha256": "d3462985fbaa63a762677ee5ee43a9a5f89e8418113dfd3e77a3f866d8e2321f"
+    },
+    {
+      "path": "COMPLETENESS_REPORT.md",
+      "bytes": 6180,
+      "sha256": "d81ce83213018dff7e7166613e0756fdfe271af1ec8c8514230b235baef2e64a"
+    },
+    {
+      "path": "Codex_Prompt.md",
+      "bytes": 883,
+      "sha256": "ae05317534b4b40fdfcff2ee5b4a9f9a3d4a6901bece3c8b834c2fe328d22b8c"
+    },
+    {
+      "path": "Data/Audit_Input_fauna_operations.json",
+      "bytes": 18267,
+      "sha256": "8105a38a9976eb56288d951601a157c93ca00cfba46d3cd4c1244e722ae337c8"
+    },
+    {
+      "path": "Data/Audit_Input_fauna_reconciliation.json",
+      "bytes": 61013,
+      "sha256": "4386febd868abfc83f0af6097cf0b83be42d59cf4666a84a111beb3baf7395c0"
+    },
+    {
+      "path": "Data/Audit_Input_flora_operations.json",
+      "bytes": 45659,
+      "sha256": "7df6d4e6c6b0e52add69dd4aa9613651b4cd06e672cb2e27943522a3c0ecc14a"
+    },
+    {
+      "path": "Data/Audit_Input_flora_reconciliation.json",
+      "bytes": 77724,
+      "sha256": "e6204adbb4c69bfc1c407ccc08d9fd14df53cadfa9d1e24a353dcf062af1e27f"
+    },
+    {
+      "path": "Data/Audit_Input_named_operations.json",
+      "bytes": 76707,
+      "sha256": "2aefb5ca035094b59308be92233f9eddd38eecc6423176cc1984d52fb0ce5f9c"
+    },
+    {
+      "path": "Data/Audit_Input_named_reconciliation.json",
+      "bytes": 60761,
+      "sha256": "035fa4abc54d41c3130153898aacc67447a52969a7a279537806910e1a88d27d"
+    },
+    {
+      "path": "Data/Baseline_r08_Inventory.json",
+      "bytes": 16984,
+      "sha256": "12ba9f48852dc6e1be2c7d93e2e0b757f5ae71080e638b1e08b123a541286c80"
+    },
+    {
+      "path": "Data/Biological_Capability_Crosswalk_r09.json",
+      "bytes": 172054,
+      "sha256": "19cb465b0577d496245108345d19c5afb26d5a4d252c0c5fd747a1a6321138c5"
+    },
+    {
+      "path": "Data/CATALOGUE_COUNTS_r09.json",
+      "bytes": 2109,
+      "sha256": "55a9b15de9518195834dc4d139e02b4349214810749c4a217f6c141cdb61408d"
+    },
+    {
+      "path": "Data/INTEGRATION_VALIDATION.json",
+      "bytes": 2151,
+      "sha256": "28fa6deb6840547bc20f8ed0bf74fde08c610a10d1229eaffdaaa28857d79eef"
+    },
+    {
+      "path": "Data/Master_Catalogue_Additions_r09.csv",
+      "bytes": 29800,
+      "sha256": "3481b6a398c02ebde84e02c06227806af1d08638397c408990c01b8e78006995"
+    },
+    {
+      "path": "Data/Named_Source_Reconciliation_r09.json",
+      "bytes": 135132,
+      "sha256": "840c2221ecb1d0e29e761b984cf4d65f195d99b201e63501e9d580050ef4918e"
+    },
+    {
+      "path": "Data/New_Operations_r09.json",
+      "bytes": 191165,
+      "sha256": "00f04049250caecc1a095008dfb68f1ba52f4396ca5a0f82f19f398eb927746d"
+    },
+    {
+      "path": "Data/Overlay_Change_Plan.json",
+      "bytes": 15665,
+      "sha256": "6cb48def70405608cb84031996aa72bff9c77a18b0aa4c4b8229362391cf2813"
+    },
+    {
+      "path": "Data/Repository_Tree_at_Baseline.json",
+      "bytes": 86028,
+      "sha256": "a9b92889c39d0de6b1a5b51c95b61bd27fabd752aa8dc1e64e130d15bf33244c"
+    },
+    {
+      "path": "Data/SHAPINGS_MASTER_preview.csv",
+      "bytes": 95066,
+      "sha256": "4341a5af3b52bc5f55b732ec7d5d4f58a355b7eee76bacb24df5ca7ca0d6e942"
+    },
+    {
+      "path": "Data/Source_Snapshot_Inventory.json",
+      "bytes": 11557,
+      "sha256": "9943c431d784d0c4a273ad69dcf2de0c5cf77b0893d154c34716ad3bf0ae4746"
+    },
+    {
+      "path": "Executable.md",
+      "bytes": 6701,
+      "sha256": "9ce9fff73c9043623e681edcebc9ee6e1dbfe5be9bf8b7f11283f158483d36e9"
+    },
+    {
+      "path": "NAMED_SOURCE_RECONCILIATION.md",
+      "bytes": 92486,
+      "sha256": "b19fed18537ac63f94fffd11767bc28d3554a66a77e7583e2f27b925ec97c7c0"
+    },
+    {
+      "path": "NEW_SHAPINGS_r09.md",
+      "bytes": 111206,
+      "sha256": "8921873d1ea22b890e8590ef05589444e9349c85ca57cfc280cd91b188df6701"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2120,
+      "sha256": "b4992e3fab086c4802055a65203757ff465450183f002e3dcaba9f47772cbc86"
+    },
+    {
+      "path": "Repository_Overlay/.gitattributes",
+      "bytes": 1111,
+      "sha256": "741064411c7fb1bff173539ccb585b8e59674303cebd385e86aed2ad4b303f2c"
+    },
+    {
+      "path": "Repository_Overlay/AGENTS.md",
+      "bytes": 5707,
+      "sha256": "53c543fd9c800d574fe98c6b7731e173b6620b68d56457a7517a718b5f0ffe32"
+    },
+    {
+      "path": "Repository_Overlay/CONSTITUTION.md",
+      "bytes": 18448,
+      "sha256": "efd397e6349531853f9d2c73782dbb77119afe8f646ec16e25809b810d940e16"
+    },
+    {
+      "path": "Repository_Overlay/FRAMEWORK_INDEX.md",
+      "bytes": 12680,
+      "sha256": "33e3a9d44c54ad1c66179e8173f32e155fd8453d4ed3b254fd61e7ddffcb500d"
+    },
+    {
+      "path": "Repository_Overlay/L1/OPERATIONS.md",
+      "bytes": 5658,
+      "sha256": "8a11cf35b4e93db8824964a8224411458cf9418fb3e55c29f0d6aed7022b716d"
+    },
+    {
+      "path": "Repository_Overlay/L1/README.md",
+      "bytes": 4978,
+      "sha256": "769d64c185ff41055026777b8a85f3d3a38a8ea184fff787ede2ada825360f93"
+    },
+    {
+      "path": "Repository_Overlay/L1/RESOLUTION.md",
+      "bytes": 13592,
+      "sha256": "65a7f15790f07cdde751cade026f4c306ec141565b8063146a58ee2d08e5d7e5"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "bytes": 8027,
+      "sha256": "a7e8fef6e6b0d925bfec5bc9c12f83e5efd0a1d28474c79b467328c0c5d18d72"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "bytes": 12193,
+      "sha256": "c9041043f518a1a74359185ba73f9851f23b0c522086f9dfa0a9b2b16c1e6a95"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md",
+      "bytes": 95042,
+      "sha256": "d9303aada3bf0ff8bf1256f7eabad94d55b085d8d8a95b229e115948acfb6186"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md",
+      "bytes": 92486,
+      "sha256": "b19fed18537ac63f94fffd11767bc28d3554a66a77e7583e2f27b925ec97c7c0"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md",
+      "bytes": 111409,
+      "sha256": "3d06d76fd4e9782f4ddeba92ea0552efda7666e6fa97d6e79533da0dade96ae5"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/README.md",
+      "bytes": 1764,
+      "sha256": "f0ade055b858790f3f75c69fd6927f42ebc786d088e1aeb85b90ad2fda2410c9"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/data/Biological_Capability_Crosswalk.json",
+      "bytes": 172054,
+      "sha256": "19cb465b0577d496245108345d19c5afb26d5a4d252c0c5fd747a1a6321138c5"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/data/Catalogue_Counts.json",
+      "bytes": 2109,
+      "sha256": "55a9b15de9518195834dc4d139e02b4349214810749c4a217f6c141cdb61408d"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/data/Named_Source_Reconciliation.json",
+      "bytes": 135132,
+      "sha256": "840c2221ecb1d0e29e761b984cf4d65f195d99b201e63501e9d580050ef4918e"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/COMPLETENESS/data/New_Operations.json",
+      "bytes": 191165,
+      "sha256": "00f04049250caecc1a095008dfb68f1ba52f4396ca5a0f82f19f398eb927746d"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "bytes": 4955,
+      "sha256": "dc2340c1a099318880b527f2a204ef2e49ed7126db8b3f562451db267aa64a43"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/README.md",
+      "bytes": 6135,
+      "sha256": "61440b13151031802cdb8f8f92607bc78120ee8d5384e1dfd072aa7b0a41b893"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "bytes": 96053,
+      "sha256": "a2b00d897863f572047fa2aecc297b0214bcc1d8867671a3e2ca1e5cc8067cd6"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "bytes": 1041,
+      "sha256": "e65e2125bb874b5c5ded74c3ba47a2438bcd58ad4fdd6ac37b1a6c1c9a0657df"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "bytes": 1937,
+      "sha256": "fa017795eef68643625a268c7b0fb9e8ebcb3a033d97526ddf82cab12cf7e522"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "bytes": 5609,
+      "sha256": "51754bfdf11d7f2858466f58dc00cc69546f4aa3f78878771feecaa13b695408"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "bytes": 7490,
+      "sha256": "a9047cb3812e18eadd1cad42062099556eed53e100f0410751f252993b9c9f77"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "bytes": 9359,
+      "sha256": "753f617ab7e45d72531319fe82272eacfebbe8cba11f9519feae15cd09b58071"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/README.md",
+      "bytes": 1567,
+      "sha256": "39fd18f0dc2f273df516b86d121a185077a829f4b9db234bf8f337aa24db6269"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "bytes": 4868,
+      "sha256": "95e82ebe532658b6b286795b2b60978e33dd9d46298d000af5e5be5530702abf"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "bytes": 35550,
+      "sha256": "d3d230fe02f697730918ef29c678216231167d26f5881be610210988bb3c761a"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "bytes": 712766,
+      "sha256": "e8afd449094b1ca8ab76a8b00077587eefd03102bfdca03b2f243dde2f60d66c"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "bytes": 8815,
+      "sha256": "288298dae35d8f9c357221c1136fae3516b0120a754c77b5c2e77c38f9ff55d4"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "bytes": 62309,
+      "sha256": "d29b49e2415ee10e30a6abcdd9a9e344f68b682f081ee754edeef194ffe67e2e"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/README.md",
+      "bytes": 1384,
+      "sha256": "121002d500e420abe4682baf4bc57666b72eb1b209ffcec5579da0e4f17ae681"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "bytes": 150791,
+      "sha256": "0c1a1444bd8e0f490492dbaf346d9811c233c6f891d0d9cb963154020964403b"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "bytes": 78571,
+      "sha256": "ae03d91f48f6216a3223f1e99f09db51860654b61c77b9dadbc536a8bf7f7d62"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "bytes": 295130,
+      "sha256": "a168d8f179fa05477f8e7306dfc00b4f2b8f6ff1e5a272b27c7da665b1dacf7b"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "bytes": 95066,
+      "sha256": "4341a5af3b52bc5f55b732ec7d5d4f58a355b7eee76bacb24df5ca7ca0d6e942"
+    },
+    {
+      "path": "Repository_Overlay/L1/SHAPINGS/TERMINOLOGY.md",
+      "bytes": 2125,
+      "sha256": "ec738e2639978045c569078a68b751558c5bf33f7aca8edb4fd5b92dd11c37d2"
+    },
+    {
+      "path": "Repository_Overlay/L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "bytes": 35974,
+      "sha256": "7a4947d2b27c90419fb007480ddb17bc20b8815fc1951c97b47520c4eee9b23e"
+    },
+    {
+      "path": "Repository_Overlay/L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "bytes": 187455,
+      "sha256": "f9e74738f2a8e282e2a679bc6eeec885bb77952ea5b100bc95a11f325f214fe8"
+    },
+    {
+      "path": "Repository_Overlay/L2/BIOLOGY/BLACK_REALM/README.md",
+      "bytes": 6311,
+      "sha256": "fa452b9fd94f85e8b626174ef669d9028e28007c81866d3d0e194c77d66db924"
+    },
+    {
+      "path": "Repository_Overlay/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "bytes": 234134,
+      "sha256": "6359a35148293fe8f1b3fa1a4d6961c9ab0e7f2e2c069e8aa7c9d73ca12e1a37"
+    },
+    {
+      "path": "Repository_Overlay/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "bytes": 280559,
+      "sha256": "70d7b3971a52c96c32021637c2e24bd4e707e9bc2129bcb7f164b888263be516"
+    },
+    {
+      "path": "Repository_Overlay/NEXT_THREAD_HANDOFF.md",
+      "bytes": 21882,
+      "sha256": "7fdc71229f28f3b3f4291b367fc98572b777de8e21f89e10cfd3c452ed5f8e42"
+    },
+    {
+      "path": "Repository_Overlay/README.md",
+      "bytes": 11509,
+      "sha256": "b8924f222f17e6e438170e9a7ccee595189c6d74e67881e959723c2a52b54958"
+    },
+    {
+      "path": "Repository_Overlay/provenance/DECISION_LEDGER.md",
+      "bytes": 20274,
+      "sha256": "acb3d11df3981949b6c293c6a17b340ca40b62b962939eb5424e492b87d210ca"
+    },
+    {
+      "path": "Repository_Overlay/provenance/black-realm-compendium-r09/Baseline_r08_Inventory.json",
+      "bytes": 16984,
+      "sha256": "12ba9f48852dc6e1be2c7d93e2e0b757f5ae71080e638b1e08b123a541286c80"
+    },
+    {
+      "path": "Repository_Overlay/provenance/black-realm-compendium-r09/CATALOGUE_COUNTS_r09.json",
+      "bytes": 2109,
+      "sha256": "55a9b15de9518195834dc4d139e02b4349214810749c4a217f6c141cdb61408d"
+    },
+    {
+      "path": "Repository_Overlay/provenance/black-realm-compendium-r09/COMPLETENESS_REPORT.md",
+      "bytes": 6180,
+      "sha256": "d81ce83213018dff7e7166613e0756fdfe271af1ec8c8514230b235baef2e64a"
+    },
+    {
+      "path": "Repository_Overlay/provenance/black-realm-compendium-r09/README.md",
+      "bytes": 1238,
+      "sha256": "9234f4f8e1f5e337f182c0e12c73aa791a37fd0b3c1b3ad18e6579f7727f1b96"
+    },
+    {
+      "path": "Repository_Overlay/provenance/black-realm-compendium-r09/Source_Snapshot_Inventory.json",
+      "bytes": 11557,
+      "sha256": "9943c431d784d0c4a273ad69dcf2de0c5cf77b0893d154c34716ad3bf0ae4746"
+    },
+    {
+      "path": "Repository_Overlay/provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md",
+      "bytes": 7794,
+      "sha256": "09a5e7875a06312537bd761510e3a4c4033b88f31a7a5ddc6507136837fed9d8"
+    },
+    {
+      "path": "Repository_Overlay/provenance/black-realm-compendium-r09/sources/Data/Biological_Capability_Crosswalk_r09.json",
+      "bytes": 172054,
+      "sha256": "19cb465b0577d496245108345d19c5afb26d5a4d252c0c5fd747a1a6321138c5"
+    },
+    {
+      "path": "Repository_Overlay/provenance/black-realm-compendium-r09/sources/Data/Master_Catalogue_Additions_r09.csv",
+      "bytes": 29800,
+      "sha256": "3481b6a398c02ebde84e02c06227806af1d08638397c408990c01b8e78006995"
+    },
+    {
+      "path": "Repository_Overlay/provenance/black-realm-compendium-r09/sources/Data/Named_Source_Reconciliation_r09.json",
+      "bytes": 135132,
+      "sha256": "840c2221ecb1d0e29e761b984cf4d65f195d99b201e63501e9d580050ef4918e"
+    },
+    {
+      "path": "Repository_Overlay/provenance/black-realm-compendium-r09/sources/Data/New_Operations_r09.json",
+      "bytes": 191165,
+      "sha256": "00f04049250caecc1a095008dfb68f1ba52f4396ca5a0f82f19f398eb927746d"
+    },
+    {
+      "path": "Source_Snapshots/AERA/.gitattributes",
+      "bytes": 995,
+      "sha256": "bffd417c867fbdaf04c02c1f482b9cd069f9666293724f9785cb4d6e774ac673"
+    },
+    {
+      "path": "Source_Snapshots/AERA/AGENTS.md",
+      "bytes": 4959,
+      "sha256": "9c8449cc142e5e4553afcc0e265b08ea82271c183158c35b2e3a4f3975405e10"
+    },
+    {
+      "path": "Source_Snapshots/AERA/CONSTITUTION.md",
+      "bytes": 17512,
+      "sha256": "8c48f4a27df599516b02d57d97b15dedec45b51ba9200f5e81c05a4e3955fe44"
+    },
+    {
+      "path": "Source_Snapshots/AERA/FRAMEWORK_INDEX.md",
+      "bytes": 12172,
+      "sha256": "36b68d107704897a5d594fdb7199303148e7c470559e9f654d395bc316652120"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L0/CHROMATIC_EXISTENCE.md",
+      "bytes": 4539,
+      "sha256": "14cc242d36ce7352e2ef0ab15d14d23720627b955add30922f72087ad206609a"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/OPERATIONS.md",
+      "bytes": 5679,
+      "sha256": "85b84d2f41fe041cec820ab3da2044e34a1fa9c244bd692f056335c9de858341"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/README.md",
+      "bytes": 4198,
+      "sha256": "649bfc0fe3e4a6ecf270d830e4e8b8ecd3e66bc29cf16c414732e6c2988b15df"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/RESOLUTION.md",
+      "bytes": 12264,
+      "sha256": "e734f00f58929eec04412b91a873e34c6d5b698fd77ee2d2775503c729a8dd00"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "bytes": 7291,
+      "sha256": "de1bf7610455bc7935791118378840c05a02727b5b1478ffcd5587606584bde8"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "bytes": 11838,
+      "sha256": "3cb606abcdb02d5edeae4c3706d3fe669b015c7a421bb888f60f1d754ed4611a"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "bytes": 4747,
+      "sha256": "613d5fba5e1dfad6561e64771f91e932fcaaac528e84c7374d8d84daf9401800"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/README.md",
+      "bytes": 4844,
+      "sha256": "207d5d08c2081675f59601eeabf31ab2002e9eca5bfcb1e859736f7dd56b3f69"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "bytes": 59304,
+      "sha256": "bf0ff7e8c90ef0d37e44eef9f547aa81a1b41282db994cc5356c8ef3d5777cde"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "bytes": 10530,
+      "sha256": "f2476df0eec54eff48aefb2eefae8f9e909cab5e401ce192ad0596303b39b6b4"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "bytes": 24825,
+      "sha256": "2562eeab21f225570e79641c2d700ad338c20e0bd009eb2712c672c864846317"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "bytes": 3087,
+      "sha256": "26c43c6b6af25125a8990b74423c7f71fabf485f4bd76a2baa3d2971bbbc7727"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md",
+      "bytes": 2578,
+      "sha256": "c9fd6dfca13fd75b21b49f91ec03887afaac1efee88aa955ab44756ed5f89009"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ELEMENTAL_SHIELDING.json",
+      "bytes": 3745,
+      "sha256": "a7d14ba11385291ea4ad4d2678e63fd511e9d777a4a7c47f5d4b36ed9d2c1b12"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/ELEMENTAL_SHIELDING.md",
+      "bytes": 2451,
+      "sha256": "8ec343ecb65c26c5f769ef5ae0607c5bb43868dec971b425aaaddf6610496fd4"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MANIFOLD_INTERFERENCE.md",
+      "bytes": 2293,
+      "sha256": "500abc396f57d7d5da376a45eb94e38e403c0cab916a9a856aa52e4e3c0ad6e1"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "bytes": 3265,
+      "sha256": "2bec50712db196e76b0bbd2a03e0d429abfeec15be3b559b2e25a1077d51d782"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "bytes": 1075,
+      "sha256": "a48d7545de61b1c1952a1512007c31249dc138b4000346001532980195fa2ae5"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/POST_R07_CANDIDATE_QUEUE.md",
+      "bytes": 1162,
+      "sha256": "86ce3431a08d50d85c482c58b241b5802208f56690fc1db493894421d9dd0f16"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/README.md",
+      "bytes": 6609,
+      "sha256": "b6d7067a5af35a1568e78ece0b534bfbb82bd52b63c64a3ca6ded41d88dd72bc"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "bytes": 7364,
+      "sha256": "2382bed079dc0499562e1df0f7d9f91229394cb6e0401c2f874ec15b131bef19"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "bytes": 5821,
+      "sha256": "93fdd068612747e1e12922f08f161bb3228571040ace72d2d230c4bf8d7e5d45"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "bytes": 490579,
+      "sha256": "36de2c7f6b28205f3509680b3adf67424c77b7b0941b7475bf905d8da7a43c17"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/ARCHITECTURES_AND_RANKS.md",
+      "bytes": 20481,
+      "sha256": "608c29cc965d7fe7031ecc0a417bb80e668d1d50ccb9e0400a6dd0688099777a"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "bytes": 8406,
+      "sha256": "678bc0fde350e1cf0b4391256a8b186e970b6c7952acc408525386800bc25f15"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "bytes": 55242,
+      "sha256": "8c887aeccd73850cbfbfaac78bb1582c8f064d248da18027adb57cd5cd44d148"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/README.md",
+      "bytes": 7192,
+      "sha256": "1f490be69808f7d074251b22c48d9e0ff1d32918de9a34ed4668cdc4b04e2b47"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "bytes": 67947,
+      "sha256": "d3990347c43c85cd7f24dbd233b03c9b2bffbc9dd338c292f497364ffa8e85ad"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "bytes": 29913,
+      "sha256": "945f605d7e6e471efb4600a1110599785dd1ea61f3d564c874877cd227bd59b4"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "bytes": 107016,
+      "sha256": "eafee0b995eaf4657e2d7eaf99cf034782c575c78a95d8aea3ffe8f7f479d9f0"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Resolution_Architecture_Progressions.csv",
+      "bytes": 12439,
+      "sha256": "e9e9afc63fa6005a278125671584e25dc2a1959c88a84693d933d83629608479"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/RESOLUTION/data/Resolution_Architecture_Progressions.json",
+      "bytes": 8524,
+      "sha256": "80448e4e106d1340f4cf151a38069430a1d136d2ca44d66816511cf2430eb229"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "bytes": 65360,
+      "sha256": "6db68d9baa09d76c614acfe304e85fa9ff5be770b2ed3a852bb0eb83418eae0c"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L1/SHAPINGS/TERMINOLOGY.md",
+      "bytes": 2184,
+      "sha256": "46a375d455e74ce49ae6b79295f6ca243d25c3236f1d97bbe38ce8fdbf814ae0"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "bytes": 35047,
+      "sha256": "071244bdab5922dbd70f884020bc48360a6b072b7be92d27ecf11b34358c4826"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "bytes": 149886,
+      "sha256": "20d340243c19dd39f93444ede3d56d6d04ff8fd7a735893d4671009a3397edbe"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/README.md",
+      "bytes": 5480,
+      "sha256": "50155db4e0ad326fb3ea5a5e44b3cd28af1fa3e4fb9cb62885ad0ebe4f9dc830"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "bytes": 166076,
+      "sha256": "116d4b258a4bbb62f713e19808899dba99bee3ab816cf93ecf19b8f68ff6c9df"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "bytes": 192445,
+      "sha256": "f146f5d8e4790eeaae79d762e9f4bf27272857522d7507015562f13e087c74a7"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L2/MAGICAL_IDENTITIES/README.md",
+      "bytes": 5989,
+      "sha256": "f4c1ea83b12c5c688dff51b45ac595006a0f88331232764c72f1a734dad2dbf1"
+    },
+    {
+      "path": "Source_Snapshots/AERA/L2/MAGICAL_IDENTITIES/data/MAGICAL_IDENTITIES.json",
+      "bytes": 117195,
+      "sha256": "e573ff99c67b069ba1cc1f466848f0a3a37195b47951d8898ea195a50268e9fd"
+    },
+    {
+      "path": "Source_Snapshots/AERA/NEXT_THREAD_HANDOFF.md",
+      "bytes": 20914,
+      "sha256": "8d294e06c6fc49169155ec148e7beb7d3352efe3ab276451dd3a2cad4ce7eaf5"
+    },
+    {
+      "path": "Source_Snapshots/AERA/README.md",
+      "bytes": 11121,
+      "sha256": "aad874ce3d93942193f61a4c1b72e9c5f0b71a23fb1dd7b7d4f084633efca3a4"
+    },
+    {
+      "path": "Source_Snapshots/AERA/provenance/DECISION_LEDGER.md",
+      "bytes": 16392,
+      "sha256": "985a4782c3d2ac695d0f034aa4979365a6aa55fd59ee2bae8d6ae0b22fe5438d"
+    },
+    {
+      "path": "apply_update.py",
+      "bytes": 4512,
+      "sha256": "a6f4f0658478d9f0050a46774d7f4613965d47c4e294ddf558559f1314f4c5c2"
+    },
+    {
+      "path": "validate_integration.py",
+      "bytes": 2345,
+      "sha256": "33c8af478e278983d345d50e8b6a46b6d439007425751db6ed7a0161144e4b3e"
+    },
+    {
+      "path": "validate_package.py",
+      "bytes": 20155,
+      "sha256": "03f02c39ac85717e3a12944447dc611e95f2d4250248bec0a40bc1c699987ee1"
+    }
+  ]
+}

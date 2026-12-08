@@ -1,0 +1,3618 @@
+[
+  {
+    "key": "genesis_bloom",
+    "source_id": "GR-003A",
+    "source_ids": [
+      "GR-003A"
+    ],
+    "name": "Genesis Bloom",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Botanical",
+    "rank": 1,
+    "basins": [
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 2,
+    "basin_code": "GB",
+    "definition": "Realizes and maintains an individual flower-like Genesis manifestation that can unfold into its supported form. This is the base botanical manifestation, without an implied healing or eruption function.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "The accepted Botanical progression explicitly includes a simple individual bloom. The generic bloom does not inherit healing or eruption from its separate functional variants.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the current two-basin Plane configuration as a simple organized-manifestation precedent; the flower manifold is a new working arrangement within that set.",
+    "basin_precedent_ids": [
+      "AERA-S-0002"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Flower-like Genesis geometries unfold.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-003A",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Bloom realizes the botanical manifestation; Morphic reorganizes an already supported manifestation. This distinction is a working classification, not a previously proved operator theorem.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0372",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-003A"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_river",
+    "source_id": "GR-004",
+    "source_ids": [
+      "GR-004"
+    ],
+    "name": "Genesis River",
+    "discipline": "Genesis Expression",
+    "kind": "Individual",
+    "architecture": "Field",
+    "rank": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "OGBV",
+    "definition": "A maintained Genesis expression flows continuously along a defined course as a coherent volume.",
+    "function_status": "Author-decision affirmation of existence; r09 working realization",
+    "function_authority": "Author-decision affirmation of River as Blue Genesis Expression; r09 completeness reconciliation",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "The r07 author decision expressly places River within Blue Genesis Expression. Its ordinary realization is a maintained flowing Field, so the conventional Field rank remains 3. Fluidic describes its appearance without assigning it to Resolution.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Select Orange, Green, Blue and Violet as the working flowing-field configuration, using Genesis Field as a precedent without treating color names as functions.",
+    "basin_precedent_ids": [
+      "AERA-S-0007"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [
+      "Fluidic appearance; not a second primary architecture"
+    ],
+    "source_description": "Continuous flowing Genesis energy; Blue Expression.",
+    "source_status": "Reclassify Blue; candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-004",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0373",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-004"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_arbor",
+    "source_id": "GR-007",
+    "source_ids": [
+      "GR-007"
+    ],
+    "name": "Genesis Arbor",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Botanical",
+    "rank": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "definition": "Realizes and maintains one organized Genesis arbor, branching into several connected limbs as a single botanical manifestation.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Multiple connected branches form a coordinated botanical organization. This does not automatically make a living tree or add healing, attacks, or energy sharing.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the current Anchor configuration as a maintained-organization precedent. The arbor geometry is specified separately from the basin set.",
+    "basin_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Branching energy geometry.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-007",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Arbor realizes and maintains the branching botanical structure; Morphic reorganizes an already supported manifestation. No physical wood, arbitrary living species or independent consciousness is created by this description.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0374",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-007"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_lattice",
+    "source_id": "GR-009",
+    "source_ids": [
+      "GR-009"
+    ],
+    "name": "Genesis Lattice",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "definition": "An interconnected three-dimensional Genesis framework maintains its linked elements as an organized lattice.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "A three-dimensional connected framework fits complex constructive organization. The definition does not promise an impenetrable barrier or any unselected effect for its cells.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the existing Link configuration for a connected framework; connection topology and any mechanical interaction remain manifold-specific.",
+    "basin_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Three-dimensional interconnected energy geometry.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-009",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0375",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-009"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_cascade",
+    "source_id": "GR-010",
+    "source_ids": [
+      "GR-010"
+    ],
+    "name": "Genesis Cascade",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Collective",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RYBV",
+    "definition": "Successive supported Genesis manifestations propagate outward as an ordered sequence.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Coordinated distributed sequencing distinguishes the effect from a single emitted manifestation. It is not automatically the contact-explosive Garden cascade.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the current Projectile set as a working outward-propagation precedent. The set does not imply that every part is a rank-5 Projectile or that later stages receive free energy.",
+    "basin_precedent_ids": [
+      "AERA-S-0014"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Successive expressions propagate outward.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-010",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0376",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-010"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_echo",
+    "source_id": "GR-011",
+    "source_ids": [
+      "GR-011"
+    ],
+    "name": "Genesis Echo",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Collective",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 3,
+    "basin_code": "RBV",
+    "definition": "Secondary Genesis manifestations follow the course of an originating supported manifestation.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "A coordinated repeated trajectory is the distinct function. This does not copy another practitioner, reproduce arbitrary magic, or create biological duplicates.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the existing Shard configuration as a precedent for distinct controlled manifestations; the trajectory relation is an additional manifold arrangement.",
+    "basin_precedent_ids": [
+      "AERA-S-0008"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0008",
+        "name": "Genesis Shard",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Secondary manifestations follow original trajectory.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-011",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0377",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-011"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_fractal",
+    "source_id": "GR-012",
+    "source_ids": [
+      "GR-012"
+    ],
+    "name": "Genesis Fractal",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Morphic",
+    "rank": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "definition": "A supported Genesis geometry branches recursively into smaller related configurations while retaining its organizing pattern.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Repeated structural reorganization across several scales supports a working rank of 4. The source describes recursive geometry, not an infinite supply or an infinite number of manifestations.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the existing Link configuration as a working precedent for connected organization at several scales. No universal color-to-recursion rule is asserted.",
+    "basin_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Recursive branching into smaller expressions.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-012",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0378",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-012"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_threads",
+    "source_id": "GR-021",
+    "source_ids": [
+      "GR-021"
+    ],
+    "name": "Genesis Threads",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 2,
+    "basins": [
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 3,
+    "basin_code": "GBV",
+    "definition": "Fine flexible Genesis strands retain continuous organization as they are bent or arranged.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Controlled flexible structures fit Constructive rank 2. Cutting, biological stitching, energy conduction and restraint are not automatic additional functions.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Choose Green, Blue and Violet for the fine-strand configuration, informed by the current Plane and Shard examples without using a mandatory union formula.",
+    "basin_precedent_ids": [
+      "AERA-S-0002",
+      "AERA-S-0008"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0008",
+        "name": "Genesis Shard",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Fine flexible energy strands.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-021",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0379",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-021"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_cocoon",
+    "source_id": "GR-022",
+    "source_ids": [
+      "GR-022"
+    ],
+    "name": "Genesis Cocoon",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 3,
+    "basins": [
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "YGBV",
+    "definition": "Multiple layers of Genesis expression form an organized envelope around selected contents.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "A layered envelope has more organized internal structure than a single surface. It supplies no automatic regeneration, stasis, invulnerability or completed biological transformation.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the current Dome configuration as the maintained-enclosure precedent. The multilayered cocoon arrangement is specified by its own manifold.",
+    "basin_precedent_ids": [
+      "AERA-S-0009"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0009",
+        "name": "Genesis Dome",
+        "rank": 3,
+        "basins": [
+          "Yellow",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Layered enveloping energy.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-022",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0380",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-022"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_mirror",
+    "source_id": "GR-023",
+    "source_ids": [
+      "GR-023"
+    ],
+    "name": "Genesis Mirror",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Interference",
+    "rank": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 4,
+    "basin_code": "OYGB",
+    "definition": "A supported Genesis interface redirects the course of compatible incoming expressions without requiring the absorption-and-re-emission operation of Reflection Shield.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "The source selects redirection for Mirror, whereas INT-02 selects absorption and re-emission. Keep those functions distinct rather than silently equating their mechanisms.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Retain the Shield configuration as a working interaction-interface precedent. Equal basin sets do not make direct redirection and absorption-return identical operators.",
+    "basin_precedent_ids": [
+      "AERA-S-0010",
+      "AERA-S-0345"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      },
+      {
+        "id": "AERA-S-0345",
+        "name": "Reflection Shield",
+        "rank": 5,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Redirects compatible expressions; reconcile Reflection.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-023",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0381",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-023"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_fountain",
+    "source_id": "GR-026",
+    "source_ids": [
+      "GR-026"
+    ],
+    "name": "Genesis Fountain",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Precipitation",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RYBV",
+    "definition": "Genesis expression rises from a localized origin and descends around that origin as an organized returning distribution.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "The organized ascent-and-descent pattern is the retained function. It does not manufacture ordinary water or inherit restorative effects.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the current Projectile/Fall configuration for the supported outgoing and descending manifestations. Supply and trajectory scheduling remain implementation details.",
+    "basin_precedent_ids": [
+      "AERA-S-0014",
+      "AERA-S-0329"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0329",
+        "name": "Genesis Fall",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Upward projection descends around origin.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-026",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0382",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-026"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_rain",
+    "source_id": "GR-030",
+    "source_ids": [
+      "GR-030"
+    ],
+    "name": "Genesis Rain",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Precipitation",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RYBV",
+    "definition": "Fine Genesis droplets descend over a supported area as a distributed precipitation pattern.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Distributed precipitation fits rank 3. Rain remains distinct from the authored rank-5 orb Fall and from specialized restorative Healing Rain.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the same four-basin working family as Fall while specifying finer geometry and a different manifold. Appearance and rank do not force a new basin count.",
+    "basin_precedent_ids": [
+      "AERA-S-0329",
+      "AERA-S-0014"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0329",
+        "name": "Genesis Fall",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Fine descending energy droplets.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-030",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0383",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-030"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_weave",
+    "source_id": "GR-034",
+    "source_ids": [
+      "GR-034"
+    ],
+    "name": "Genesis Weave",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "definition": "Supported Genesis filaments interweave into a connected organized structure.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Coordinated assembly of strands is more than their individual existence. No manufactured garment, self-aware fabric or automatic enchantment is created by the definition.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the Link configuration for connected strand organization. Interweaving does not imply unrestricted compatibility with every other manifold.",
+    "basin_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Filaments spontaneously interweave.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-034",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0384",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-034"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_prism",
+    "source_id": "GR-035",
+    "source_ids": [
+      "GR-035"
+    ],
+    "name": "Genesis Prism",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Interference",
+    "rank": 4,
+    "basins": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 5,
+    "basin_code": "ROYBV",
+    "definition": "A supported Genesis arrangement separates compatible chromatic components of an expression into distinguishable outputs.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Chromatic separation is the retained source function, now specified as a bounded expression-level operation. This does not rewrite a White singularity, alter its basin positions, or claim unrestricted control of the entire Genesis Field.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Select Red, Orange, Yellow, Blue and Violet as a working separation configuration. The visible output colors are not a count of the active input basins; this choice is editorial rather than a proven decomposition theorem.",
+    "basin_precedent_ids": [
+      "AERA-S-0007",
+      "AERA-S-0014"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Separates chromatic components.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-035",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0385",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-035"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_nebula",
+    "source_id": "GR-036",
+    "source_ids": [
+      "GR-036"
+    ],
+    "name": "Genesis Nebula",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Nebular",
+    "rank": 4,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "OGBV",
+    "definition": "A suspended Genesis cloud maintains a volume whose internal organization can change while the cloud remains a coherent manifestation.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Reorganization throughout a maintained volume supports rank 4. The source does not supply automatic concealment, movement obstruction, healing or biological intelligence.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Choose Orange, Green, Blue and Violet as the working reorganizing-volume set, using the current Genesis Field as a precedent.",
+    "basin_precedent_ids": [
+      "AERA-S-0007"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Suspended reorganizing energy cloud.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-036",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0386",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-036"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_fusion",
+    "source_id": "GR-048",
+    "source_ids": [
+      "GR-048"
+    ],
+    "name": "Genesis Fusion",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Morphic",
+    "rank": 4,
+    "basins": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 5,
+    "basin_code": "ROGBV",
+    "definition": "Compatible Genesis manifestations combine into one supported organized expression.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Combining maintained expressions is a structural transformation. Compatibility and the resulting identity must be specified; the name does not grant arbitrary transmutation, unlimited absorption, or synthesis of any requested effect.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Choose the five-basin set as a working configuration informed by connected and anchored-expression precedents. It is not a universal union requirement for all combinations.",
+    "basin_precedent_ids": [
+      "AERA-S-0011",
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Expressions combine.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-048",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0387",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-048"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_division",
+    "source_id": "GR-049",
+    "source_ids": [
+      "GR-049"
+    ],
+    "name": "Genesis Division",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Morphic",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 3,
+    "basin_code": "RBV",
+    "definition": "One supported Genesis expression divides into multiple organized portions while accounting for the energy supporting each portion.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Controlled partition of a manifestation is the retained geometric transformation. Division does not multiply matter, energy, resources or persons.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the Shard configuration as the working precedent for distinct organized portions, with their common origin described by the manifold.",
+    "basin_precedent_ids": [
+      "AERA-S-0008"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0008",
+        "name": "Genesis Shard",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Expression divides.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-049",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0388",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-049"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_labyrinth",
+    "source_id": "GR-055",
+    "source_ids": [
+      "GR-055"
+    ],
+    "name": "Genesis Labyrinth",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 5,
+    "basin_code": "OYGBV",
+    "definition": "A system of Genesis boundaries changes its arrangement while remaining an organized spatial structure.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "A reconfiguring boundary system fits rank 4. This is not mind manipulation, an infinite maze, a new dimension, or an automatic alteration of external space.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use a five-basin configuration informed by Dome and Shield as maintained-boundary precedents; the set does not impose identical defensive behavior.",
+    "basin_precedent_ids": [
+      "AERA-S-0009",
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0009",
+        "name": "Genesis Dome",
+        "rank": 3,
+        "basins": [
+          "Yellow",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Changing boundary arrangement.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-055",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0389",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-055"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_resonant_array",
+    "source_id": "GR-060",
+    "source_ids": [
+      "GR-060"
+    ],
+    "name": "Genesis Resonant Array",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Relational",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "definition": "Several supported Genesis nodes maintain coordinated oscillations as one array.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Coordinated nodes fit Relational rank 3. This is a structural oscillation pattern, not an alias for the named Resonance personal-augmentation composite and not new Chirality use.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the Link configuration for a coordinated node network. No automatic amplification, resonance catastrophe or frequency-to-basin formula is supplied.",
+    "basin_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Coordinated oscillations; reconcile Resonance.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-060",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0390",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-060"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_animation",
+    "source_id": "GR-063",
+    "source_ids": [
+      "GR-063"
+    ],
+    "name": "Genesis Animation",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "definition": "A supported Genesis structure performs coordinated movement without acquiring consciousness or becoming a biological organism.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Organized moving structure fits rank 3. The scope is the manifested Genesis structure, not a general power to animate arbitrary corpses, objects or people.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the Link configuration for coordinated moving parts, with Hard Light as a constructive-function comparison rather than a recipe-composition rule.",
+    "basin_precedent_ids": [
+      "AERA-S-0011",
+      "AERA-S-0353"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0353",
+        "name": "Hard Light",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Coordinated movement without consciousness.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-063",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0391",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-063"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_differentiation",
+    "source_id": "GR-066",
+    "source_ids": [
+      "GR-066"
+    ],
+    "name": "Genesis Differentiation",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Morphic",
+    "rank": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 5,
+    "basin_code": "OYGBV",
+    "definition": "One supported Genesis manifestation develops regions with distinct compatible properties while remaining one organized identity.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Regional differentiation is a structural transformation beyond changing an outline. Each property must itself be admissible; the function is not permission to assign any imagined property without limits.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Select Orange, Yellow, Green, Blue and Violet for the working regional organization, informed by stable maintained-manifold precedents without giving any color a universal property role.",
+    "basin_precedent_ids": [
+      "AERA-S-0010",
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      },
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Regions with distinct properties.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-066",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0392",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-066"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_collective",
+    "source_id": "GR-070",
+    "source_ids": [
+      "FA-037",
+      "FA-039",
+      "FL-023",
+      "FL-039",
+      "GR-070"
+    ],
+    "name": "Genesis Collective",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Collective",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "definition": "Several distinct Genesis manifestations organize their activity as a coordinated collective while retaining their individual manifestation identities.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Coordinated distributed organization fits Collective rank 3. It does not create minds, promise automatic targeting, or copy the specific damaging links of Constellation.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the Link configuration as a working coordination set; Motes supplies a comparison to a simpler directly controlled collective, not an automatic prerequisite.",
+    "basin_precedent_ids": [
+      "AERA-S-0011",
+      "AERA-S-0334"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0334",
+        "name": "Genesis Motes",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Independent expressions organize together.",
+    "source_status": "Workshop candidate",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-070",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0393",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-037",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-039",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-023",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-039",
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-070"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_imprisonment",
+    "source_id": "GR-082",
+    "source_ids": [
+      "GR-082"
+    ],
+    "name": "Genesis Imprisonment",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 5,
+    "basin_code": "OYGBV",
+    "definition": "A maintained Genesis enclosure restricts passage out of its bounded interior while leaving movement within that interior distinct from Entanglement.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "The r07 decisions distinguish an enclosure from movement restraint. Rank 4 classifies the maintained containment function; it does not make the enclosure inescapable or a new pocket dimension.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Choose the five-basin maintained-enclosure configuration with Dome and Shield as precedents. The exact passage conditions and breakage behavior remain implementation questions.",
+    "basin_precedent_ids": [
+      "AERA-S-0009",
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0009",
+        "name": "Genesis Dome",
+        "rank": 3,
+        "basins": [
+          "Yellow",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Maintained enclosure restricts escape.",
+    "source_status": "Research",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-082",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0394",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-082"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_silence",
+    "source_id": "GR-083",
+    "source_ids": [
+      "GR-083"
+    ],
+    "name": "Genesis Silence",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Nebular",
+    "rank": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Violet"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGV",
+    "definition": "A bounded Genesis volume attenuates acoustic propagation through the supported region.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Sustained acoustic attenuation fits a functional volume at rank 3. It is distinct from field-access Suppression, mind effects, invisibility and a guarantee that every sound vanishes.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the Genesis Field configuration for the maintained acoustic volume. Acoustic energy handling and frequency dependence are not derived merely by naming the basins.",
+    "basin_precedent_ids": [
+      "AERA-S-0007"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Acoustic suppression mechanism unresolved; distinct from access suppression.",
+    "source_status": "Research",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-083",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0395",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-083"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_meteor",
+    "source_id": "GR-084",
+    "source_ids": [
+      "GR-084"
+    ],
+    "name": "Genesis Meteor",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Precipitation",
+    "rank": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RYBV",
+    "definition": "One coherent Genesis energy formation descends as a supported falling payload, retaining its organized form during descent.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Retained author example; current completeness instruction selects a bounded working definition",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "Retain the author-example identity as a specialized coherent descent under the completeness instruction. Rank 4 is a working placement, not a claim of celestial mass, a specified blast radius, or an author-locked impact law.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the current Projectile/Fall configuration for an organized descending payload. The basin set does not manufacture a rock, star, planet or other astronomical object.",
+    "basin_precedent_ids": [
+      "AERA-S-0014",
+      "AERA-S-0329"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0329",
+        "name": "Genesis Fall",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Descending Genesis energy formation, not celestial object.",
+    "source_status": "Author example",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-084",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0396",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-084"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "briar",
+    "source_id": "GR7-010",
+    "source_ids": [
+      "GR7-010"
+    ],
+    "name": "Briar",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Botanical",
+    "rank": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "OGBV",
+    "definition": "Interconnected Genesis growths form a coordinated arrangement that restricts movement through or within them.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Earlier author interest with detail deferred; working editorial realization under current completeness instruction",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "The user expressed interest and deferred detailed Briar work; the current completeness instruction supplies this working retained function. Multiple coordinated growths fit rank 3 without claiming prior individual rank approval.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use Orange, Green, Blue and Violet as the working connected-growth set, with maintained anchoring and Entanglement as functional comparisons. Briar is not assigned Entanglement's entire mechanism.",
+    "basin_precedent_ids": [
+      "AERA-S-0012",
+      "AERA-S-0343"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0343",
+        "name": "Entanglement",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Interconnected growths restrict movement; exact behavior open.",
+    "source_status": "Retained for research",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-010",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0397",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-010"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "fracture",
+    "source_id": "GR7-011",
+    "source_ids": [
+      "GR7-011"
+    ],
+    "name": "Fracture",
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Interference",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Violet"
+    ],
+    "basin_count": 2,
+    "basin_code": "RV",
+    "definition": "Resolution introduces a localized discontinuity in a compatible organized structure.",
+    "function_status": "Working editorial function under current completeness instruction",
+    "function_authority": "Earlier author interest; working editorial realization under current completeness instruction",
+    "rank_authority": "r09 working assignment under author instruction",
+    "rank_rationale": "The user identified Fracture as interesting; the current completeness instruction now records a bounded working function and rank. It remains distinct from universal unmaking and does not relabel Orange Decoherence as Resolution.",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "basin_rationale": "Use the current Directed Decoherence two-basin configuration as an outcome precedent only. Equal basin sets do not establish identical operators or authorize Chirality.",
+    "basin_precedent_ids": [
+      "AERA-S-0202"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0202",
+        "name": "Directed Decoherence",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "secondary_descriptors": [],
+    "source_description": "Localized structural discontinuities; discipline and mechanism open.",
+    "source_status": "Retained for research",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-011",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
+    "id": "AERA-S-0398",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-011"
+    ],
+    "capability_boundaries": [],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_collection",
+    "name": "Genesis Collection",
+    "source_ids": [
+      "FA-001",
+      "FA-002",
+      "FA-003",
+      "FA-005",
+      "FA-006",
+      "FA-007",
+      "FA-040",
+      "FA-045",
+      "FL-001",
+      "FL-002",
+      "FL-003",
+      "FL-004",
+      "FL-005",
+      "FL-006",
+      "FL-007",
+      "FL-008",
+      "FL-011",
+      "FL-018",
+      "FL-028",
+      "FL-029",
+      "FL-034",
+      "FL-042",
+      "FL-043",
+      "FL-045",
+      "FL-046",
+      "FL-047"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Interference",
+    "rank": 2,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "A bounded local interaction between the available Genesis expression and the collecting configuration fits localized interaction. Distinct anatomy or intake timing does not require a new rank or spell for every organism.",
+    "basins": [
+      "Orange",
+      "Green",
+      "Violet"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the current Genesis Field configuration as an allocation precedent for local field interaction. The selected collecting operation is a new working Resolution configuration within that set; individual colors are not assigned invented collection subfunctions.",
+    "basin_precedent_ids": [
+      "AERA-S-0007"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "A compatible collecting configuration admits available Genesis energy into an organized expression. Approved applications include ambient intake, exposed or contact surfaces, conditional or pulsed collection, and use of already expressive residues or remains; each source retains its own mode and compatibility.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "Collecting energy does not itself provide biological nourishment, a discharge attack, healing, a crystal, or an interchangeable energy supply for every user.",
+      "Compatibility and location follow the particular approved organism application; this is not unrestricted extraction from any active Shaping or every nearby crystal.",
+      "Using expressive remains does not authorize conversion of arbitrary dead matter into energy or make ordinary decay a separate magical power."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0399",
+    "source_id": "R09-OP-0399",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-001",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-002",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-003",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-005",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-006",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-007",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-040",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-045",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-001",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-002",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-003",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-004",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-005",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-006",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-007",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-008",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-011",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-018",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-028",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-029",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-034",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-042",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-043",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-045",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-046",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-047"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-001",
+    "capability_boundaries": [
+      "Collecting energy does not itself provide biological nourishment, a discharge attack, healing, a crystal, or an interchangeable energy supply for every user.",
+      "Compatibility and location follow the particular approved organism application; this is not unrestricted extraction from any active Shaping or every nearby crystal.",
+      "Using expressive remains does not authorize conversion of arbitrary dead matter into energy or make ordinary decay a separate magical power."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_luminescence",
+    "name": "Genesis Luminescence",
+    "source_ids": [
+      "FA-001",
+      "FA-020",
+      "FA-049",
+      "FL-001",
+      "FL-003",
+      "FL-004",
+      "FL-005",
+      "FL-006",
+      "FL-007",
+      "FL-008",
+      "FL-010",
+      "FL-016",
+      "FL-017",
+      "FL-021",
+      "FL-026",
+      "FL-048",
+      "FL-049",
+      "FL-050"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Optical",
+    "rank": 1,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "Simple visible expression fits the Optical rank-1 guide. A useful attack or illusion is not required for a catalogue identity; beauty and a research-visible pattern are sufficient approved functions.",
+    "basins": [
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 2,
+    "basin_code": "GB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the current Genesis Plane pair as the precedent for a simple organized manifestation. The choice supplies a working configuration for light expression without deriving a fictional per-color optical role.",
+    "basin_precedent_ids": [
+      "AERA-S-0002"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "Organizes a visible Genesis expression along a supported structure, including veins, bands, small pulses or a returning light sequence. The expression may brighten, dim or quiet according to its approved local configuration.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "Light alone does not imply vaen status, thought transmission, healing, nourishment or a complete copied sigil.",
+      "The quieting mode reduces the source's own visible expression. It does not make its physical body invisible or suppress another being's Genesis access.",
+      "A returning visible sequence does not prove perpetual energy recirculation."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0400",
+    "source_id": "R09-OP-0400",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-001",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-020",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-049",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-001",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-003",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-004",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-005",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-006",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-007",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-008",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-010",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-016",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-017",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-021",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-026",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-048",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-049",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-050"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-001",
+    "capability_boundaries": [
+      "Light alone does not imply vaen status, thought transmission, healing, nourishment or a complete copied sigil.",
+      "The quieting mode reduces the source's own visible expression. It does not make its physical body invisible or suppress another being's Genesis access.",
+      "A returning visible sequence does not prove perpetual energy recirculation."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "collector_cultivation",
+    "name": "Genesis Cultivation",
+    "source_ids": [
+      "FL-002"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Botanical",
+    "rank": 5,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "The source describes a sophisticated functional living flower domain that combines living organization, collection and compatible feeding. Rank 5 is a working assignment for that complete cultivation function and is consistent with the author's treatment of elaborate named gardens.",
+    "basins": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 5,
+    "basin_code": "RYGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the current Regrowth configuration as a precedent for extensive organized living realization. It is a selected design allocation for this specific cultivation behavior, not proof that the same operation or all biological manufacturing is available.",
+    "basin_precedent_ids": [
+      "AERA-S-0363"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0363",
+        "name": "Regrowth",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "Establishes the approved Vaeryn-associated living flower arrangement whose flowers can collect and project Genesis energy for compatible nonlethal absorption. The living arrangement can be established anew in another suitable location; its collecting and transfer stages retain their own operation records.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "The approved function is the specified compatible living collector flowers, not arbitrary flora creation or instant production of any species.",
+      "The flowers remain living organisms; they are not consumable crystals or the erupting manifestations of Genesis Garden.",
+      "The relationship supplies compatible nonlethal absorption, not universal nourishment for any person or device.",
+      "New establishment is supported by the source; exact tissue, substrate, matter and energy mechanisms remain implementation questions."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0401",
+    "source_id": "R09-OP-0401",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-002"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-002",
+    "capability_boundaries": [
+      "The approved function is the specified compatible living collector flowers, not arbitrary flora creation or instant production of any species.",
+      "The flowers remain living organisms; they are not consumable crystals or the erupting manifestations of Genesis Garden.",
+      "The relationship supplies compatible nonlethal absorption, not universal nourishment for any person or device.",
+      "New establishment is supported by the source; exact tissue, substrate, matter and energy mechanisms remain implementation questions."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_reserve",
+    "name": "Genesis Reserve",
+    "source_ids": [
+      "FA-007",
+      "FL-010",
+      "FL-011",
+      "FL-018"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 2,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "A maintained local containing structure is less complex than an adaptive network or complete garden. Compartments are applications of the same reserve function, not separate abilities.",
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the existing Genesis Anchor configuration as a precedent for maintaining a local organization across an interval. It does not equate reserve storage to spatial anchoring or assign a numerical capacity.",
+    "basin_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "Maintains a bounded organized reserve for later expression within a supported structure. Distinct compartments can retain and use their reserves separately; selected seeds can carry their reserve after separation and use it during establishment.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "Reserve size and persistence remain specific to the source application; the seed reserve is explicitly bounded.",
+      "A reserve is not a manufactured Genesis crystal, an infinite battery, or automatic replenishment.",
+      "Retaining energy is distinct from retaining an information-bearing pattern and from transferring energy into a detached edible parcel."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0402",
+    "source_id": "R09-OP-0402",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-007",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-010",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-011",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-018"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-007",
+    "capability_boundaries": [
+      "Reserve size and persistence remain specific to the source application; the seed reserve is explicitly bounded.",
+      "A reserve is not a manufactured Genesis crystal, an infinite battery, or automatic replenishment.",
+      "Retaining energy is distinct from retaining an information-bearing pattern and from transferring energy into a detached edible parcel."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_routing",
+    "name": "Genesis Routing",
+    "source_ids": [
+      "FA-008",
+      "FA-009",
+      "FL-012",
+      "FL-013",
+      "FL-015",
+      "FL-027",
+      "FL-050"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Relational",
+    "rank": 3,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "Coordinating several distinct connected paths fits Relational rank 3. The assignment reflects organized routing, not merely the outline of a thread or lattice.",
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the current Genesis Link configuration as a precedent for relationships between connected expressive regions. The routing function is a selected organization within the same set, without a new color-to-function law.",
+    "basin_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "Organizes the paths by which an existing Genesis expression travels through a connected configuration. Its approved modes include parallel paths, redistribution around an interruption, and local isolation of a damaged route while other paths remain active.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "Rerouting does not repair physical tissue or automatically reconstruct a damaged manifold.",
+      "Routing carries or redistributes existing expression; it does not create energy or recover every function lost in an injury.",
+      "Actual connection and source-specific geometry matter. A gap may interrupt some paths even if another route survives."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0403",
+    "source_id": "R09-OP-0403",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-008",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-009",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-012",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-013",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-015",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-027",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-050"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-008",
+    "capability_boundaries": [
+      "Rerouting does not repair physical tissue or automatically reconstruct a damaged manifold.",
+      "Routing carries or redistributes existing expression; it does not create energy or recover every function lost in an injury.",
+      "Actual connection and source-specific geometry matter. A gap may interrupt some paths even if another route survives."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_buffering",
+    "name": "Genesis Buffering",
+    "source_ids": [
+      "FA-010",
+      "FL-016",
+      "FL-017"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Relational",
+    "rank": 3,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "The function coordinates input, internal response and permitted release over time, matching a coordinated relational configuration. It is not ranked by the amount of energy stored.",
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 4,
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the locked Genesis Shield allocation as an existing precedent involving managed interaction with incoming energy. The new configuration regulates local supply rather than inheriting the Shield's entire protective function.",
+    "basin_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "definition": "Moderates changes between incoming or local Genesis expression and a supported internal expression. Approved applications include a steadier internal pattern during uneven supply and controlled harmless overflow that leaves the core comparatively steady.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "The selected steadier output does not guarantee a particular reservoir anatomy; that mechanism remains proposed.",
+      "The overflow-fungus application releases harmless light and does not imply a damaging attack.",
+      "Buffering is distinct from a large long-term reserve and does not guarantee protection against every disturbance."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0404",
+    "source_id": "R09-OP-0404",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-010",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-016",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-017"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-010",
+    "capability_boundaries": [
+      "The selected steadier output does not guarantee a particular reservoir anatomy; that mechanism remains proposed.",
+      "The overflow-fungus application releases harmless light and does not imply a damaging attack.",
+      "Buffering is distinct from a large long-term reserve and does not guarantee protection against every disturbance."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_detection",
+    "name": "Genesis Detection",
+    "source_ids": [
+      "FA-014",
+      "FA-015",
+      "FA-017",
+      "FA-018",
+      "FA-020",
+      "FL-019",
+      "FL-020",
+      "FL-030"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Biological",
+    "rank": 2,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "Localized sensory realization is a bounded biological function. It does not require an extensive sensory environment or the reconstruction of an entire organism.",
+    "basins": [
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 3,
+    "basin_code": "YBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the existing Directed Coherence configuration as a practical allocation precedent for a localized supported biological function. This is not a claim that sensing is Coherence or that those basins each encode a sense.",
+    "basin_precedent_ids": [
+      "AERA-S-0197"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0197",
+        "name": "Directed Coherence",
+        "rank": 2,
+        "basins": [
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "A supported sensory configuration distinguishes local Genesis conditions, changes, gradients or selectively received features sufficiently to guide its approved biological response. Applications include orientation toward a favorable region, conditional opening of a bud, and bounded differences in response to overlapping expressions.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "The resolved feature is limited to the source application; presence or suitability does not mean exact remote location, full basin analysis or omniscience.",
+      "Physical posture and ordinary growth can express the response without becoming separate magical movement or growth abilities.",
+      "Selective views of overlapping expressions retain their source-specific bounds; they do not reveal every operation or prove complete separation. Active returned-pulse sensing and acquired-reference recognition have distinct catalogue operations."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0405",
+    "source_id": "R09-OP-0405",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-014",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-015",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-017",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-018",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-020",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-019",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-020",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-030"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-014",
+    "capability_boundaries": [
+      "The resolved feature is limited to the source application; presence or suitability does not mean exact remote location, full basin analysis or omniscience.",
+      "Physical posture and ordinary growth can express the response without becoming separate magical movement or growth abilities.",
+      "Selective views of overlapping expressions retain their source-specific bounds; they do not reveal every operation or prove complete separation. Active returned-pulse sensing and acquired-reference recognition have distinct catalogue operations."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_signal",
+    "name": "Genesis Signal",
+    "source_ids": [
+      "FA-035",
+      "FA-036",
+      "FA-049",
+      "FL-022",
+      "FL-025"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Relational",
+    "rank": 2,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "A controlled relationship between an expressed event and a perceivable signal fits Relational rank 2. A relay or biological recipient can respond without granting a network an independent mind.",
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the current Genesis Link configuration as the relation/transmission precedent. The signal remains limited to the selected perceivable mode and actual connections, rather than assuming unrestricted telepathy.",
+    "basin_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "Expresses a local condition or event through a limited Genesis pattern that another connected or appropriately sensing participant can detect. Approved forms include visible condition patterns and a disturbance signal following connected roots.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "Signals convey the limited distinction defined by their application, not arbitrary thoughts or a shared conscious identity.",
+      "Disconnected roots, obstacles, missing participants or incompatible senses can prevent the selected propagation.",
+      "Animals learning to interpret a light pattern is not mind magic."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0406",
+    "source_id": "R09-OP-0406",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-035",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-036",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-049",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-022",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-025"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-035",
+    "capability_boundaries": [
+      "Signals convey the limited distinction defined by their application, not arbitrary thoughts or a shared conscious identity.",
+      "Disconnected roots, obstacles, missing participants or incompatible senses can prevent the selected propagation.",
+      "Animals learning to interpret a light pattern is not mind magic."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_transfer",
+    "name": "Genesis Transfer",
+    "source_ids": [
+      "FL-002",
+      "FL-014"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Relational",
+    "rank": 2,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "A controlled paired transfer relationship fits Relational rank 2. More partners can instantiate the relationship without automatically becoming a new universal shared-energy system.",
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the current Genesis Link configuration as a precedent for organized relationships between distinct participants. The chosen biological transfer behavior does not inherit every projected Link use or prove a common physiological mechanism.",
+    "basin_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "Makes a share of an existing Genesis expression available across an actual compatible relationship between living participants. Approved applications include root-grafted redistribution and a Vaeryn's nonlethal absorption from its collecting flowers.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "The transferred expression must already exist; transfer does not multiply energy.",
+      "Compatibility and the actual source relationship remain explicit. Nearby unconnected organisms do not automatically receive nourishment.",
+      "This function is distinct from storing a detached consumable parcel and from an attached parasite diverting a host's expression."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0407",
+    "source_id": "R09-OP-0407",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-002",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-014"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-002",
+    "capability_boundaries": [
+      "The transferred expression must already exist; transfer does not multiply energy.",
+      "Compatibility and the actual source relationship remain explicit. Nearby unconnected organisms do not automatically receive nourishment.",
+      "This function is distinct from storing a detached consumable parcel and from an attached parasite diverting a host's expression."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_connection",
+    "name": "Genesis Coupling",
+    "source_ids": [
+      "FA-032",
+      "FA-038",
+      "FA-042",
+      "FA-045",
+      "FA-046",
+      "FL-005",
+      "FL-043",
+      "FL-046",
+      "FL-050"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Relational",
+    "rank": 3,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "The joint configuration depends on several coordinated structural relationships rather than a single isolated component, supporting Relational rank 3.",
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the current Genesis Link configuration as an allocation precedent for connected expressive relationships. The new coupled configuration is defined by its shared dependency, not by an invented per-basin biological role.",
+    "basin_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "Maintains a joint Genesis configuration whose expression depends on the real relationship among its participating structures. Approved applications include a connected frond raft, a plant–fungus partnership, host-dependent collecting geometry and a connected living film.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "Coupling does not itself imply energy transfer, arbitrary messages, synchronized attack, merged organisms or a shared mind.",
+      "The specified actual partner, contact or position can matter; an ordinary object of similar shape does not automatically substitute.",
+      "Genesis Collective separately describes coordinated activity and a combined output where those functions are selected."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0408",
+    "source_id": "R09-OP-0408",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-032",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-038",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-042",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-045",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-046",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-005",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-043",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-046",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-050"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-032",
+    "capability_boundaries": [
+      "Coupling does not itself imply energy transfer, arbitrary messages, synchronized attack, merged organisms or a shared mind.",
+      "The specified actual partner, contact or position can matter; an ordinary object of similar shape does not automatically substitute.",
+      "Genesis Collective separately describes coordinated activity and a combined output where those functions are selected."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_pattern_imprint",
+    "name": "Genesis Imprint",
+    "source_ids": [
+      "FA-035",
+      "FA-043",
+      "FA-046",
+      "FL-021",
+      "FL-048"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 2,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "Maintaining a bounded configuration in a supported structure fits Constructive rank 2. The approved examples do not require an adaptive spell-recording system.",
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the existing Genesis Anchor configuration as a precedent for maintained organization. The retained pattern is a distinct working function and does not inherit unselected spatial anchoring powers.",
+    "basin_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "Retains a limited organized Genesis configuration in an existing material or biological structure. The retained configuration can outlast an exposure or, in selected secretions, the connection to the original organism.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "Retaining a pattern does not copy an arbitrary Shaping, preserve a complete collecting organism, or establish conscious memory.",
+      "The exposure trace may relax; the resin's selected light pattern persists after recovery into White without implying every pattern lasts indefinitely.",
+      "Pattern retention is distinct from the amount of stored usable energy."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0409",
+    "source_id": "R09-OP-0409",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-035",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-043",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-046",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-021",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-048"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-035",
+    "capability_boundaries": [
+      "Retaining a pattern does not copy an arbitrary Shaping, preserve a complete collecting organism, or establish conscious memory.",
+      "The exposure trace may relax; the resin's selected light pattern persists after recovery into White without implying every pattern lasts indefinitely.",
+      "Pattern retention is distinct from the amount of stored usable energy."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "energy_parcel",
+    "name": "Genesis Energy Parcel",
+    "source_ids": [
+      "FL-047"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Constructive",
+    "rank": 3,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "Maintaining a reserve in a detached material carrier with later compatible release adds organization beyond an internal reserve, supporting Constructive rank 3.",
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the existing Genesis Anchor configuration as the maintained-organization precedent. The higher rank concerns the selected detached-carrier function and does not force a larger basin count.",
+    "basin_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "Organizes a bounded usable Genesis reserve within an actual material secretion so that it remains available after separation. The approved nectar application retains a modest reserve in White, usable by a compatible consumer.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "The carrier is actual secreted material; the operation does not create free material or a manufactured Genesis crystal.",
+      "The reserve is bounded, and compatibility does not make every luminous nectar edible or nourishing to every organism.",
+      "The selected transfer survives separation and recovery into White; exact shelf life and universal manufacture remain unselected."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0410",
+    "source_id": "R09-OP-0410",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-047"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-047",
+    "capability_boundaries": [
+      "The carrier is actual secreted material; the operation does not create free material or a manufactured Genesis crystal.",
+      "The reserve is bounded, and compatibility does not make every luminous nectar edible or nourishing to every organism.",
+      "The selected transfer survives separation and recovery into White; exact shelf life and universal manufacture remain unselected."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_siphon",
+    "name": "Genesis Siphon",
+    "source_ids": [
+      "FA-051",
+      "FL-044"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Interference",
+    "rank": 3,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "Sustained local diversion of a host expression fits Interference rank 3. It is a different selected interaction from a passing-manifold collector.",
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 4,
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the current Genesis Drain configuration as a comparable extraction allocation. The siphon is separately defined because its approved target relationship is an attached expressive host, rather than Drain's passing active manifolds.",
+    "basin_precedent_ids": [
+      "AERA-S-0346"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0346",
+        "name": "Genesis Drain",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "Through an actual attached relationship, diverts part of a host's compatible Genesis expression into the attached organism's own expression. The host's local expression may weaken or become less regular while the relationship persists.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "This is diversion of an existing Genesis expression, not theft of consciousness, soul, life span or unspecified biological life force.",
+      "Actual attachment and compatibility remain part of the approved applications.",
+      "A weakened local expression does not establish inevitable death, universal access suppression or unmaking."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0411",
+    "source_id": "R09-OP-0411",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-051",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-044"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-051",
+    "capability_boundaries": [
+      "This is diversion of an existing Genesis expression, not theft of consciousness, soul, life span or unspecified biological life force.",
+      "Actual attachment and compatibility remain part of the approved applications.",
+      "A weakened local expression does not establish inevitable death, universal access suppression or unmaking."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "compatible_guidance",
+    "name": "Compatible Guidance",
+    "source_ids": [
+      "FL-024"
+    ],
+    "discipline": "Resolution",
+    "kind": "Individual",
+    "architecture": "Biological",
+    "rank": 2,
+    "rank_authority": "r09 working assignment under author instruction to complete the catalogue",
+    "rank_rationale": "Localized compatibility-sensitive guidance is a bounded biological function, supporting Biological rank 2 without implying whole-organism reconstruction.",
+    "basins": [
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 3,
+    "basin_code": "YBV",
+    "basin_status": "Proposed basins",
+    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "basin_rationale": "Use the current Directed Coherence configuration as a localized biological-interaction precedent. This is an explicit working allocation for the selected function, not proof that pollen guidance and restorative Coherence share an operator.",
+    "basin_precedent_ids": [
+      "AERA-S-0197"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0197",
+        "name": "Directed Coherence",
+        "rank": 2,
+        "basins": [
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "definition": "A localized Genesis expression guides biologically compatible material toward the appropriate receptive site while leaving incompatible material unguided. The approved source is pollen moving toward a flower's receptive tissue.",
+    "function_status": "Author-approved biological capability; r09 assigns a reusable operation identity",
+    "function_authority": "All cited flora capabilities are approved by r05 AUTHOR_DECISIONS and the explicit review_decision field. Working names, ranks and recipes are supplied under the current completeness correction.",
+    "name_authority": "r09 working catalogue name, not a historical author quotation",
+    "discipline_rationale": "Working Resolution route for the specified organized functional configuration. This does not identify the organism's native realm, derive its full biological mechanism or change the six foundational basins.",
+    "exact_capability_boundaries": [
+      "The selected scope is local compatible pollen guidance; it does not grant attraction of any desired object, perfect target identification or universal material sorting.",
+      "The actual pollen and receptive tissue already exist. No pollen, tissue or life is created by this operation.",
+      "The configuration's exact compatibility test and transport mechanism remain open without revoking the approved behavior."
+    ],
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "id": "AERA-S-0412",
+    "source_id": "R09-OP-0412",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-024"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-024",
+    "capability_boundaries": [
+      "The selected scope is local compatible pollen guidance; it does not grant attraction of any desired object, perfect target identification or universal material sorting.",
+      "The actual pollen and receptive tissue already exist. No pollen, tissue or life is created by this operation.",
+      "The configuration's exact compatibility test and transport mechanism remain open without revoking the approved behavior."
+    ],
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_intake_regulation",
+    "name": "Genesis Intake Regulation",
+    "discipline": "Resolution",
+    "architecture": "Biological",
+    "rank": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "definition": "An organized receiving system adjusts or closes its Genesis intake in response to the state of its supported interior, and permits intake to resume after that state changes.",
+    "rationale": "The approved feedback function coordinates a collector with an internal condition. Rank 3 describes sustained biological regulation; the OGB configuration is a working choice informed by maintained Genesis and restorative anchoring, not a color-function derivation.",
+    "source_ids": [
+      "FA-011"
+    ],
+    "capability_bounds": "This regulates an existing compatible intake. It does not create energy, define a numerical capacity threshold or provide universal overload immunity.",
+    "existing_precedent_ids": [
+      "AERA-S-0012",
+      "AERA-S-0200"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0200",
+        "name": "Coherence Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "id": "AERA-S-0413",
+    "kind": "Individual",
+    "source_id": "R09-OP-0413",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-011"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-011",
+    "function_authority": "r05 author decision: all remaining organism capabilities approved; each source review_decision confirms approval. r09 names and technical routes are editorial assignments.",
+    "rank_authority": "r09 working architectural rank assignment under the completion instruction",
+    "rank_rationale": "The approved feedback function coordinates a collector with an internal condition. Rank 3 describes sustained biological regulation; the OGB configuration is a working choice informed by maintained Genesis and restorative anchoring, not a color-function derivation.",
+    "basin_rationale": "The approved feedback function coordinates a collector with an internal condition. Rank 3 describes sustained biological regulation; the OGB configuration is a working choice informed by maintained Genesis and restorative anchoring, not a color-function derivation.",
+    "basin_assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "basin_precedent_ids": [
+      "AERA-S-0012",
+      "AERA-S-0200"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0200",
+        "name": "Coherence Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "capability_boundaries": [
+      "This regulates an existing compatible intake. It does not create energy, define a numerical capacity threshold or provide universal overload immunity."
+    ],
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_pulse_sensing",
+    "name": "Genesis Pulse Sensing",
+    "discipline": "Resolution",
+    "architecture": "Relational",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RYBV",
+    "basin_status": "Proposed basins",
+    "definition": "The organism expresses a local Genesis probe and compares a related returning disturbance with its own emitted pattern to guide subsequent sensing or movement.",
+    "rationale": "Emission, return and comparison form a coordinated relationship. Rank 3 and RYBV are working assignments informed by discrete Genesis nodes and directed connected interaction; the configuration does not assert that any color universally supplies sensing.",
+    "source_ids": [
+      "FA-016"
+    ],
+    "capability_bounds": "This is local active sensing with an organism-held reference. Its range, resolution, compatibility and interference limits remain specific to the realization.",
+    "existing_precedent_ids": [
+      "AERA-S-0003",
+      "AERA-S-0006"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0006",
+        "name": "Genesis Arc",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "id": "AERA-S-0414",
+    "kind": "Individual",
+    "source_id": "R09-OP-0414",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-016"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-016",
+    "function_authority": "r05 author decision: all remaining organism capabilities approved; each source review_decision confirms approval. r09 names and technical routes are editorial assignments.",
+    "rank_authority": "r09 working architectural rank assignment under the completion instruction",
+    "rank_rationale": "Emission, return and comparison form a coordinated relationship. Rank 3 and RYBV are working assignments informed by discrete Genesis nodes and directed connected interaction; the configuration does not assert that any color universally supplies sensing.",
+    "basin_rationale": "Emission, return and comparison form a coordinated relationship. Rank 3 and RYBV are working assignments informed by discrete Genesis nodes and directed connected interaction; the configuration does not assert that any color universally supplies sensing.",
+    "basin_assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "basin_precedent_ids": [
+      "AERA-S-0003",
+      "AERA-S-0006"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0006",
+        "name": "Genesis Arc",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "capability_boundaries": [
+      "This is local active sensing with an organism-held reference. Its range, resolution, compatibility and interference limits remain specific to the realization."
+    ],
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_reference_recognition",
+    "name": "Genesis Reference Recognition",
+    "discipline": "Resolution",
+    "architecture": "Relational",
+    "rank": 2,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "definition": "A receiving sensory arrangement compares a present Genesis configuration with a reference the organism previously acquired, producing a bounded recognition response.",
+    "rationale": "A current pattern and retained reference form the paired relationship. Rank 2 covers that restricted comparison. OGB is a chosen configuration for maintained reference interaction, using Genesis Anchor as an allocation precedent.",
+    "source_ids": [
+      "FA-019"
+    ],
+    "capability_bounds": "The reference is the organism's own acquired sensory pattern. This reads no other mind and grants no universal identity authentication, perfect recall or exact navigation.",
+    "existing_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "id": "AERA-S-0415",
+    "kind": "Individual",
+    "source_id": "R09-OP-0415",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-019"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-019",
+    "function_authority": "r05 author decision: all remaining organism capabilities approved; each source review_decision confirms approval. r09 names and technical routes are editorial assignments.",
+    "rank_authority": "r09 working architectural rank assignment under the completion instruction",
+    "rank_rationale": "A current pattern and retained reference form the paired relationship. Rank 2 covers that restricted comparison. OGB is a chosen configuration for maintained reference interaction, using Genesis Anchor as an allocation precedent.",
+    "basin_rationale": "A current pattern and retained reference form the paired relationship. Rank 2 covers that restricted comparison. OGB is a chosen configuration for maintained reference interaction, using Genesis Anchor as an allocation precedent.",
+    "basin_assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "basin_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "capability_boundaries": [
+      "The reference is the organism's own acquired sensory pattern. This reads no other mind and grants no universal identity authentication, perfect recall or exact navigation."
+    ],
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_signature_decoy",
+    "name": "Genesis Signature Decoy",
+    "discipline": "Resolution",
+    "architecture": "Constructive",
+    "rank": 2,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "definition": "A compatible external carrier retains a limited Genesis feature resembling the source organism, temporarily presenting that feature where the organism is absent.",
+    "rationale": "The source feature is preserved in an external material configuration. This differs from visible Afterimage, because the target of deception is a compatible Genesis sense. Rank 2 and OGB are working assignments for a bounded retained signature rather than a complete duplicate.",
+    "source_ids": [
+      "FA-031"
+    ],
+    "capability_bounds": "Only selected detectable features are reproduced. It is not a living copy, a copy of all magic, complete energetic invisibility or guaranteed deception of every sense.",
+    "existing_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "id": "AERA-S-0416",
+    "kind": "Individual",
+    "source_id": "R09-OP-0416",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-031"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-031",
+    "function_authority": "r05 author decision: all remaining organism capabilities approved; each source review_decision confirms approval. r09 names and technical routes are editorial assignments.",
+    "rank_authority": "r09 working architectural rank assignment under the completion instruction",
+    "rank_rationale": "The source feature is preserved in an external material configuration. This differs from visible Afterimage, because the target of deception is a compatible Genesis sense. Rank 2 and OGB are working assignments for a bounded retained signature rather than a complete duplicate.",
+    "basin_rationale": "The source feature is preserved in an external material configuration. This differs from visible Afterimage, because the target of deception is a compatible Genesis sense. Rank 2 and OGB are working assignments for a bounded retained signature rather than a complete duplicate.",
+    "basin_assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "basin_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "capability_boundaries": [
+      "Only selected detectable features are reproduced. It is not a living copy, a copy of all magic, complete energetic invisibility or guaranteed deception of every sense."
+    ],
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_reinforcement",
+    "name": "Genesis Reinforcement",
+    "discipline": "Resolution",
+    "architecture": "Constructive",
+    "rank": 3,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 4,
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "definition": "Genesis interaction supports the organization of an existing material or tissue, increasing its useful structural firmness, integrity or cohesion while that support is maintained. Source implementations include scale and limb tissue, a plant canopy and particles locally supported by a compatible root arrangement.",
+    "rationale": "The source cases reinforce existing scales, working tissue, a plant canopy or local material supported through roots. Rank 3 describes organized mechanical support, and the locked Shield allocation OYGB is used as a structural-interaction precedent. This is a distinct function, not a claim that Shield always strengthens its protected material.",
+    "source_ids": [
+      "FA-012",
+      "FA-024",
+      "FL-031",
+      "FL-032"
+    ],
+    "capability_bounds": "The existing material remains present. This does not create a free-standing Hard Light object, restore a wound, grant generic personal augmentation or guarantee persistence after separation.",
+    "existing_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "id": "AERA-S-0417",
+    "kind": "Individual",
+    "source_id": "R09-OP-0417",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-012",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-024",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-031",
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-032"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-012",
+    "function_authority": "r05 author decision: all remaining organism capabilities approved; each source review_decision confirms approval. r09 names and technical routes are editorial assignments.",
+    "rank_authority": "r09 working architectural rank assignment under the completion instruction",
+    "rank_rationale": "The source cases reinforce existing scales, working tissue, a plant canopy or local material supported through roots. Rank 3 describes organized mechanical support, and the locked Shield allocation OYGB is used as a structural-interaction precedent. This is a distinct function, not a claim that Shield always strengthens its protected material.",
+    "basin_rationale": "The source cases reinforce existing scales, working tissue, a plant canopy or local material supported through roots. Rank 3 describes organized mechanical support, and the locked Shield allocation OYGB is used as a structural-interaction precedent. This is a distinct function, not a claim that Shield always strengthens its protected material.",
+    "basin_assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "basin_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "capability_boundaries": [
+      "The existing material remains present. This does not create a free-standing Hard Light object, restore a wound, grant generic personal augmentation or guarantee persistence after separation."
+    ],
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_reactive_reinforcement",
+    "name": "Reactive Genesis Reinforcement",
+    "discipline": "Resolution",
+    "architecture": "Constructive",
+    "rank": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 4,
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "definition": "A supported material or tissue locally increases its firmness in response to an encountered contact, shifts the reinforced region with that contact and relaxes after the encounter.",
+    "rationale": "Rank 4 records the approved adaptive localization beyond sustained Reinforcement. The same OYGB set is retained as a working configuration; the increased rank does not require another basin.",
+    "source_ids": [
+      "FA-027"
+    ],
+    "capability_bounds": "The response is localized and conditional. It does not automatically absorb the incoming energy, make the entire organism rigid or prevent every injury.",
+    "existing_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "id": "AERA-S-0418",
+    "kind": "Individual",
+    "source_id": "R09-OP-0418",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-027"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-027",
+    "function_authority": "r05 author decision: all remaining organism capabilities approved; each source review_decision confirms approval. r09 names and technical routes are editorial assignments.",
+    "rank_authority": "r09 working architectural rank assignment under the completion instruction",
+    "rank_rationale": "Rank 4 records the approved adaptive localization beyond sustained Reinforcement. The same OYGB set is retained as a working configuration; the increased rank does not require another basin.",
+    "basin_rationale": "Rank 4 records the approved adaptive localization beyond sustained Reinforcement. The same OYGB set is retained as a working configuration; the increased rank does not require another basin.",
+    "basin_assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "basin_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "capability_boundaries": [
+      "The response is localized and conditional. It does not automatically absorb the incoming energy, make the entire organism rigid or prevent every injury."
+    ],
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_impact_distribution",
+    "name": "Genesis Impact Distribution",
+    "discipline": "Resolution",
+    "architecture": "Relational",
+    "rank": 3,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_count": 4,
+    "basin_code": "RGBV",
+    "basin_status": "Proposed basins",
+    "definition": "A connected Genesis arrangement coordinates several available bodily supports during contact so that a landing or similar physical disturbance is borne across them rather than concentrated at the first small joint.",
+    "rationale": "Rank 3 reflects coordinated support among multiple contacts. RGBV uses the current Link configuration as a working relational allocation. The identity concerns distribution, not simply a stronger surface.",
+    "source_ids": [
+      "FA-026"
+    ],
+    "capability_bounds": "Useful posture and receiving contacts remain necessary. The operation neither erases momentum nor establishes universal fall protection; its exact mechanical route remains open.",
+    "existing_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "id": "AERA-S-0419",
+    "kind": "Individual",
+    "source_id": "R09-OP-0419",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-026"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-026",
+    "function_authority": "r05 author decision: all remaining organism capabilities approved; each source review_decision confirms approval. r09 names and technical routes are editorial assignments.",
+    "rank_authority": "r09 working architectural rank assignment under the completion instruction",
+    "rank_rationale": "Rank 3 reflects coordinated support among multiple contacts. RGBV uses the current Link configuration as a working relational allocation. The identity concerns distribution, not simply a stronger surface.",
+    "basin_rationale": "Rank 3 reflects coordinated support among multiple contacts. RGBV uses the current Link configuration as a working relational allocation. The identity concerns distribution, not simply a stronger surface.",
+    "basin_assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "basin_precedent_ids": [
+      "AERA-S-0011"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "capability_boundaries": [
+      "Useful posture and receiving contacts remain necessary. The operation neither erases momentum nor establishes universal fall protection; its exact mechanical route remains open."
+    ],
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_support_regulation",
+    "name": "Genesis Support Regulation",
+    "discipline": "Resolution",
+    "architecture": "Biological",
+    "rank": 3,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 4,
+    "basin_code": "OYGB",
+    "basin_status": "Proposed basins",
+    "definition": "A localized Genesis expression adjusts an organism's support relationship with its immediate surroundings to maintain a selected depth or supported state as its load or conditions change.",
+    "rationale": "The source establishes a regulated biological support function but does not select gravity, fluid pressure or another internal route. Rank 3 and OYGB are working configuration choices for sustained support, informed by the existing Shield structural-interaction allocation.",
+    "source_ids": [
+      "FA-023"
+    ],
+    "capability_bounds": "The approved case is a swimmer regulating its own depth. It does not establish free flight, general Gravity Manipulation, pressure creation or support in arbitrary surroundings.",
+    "existing_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "id": "AERA-S-0420",
+    "kind": "Individual",
+    "source_id": "R09-OP-0420",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-023"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-023",
+    "function_authority": "r05 author decision: all remaining organism capabilities approved; each source review_decision confirms approval. r09 names and technical routes are editorial assignments.",
+    "rank_authority": "r09 working architectural rank assignment under the completion instruction",
+    "rank_rationale": "The source establishes a regulated biological support function but does not select gravity, fluid pressure or another internal route. Rank 3 and OYGB are working configuration choices for sustained support, informed by the existing Shield structural-interaction allocation.",
+    "basin_rationale": "The source establishes a regulated biological support function but does not select gravity, fluid pressure or another internal route. Rank 3 and OYGB are working configuration choices for sustained support, informed by the existing Shield structural-interaction allocation.",
+    "basin_assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "basin_precedent_ids": [
+      "AERA-S-0010"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "capability_boundaries": [
+      "The approved case is a swimmer regulating its own depth. It does not establish free flight, general Gravity Manipulation, pressure creation or support in arbitrary surroundings."
+    ],
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  },
+  {
+    "key": "genesis_contact_hold",
+    "name": "Genesis Contact Hold",
+    "discipline": "Resolution",
+    "architecture": "Constructive",
+    "rank": 2,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_count": 3,
+    "basin_code": "OGB",
+    "basin_status": "Proposed basins",
+    "definition": "A temporary Genesis relationship maintains mechanical purchase between a contacting biological or compatible material surface and a suitable substrate, then releases for renewed placement.",
+    "rationale": "Rank 2 covers a controlled local mechanical relationship. OGB is chosen from the Genesis Anchor allocation as a configuration precedent, while the physical-purchase function is explicitly defined here rather than assumed from the existing row's name.",
+    "source_ids": [
+      "FA-022"
+    ],
+    "capability_bounds": "Compatibility, available support and applied forces limit the hold. This is not unlimited adhesion, remote imprisonment or a spatial lock that freezes arbitrary objects.",
+    "existing_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "function_status": "Author-approved capability from the organism register",
+    "assignment_status": "Working name, architectural classification, rank and basin configuration",
+    "discipline_note": "Resolution is the r09 working technical route for this newly catalogued organized biological realization. This does not identify its native realm or claim that all Black-realm biology belongs to Green; alternate operator implementations remain possible.",
+    "availability_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "id": "AERA-S-0421",
+    "kind": "Individual",
+    "source_id": "R09-OP-0421",
+    "catalogue_revision": "r09",
+    "source_repository": "xApologies/AERA",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "source_paths": [
+      "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-022"
+    ],
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-022",
+    "function_authority": "r05 author decision: all remaining organism capabilities approved; each source review_decision confirms approval. r09 names and technical routes are editorial assignments.",
+    "rank_authority": "r09 working architectural rank assignment under the completion instruction",
+    "rank_rationale": "Rank 2 covers a controlled local mechanical relationship. OGB is chosen from the Genesis Anchor allocation as a configuration precedent, while the physical-purchase function is explicitly defined here rather than assumed from the existing row's name.",
+    "basin_rationale": "Rank 2 covers a controlled local mechanical relationship. OGB is chosen from the Genesis Anchor allocation as a configuration precedent, while the physical-purchase function is explicitly defined here rather than assumed from the existing row's name.",
+    "basin_assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "basin_precedent_ids": [
+      "AERA-S-0012"
+    ],
+    "basin_precedent_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "capability_boundaries": [
+      "Compatibility, available support and applied forces limit the hold. This is not unlimited adhesion, remote imprisonment or a spatial lock that freezes arbitrary objects."
+    ],
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+  }
+]

@@ -1,0 +1,372 @@
+id,name,discipline,kind,architecture,rank,basin_count,basins,inherent_abilities,notes,status
+AERA-S-0001,Genesis Burst,Genesis Expression,Individual,Burst,1,2,Red;Orange,,,Proposed basins
+AERA-S-0002,Genesis Plane,Genesis Expression,Individual,Plane,1,2,Green;Blue,,,Proposed basins
+AERA-S-0003,Genesis Orb,Genesis Expression,Individual,Orb,2,2,Red;Blue,,,Proposed basins
+AERA-S-0004,Genesis Ring,Genesis Expression,Individual,Ring,2,3,Orange;Green;Blue,,,Proposed basins
+AERA-S-0005,Genesis Wave,Genesis Expression,Individual,Wave,2,2,Red;Yellow,,,Proposed basins
+AERA-S-0006,Genesis Arc,Genesis Expression,Individual,Arc,3,3,Red;Yellow;Violet,,,Proposed basins
+AERA-S-0007,Genesis Field,Genesis Expression,Individual,Field,3,3,Orange;Green;Violet,,,Proposed basins
+AERA-S-0008,Genesis Shard,Genesis Expression,Individual,Shard,3,3,Red;Blue;Violet,,,Proposed basins
+AERA-S-0009,Genesis Dome,Genesis Expression,Individual,Dome,3,4,Yellow;Green;Blue;Violet,,,Proposed basins
+AERA-S-0010,Genesis Shield,Genesis Expression,Individual,Shield,4,4,Orange;Yellow;Green;Blue,,,Locked
+AERA-S-0011,Genesis Link,Genesis Expression,Individual,Link,4,4,Red;Green;Blue;Violet,,,Proposed basins
+AERA-S-0012,Genesis Anchor,Genesis Expression,Individual,Anchor,4,3,Orange;Green;Blue,,,Proposed basins
+AERA-S-0013,Genesis Beam,Genesis Expression,Individual,Beam,5,2,Yellow;Green,,,Locked
+AERA-S-0014,Genesis Projectile,Genesis Expression,Individual,Projectile,5,4,Red;Yellow;Blue;Violet,,,Proposed basins
+AERA-S-0015,Genesis Flight,Genesis Expression,Individual,,4,5,Red;Yellow;Green;Blue;Violet,,,Proposed basins
+AERA-S-0016,Air Manipulation,Elemental Transduction,Individual,,1,2,Yellow;Blue,,,Proposed basins
+AERA-S-0017,Air Beam,Elemental Transduction,Individual,Beam,5,3,Yellow;Blue;Violet,,,Proposed basins
+AERA-S-0018,Air Field,Elemental Transduction,Individual,Field,3,3,Orange;Yellow;Blue,,,Proposed basins
+AERA-S-0019,Air Orb,Elemental Transduction,Individual,Orb,2,2,Yellow;Green,,,Proposed basins
+AERA-S-0020,Air Projectile,Elemental Transduction,Individual,Projectile,5,3,Red;Yellow;Blue,,,Proposed basins
+AERA-S-0021,Air Ring,Elemental Transduction,Individual,Ring,2,2,Yellow;Blue,,,Proposed basins
+AERA-S-0022,Air Wave,Elemental Transduction,Individual,Wave,2,2,Orange;Yellow,,,Proposed basins
+AERA-S-0023,Water Manipulation,Elemental Transduction,Individual,,1,2,Green;Blue,,,Proposed basins
+AERA-S-0024,Water Beam,Elemental Transduction,Individual,Beam,5,3,Orange;Green;Blue,,,Proposed basins
+AERA-S-0025,Water Burst,Elemental Transduction,Individual,Burst,1,2,Green;Blue,,,Proposed basins
+AERA-S-0026,Water Field,Elemental Transduction,Individual,Field,3,3,Yellow;Green;Blue,,,Proposed basins
+AERA-S-0027,Water Orb,Elemental Transduction,Individual,Orb,2,2,Green;Blue,,,Proposed basins
+AERA-S-0028,Water Projectile,Elemental Transduction,Individual,Projectile,5,3,Red;Green;Blue,,,Proposed basins
+AERA-S-0029,Water Ring,Elemental Transduction,Individual,Ring,2,2,Orange;Blue,,,Proposed basins
+AERA-S-0030,Water Wave,Elemental Transduction,Individual,Wave,2,2,Yellow;Blue,,,Proposed basins
+AERA-S-0031,Fire Manipulation,Elemental Transduction,Individual,,1,2,Red;Orange,,,Proposed basins
+AERA-S-0032,Fire Beam,Elemental Transduction,Individual,Beam,5,3,Red;Orange;Violet,,,Proposed basins
+AERA-S-0033,Fire Field,Elemental Transduction,Individual,Field,3,3,Red;Orange;Yellow,,,Proposed basins
+AERA-S-0034,Fire Orb,Elemental Transduction,Individual,Orb,2,3,Red;Orange;Blue,,,Locked
+AERA-S-0035,Fire Projectile,Elemental Transduction,Individual,Projectile,5,4,Red;Orange;Yellow;Blue,,,Proposed basins
+AERA-S-0036,Fire Ring,Elemental Transduction,Individual,Ring,2,2,Red;Yellow,,,Proposed basins
+AERA-S-0037,Fire Wave,Elemental Transduction,Individual,Wave,2,2,Red;Orange,,,Proposed basins
+AERA-S-0038,Fire Shard,Elemental Transduction,Individual,Shard,3,3,Red;Yellow;Violet,,,Proposed basins
+AERA-S-0039,Earth Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,,Proposed basins
+AERA-S-0040,Magma Manipulation,Elemental Transduction,Individual,,1,2,Red;Yellow,,,Proposed basins
+AERA-S-0041,Magma Orb,Elemental Transduction,Individual,Orb,2,3,Red;Orange;Green,,,Proposed basins
+AERA-S-0042,Magma Projectile,Elemental Transduction,Individual,Projectile,5,4,Red;Orange;Yellow;Green,,,Proposed basins
+AERA-S-0043,Mercury Manipulation,Elemental Transduction,Individual,,1,2,Orange;Blue,,,Proposed basins
+AERA-S-0044,Mercury Orb,Elemental Transduction,Individual,Orb,2,2,Orange;Blue,,,Proposed basins
+AERA-S-0045,Mercury Projectile,Elemental Transduction,Individual,Projectile,5,4,Orange;Yellow;Blue;Violet,,,Proposed basins
+AERA-S-0046,Mercury Wave,Elemental Transduction,Individual,Wave,2,3,Orange;Green;Blue,,,Proposed basins
+AERA-S-0047,Tree Manipulation,Elemental Transduction,Individual,,1,2,Green;Violet,,,Proposed basins
+AERA-S-0048,Mud Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,,Proposed basins
+AERA-S-0049,Mud Field,Elemental Transduction,Individual,Field,3,3,Orange;Green;Blue,,,Proposed basins
+AERA-S-0050,Mud Orb,Elemental Transduction,Individual,Orb,2,2,Orange;Green,,,Proposed basins
+AERA-S-0051,Mud Projectile,Elemental Transduction,Individual,Projectile,5,3,Red;Orange;Green,,,Proposed basins
+AERA-S-0052,Mud Ring,Elemental Transduction,Individual,Ring,2,2,Orange;Green,,,Proposed basins
+AERA-S-0053,Mud Wave,Elemental Transduction,Individual,Wave,2,2,Orange;Blue,,,Proposed basins
+AERA-S-0054,Ice Manipulation,Elemental Transduction,Individual,,1,2,Blue;Violet,,,Proposed basins
+AERA-S-0055,Ice Field,Elemental Transduction,Individual,Field,3,3,Green;Blue;Violet,,,Proposed basins
+AERA-S-0056,Ice Orb,Elemental Transduction,Individual,Orb,2,2,Blue;Violet,,,Proposed basins
+AERA-S-0057,Ice Projectile,Elemental Transduction,Individual,Projectile,5,4,Red;Yellow;Blue;Violet,,,Proposed basins
+AERA-S-0058,Ice Ring,Elemental Transduction,Individual,Ring,2,2,Yellow;Violet,,,Proposed basins
+AERA-S-0059,Ice Shard,Elemental Transduction,Individual,Shard,3,3,Red;Blue;Violet,,,Proposed basins
+AERA-S-0060,Crystal Manipulation,Elemental Transduction,Individual,,1,2,Yellow;Violet,,,Proposed basins
+AERA-S-0061,Crystal Orb,Elemental Transduction,Individual,Orb,2,2,Yellow;Violet,,,Proposed basins
+AERA-S-0062,Crystal Projectile,Elemental Transduction,Individual,Projectile,5,3,Orange;Yellow;Violet,,,Proposed basins
+AERA-S-0063,Crystal Shard,Elemental Transduction,Individual,Shard,3,3,Yellow;Green;Violet,,,Proposed basins
+AERA-S-0064,Sand Manipulation,Elemental Transduction,Individual,,1,2,Orange;Yellow,,,Proposed basins
+AERA-S-0065,Sand Beam,Elemental Transduction,Individual,Beam,5,3,Orange;Yellow;Blue,,,Proposed basins
+AERA-S-0066,Sand Burst,Elemental Transduction,Individual,Burst,1,2,Orange;Yellow,,,Proposed basins
+AERA-S-0067,Sand Field,Elemental Transduction,Individual,Field,3,3,Orange;Yellow;Green,,,Proposed basins
+AERA-S-0068,Sand Orb,Elemental Transduction,Individual,Orb,2,2,Yellow;Green,,,Proposed basins
+AERA-S-0069,Sand Projectile,Elemental Transduction,Individual,Projectile,5,4,Red;Yellow;Green;Blue,,,Proposed basins
+AERA-S-0070,Sand Ring,Elemental Transduction,Individual,Ring,2,2,Orange;Yellow,,,Proposed basins
+AERA-S-0071,Sand Wave,Elemental Transduction,Individual,Wave,2,2,Yellow;Green,,,Proposed basins
+AERA-S-0072,Obsidian Manipulation,Elemental Transduction,Individual,,1,2,Red;Violet,,,Proposed basins
+AERA-S-0073,Obsidian Orb,Elemental Transduction,Individual,Orb,2,2,Red;Violet,,,Proposed basins
+AERA-S-0074,Obsidian Projectile,Elemental Transduction,Individual,Projectile,5,3,Red;Orange;Violet,,,Proposed basins
+AERA-S-0075,Obsidian Shard,Elemental Transduction,Individual,Shard,3,3,Red;Green;Violet,,,Proposed basins
+AERA-S-0076,Steam Manipulation,Elemental Transduction,Individual,,1,2,Yellow;Green,,,Proposed basins
+AERA-S-0077,Steam Arc,Elemental Transduction,Individual,Arc,3,3,Red;Yellow;Green,,,Proposed basins
+AERA-S-0078,Steam Beam,Elemental Transduction,Individual,Beam,5,4,Orange;Yellow;Green;Blue,,,Proposed basins
+AERA-S-0079,Steam Burst,Elemental Transduction,Individual,Burst,1,2,Yellow;Green,,,Proposed basins
+AERA-S-0080,Steam Field,Elemental Transduction,Individual,Field,3,3,Yellow;Green;Blue,,,Proposed basins
+AERA-S-0081,Steam Orb,Elemental Transduction,Individual,Orb,2,2,Yellow;Blue,,,Proposed basins
+AERA-S-0082,Steam Projectile,Elemental Transduction,Individual,Projectile,5,4,Red;Orange;Yellow;Blue,,,Proposed basins
+AERA-S-0083,Steam Ring,Elemental Transduction,Individual,Ring,2,2,Yellow;Blue,,,Proposed basins
+AERA-S-0084,Steam Wave,Elemental Transduction,Individual,Wave,2,3,Orange;Yellow;Blue,,,Proposed basins
+AERA-S-0085,Lightning Manipulation,Elemental Transduction,Individual,,1,2,Red;Blue,,,Proposed basins
+AERA-S-0086,Lightning Arc,Elemental Transduction,Individual,Arc,3,3,Red;Yellow;Blue,,,Proposed basins
+AERA-S-0087,Lightning Beam,Elemental Transduction,Individual,Beam,5,3,Red;Yellow;Violet,,,Proposed basins
+AERA-S-0088,Lightning Burst,Elemental Transduction,Individual,Burst,1,2,Red;Blue,,,Proposed basins
+AERA-S-0089,Lightning Field,Elemental Transduction,Individual,Field,3,4,Red;Yellow;Blue;Violet,,,Proposed basins
+AERA-S-0090,Lightning Orb,Elemental Transduction,Individual,Orb,2,2,Red;Blue,,,Proposed basins
+AERA-S-0091,Lightning Projectile,Elemental Transduction,Individual,Projectile,5,4,Red;Orange;Green;Violet,,,Proposed basins
+AERA-S-0092,Lightning Ring,Elemental Transduction,Individual,Ring,2,2,Yellow;Violet,,,Proposed basins
+AERA-S-0093,Lightning Wave,Elemental Transduction,Individual,Wave,2,2,Red;Yellow,,,Proposed basins
+AERA-S-0094,Lightning Shard,Elemental Transduction,Individual,Shard,3,3,Red;Blue;Violet,,,Proposed basins
+AERA-S-0095,Thermal Manipulation,Elemental Transduction,Individual,,1,2,Red;Yellow,,Fire specialization,Proposed basins
+AERA-S-0096,Air Flight,Elemental Transduction,Individual,,3,4,Orange;Yellow;Blue;Violet,,,Proposed basins
+AERA-S-0097,Li Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0098,Be Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0099,Na Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0100,Mg Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0101,Al Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0102,K Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0103,Ca Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0104,Sc Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0105,Ti Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0106,V Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0107,Cr Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0108,Mn Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0109,Fe Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0110,Co Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0111,Ni Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0112,Cu Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0113,Zn Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0114,Ga Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0115,Rb Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0116,Sr Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0117,Y Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0118,Zr Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0119,Nb Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0120,Mo Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0121,Tc Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0122,Ru Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0123,Rh Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0124,Pd Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0125,Ag Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0126,Cd Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0127,In Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0128,Sn Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0129,Cs Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0130,Ba Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0131,La Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0132,Ce Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0133,Pr Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0134,Nd Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0135,Pm Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0136,Sm Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0137,Eu Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0138,Gd Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0139,Tb Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0140,Dy Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0141,Ho Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0142,Er Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0143,Tm Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0144,Yb Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0145,Lu Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0146,Hf Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0147,Ta Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0148,W Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0149,Re Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0150,Os Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0151,Ir Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0152,Pt Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0153,Au Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0154,Hg Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0155,Tl Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0156,Pb Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0157,Bi Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0158,Fr Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0159,Ra Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0160,Ac Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0161,Th Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0162,Pa Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0163,U Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0164,Np Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0165,Pu Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0166,Am Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0167,Cm Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0168,Bk Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0169,Cf Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0170,Es Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0171,Fm Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0172,Md Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0173,No Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0174,Lr Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0175,Rf Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0176,Db Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0177,Sg Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0178,Bh Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0179,Hs Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0180,Mt Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0181,Ds Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0182,Rg Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0183,Cn Metal Manipulation,Elemental Transduction,Individual,,1,2,Orange;Green,,Element-specific Earth specialization; proposed common pair; verify element scope,Proposed basins
+AERA-S-0184,General Metal Manipulation,Elemental Transduction,Individual,,3,3,Orange;Green;Blue,,,Proposed basins
+AERA-S-0185,Universal Metal Manipulation,Elemental Transduction,Individual,,5,5,Red;Orange;Yellow;Green;Violet,,,Proposed basins
+AERA-S-0186,Spatial Manipulation,Dimensional Geometry,Individual,,3,3,Orange;Green;Blue,,,Proposed basins
+AERA-S-0187,Spatial Reorientation,Dimensional Geometry,Individual,,3,3,Yellow;Blue;Violet,,,Proposed basins
+AERA-S-0188,CSR Flight,Dimensional Geometry,Individual,,4,4,Orange;Yellow;Blue;Violet,,,Locked
+AERA-S-0189,Spatial Corridor,Dimensional Geometry,Individual,,4,4,Orange;Yellow;Green;Blue,,,Proposed basins
+AERA-S-0190,Spatial Adjacency,Dimensional Geometry,Individual,,5,5,Red;Orange;Yellow;Blue;Violet,,,Proposed basins
+AERA-S-0191,Spatial Lock,Dimensional Geometry,Individual,,4,4,Orange;Green;Blue;Violet,,,Provisional inclusion
+AERA-S-0192,Gravity Manipulation,Dimensional Geometry,Individual,,3,2,Red;Blue,,,Proposed basins
+AERA-S-0193,Gravity Repulsion,Dimensional Geometry,Individual,,3,3,Red;Yellow;Blue,,,Proposed basins
+AERA-S-0194,Gravity Flight,Dimensional Geometry,Individual,,4,4,Red;Orange;Green;Violet,,,Proposed basins
+AERA-S-0195,Gravity Field,Dimensional Geometry,Individual,,4,4,Red;Green;Blue;Violet,,,Proposed basins
+AERA-S-0196,Gravity Well,Dimensional Geometry,Individual,,5,5,Red;Orange;Green;Blue;Violet,,,Proposed basins
+AERA-S-0197,Directed Coherence,Coherence,Individual,,2,3,Yellow;Blue;Violet,,,Proposed basins
+AERA-S-0198,Coherence Ring,Coherence,Individual,Ring,2,2,Orange;Green,,,Proposed basins
+AERA-S-0199,Coherence Field,Coherence,Individual,Field,3,3,Red;Green;Blue,,,Proposed basins
+AERA-S-0200,Coherence Anchor,Coherence,Individual,Anchor,4,3,Orange;Green;Blue,,,Proposed basins
+AERA-S-0201,Coherence Beam,Coherence,Individual,Beam,5,2,Yellow;Green,,,Proposed basins
+AERA-S-0202,Directed Decoherence,Decoherence,Individual,,2,2,Red;Violet,,,Proposed basins
+AERA-S-0203,Decoherence Ring,Decoherence,Individual,Ring,2,2,Orange;Blue,,,Proposed basins
+AERA-S-0204,Decoherence Field,Decoherence,Individual,Field,3,3,Red;Yellow;Violet,,,Proposed basins
+AERA-S-0205,Decoherence Anchor,Decoherence,Individual,Anchor,4,4,Red;Orange;Green;Blue,,,Proposed basins
+AERA-S-0206,Decoherence Beam,Decoherence,Individual,Beam,5,4,Red;Yellow;Blue;Violet,,,Proposed basins
+AERA-S-0207,Chirality Burst,Chirality,Individual,Burst,1,2,Red;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0208,Chirality Plane,Chirality,Individual,Plane,1,2,Orange;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0209,Chirality Orb,Chirality,Individual,Orb,2,3,Red;Blue;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0210,Chirality Ring,Chirality,Individual,Ring,2,2,Yellow;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0211,Chirality Wave,Chirality,Individual,Wave,2,3,Red;Yellow;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0212,Chirality Field,Chirality,Individual,Field,3,4,Orange;Green;Blue;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0213,Chirality Shard,Chirality,Individual,Shard,3,4,Red;Yellow;Blue;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0214,Chirality Dome,Chirality,Individual,Dome,3,5,Orange;Yellow;Green;Blue;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0215,Chirality Shield,Chirality,Individual,Shield,4,4,Red;Green;Blue;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0216,Chirality Beam,Chirality,Individual,Beam,5,3,Red;Orange;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0217,Chirality Projectile,Chirality,Individual,Projectile,5,5,Red;Orange;Yellow;Blue;Violet,,Forbidden standalone magic; no Binding or Card manufacture,Proposed basins
+AERA-S-0218,Resonance,Resonance,Individual,,5,5,Red;Orange;Yellow;Green;Violet,,Genesis Expression + Coherence + Chirality; maintained personal augmentation,Proposed basins
+AERA-S-0219,Summon Air Primordial — melee,Summoning,Summon,,1,2,Yellow;Blue,Melee,,Proposed basins
+AERA-S-0220,Summon Air Primordial — Beam,Summoning,Summon,,2,3,Yellow;Blue;Violet,Melee;Beam,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0221,Summon Air Primordial — Field,Summoning,Summon,,2,3,Orange;Yellow;Blue,Melee;Field,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0222,Summon Air Primordial — Orb,Summoning,Summon,,2,2,Yellow;Green,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0223,Summon Air Primordial — Projectile,Summoning,Summon,,2,3,Red;Yellow;Blue,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0224,Summon Air Primordial — Ring,Summoning,Summon,,2,2,Yellow;Blue,Melee;Ring,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0225,Summon Air Primordial — Wave,Summoning,Summon,,2,2,Orange;Yellow,Melee;Wave,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0226,Summon Air Primordial — Beam Orb,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Beam;Orb,,Proposed curated variant
+AERA-S-0227,Summon Air Primordial — Beam Orb Projectile Wave,Summoning,Summon,,4,4,Orange;Yellow;Green;Blue,Melee;Beam;Orb;Projectile;Wave,,Proposed curated variant
+AERA-S-0228,Summon Air Primordial — Beam Orb Projectile Ring Wave,Summoning,Summon,,5,5,Red;Orange;Yellow;Blue;Violet,Melee;Beam;Orb;Projectile;Ring;Wave,,Proposed curated variant
+AERA-S-0229,Summon Water Primordial — melee,Summoning,Summon,,1,2,Green;Blue,Melee,,Proposed basins
+AERA-S-0230,Summon Water Primordial — Beam,Summoning,Summon,,2,3,Orange;Green;Blue,Melee;Beam,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0231,Summon Water Primordial — Burst,Summoning,Summon,,2,2,Green;Blue,Melee;Burst,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0232,Summon Water Primordial — Field,Summoning,Summon,,2,3,Yellow;Green;Blue,Melee;Field,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0233,Summon Water Primordial — Orb,Summoning,Summon,,2,2,Green;Blue,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0234,Summon Water Primordial — Projectile,Summoning,Summon,,2,3,Red;Green;Blue,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0235,Summon Water Primordial — Ring,Summoning,Summon,,2,2,Orange;Blue,Melee;Ring,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0236,Summon Water Primordial — Wave,Summoning,Summon,,2,2,Yellow;Blue,Melee;Wave,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0237,Summon Water Primordial — Orb Projectile,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Orb;Projectile,,Proposed curated variant
+AERA-S-0238,Summon Water Primordial — Orb Projectile Field Wave,Summoning,Summon,,4,4,Orange;Yellow;Green;Blue,Melee;Orb;Projectile;Field;Wave,,Proposed curated variant
+AERA-S-0239,Summon Water Primordial — Orb Projectile Field Wave Burst,Summoning,Summon,,5,5,Red;Orange;Yellow;Blue;Violet,Melee;Orb;Projectile;Field;Wave;Burst,,Proposed curated variant
+AERA-S-0240,Summon Fire Primordial — melee,Summoning,Summon,,1,2,Red;Orange,Melee,,Proposed basins
+AERA-S-0241,Summon Fire Primordial — Beam,Summoning,Summon,,2,3,Red;Orange;Violet,Melee;Beam,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0242,Summon Fire Primordial — Field,Summoning,Summon,,2,3,Red;Orange;Yellow,Melee;Field,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0243,Summon Fire Primordial — Orb,Summoning,Summon,,2,3,Red;Orange;Blue,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0244,Summon Fire Primordial — Projectile,Summoning,Summon,,2,4,Red;Orange;Yellow;Blue,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0245,Summon Fire Primordial — Ring,Summoning,Summon,,2,2,Red;Yellow,Melee;Ring,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0246,Summon Fire Primordial — Wave,Summoning,Summon,,2,2,Red;Orange,Melee;Wave,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0247,Summon Fire Primordial — Shard,Summoning,Summon,,2,3,Red;Yellow;Violet,Melee;Shard,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0248,Summon Fire Primordial — Orb Projectile,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Orb;Projectile,,Proposed curated variant
+AERA-S-0249,Summon Fire Primordial — Orb Projectile Beam Shard,Summoning,Summon,,4,4,Orange;Yellow;Green;Blue,Melee;Orb;Projectile;Beam;Shard,,Proposed curated variant
+AERA-S-0250,Summon Fire Primordial — Orb Projectile Beam Shard Ring,Summoning,Summon,,5,5,Red;Orange;Yellow;Blue;Violet,Melee;Orb;Projectile;Beam;Shard;Ring,,Proposed curated variant
+AERA-S-0251,Summon Earth Primordial — melee,Summoning,Summon,,1,3,Orange;Yellow;Green,Melee,,Proposed basins
+AERA-S-0252,Summon Magma Primordial — melee,Summoning,Summon,,1,2,Red;Yellow,Melee,,Proposed basins
+AERA-S-0253,Summon Magma Primordial — Orb,Summoning,Summon,,2,3,Red;Orange;Green,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0254,Summon Magma Primordial — Projectile,Summoning,Summon,,2,4,Red;Orange;Yellow;Green,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0255,Summon Magma Primordial — Orb Projectile,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Orb;Projectile,,Proposed curated variant
+AERA-S-0256,Summon Mercury Primordial — melee,Summoning,Summon,,1,2,Orange;Blue,Melee,,Proposed basins
+AERA-S-0257,Summon Mercury Primordial — Orb,Summoning,Summon,,2,2,Orange;Blue,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0258,Summon Mercury Primordial — Projectile,Summoning,Summon,,2,4,Orange;Yellow;Blue;Violet,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0259,Summon Mercury Primordial — Wave,Summoning,Summon,,2,3,Orange;Green;Blue,Melee;Wave,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0260,Summon Mercury Primordial — Projectile Wave,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Projectile;Wave,,Proposed curated variant
+AERA-S-0261,Summon Tree Primordial — melee,Summoning,Summon,,1,3,Orange;Green;Violet,Melee,,Proposed basins
+AERA-S-0262,Summon Mud Primordial — melee,Summoning,Summon,,1,2,Orange;Green,Melee,,Proposed basins
+AERA-S-0263,Summon Mud Primordial — Field,Summoning,Summon,,2,3,Orange;Green;Blue,Melee;Field,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0264,Summon Mud Primordial — Orb,Summoning,Summon,,2,2,Orange;Green,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0265,Summon Mud Primordial — Projectile,Summoning,Summon,,2,3,Red;Orange;Green,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0266,Summon Mud Primordial — Ring,Summoning,Summon,,2,2,Orange;Green,Melee;Ring,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0267,Summon Mud Primordial — Wave,Summoning,Summon,,2,2,Orange;Blue,Melee;Wave,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0268,Summon Mud Primordial — Field Wave,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Field;Wave,,Proposed curated variant
+AERA-S-0269,Summon Mud Primordial — Field Wave Orb Projectile,Summoning,Summon,,4,4,Orange;Yellow;Green;Blue,Melee;Field;Wave;Orb;Projectile,,Proposed curated variant
+AERA-S-0270,Summon Ice Primordial — melee,Summoning,Summon,,1,2,Blue;Violet,Melee,,Proposed basins
+AERA-S-0271,Summon Ice Primordial — Field,Summoning,Summon,,2,3,Green;Blue;Violet,Melee;Field,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0272,Summon Ice Primordial — Orb,Summoning,Summon,,2,2,Blue;Violet,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0273,Summon Ice Primordial — Projectile,Summoning,Summon,,2,4,Red;Yellow;Blue;Violet,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0274,Summon Ice Primordial — Ring,Summoning,Summon,,2,2,Yellow;Violet,Melee;Ring,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0275,Summon Ice Primordial — Shard,Summoning,Summon,,2,3,Red;Blue;Violet,Melee;Shard,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0276,Summon Ice Primordial — Shard Projectile,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Shard;Projectile,,Proposed curated variant
+AERA-S-0277,Summon Ice Primordial — Shard Projectile Field Ring,Summoning,Summon,,4,4,Orange;Yellow;Green;Blue,Melee;Shard;Projectile;Field;Ring,,Proposed curated variant
+AERA-S-0278,Summon Crystal Primordial — melee,Summoning,Summon,,1,2,Yellow;Violet,Melee,,Proposed basins
+AERA-S-0279,Summon Crystal Primordial — Orb,Summoning,Summon,,2,2,Yellow;Violet,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0280,Summon Crystal Primordial — Projectile,Summoning,Summon,,2,3,Orange;Yellow;Violet,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0281,Summon Crystal Primordial — Shard,Summoning,Summon,,2,3,Yellow;Green;Violet,Melee;Shard,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0282,Summon Crystal Primordial — Shard Projectile,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Shard;Projectile,,Proposed curated variant
+AERA-S-0283,Summon Crystal Primordial — Orb Projectile Shard,Summoning,Summon,,5,5,Red;Orange;Yellow;Blue;Violet,Melee;Orb;Projectile;Shard,,Proposed curated variant
+AERA-S-0284,Summon Sand Primordial — melee,Summoning,Summon,,1,2,Orange;Yellow,Melee,,Proposed basins
+AERA-S-0285,Summon Sand Primordial — Beam,Summoning,Summon,,2,3,Orange;Yellow;Blue,Melee;Beam,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0286,Summon Sand Primordial — Burst,Summoning,Summon,,2,2,Orange;Yellow,Melee;Burst,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0287,Summon Sand Primordial — Field,Summoning,Summon,,2,3,Orange;Yellow;Green,Melee;Field,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0288,Summon Sand Primordial — Orb,Summoning,Summon,,2,2,Yellow;Green,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0289,Summon Sand Primordial — Projectile,Summoning,Summon,,2,4,Red;Yellow;Green;Blue,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0290,Summon Sand Primordial — Ring,Summoning,Summon,,2,2,Orange;Yellow,Melee;Ring,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0291,Summon Sand Primordial — Wave,Summoning,Summon,,2,2,Yellow;Green,Melee;Wave,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0292,Summon Sand Primordial — Burst Beam,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Burst;Beam,,Proposed curated variant
+AERA-S-0293,Summon Sand Primordial — Burst Beam Field Projectile,Summoning,Summon,,4,4,Orange;Yellow;Green;Blue,Melee;Burst;Beam;Field;Projectile,,Proposed curated variant
+AERA-S-0294,Summon Sand Primordial — Beam Burst Field Projectile Ring,Summoning,Summon,,5,5,Red;Orange;Yellow;Blue;Violet,Melee;Beam;Burst;Field;Projectile;Ring,,Proposed curated variant
+AERA-S-0295,Summon Obsidian Primordial — melee,Summoning,Summon,,1,2,Red;Violet,Melee,,Proposed basins
+AERA-S-0296,Summon Obsidian Primordial — Orb,Summoning,Summon,,2,2,Red;Violet,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0297,Summon Obsidian Primordial — Projectile,Summoning,Summon,,2,3,Red;Orange;Violet,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0298,Summon Obsidian Primordial — Shard,Summoning,Summon,,2,3,Red;Green;Violet,Melee;Shard,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0299,Summon Obsidian Primordial — Shard Projectile,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Shard;Projectile,,Proposed curated variant
+AERA-S-0300,Summon Steam Primordial — melee,Summoning,Summon,,1,2,Yellow;Green,Melee,,Proposed basins
+AERA-S-0301,Summon Steam Primordial — Arc,Summoning,Summon,,2,3,Red;Yellow;Green,Melee;Arc,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0302,Summon Steam Primordial — Beam,Summoning,Summon,,2,4,Orange;Yellow;Green;Blue,Melee;Beam,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0303,Summon Steam Primordial — Burst,Summoning,Summon,,2,2,Yellow;Green,Melee;Burst,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0304,Summon Steam Primordial — Field,Summoning,Summon,,2,3,Yellow;Green;Blue,Melee;Field,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0305,Summon Steam Primordial — Orb,Summoning,Summon,,2,2,Yellow;Blue,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0306,Summon Steam Primordial — Projectile,Summoning,Summon,,2,4,Red;Orange;Yellow;Blue,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0307,Summon Steam Primordial — Ring,Summoning,Summon,,2,2,Yellow;Blue,Melee;Ring,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0308,Summon Steam Primordial — Wave,Summoning,Summon,,2,3,Orange;Yellow;Blue,Melee;Wave,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0309,Summon Steam Primordial — Field Burst,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Field;Burst,,Proposed curated variant
+AERA-S-0310,Summon Steam Primordial — Field Burst Beam Wave,Summoning,Summon,,4,4,Orange;Yellow;Green;Blue,Melee;Field;Burst;Beam;Wave,,Proposed curated variant
+AERA-S-0311,Summon Steam Primordial — Field Burst Beam Wave Ring,Summoning,Summon,,5,5,Red;Orange;Yellow;Blue;Violet,Melee;Field;Burst;Beam;Wave;Ring,,Proposed curated variant
+AERA-S-0312,Summon Lightning Primordial — melee,Summoning,Summon,,1,2,Red;Blue,Melee,,Proposed basins
+AERA-S-0313,Summon Lightning Primordial — Arc,Summoning,Summon,,2,3,Red;Yellow;Blue,Melee;Arc,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0314,Summon Lightning Primordial — Beam,Summoning,Summon,,2,3,Red;Yellow;Violet,Melee;Beam,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0315,Summon Lightning Primordial — Burst,Summoning,Summon,,2,2,Red;Blue,Melee;Burst,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0316,Summon Lightning Primordial — Field,Summoning,Summon,,2,4,Red;Yellow;Blue;Violet,Melee;Field,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0317,Summon Lightning Primordial — Orb,Summoning,Summon,,2,2,Red;Blue,Melee;Orb,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0318,Summon Lightning Primordial — Projectile,Summoning,Summon,,2,4,Red;Orange;Green;Violet,Melee;Projectile,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0319,Summon Lightning Primordial — Ring,Summoning,Summon,,2,2,Yellow;Violet,Melee;Ring,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0320,Summon Lightning Primordial — Wave,Summoning,Summon,,2,2,Red;Yellow,Melee;Wave,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0321,Summon Lightning Primordial — Shard,Summoning,Summon,,2,3,Red;Blue;Violet,Melee;Shard,New proposed variant-specific pair/set; not a required union rule,Proposed basins
+AERA-S-0322,Summon Lightning Primordial — Arc Beam,Summoning,Summon,,3,3,Orange;Yellow;Blue,Melee;Arc;Beam,,Proposed curated variant
+AERA-S-0323,Summon Lightning Primordial — Arc Beam Projectile Shard,Summoning,Summon,,4,4,Orange;Yellow;Green;Blue,Melee;Arc;Beam;Projectile;Shard,,Proposed curated variant
+AERA-S-0324,Summon Lightning Primordial — Arc Beam Projectile Shard Ring,Summoning,Summon,,5,5,Red;Orange;Yellow;Blue;Violet,Melee;Arc;Beam;Projectile;Shard;Ring,,Proposed curated variant
+AERA-S-0325,Summon Genesis Prime,Summoning,Prime,,5,6,Red;Orange;Yellow;Green;Blue;Violet,Arc;Beam;Burst;Field;Orb;Projectile;Ring;Wave;Shard;Shield;Plane;Dome;Anchor,Humanoid specialist; no lower rank variants,Locked rank and basins
+AERA-S-0326,Summon Coherence Prime,Summoning,Prime,,5,6,Red;Orange;Yellow;Green;Blue;Violet,Directed;Ring;Field;Anchor;Beam (proposed repertoire),Humanoid specialist; no lower rank variants,Locked rank and basins
+AERA-S-0327,Summon Decoherence Prime,Summoning,Prime,,5,6,Red;Orange;Yellow;Green;Blue;Violet,Directed;Ring;Field;Anchor;Beam (proposed repertoire),Humanoid specialist; no lower rank variants,Locked rank and basins
+AERA-S-0328,Summon Resonance Prime,Summoning,Prime,,5,6,Red;Orange;Yellow;Green;Blue;Violet,Resonance;Melee,Humanoid specialist; no lower rank variants,Locked rank and basins
+AERA-S-0329,Genesis Fall,Resolution,Individual,Precipitation,5,4,Red;Yellow;Blue;Violet,,"Author-approved function; r08 source GR-001. Rank basis: author_selected_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0330,Genesis Orbit — Kinetic,Resolution,Individual,Relational,3,4,Red;Orange;Green;Blue,,"Author-approved function; r08 source GR-002A. Rank basis: author_working_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0331,Genesis Orbit — Rupture,Resolution,Individual,Relational,3,4,Red;Orange;Green;Blue,,"Author-approved function; r08 source GR-002B. Rank basis: author_working_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0332,Genesis Bloom — Eruption,Resolution,Individual,Botanical,2,3,Red;Orange;Blue,,"Author-approved function; r08 source GR-003B. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0333,Genesis Constellation,Resolution,Individual,Relational,4,5,Red;Yellow;Green;Blue;Violet,,"Author-approved function; r08 source GR-005. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0334,Genesis Motes,Resolution,Individual,Collective,2,2,Red;Blue,,"Author-approved function; r08 source GR-024. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0335,Genesis Garden,Resolution,Individual,Botanical,5,5,Red;Yellow;Green;Blue;Violet,,"Author-approved function; r08 source GR-031. Rank basis: author_selected_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0336,Genesis Morphic,Resolution,Individual,Morphic,3,3,Orange;Green;Blue,,"Author-approved function; r08 source GR-050. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0337,Illusion,Resolution,Individual,Optical,2,2,Green;Blue,,"Author-approved function; r08 source GR-072. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0338,Mirage,Resolution,Individual,Optical,4,4,Orange;Green;Blue;Violet,,"Author-approved function; r08 source GR-073. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0339,Afterimage,Resolution,Individual,Optical,2,2,Green;Blue,,"Author-approved function; r08 source GR-075. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0340,Veiling,Resolution,Individual,Optical,3,3,Orange;Green;Blue,,"Author-approved function; r08 source GR-076. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0341,Invisibility,Resolution,Individual,Optical,4,4,Orange;Yellow;Green;Blue,,"Author-approved function; r08 source GR-077. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0342,Disguise,Resolution,Individual,Optical,3,3,Orange;Green;Blue,,"Author-approved function; r08 source GR-078. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0343,Entanglement,Resolution,Individual,Constructive,4,4,Orange;Yellow;Green;Blue,,"Author-approved function; r08 source GR-081. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0344,Genesis Dispel,Resolution,Individual,Interference,4,4,Red;Yellow;Blue;Violet,,"Author-approved function; r08 source INT-01. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0345,Reflection Shield,Resolution,Individual,Interference,5,4,Orange;Yellow;Green;Blue,,"Author-approved function; r08 source INT-02. Rank basis: working_rank_assignment_from_verified_baseline. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0346,Genesis Drain,Resolution,Individual,Interference,3,4,Orange;Yellow;Green;Blue,,"Author-approved function; r08 source INT-03. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0347,Genesis Suppression,Resolution,Individual,Interference,5,5,Orange;Yellow;Green;Blue;Violet,,"Author-approved function; r08 source INT-04. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0348,Genesis Rupture,Resolution,Individual,Interference,5,4,Red;Yellow;Blue;Violet,,"Author-approved function; r08 source INT-05. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0349,Black Flame,Resolution,Individual,Pyric,2,3,Red;Orange;Violet,,"Author-approved function; r08 source GR7-001. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0350,Frostfire,Resolution,Individual,Pyric,3,3,Red;Yellow;Blue,,"Author-approved function; r08 source GR7-002. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0351,Dreamfire,Resolution,Individual,Pyric,4,5,Red;Orange;Green;Blue;Violet,,"Author-approved function; r08 source GR7-003. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0352,Mirrorwalk,Resolution,Individual,Optical,3,4,Red;Green;Blue;Violet,,"Author-approved function; r08 source GR7-004. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0353,Hard Light,Resolution,Individual,Constructive,3,4,Orange;Yellow;Green;Blue,,"Author-approved function; r08 source GR7-005. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0354,Solid Mist,Resolution,Individual,Nebular,3,4,Orange;Yellow;Green;Blue,,"Author-approved function; r08 source GR7-006. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0355,Genesis Butterflies,Resolution,Individual,Collective,4,4,Red;Yellow;Blue;Violet,,"Author-approved function; r08 source GR7-007. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0356,Withering,Resolution,Individual,Biological,4,4,Red;Yellow;Blue;Violet,,"Author-approved function; r08 source GR7-008. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0357,Ravenous Flame,Resolution,Individual,Pyric,4,5,Red;Orange;Yellow;Green;Blue,,"Author-approved function; r08 source GR7-009. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0358,Liquid Aegis,Resolution,Individual,Fluidic,4,4,Orange;Yellow;Green;Blue,,"Author-approved function; r08 source GR7-012. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0359,Aegis Garden,Resolution,Individual,Botanical,5,5,Orange;Yellow;Green;Blue;Violet,,"Author-approved function; r08 source GR7-013. Rank basis: author_selected_family_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0360,Mend,Resolution,Individual,Biological,1,2,Orange;Green,,"Author-approved function; r08 source RH-001. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0361,Renewal,Resolution,Individual,Biological,3,3,Orange;Green;Blue,,"Author-approved function; r08 source RH-002. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0362,Rejuvenation,Resolution,Individual,Biological,3,3,Yellow;Blue;Violet,,"Author-approved function; r08 source RH-003. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0363,Regrowth,Resolution,Individual,Biological,5,5,Red;Yellow;Green;Blue;Violet,,"Author-approved function; r08 source RH-004. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0364,Scarless,Resolution,Individual,Biological,2,3,Yellow;Blue;Violet,,"Author-approved function; r08 source RH-005. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0365,Purification,Resolution,Individual,Biological,3,3,Yellow;Blue;Violet,,"Author-approved function; r08 source RH-006. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0366,Restorative Stasis,Resolution,Individual,Biological,3,4,Orange;Yellow;Green;Blue,,"Author-approved function; r08 source RH-007. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0367,Healing Bloom,Resolution,Individual,Botanical,2,3,Orange;Green;Blue,,"Author-approved function; r08 source RH-008. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0368,Healing Mist,Resolution,Individual,Nebular,3,3,Red;Green;Blue,,"Author-approved function; r08 source RH-009. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0369,Healing Rain,Resolution,Individual,Precipitation,4,5,Red;Yellow;Green;Blue;Violet,,"Author-approved function; r08 source RH-010. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0370,Healing Spring,Resolution,Individual,Fluidic,3,3,Red;Green;Blue,,"Author-approved function; r08 source RH-011. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins
+AERA-S-0371,Restoration Garden,Resolution,Individual,Botanical,5,5,Red;Orange;Green;Blue;Violet,,"Author-approved function; r08 source RH-012. Rank basis: author_selected_family_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",Proposed basins

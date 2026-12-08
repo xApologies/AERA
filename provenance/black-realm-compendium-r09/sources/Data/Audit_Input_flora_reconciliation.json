@@ -1,0 +1,968 @@
+[
+  {
+    "source_id": "FL-001",
+    "title": "Collector flower with glowing veins",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Author seed — collection and glowing veins selected in this discussion; anatomical explanation proposed",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A flower gathers Genesis energy from its surroundings. Its branching veins become visible as gentle internal light, while its petals otherwise remain ordinary living tissue. This entry gives it no additional attack, healing effect, discharge, or transferable nourishment. Watching the living pattern is already the reason to keep or study it.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "Two approved functions: gather compatible Genesis energy and display a gentle internal vein pattern. Neither an attack nor transferable nourishment is part of this profile.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-001"
+  },
+  {
+    "source_id": "FL-002",
+    "title": "Flowers that nourish a Vaeryn",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Repository-grounded author seed — Nyx/Vaeryn relationship established; research anatomy proposed",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Nyx provides an existing biological reference: his species manifests living flowers that gather and project Genesis energy, which he absorbs without eating or killing them. His living flower domain can be established anew away from home. This entry concerns that relationship, separate from the simpler collector flower above.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "collector_cultivation",
+      "genesis_collection",
+      "genesis_transfer"
+    ],
+    "mapping_reason": "The approved Vaeryn relationship includes establishing living collecting flowers, their gathering of Genesis energy, and compatible nonlethal transfer to the animal. This is not the contact-eruption Genesis Garden. Each functional stage receives a named destination; ordinary tending and species compatibility remain in the application.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-002"
+  },
+  {
+    "source_id": "FL-003",
+    "title": "Leaves that unfold to collect",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A low plant slowly opens broad, finely divided leaves when conditions favor Genesis collection. The visible channels brighten across the opened surface and dim when the leaves fold. Opening is a biological adjustment, not an instruction to produce a second magical effect.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "An adjustable collecting posture and associated vein light are source-specific modes of collection and luminescence. The biological opening of existing leaves is not an additional universal transformation Shaping.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-003"
+  },
+  {
+    "source_id": "FL-004",
+    "title": "Roots that collect beneath the surface",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A plant with unremarkable foliage grows an unusually fine root fan through narrow cracks. Its surface veins brighten even where little of the plant is exposed. When the root fan encounters a different local Genesis environment, only the corresponding branches initially change their expression.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "Collection occurs through an actual living root fan, with locally differing expression visible in branches and foliage. Buried anatomy does not create a separate spell or authorize crystal draining through arbitrary barriers.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-004"
+  },
+  {
+    "source_id": "FL-005",
+    "title": "Floating fronds that collect while drifting",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A raft of small floating fronds develops a line of light along its leading edge as water moves through it. Isolated fronds still survive, but a loose connected raft shows a stronger organized expression. Its behavior changes with the raft’s shape and movement.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_connection",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "The fronds collect and express visibly; their connected raft supports a stronger joint configuration. Coupling accounts for that relation without inferring a new water-manipulation attack or whole-colony mind.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-005"
+  },
+  {
+    "source_id": "FL-006",
+    "title": "A fungus that opens during Genesis pulses",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Small fungal caps remain closed through steady conditions, then expose delicate inner folds when a brief local Genesis expression passes through their habitat. Their light rises and fades after the event. They do not chase the source or deliberately trigger another pulse.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "Use the conditional/pulsed collecting mode and its light output. Biological opening during a passing event is retained as the operating trigger, not promoted into a separate pulse-generation power.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-006"
+  },
+  {
+    "source_id": "FL-007",
+    "title": "Lichen that admits only compatible expression",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A patch of pale lichen brightens under some Genesis conditions while remaining unchanged under others of similar apparent intensity. Neighboring patches can respond differently. This selectivity concerns compatible interaction, not a claim that every visible color names an energy basin or a magical school.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "Compatibility-selective intake and its visible response are modes of the collection operation. This does not establish universal color filtering, elemental immunity or a new basin function.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-007"
+  },
+  {
+    "source_id": "FL-008",
+    "title": "Genesis Moss",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Author revised and approved",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Moss collects Genesis energy directly from its surroundings and expresses it through natural bioluminescence.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "The author explicitly selected direct collection and natural bioluminescence. The rejected dust mechanism remains excluded.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-008"
+  },
+  {
+    "source_id": "FL-010",
+    "title": "A tree with separate reserves in its bark",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Small regions of thick bark retain a subdued Genesis expression after nearby collecting leaves have dimmed. One region can fade while adjacent regions continue glowing. A damaged section does not necessarily darken the entire trunk.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_reserve",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "Separate bark regions retain expression after the collecting leaves dim and can fade independently. These are compartmented applications of reserve and visible expression, not one spell per bark compartment.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-010"
+  },
+  {
+    "source_id": "FL-011",
+    "title": "A bulb that saves energy for its next growth",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A plant’s leaves collect during one period, while a layered underground bulb remains quiet. Later, a new shoot develops a Genesis expression before its own collecting leaves have fully opened. The candidate links gathering and use across stages of the same organism’s growth.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_reserve"
+    ],
+    "mapping_reason": "Collecting leaves and a layered bulb separate acquisition from later use during ordinary growth. The reserve is the magical function; shoot growth does not automatically become externally cast Regrowth.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-011"
+  },
+  {
+    "source_id": "FL-012",
+    "title": "A vine that routes expression around a break",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Light normally travels along several branches of a broad vine. When one branch is pinched or naturally damaged, nearby paths brighten and the distant leaves remain active. The injured region may stay dark while the rest of the plant continues functioning.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_routing"
+    ],
+    "mapping_reason": "The expression takes alternate existing paths around an injured branch. Routing explicitly does not repair that wound, distinguishing this function from Reconstitution or Renewal.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-012"
+  },
+  {
+    "source_id": "FL-013",
+    "title": "A reed with parallel internal channels",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A translucent reed shows several narrow bands of Genesis expression rising through the same stem without merging visibly. Different bands brighten at different times. The outer plant remains one organism even while its internal activity follows several paths.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_routing"
+    ],
+    "mapping_reason": "Several expression paths remain independently active within one reed. The parallel-channel mode records this organization without inventing several independent reed spells.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-013"
+  },
+  {
+    "source_id": "FL-014",
+    "title": "Trees that share through living root grafts",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Two neighboring trees joined by living roots show a slow redistribution of Genesis expression: a strongly collecting crown can support activity in a shaded neighbor. A nearby unjoined tree does not automatically participate. The sharing follows an actual biological relationship.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_transfer"
+    ],
+    "mapping_reason": "Redistributes compatible expression between actual living root-grafted partners. Unconnected neighbors do not automatically join, and no universal remote transfer is selected.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-014"
+  },
+  {
+    "source_id": "FL-015",
+    "title": "A stem that closes its damaged channels",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "When a leaf stalk breaks, a narrow band near the break briefly brightens and then becomes quiet. The remaining plant continues its expression without visibly leaking from the open end. This response contains damage; it does not regrow the missing leaf.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_routing"
+    ],
+    "mapping_reason": "The isolation mode closes or quiets a damaged route so the remaining arrangement can continue. It contains the local interruption; it neither heals the stalk nor regrows the leaf.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-015"
+  },
+  {
+    "source_id": "FL-016",
+    "title": "A fungus with an overflow fringe",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "An ordinarily dim fungus develops a bright fringe when its internal Genesis expression rises. The fringe sheds light in short, harmless pulses while the central tissues remain comparatively steady. The proposed behavior is local regulation, with visible release as its only special output.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_buffering",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "Local regulation releases a harmless luminous overflow while the core stays comparatively steady. This is the overflow-discharge application of buffering, without assuming a large storage reservoir.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-016"
+  },
+  {
+    "source_id": "FL-017",
+    "title": "A fern that smooths an uneven supply",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "The surrounding Genesis conditions fluctuate, but a fern’s inner veins maintain an unusually even glow. Its outer fronds respond more strongly to each change. The plant’s useful distinction is steady internal expression despite an irregular input.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_buffering",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "The approved behavior is a steadier inner expression under uneven surrounding conditions. Buffering owns that behavior; an exact reservoir anatomy remains a proposed mechanism.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-017"
+  },
+  {
+    "source_id": "FL-018",
+    "title": "Seeds with a bounded starting reserve",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A recovered seed carries a faint Genesis expression into White and can use that bounded reserve during germination in suitable growing conditions. The light shifts into its first root and shoot, then fades as the young plant develops its own collecting structures. A seed that fails to establish those structures eventually exhausts the starting expression.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_reserve",
+      "genesis_collection"
+    ],
+    "mapping_reason": "A detached seed carries a bounded starting reserve into White and later establishes its own collection. Reserve exhaustion and ordinary germination remain part of this particular application; no manufactured crystal or infinite battery is introduced.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-018"
+  },
+  {
+    "source_id": "FL-019",
+    "title": "Grass that turns toward a Genesis gradient",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A patch of narrow grass slowly leans toward one region of its surroundings even when light and wind remain unchanged. The direction shifts when the local Genesis conditions change. Individual blades do not necessarily agree, so the patch can show several competing orientations.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_detection"
+    ],
+    "mapping_reason": "The grass detects a local Genesis gradient and expresses the response through ordinary blade orientation. The sensory function is catalogued without granting detailed sight, exact remote coordinates or arbitrary plant motion.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-019"
+  },
+  {
+    "source_id": "FL-020",
+    "title": "A flower that blooms only under suitable conditions",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A healthy plant keeps a mature bud closed until a particular local Genesis condition is reached. Once opened, the flower remains open across modest variations and closes only after conditions change more substantially. It is a conditional biological response, not a new source of energy.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_detection"
+    ],
+    "mapping_reason": "The bud responds to a local Genesis condition with its selected opening/closing behavior, including the different opening and closing conditions. That biological response is an application of detection, not a second energy source or a universal temporal lock.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-020"
+  },
+  {
+    "source_id": "FL-021",
+    "title": "A petal that retains a trace of past exposure",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A flower’s luminous pattern changes after a particular Genesis exposure and gradually returns to its earlier appearance. Another otherwise similar flower that was not exposed retains its original pattern. The visible difference is a material history, without implying thought or conscious recollection.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_pattern_imprint",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "The changed luminous configuration retains a limited exposure history and gradually relaxes. This preserves material pattern retention without inventing thought, unlimited memory, or copying another Shaping.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-021"
+  },
+  {
+    "source_id": "FL-022",
+    "title": "A root mat with local warning signals",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Pressure or damage at one edge of a connected plant mat produces a slow visible ripple in nearby roots. Leaves close along the connected route, while plants beyond a genuine break may remain unchanged. The response gives a nearby patch advance notice of a local disturbance.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_signal"
+    ],
+    "mapping_reason": "A local disturbance is represented by a propagating expression in connected roots, with nearby leaves responding. Signal propagation follows the actual connected route and does not reach isolated plants or every entity in a pocket.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-022"
+  },
+  {
+    "source_id": "FL-023",
+    "title": "A colony that opens its flowers together",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Flowers in a connected colony begin opening at slightly different times and gradually settle into a shared rhythm. A separated group can develop its own rhythm. Nothing must be fired or projected: the coordination itself is the expression worth observing.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collective"
+    ],
+    "mapping_reason": "Connected flowers coordinate their opening rhythm; separated groups can settle independently. Genesis Collective supplies the organizational function without adding an offensive output or consciousness.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-023"
+  },
+  {
+    "source_id": "FL-024",
+    "title": "A flower that admits compatible pollen",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Pollen settles on many parts of a flower, but a faint Genesis expression guides only some grains toward its receptive tissues. Other grains remain where they landed or are shed later. The proposed behavior is local reproductive compatibility rather than general attraction of anything the plant wants.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "compatible_guidance"
+    ],
+    "mapping_reason": "A local Genesis expression distinguishes compatible pollen and guides only those grains toward receptive tissue. This specific selective-material interaction is not already documented by ordinary Water Manipulation or a general energy collector.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-024"
+  },
+  {
+    "source_id": "FL-025",
+    "title": "Fungal lights that signal a local condition",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Small caps brighten in one pattern when their patch is ready to release spores and another when its supporting substrate becomes unsuitable. Nearby animals may learn to respond to the light. The fungus expresses an internal condition; it does not automatically send thoughts into those animals.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_signal"
+    ],
+    "mapping_reason": "Different visible patterns express the fungus's local internal or environmental condition. The signal is perceivable output; animals may learn its meaning without receiving thoughts.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-025"
+  },
+  {
+    "source_id": "FL-026",
+    "title": "Moss that quiets its own visible expression",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A glowing moss becomes less conspicuous when something disturbs its immediate surroundings, then slowly brightens again. Its leaves and physical body remain visible. The candidate changes its own Genesis expression rather than making an area universally invisible or concealing every creature nearby.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "Dimming and later restoring its own visible expression is a quieting mode of luminescence. The moss and its physical leaves remain visible; it does not suppress another being's field access or erase every energetic signature.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-026"
+  },
+  {
+    "source_id": "FL-027",
+    "title": "A leaf that rebuilds interrupted channels",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "After a small tear, a leaf develops new living tissue around the injury. Its former Genesis pattern reappears through that tissue over time. A repaired leaf need not look perfectly untouched, and major damage may remain beyond its ability to recover.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_routing"
+    ],
+    "mapping_reason": "Ordinary tissue growth rebuilds the missing physical route, after which an organized Genesis channel returns. Routing identifies the channel function; Reconstitution is a bounded working application for the restored manifestation. The source does not establish that Genesis causes tissue healing, whether geometry guides reconstruction, or that the old path is reproduced exactly.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-027",
+    "modifier_source_ids": [
+      "MOD-02"
+    ],
+    "capability_bounds": "The living tissue grows over time; no independent healing effect, automatic regeneration or damage-free rerouting is inferred. The restored expression is the approved phenomenon; its causal relation to growth remains open."
+  },
+  {
+    "source_id": "FL-028",
+    "title": "A fern that preserves its channels while folding",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A fern curls its fronds tightly at rest and opens them again without losing the continuity of its Genesis expression. The visible channels stretch around folds rather than breaking into unrelated patches. Its collector can change shape while remaining recognizably the same living structure.",
+    "decision": "new_shaping",
+    "target_existing_ids": [
+      "AERA-S-0336"
+    ],
+    "target_existing_names": [
+      "Genesis Morphic"
+    ],
+    "new_operation_keys": [
+      "genesis_collection"
+    ],
+    "mapping_reason": "Genesis Morphic accounts for continuity of the expression while its geometry changes around ordinary folded tissue; collection is the supported function. This does not turn the fern's body into freely transmutable matter.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-028"
+  },
+  {
+    "source_id": "FL-029",
+    "title": "A plant that replaces its collecting surfaces",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Older collector leaves gradually dim before falling, while new leaves begin showing the plant’s Genesis pattern. The transition is staggered, leaving some of the plant active throughout. Shed leaves do not have to remain charged or useful after detachment.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection"
+    ],
+    "mapping_reason": "Collection persists through staggered ordinary replacement of its biological surfaces. The application records replacement timing and detached-leaf limitations without inventing magical acceleration of growth.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-029"
+  },
+  {
+    "source_id": "FL-030",
+    "title": "Roots that grow toward a usable geometry",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Fine roots curve through the ground toward certain local Genesis conditions and avoid others, forming a distinctive branching shape around a deposit or terrain feature. Their final arrangement is not perfectly regular because ordinary obstacles still affect their growth.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_detection"
+    ],
+    "mapping_reason": "The roots respond to nearby Genesis conditions as they grow around actual obstacles. Detection is the magical operation; the source does not require immediate root creation or universal excavation.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-030"
+  },
+  {
+    "source_id": "FL-031",
+    "title": "A canopy supported by its own expression",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A tree carries broad branches whose living tissues maintain a gentle Genesis-supported posture. When its expression weakens, the branches droop rather than automatically collapsing. The tree still has physical wood, roots, weight, and structural limits.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_reinforcement"
+    ],
+    "mapping_reason": "The expression supports existing wood and branch posture. It reinforces an actual physical structure rather than manufacturing a Hard Light replacement tree or making the canopy weightless.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-031"
+  },
+  {
+    "source_id": "FL-032",
+    "title": "A root web that holds loose ground together",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A dense root web grows across sand, gravel, or crumbling soil. While active, neighboring particles resist separation more than they do around an ordinary root mat. The effect weakens away from the living roots and does not automatically stabilize an entire pocket.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_reinforcement"
+    ],
+    "mapping_reason": "Local Genesis support increases resistance to separation in granular material interacting with the living root web. This is a bounded structural-support application, not stabilization of an entire pocket or the creation of new ground.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-032"
+  },
+  {
+    "source_id": "FL-033",
+    "title": "Seeds that use Genesis expression to drift",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A mature plant releases light seeds with thin membranes. While a faint internal pattern remains active, the seeds descend unusually slowly or make small corrections in their drift. Their motion still responds to the local environment; they do not select a distant destination with perfect knowledge.",
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0015"
+    ],
+    "target_existing_names": [
+      "Genesis Flight"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "A bounded native application of Genesis Flight: field interaction slows descent or permits small drift corrections while the seed's expression lasts. This mapping records the supported motion; it grants neither perfect navigation nor the entire proficiency of every other Flight user.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-033"
+  },
+  {
+    "source_id": "FL-034",
+    "title": "Moss that warms its root bed",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A moss gathers Genesis energy and maintains a slightly warmer layer around its roots than the surrounding ground. Its upper surface may show only faint veins. The useful expression supports a small habitat rather than producing a flame or heating an entire landscape.",
+    "decision": "new_shaping",
+    "target_existing_ids": [
+      "AERA-S-0095"
+    ],
+    "target_existing_names": [
+      "Thermal Manipulation"
+    ],
+    "new_operation_keys": [
+      "genesis_collection"
+    ],
+    "mapping_reason": "The selected outputs are ambient collection and localized warming. Thermal Manipulation already owns the warming outcome; moss anatomy and small-habitat scope remain source-specific, without a new flame Shaping.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-034"
+  },
+  {
+    "source_id": "FL-035",
+    "title": "Fruit that cools its outer tissues",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A fruit remains cool to the touch while a fine Genesis pattern is active in its skin. The effect is strongest at the surface and may help protect the developing interior. Coolness does not establish edibility, preservation of everything nearby, or a universal absence of spoilage.",
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0095"
+    ],
+    "target_existing_names": [
+      "Thermal Manipulation"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Localized thermal manipulation accounts for cooling the fruit's outer tissues. Edibility, universal preservation and spoilage immunity are not added.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-035"
+  },
+  {
+    "source_id": "FL-036",
+    "title": "Reeds that guide nearby moisture",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Fine droplets gather along the edges of a reed and travel toward a sheltered growing point. The path is more consistent than the surrounding surface alone appears to explain. The reed works with moisture already present; this candidate does not require creating water from nothing.",
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0023"
+    ],
+    "target_existing_names": [
+      "Water Manipulation"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Guiding already-present droplets is a bounded application of Water Manipulation. The source does not create water or require a new named spell for reed anatomy.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-036"
+  },
+  {
+    "source_id": "FL-037",
+    "title": "A shrub with temporary Genesis thorns",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Small buds along a shrub’s stems produce narrow thornlike Genesis expressions when the nearby tissue is disturbed. The projections remain attached to their living origin and withdraw or fade when the response ends. The stems do not launch an unlimited supply of physical needles.",
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0008"
+    ],
+    "target_existing_names": [
+      "Genesis Shard"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "A bounded native application of Genesis Shard geometry accounts for narrow thornlike projections attached to the living bud. Attachment and withdrawal remain explicit. Contact mechanics, resistance and penetration are not established; this is not a Hard Light strength claim or interchangeable Unicorn horn material.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-037"
+  },
+  {
+    "source_id": "FL-039",
+    "title": "Flowers that collectively project a Genesis beam",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Author revised and approved",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Multiple flowers orient toward one subject and coordinate their Genesis expressions to project one Genesis beam.",
+    "decision": "new_shaping",
+    "target_existing_ids": [
+      "AERA-S-0013"
+    ],
+    "target_existing_names": [
+      "Genesis Beam"
+    ],
+    "new_operation_keys": [
+      "genesis_collective"
+    ],
+    "mapping_reason": "The emitted attack is the existing Genesis Beam. Genesis Collective accounts for multiple flowers orienting and organizing their contributions toward one subject. No new independent Beam row, Fireball or individual Fire Flower is restored.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-039"
+  },
+  {
+    "source_id": "FL-040",
+    "title": "Leaves that soften impacts on their canopy",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Broad overlapping leaves respond to a falling seed, branch, or small animal with a brief Genesis expression. The immediate contact settles more gently than expected, while the leaf still bends under weight. Large impacts can remain destructive.",
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0010"
+    ],
+    "target_existing_names": [
+      "Genesis Shield"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "A bounded native protective application of Genesis Shield softens the immediate impact on the leaves. The material leaf still bends, and sufficiently large impacts remain destructive; this is not the distinct multi-limb impact-distribution function.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-040"
+  },
+  {
+    "source_id": "FL-041",
+    "title": "A tall plant that assists its internal transport",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Fine pulses of Genesis expression accompany the movement of water and dissolved nutrients through a very tall living stem. The upper growth remains supplied under conditions where the same physical arrangement appears insufficient without the expression. The effect concerns material transport within the organism.",
+    "decision": "existing_shaping_application",
+    "target_existing_ids": [
+      "AERA-S-0023"
+    ],
+    "target_existing_names": [
+      "Water Manipulation"
+    ],
+    "new_operation_keys": [],
+    "mapping_reason": "Movement of existing water and its dissolved nutrients through the stem is mapped as a bounded Water Manipulation application. This identifies the selected transport outcome without claiming that the plant's exact biology or all solute handling has been mathematically solved.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-041"
+  },
+  {
+    "source_id": "FL-042",
+    "title": "Leaves that clear their collecting surfaces",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "Dust and other loose material gradually accumulate on a broad collecting leaf. When enough of the surface is covered, a brief ripple of Genesis expression loosens the debris and lets it slide away. The plant then resumes its ordinary collecting pattern.",
+    "decision": "new_shaping",
+    "target_existing_ids": [
+      "AERA-S-0005"
+    ],
+    "target_existing_names": [
+      "Genesis Wave"
+    ],
+    "new_operation_keys": [
+      "genesis_collection"
+    ],
+    "mapping_reason": "Genesis Wave supplies the local debris-loosening ripple; Genesis Collection accounts for the approved collecting pattern that resumes afterward. Ordinary leaf shape and movement may complete the removal. No universal cleaning, dissolution or decontamination power is inferred.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-042"
+  },
+  {
+    "source_id": "FL-043",
+    "title": "Roots and fungi that complete each other’s collection",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A plant and a surrounding fungal network show a stronger organized Genesis expression together than either shows alone. The fungus reaches into spaces the roots do not occupy, while the plant maintains a larger above-ground collecting surface. Both remain recognizable living partners.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_connection"
+    ],
+    "mapping_reason": "A real plant–fungus partnership supports a joint collecting arrangement stronger than either alone. Coupling accounts for the relationship without merging organisms, conjuring a partner or granting the plant every fungal ability.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-043"
+  },
+  {
+    "source_id": "FL-044",
+    "title": "A parasitic vine that draws from a host’s expression",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A small vine develops bright channels after attaching to a Genesis-expressive host. Nearby unattached vines remain dimmer, and the host’s local expression can weaken around a heavy infestation. The relationship draws on another organism rather than directly demonstrating collection from the wider field.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_siphon"
+    ],
+    "mapping_reason": "An attached vine diverts a share of the host's compatible Genesis expression. This is a host-linked siphon, distinct from Genesis Drain's passing-manifold extraction and from unmaking or generic life theft.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-044"
+  },
+  {
+    "source_id": "FL-045",
+    "title": "Fungi that reorganize expressive remains",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A fungus spreads through fallen Genesis-expressive wood. As the wood breaks down, the fungal network develops its own organized expression while the original material’s pattern becomes fragmented. The candidate concerns a particular ecological relationship with expressive remains, not universal conversion of any dead matter into magic.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection"
+    ],
+    "mapping_reason": "The fungus develops its own expression while using already Genesis-expressive remains. Collection includes this residue/remains mode; ordinary decomposition stays recorded as ecology, without a new magic that converts arbitrary dead matter into energy.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-045"
+  },
+  {
+    "source_id": "FL-046",
+    "title": "An epiphyte that uses a host’s geometry",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A small plant grows on a larger expressive organism and develops a distinctive collecting pattern only when positioned along particular living ridges or branches. It may remain dim when moved to ordinary wood of the same shape. The host supplies a relationship as well as a place to grow.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "genesis_connection"
+    ],
+    "mapping_reason": "The collecting configuration depends on an actual compatible host relationship and position. Coupling preserves this selected dependency; transfer of energy stolen from the host is not inferred.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-046"
+  },
+  {
+    "source_id": "FL-047",
+    "title": "Nectar that carries a small organized reserve",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A flower gathers Genesis energy and produces small nectar droplets with an internal expression that persists after separation. A compatible visitor consumes the nectar and can use part of its carried reserve. Collected droplets also retain that modest reserve after recovery into White. This is a material parcel, distinct from Nyx’s direct nonlethal absorption from living flowers.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_collection",
+      "energy_parcel"
+    ],
+    "mapping_reason": "The flower collects energy and places a bounded usable reserve in its actual nectar. The parcel survives separation and recovery into White for compatible consumption. This differs from direct nonlethal transfer from a living flower and from an inert luminous imprint.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-047"
+  },
+  {
+    "source_id": "FL-048",
+    "title": "Resin that preserves a pattern after release",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A tree releases resin through expressive bark. The resin hardens into translucent beads with fine internal channels that continue glowing after the connection to the tree ends, including after recovery into White. The retained effect is modest and concrete: an internal light pattern, rather than the tree’s whole collecting ability.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_pattern_imprint",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "The secreted resin retains an internal luminous configuration after separation and recovery into White. It preserves this modest pattern, not the tree's entire collector or a general ability-copying recipe.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-048"
+  },
+  {
+    "source_id": "FL-049",
+    "title": "A blossom with a returning internal pattern",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A sequence of light travels around a flower’s inner channels and returns to its starting region. The flower has no selected attack, healing effect, transferable supply, or practical output beyond maintaining this unusual expression. It may be fascinating precisely because its purpose is unclear.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "A returning internal light sequence is a patterned luminescence application even without another useful output. Do not reinterpret the observed cycle as perpetual energy recirculation, nourishment or a newly selected attack.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-049"
+  },
+  {
+    "source_id": "FL-050",
+    "title": "An algal film that expresses across a shared surface",
+    "approved": true,
+    "approval_authority": "r05 AUTHOR_DECISIONS: All remaining capabilities approved; per-record review_decision confirms capability approval",
+    "legacy_status": "Workshop candidate — proposed, unselected",
+    "source_review_decision": "Author approved capability; proposed mechanisms remain open",
+    "source_behavior": "A thin living film spreads across still water or wet stone. Individual fragments show little Genesis expression, but a sufficiently connected patch develops broad rippling patterns that follow the film’s shape. Torn gaps interrupt some patterns while others find a route around them.",
+    "decision": "new_shaping",
+    "target_existing_ids": [],
+    "target_existing_names": [],
+    "new_operation_keys": [
+      "genesis_connection",
+      "genesis_routing",
+      "genesis_luminescence"
+    ],
+    "mapping_reason": "A sufficiently connected film supports shared visible patterns, with some paths interrupted by gaps and other paths going around them. Coupling, routing and patterned expression account for those functions without assigning a mind to the film.",
+    "mechanism_authority": "The approved behavior is retained. Proposed anatomical or mathematical explanations are not silently promoted.",
+    "disciplinary_authority": "Existing matched functions retain their existing discipline. New functional routes are r09 working classifications, not a claim that all Black Realm biology is Green-native.",
+    "source_path": "Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-050"
+  }
+]

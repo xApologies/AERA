@@ -11,10 +11,10 @@ Use the [complete MI-001–130 register](MAGICAL_IDENTITY_REGISTER.md) for the s
 | Full L2 MI register | 130 | 60 originals plus 70 candidates; includes the four aliases. |
 | Flight alias lookup | 4 | A view of MI-035–038, not four additional records or capabilities. |
 | MI-071–080 DG review | 10 | Routed review view of existing MI IDs, not an additional count. |
-| Current Shaping catalogue | 371 | Existing [canonical master](../../L1/SHAPINGS/SHAPINGS_MASTER.csv): 328 preserved rows plus 43 accepted r08 Resolution additions; not copied into this L2 register. |
+| Current Shaping catalogue | 421 | Single [canonical master](../../L1/SHAPINGS/SHAPINGS_MASTER.csv): 371 preserved r08 rows plus 50 r09 additions; not copied into this L2 register. |
 | Approved biological capabilities | 97 | Separate [48-flora/49-fauna register](../BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md), not item permissions. |
 
-The r05 delivery's 388 rows combined 60 MI records with 328 derived Shaping rows; its 384 figure subtracts four flight aliases. Its 481 figure adds 97 biological capabilities to those 384 distinct working entries. Those historical mixed counts do not establish 481 approved spells. r06's added 70 names remain a review queue. R08 explicitly approves 43 independent Resolution Shapings in the separate L1 master; it does not promote all magical-identity names or biological capabilities into new entries.
+The r05 delivery's 388 rows combined 60 MI records with 328 derived Shaping rows; its 384 figure subtracts four flight aliases. Its 481 figure adds 97 biological capabilities to those 384 distinct working entries. Those historical mixed counts do not establish 481 approved spells. r06's added 70 names remain a review queue. R08 added 43 independent Resolution Shapings. The [r09 completion](../../L1/SHAPINGS/COMPLETENESS/README.md) now reconciles all 97 approved biological profiles: 94 have catalogue/application links and three are ordinary biological processes. This does not approve the separate provisional magical-identity names or add one spell per organism.
 
 ## Four retained flight aliases
 

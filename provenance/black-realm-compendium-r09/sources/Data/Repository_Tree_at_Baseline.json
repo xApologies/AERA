@@ -1,0 +1,2847 @@
+{
+  "commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+  "tree": [
+    {
+      "path": ".gitattributes",
+      "sha": "41818536e84bc41de574b36ea046ce0afaf76ee1",
+      "type": "blob",
+      "size": 995
+    },
+    {
+      "path": ".gitignore",
+      "sha": "3923a340bc32541bc10636d376852a630590f1a4",
+      "type": "blob",
+      "size": 177
+    },
+    {
+      "path": "AGENTS.md",
+      "sha": "88039842785363a2db708aa0c2c250fa6e12a1a8",
+      "type": "blob",
+      "size": 4959
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha": "fa7e73e45d951a77f8bafd24eaf528a5a6f983d1",
+      "type": "blob",
+      "size": 15873
+    },
+    {
+      "path": "CHROMATIC_PRESENTATION.md",
+      "sha": "2ff10d52e18639c639c5a21e49b8600c2c57cc74",
+      "type": "blob",
+      "size": 1485
+    },
+    {
+      "path": "CONCEPTS",
+      "sha": "b57227578b0c5e9062130159c1b4ecc376924618",
+      "type": "tree"
+    },
+    {
+      "path": "CONCEPTS/00_READ_FIRST.md",
+      "sha": "af4a9093973f13e64367746ed989e98884f965fb",
+      "type": "blob",
+      "size": 2302
+    },
+    {
+      "path": "CONCEPTS/01_SEVEN_REALMS.md",
+      "sha": "b492027a3714dc77818f22e5603335f5c7e8a5bb",
+      "type": "blob",
+      "size": 1704
+    },
+    {
+      "path": "CONCEPTS/02_UNWRITTEN.md",
+      "sha": "081ac132e6e9533498a579730965d36189e3a03f",
+      "type": "blob",
+      "size": 2115
+    },
+    {
+      "path": "CONCEPTS/03_BORROWED_HOURS.md",
+      "sha": "1acd911161e8de7cc19aedc2955de199ceb3c6b9",
+      "type": "blob",
+      "size": 1970
+    },
+    {
+      "path": "CONCEPTS/04_THOUSAND_THREADS.md",
+      "sha": "8f4182095a3d6d59a86b3c55afa3f7ec8fdf205d",
+      "type": "blob",
+      "size": 2159
+    },
+    {
+      "path": "CONCEPTS/05_COVENANT_GARDENS.md",
+      "sha": "9e309fc506baffcb008a2f834339bf232291abcf",
+      "type": "blob",
+      "size": 2303
+    },
+    {
+      "path": "CONCEPTS/06_LIVING_ART.md",
+      "sha": "c90a6d584de3a3fdec3316a1304febc77b2b6103",
+      "type": "blob",
+      "size": 3223
+    },
+    {
+      "path": "CONCEPTS/07_CARTOGRAPHERS.md",
+      "sha": "22ee70f10fc19e46cde4d8f8b401a317788642a3",
+      "type": "blob",
+      "size": 2281
+    },
+    {
+      "path": "CONCEPTS/08_CROSSWALK.md",
+      "sha": "891c3c5b64d9eeda80f4fbc0c60c3ec1407fa36f",
+      "type": "blob",
+      "size": 4374
+    },
+    {
+      "path": "CONSTITUTION.md",
+      "sha": "5169077ef3d6e770ccf82444b6192eda43d47b79",
+      "type": "blob",
+      "size": 17512
+    },
+    {
+      "path": "Executable.md",
+      "sha": "35b142d77eedcb5982aab27f0e3c5b9b09d556de",
+      "type": "blob",
+      "size": 5164
+    },
+    {
+      "path": "FRAMEWORK_INDEX.md",
+      "sha": "097bdd7dbaaf69f7f3d927068cfa893bb66a5e37",
+      "type": "blob",
+      "size": 12172
+    },
+    {
+      "path": "L0",
+      "sha": "ae9e41dfebd9f572bfad179a23b8267db9cad91a",
+      "type": "tree"
+    },
+    {
+      "path": "L0/CHROMATIC_EXISTENCE.md",
+      "sha": "f4a64e921f39f06fdbc9cc83e88a5825770a4083",
+      "type": "blob",
+      "size": 4539
+    },
+    {
+      "path": "L0/GENESIS_FIELD.md",
+      "sha": "7e705d0aabd24e03a0a26fc40185471c71455c19",
+      "type": "blob",
+      "size": 3751
+    },
+    {
+      "path": "L0/GRAVITY_TIME_ER_FOAM.md",
+      "sha": "a5c3509ecd336acbfdb0f811963f230863b1a10f",
+      "type": "blob",
+      "size": 1926
+    },
+    {
+      "path": "L0/RAINBOW_ROAD.md",
+      "sha": "075da1d1c9ced1e55fafd8c10131fd6b503dac35",
+      "type": "blob",
+      "size": 2546
+    },
+    {
+      "path": "L0/README.md",
+      "sha": "b4ab79a598bcc180436a7503bf45fe3e84d6a4c0",
+      "type": "blob",
+      "size": 1242
+    },
+    {
+      "path": "L1",
+      "sha": "f6b2c6a98661631299968422deec93d938068984",
+      "type": "tree"
+    },
+    {
+      "path": "L1/FATIGUE_CONCEPT.md",
+      "sha": "587820ba8ce914cff9eb8bfcbd884d99ee3ebd53",
+      "type": "blob",
+      "size": 3713
+    },
+    {
+      "path": "L1/GENESIS_ACCESS.md",
+      "sha": "33c9b5e9bd4006c97ef4564b8dd6f2dbb83dbb71",
+      "type": "blob",
+      "size": 5039
+    },
+    {
+      "path": "L1/INTERFACES",
+      "sha": "a83d4691be5b48da06432c54462827a0b2c70f00",
+      "type": "tree"
+    },
+    {
+      "path": "L1/INTERFACES/00_READ_FIRST.md",
+      "sha": "401fdda3a50e3ce746ddb39ab431f4cb53668d8a",
+      "type": "blob",
+      "size": 3185
+    },
+    {
+      "path": "L1/INTERFACES/01_NATIVE_NEUROGENESIS.md",
+      "sha": "6e38de465e08917367c504d876aaecf461dcb26c",
+      "type": "blob",
+      "size": 3443
+    },
+    {
+      "path": "L1/INTERFACES/02_BINDING_CIRCLES.md",
+      "sha": "d28b8a48e7c45eb0e684b140ffb25e2449676c26",
+      "type": "blob",
+      "size": 3301
+    },
+    {
+      "path": "L1/INTERFACES/03_GENESIS_CARDS.md",
+      "sha": "b623542bcb9dee1509d5baacd4cc8ab58add361b",
+      "type": "blob",
+      "size": 5536
+    },
+    {
+      "path": "L1/INTERFACES/04_CONCURRENCY_AND_AUTHORITY.md",
+      "sha": "4f988875b3759e4489a1f502c11f7dd70134a312",
+      "type": "blob",
+      "size": 5067
+    },
+    {
+      "path": "L1/INTERFACES/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md",
+      "sha": "08c172a11125bf10a2428f91b5c936d6b4ed924c",
+      "type": "blob",
+      "size": 4742
+    },
+    {
+      "path": "L1/NEUROGENESIS",
+      "sha": "dc56f40f54f236399b109571117734766f6ae948",
+      "type": "tree"
+    },
+    {
+      "path": "L1/NEUROGENESIS/00_READ_FIRST.md",
+      "sha": "6ad18561a59c40e30b48033414b619f357b184fc",
+      "type": "blob",
+      "size": 2491
+    },
+    {
+      "path": "L1/NEUROGENESIS/01_CHROMATIC_CHANNELS_AND_POTIONS.md",
+      "sha": "59cf819e77f4fea7c556eea4d9a8de05153a9290",
+      "type": "blob",
+      "size": 2842
+    },
+    {
+      "path": "L1/NEUROGENESIS/02_WHITE_AWAKENING_AND_AEN.md",
+      "sha": "be7245cb932e99fdc8d893ac6565eae0914fa54e",
+      "type": "blob",
+      "size": 5326
+    },
+    {
+      "path": "L1/NEUROGENESIS/03_AEN_TRAINING_AND_FATIGUE.md",
+      "sha": "1a7a2d055630b4ddca7624bf145c43c59366cb71",
+      "type": "blob",
+      "size": 3147
+    },
+    {
+      "path": "L1/NEUROGENESIS/04_LONGEVITY.md",
+      "sha": "40abfa1ba1066d30a0c349ddd0eb16c634bcf213",
+      "type": "blob",
+      "size": 1296
+    },
+    {
+      "path": "L1/NEUROGENESIS/05_WHITE_GENESIS_COLLAPSE.md",
+      "sha": "6ced34c825b8808a381a8547adf96177030c6529",
+      "type": "blob",
+      "size": 4962
+    },
+    {
+      "path": "L1/NEUROGENESIS/06_BODILY_AUGMENTATION.md",
+      "sha": "edd0cd13f88839f8b4ca78ebed15471ef9a72b85",
+      "type": "blob",
+      "size": 2107
+    },
+    {
+      "path": "L1/NEUROGENESIS/07_GENESIS_HALO.md",
+      "sha": "ad6c9a240fec63c8598ededcf00abf5e5a89b2c5",
+      "type": "blob",
+      "size": 1876
+    },
+    {
+      "path": "L1/OPERATIONS.md",
+      "sha": "ffdad4cac795518717698a7a357a305763654988",
+      "type": "blob",
+      "size": 5679
+    },
+    {
+      "path": "L1/README.md",
+      "sha": "549858f1179b91ae770699a12caae8016f8b652c",
+      "type": "blob",
+      "size": 4198
+    },
+    {
+      "path": "L1/RESOLUTION.md",
+      "sha": "3fea2666d6d8d5a9a06f6df9dc56d269969d718d",
+      "type": "blob",
+      "size": 12264
+    },
+    {
+      "path": "L1/SHAPINGS",
+      "sha": "b27b808caae3a4bdf8b319f91f653bfb4306aa8a",
+      "type": "tree"
+    },
+    {
+      "path": "L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "sha": "32e12cbbf94f6d9fd4242ffc334b1586a992b0bc",
+      "type": "blob",
+      "size": 7291
+    },
+    {
+      "path": "L1/SHAPINGS/CATALOGUE_RULES.md",
+      "sha": "9eb699bfa165398c639bb332be6f5af625cdc490",
+      "type": "blob",
+      "size": 11838
+    },
+    {
+      "path": "L1/SHAPINGS/LEGACY_ID_CROSSWALK.csv",
+      "sha": "619c1e8f6a11f56b4d1769c23763129b09af957b",
+      "type": "blob",
+      "size": 162541
+    },
+    {
+      "path": "L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "sha": "a7506a1cc953cce1648c49516873e26ac92c4598",
+      "type": "blob",
+      "size": 4747
+    },
+    {
+      "path": "L1/SHAPINGS/README.md",
+      "sha": "25293b896b37f24264fa6ff08a7820f4e65dcf19",
+      "type": "blob",
+      "size": 4844
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH",
+      "sha": "c0ebb0402d8d73c6e663304ce71ffc5d13bcf661",
+      "type": "tree"
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "sha": "04df3a34493f3032828274becdad15b4982903d1",
+      "type": "blob",
+      "size": 59304
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.md",
+      "sha": "757175bc4f0e6fde2a8716b3196af8ab7b9ce273",
+      "type": "blob",
+      "size": 10530
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/CANDIDATE_RESEARCH.md",
+      "sha": "5bb36da57319b40789f7d4af176dd699a688bd6c",
+      "type": "blob",
+      "size": 24825
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "sha": "2817b8e514686fde1564e4ef37616e421356af15",
+      "type": "blob",
+      "size": 3087
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md",
+      "sha": "fbc7fe4175f616f9a1ad37f7fdc647516f7b32ec",
+      "type": "blob",
+      "size": 2578
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/ELEMENTAL_SHIELDING.json",
+      "sha": "3028a01c32e98cf1a65489eff20b7c529e0d6f2f",
+      "type": "blob",
+      "size": 3745
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/ELEMENTAL_SHIELDING.md",
+      "sha": "2f07c46dca18de16d83c35ba9e93092d315053ea",
+      "type": "blob",
+      "size": 2451
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/MANIFOLD_INTERFERENCE.md",
+      "sha": "f57cf53a68ec86cfccbf465b2726adb92c20558b",
+      "type": "blob",
+      "size": 2293
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "sha": "4a63f3d58ca75a34cf4caf3c29630e68e98c2736",
+      "type": "blob",
+      "size": 3265
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/NAME_ALIASES_AND_APPLICATIONS.csv",
+      "sha": "84e79f7c7a3461a66c61b48f01a454b71e698025",
+      "type": "blob",
+      "size": 1075
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/POST_R07_CANDIDATE_QUEUE.md",
+      "sha": "41aebc8e1be7bb48abeef8779ba8ac8c19e3275d",
+      "type": "blob",
+      "size": 1162
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/README.md",
+      "sha": "afc088d62497b0ac6caa5602fb1ad5aa4950d5ef",
+      "type": "blob",
+      "size": 6609
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "sha": "91fba2b6d68772acfb8e84c59b1de1b003f3726e",
+      "type": "blob",
+      "size": 7364
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/SOURCE_TO_MASTER_CROSSWALK.csv",
+      "sha": "d9010cec70342d57955bd228e08b515678052cbe",
+      "type": "blob",
+      "size": 5821
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "sha": "f4e4273a49d118ee1ef7a8b5420d2b2d9054ad97",
+      "type": "blob",
+      "size": 490579
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION",
+      "sha": "25e1dcc4533bca2f0fe9e2440692f829dd7b10ff",
+      "type": "tree"
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/ARCHITECTURES_AND_RANKS.md",
+      "sha": "c09b1540766ce2b55ee439fd376d4f4b7a5e15d9",
+      "type": "blob",
+      "size": 20481
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md",
+      "sha": "219b151e9b581eff34ffb776e5fe3dd90447fda5",
+      "type": "blob",
+      "size": 8406
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md",
+      "sha": "e4f9906d3aeafd807bf6389f5cf66c1553049dd7",
+      "type": "blob",
+      "size": 55242
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/README.md",
+      "sha": "15e6e0e272de2c03e4b05618a728642665e960a6",
+      "type": "blob",
+      "size": 7192
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/data",
+      "sha": "9d144247180a42132528fd3fdec050a799a2aa63",
+      "type": "tree"
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/data/Basin_Assignments.json",
+      "sha": "b9c4cb0c8dffd75d74786fc67e7ccafdf061a06b",
+      "type": "blob",
+      "size": 67947
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.csv",
+      "sha": "e9ba7fbe7f28de00f28b2b8b3b7d99fe0a62f265",
+      "type": "blob",
+      "size": 29913
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+      "sha": "f9f92036025391b4a3d717c6846f33f1be567119",
+      "type": "blob",
+      "size": 107016
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/data/Resolution_Architecture_Progressions.csv",
+      "sha": "c0fe9c49aa60b04c3c4e756e7614f744db8986de",
+      "type": "blob",
+      "size": 12439
+    },
+    {
+      "path": "L1/SHAPINGS/RESOLUTION/data/Resolution_Architecture_Progressions.json",
+      "sha": "d0b3833af4aa4c2ec7bc19561e5e2c30a4297794",
+      "type": "blob",
+      "size": 8524
+    },
+    {
+      "path": "L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "sha": "4c1e40a913ee30b17eef44b5a314915451f998d9",
+      "type": "blob",
+      "size": 65360
+    },
+    {
+      "path": "L1/SHAPINGS/TERMINOLOGY.md",
+      "sha": "b5ea2e14acc4b7a060761164968ce41cccaad066",
+      "type": "blob",
+      "size": 2184
+    },
+    {
+      "path": "L1/SHAPING_INTERFACES.md",
+      "sha": "9e35a5f736fd9348e8277fe087d6b47ea23e4d09",
+      "type": "blob",
+      "size": 6180
+    },
+    {
+      "path": "L1/TRANSDUCTION_LIFECYCLE.md",
+      "sha": "1bb2c6d7e35428993e19750d6e4c197cdbb7b89d",
+      "type": "blob",
+      "size": 3325
+    },
+    {
+      "path": "L2",
+      "sha": "8078cef8b4d84ef2ed5ae497f26fa6a35aff71c6",
+      "type": "tree"
+    },
+    {
+      "path": "L2/ALCHEMY_VAEN.md",
+      "sha": "8e6c2421976f74535772b584b2b58dc3692689df",
+      "type": "blob",
+      "size": 7779
+    },
+    {
+      "path": "L2/ASTRONOMY_GEOGRAPHY.md",
+      "sha": "a96ec38f9f95f11b755cca95ed09628875800eba",
+      "type": "blob",
+      "size": 2897
+    },
+    {
+      "path": "L2/BIOLOGY",
+      "sha": "b25ecebe9960a4325a2595617b14094507e57049",
+      "type": "tree"
+    },
+    {
+      "path": "L2/BIOLOGY/00_READ_FIRST.md",
+      "sha": "32c58fe860c88f3a6b3aace8067fd45a749ce234",
+      "type": "blob",
+      "size": 7704
+    },
+    {
+      "path": "L2/BIOLOGY/01_VAELITH.md",
+      "sha": "7fc6f6e577273401f07c2d97e8a8e242ad405054",
+      "type": "blob",
+      "size": 4250
+    },
+    {
+      "path": "L2/BIOLOGY/02_SPRITES.md",
+      "sha": "4a1f7e5aba4c376cbdf6ad15188c9cf586c16511",
+      "type": "blob",
+      "size": 3577
+    },
+    {
+      "path": "L2/BIOLOGY/03_BLACK_SPRITE_CRYSTAL.md",
+      "sha": "fa133d910247ec97997c244a20d6a2961d2bd1a8",
+      "type": "blob",
+      "size": 2036
+    },
+    {
+      "path": "L2/BIOLOGY/04_MIGRATION_BOUNDARIES.md",
+      "sha": "6edeb04104e3f53b73ad410c9efc3793cf2b2a90",
+      "type": "blob",
+      "size": 2229
+    },
+    {
+      "path": "L2/BIOLOGY/05_AFFLICTED.md",
+      "sha": "c83416d127322dae63ea5fdf17e3eaad2cc9dcd7",
+      "type": "blob",
+      "size": 4024
+    },
+    {
+      "path": "L2/BIOLOGY/06_HUMAN_NEUROGENESIS_VARIATION.md",
+      "sha": "c63f88cf120963c6b02e61884e695e72596b1abb",
+      "type": "blob",
+      "size": 2593
+    },
+    {
+      "path": "L2/BIOLOGY/07_VAELITH_PROPHECY_CROSSWALK.md",
+      "sha": "3bcfa48a2f0ddc98fbf2866bab11e74d035e0fd3",
+      "type": "blob",
+      "size": 2349
+    },
+    {
+      "path": "L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md",
+      "sha": "0695c732943f5c12b518f15ea6b0349ee6a02cde",
+      "type": "blob",
+      "size": 4690
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM",
+      "sha": "6a8be48869b928b4e42a977b76009cbfafc6650d",
+      "type": "tree"
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/FRAMEWORK.md",
+      "sha": "925be396c7a27ede1a90a1bcf2d372d49726e578",
+      "type": "blob",
+      "size": 35047
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/ORGANISM_REGISTER.md",
+      "sha": "5ff5567946cfb8d4781283d9bef721746230c5ed",
+      "type": "blob",
+      "size": 149886
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/README.md",
+      "sha": "6d0b4ac5cf69063cbe6658d4dbc81888b95bdfe3",
+      "type": "blob",
+      "size": 5480
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/data",
+      "sha": "8f49f7512d4684fbe79875dfeb97f32525482475",
+      "type": "tree"
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "sha": "9a075da67fc0e8cbdd3030646625181d7d2f1013",
+      "type": "blob",
+      "size": 166076
+    },
+    {
+      "path": "L2/BIOLOGY/BLACK_REALM/data/ORGANISM_REGISTER.json",
+      "sha": "c5ad476fd1a0266b6cc07bbc96dcb8d7d2518382",
+      "type": "blob",
+      "size": 192445
+    },
+    {
+      "path": "L2/CIVILIZATION.md",
+      "sha": "a4a8d7799fddb1d252216a28f41359af7c82467a",
+      "type": "blob",
+      "size": 5302
+    },
+    {
+      "path": "L2/CIVILIZATION",
+      "sha": "50e48d5d66705e977acc694e8ed73f83ee37814e",
+      "type": "tree"
+    },
+    {
+      "path": "L2/CIVILIZATION/LONGEVITY_AND_NOBILITY.md",
+      "sha": "f98f6e9d8c6f9f0fa1720cd461e383a70202616b",
+      "type": "blob",
+      "size": 1451
+    },
+    {
+      "path": "L2/CULTURE_AND_GAMES.md",
+      "sha": "548d107030b18b99f2fc2541ea6e3315a5a04a68",
+      "type": "blob",
+      "size": 4378
+    },
+    {
+      "path": "L2/ENCHANTING",
+      "sha": "5c5c37bb5ecbe09e24e4e03bca7e8dfaaa9b4a81",
+      "type": "tree"
+    },
+    {
+      "path": "L2/ENCHANTING/00_READ_FIRST.md",
+      "sha": "90e92731064796f70feefc63e75d14b6c652eb5b",
+      "type": "blob",
+      "size": 2891
+    },
+    {
+      "path": "L2/ENCHANTING/01_IDENTITY_AND_FABRICATION.md",
+      "sha": "ea14c1b23154afc24e4feb21ae70bbe86b1c2768",
+      "type": "blob",
+      "size": 2416
+    },
+    {
+      "path": "L2/ENCHANTING/02_FOUR_CONFIGURATIONS.md",
+      "sha": "1cf1489002924049af6f377cd8bbe0e1c5310d3f",
+      "type": "blob",
+      "size": 2309
+    },
+    {
+      "path": "L2/ENCHANTING/03_ENERGY_SOURCES_AND_SCOPE.md",
+      "sha": "25e649036b865d8f38d5457ea0da206878a923f5",
+      "type": "blob",
+      "size": 2045
+    },
+    {
+      "path": "L2/ENCHANTING/04_AUTHORITY_AND_OPEN.md",
+      "sha": "cc50d723e6ccb292085e9214ccc2198b378018f0",
+      "type": "blob",
+      "size": 2962
+    },
+    {
+      "path": "L2/ENVIRONMENT",
+      "sha": "7fa8a1f75b47582b544c4ba04ab342d0655fc33e",
+      "type": "tree"
+    },
+    {
+      "path": "L2/ENVIRONMENT/00_READ_FIRST.md",
+      "sha": "845de8e1d3fb6bae0b946a0a096247c60eb0e6cd",
+      "type": "blob",
+      "size": 3918
+    },
+    {
+      "path": "L2/ENVIRONMENT/01_DOMAIN_CONTEXT.md",
+      "sha": "8338ae61ad99ef9ff41f32fa021274669f1eb862",
+      "type": "blob",
+      "size": 3720
+    },
+    {
+      "path": "L2/ENVIRONMENT/02_ELDRIS.md",
+      "sha": "66fe8115b9541a1f67e66a5bd42304666115753c",
+      "type": "blob",
+      "size": 11523
+    },
+    {
+      "path": "L2/ENVIRONMENT/03_DUNGEONS.md",
+      "sha": "dd8e10bead09f261bb531b8f4fd5ac5877f86ac6",
+      "type": "blob",
+      "size": 5792
+    },
+    {
+      "path": "L2/ENVIRONMENT/04_STORMS_AND_DOMAI.md",
+      "sha": "c54e412b02f97bc968b4753ac17f433defde0b38",
+      "type": "blob",
+      "size": 4886
+    },
+    {
+      "path": "L2/ENVIRONMENT/05_STABILIZATION_AND_WILDS.md",
+      "sha": "e4593c8812df7ee46a2dfa78ed8266739c154896",
+      "type": "blob",
+      "size": 3627
+    },
+    {
+      "path": "L2/ENVIRONMENT/06_ENVIRONMENTAL_CONNECTIONS.md",
+      "sha": "d7b9c620aebe514c238f8c8fe5656fd595017cff",
+      "type": "blob",
+      "size": 3665
+    },
+    {
+      "path": "L2/ENVIRONMENT/07_GENESIS_MINES.md",
+      "sha": "029a7209a6f0a3c70a9f08b7e8b3ba392f041ab7",
+      "type": "blob",
+      "size": 4318
+    },
+    {
+      "path": "L2/GENESIS_BIOLOGY.md",
+      "sha": "4b109b9d80d9921221d3d657d5d27c707e974cf3",
+      "type": "blob",
+      "size": 8985
+    },
+    {
+      "path": "L2/GENESIS_CARD_VARIANTS.md",
+      "sha": "65620ba9d37bcc31fdd3bf387e9659aaaf6f50fd",
+      "type": "blob",
+      "size": 2151
+    },
+    {
+      "path": "L2/GENESIS_ENVIRONMENTS.md",
+      "sha": "4867628a3b7ceceb3cdb9fc0b42d4521449bb109",
+      "type": "blob",
+      "size": 7118
+    },
+    {
+      "path": "L2/GENESIS_TECHNOLOGY.md",
+      "sha": "e9a848b0563d67695b5587dc157b1513a28a4f51",
+      "type": "blob",
+      "size": 7755
+    },
+    {
+      "path": "L2/INHERITANCE",
+      "sha": "9111d7df5c94a4d20448b7309a145a18778ebad8",
+      "type": "tree"
+    },
+    {
+      "path": "L2/INHERITANCE/01_SIGILS_AND_VELIS.md",
+      "sha": "40e62c7e00a8d13565168969d9465a653b54a98c",
+      "type": "blob",
+      "size": 2107
+    },
+    {
+      "path": "L2/INHERITANCE/02_ALCHEMY_VAEN_AND_BINDING.md",
+      "sha": "3b069072304c39fafcf80c02e7461395defc059d",
+      "type": "blob",
+      "size": 2705
+    },
+    {
+      "path": "L2/INHERITANCE/03_CULTURE_AGRICULTURE_AND_TECH.md",
+      "sha": "2d9dda7d74acb5232ea1abe05c9df3be0ffead5c",
+      "type": "blob",
+      "size": 3518
+    },
+    {
+      "path": "L2/LANGUAGE",
+      "sha": "41b80212d7bc6aadb094dcf51cca191529434ea6",
+      "type": "tree"
+    },
+    {
+      "path": "L2/LANGUAGE/AENITH_AINETH_AIN.md",
+      "sha": "42f880f392900cd8fc51dab4e9e7aa54716d8ebf",
+      "type": "blob",
+      "size": 3339
+    },
+    {
+      "path": "L2/LANGUAGE/AE_AI_NAMING_CONVENTION.md",
+      "sha": "4f4c6e58f26cf4c824df9156f681964a64734f5d",
+      "type": "blob",
+      "size": 4341
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES",
+      "sha": "e7381911182760f6629dbdd195e9f6d2970b38e7",
+      "type": "tree"
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md",
+      "sha": "379bc1a6c0b4197a8efc3f11e2ec12b33c404d06",
+      "type": "blob",
+      "size": 57821
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/README.md",
+      "sha": "d1d3c0df5a04128ac1a2fa71b06ff91fa4aeae72",
+      "type": "blob",
+      "size": 5989
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/data",
+      "sha": "28e7547428481981b87354790a5784698ce55aea",
+      "type": "tree"
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/data/FLIGHT_ALIASES.json",
+      "sha": "7da48be654dfd129222a20bd49480f4bf7ea04ef",
+      "type": "blob",
+      "size": 1155
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/data/MAGICAL_IDENTITIES.csv",
+      "sha": "99069c22079dfbe576a18e9c8a9b3e86c74cdc8e",
+      "type": "blob",
+      "size": 83397
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/data/MAGICAL_IDENTITIES.json",
+      "sha": "d06df82fa1a04d1bd2314c380497cc489997d7c4",
+      "type": "blob",
+      "size": 117195
+    },
+    {
+      "path": "L2/README.md",
+      "sha": "f4a2bd33d3ec972a90d76fa61ef11b8fc906a87a",
+      "type": "blob",
+      "size": 6797
+    },
+    {
+      "path": "L2/SIGILS_ARCHITECTS_VELIS.md",
+      "sha": "99687c982dcf4159066918d4bf832d94750ab2d2",
+      "type": "blob",
+      "size": 3385
+    },
+    {
+      "path": "L2/TECHNOLOGY",
+      "sha": "5635527a84735d775623c5fa8ad492612717ded3",
+      "type": "tree"
+    },
+    {
+      "path": "L2/TECHNOLOGY/CSR_AND_DIMENSIONAL_EXPEDITION_EQUIPMENT.md",
+      "sha": "383eb0893249fca269906fe2f57491293bd2afa9",
+      "type": "blob",
+      "size": 2659
+    },
+    {
+      "path": "L2/TECHNOLOGY/DIMENSIONAL_RINGS.md",
+      "sha": "45686cdee9deb7484367064d565117732a0a545a",
+      "type": "blob",
+      "size": 5089
+    },
+    {
+      "path": "L2/TECHNOLOGY/DIMENSIONAL_RING_RECONCILIATION.md",
+      "sha": "cd0b4563d511c8c6eced22c47b60925067ae302b",
+      "type": "blob",
+      "size": 2205
+    },
+    {
+      "path": "L2/TECHNOLOGY/GENESIS_DIAMONDS.md",
+      "sha": "6e08055a1420c5e1ff05a0ead71d46f2eb0640c0",
+      "type": "blob",
+      "size": 4466
+    },
+    {
+      "path": "L2/TECHNOLOGY/GENESIS_ENHANCED_WEAPONS.md",
+      "sha": "c24c8b8ac956422775d1635c0cce8fe27fbefe7b",
+      "type": "blob",
+      "size": 2030
+    },
+    {
+      "path": "L3",
+      "sha": "016d8baa5363b83e76c9d0fe154ff7620b24c5df",
+      "type": "tree"
+    },
+    {
+      "path": "L3/CHARACTER_ENGINE.md",
+      "sha": "977757e9a31faeed6de6bf27f5e2ce0af72cbee4",
+      "type": "blob",
+      "size": 2827
+    },
+    {
+      "path": "L3/README.md",
+      "sha": "bc4215e5a0d5df303cf03046add08010232f3a42",
+      "type": "blob",
+      "size": 582
+    },
+    {
+      "path": "L4",
+      "sha": "e948316a0ecc46389ba1a4bc4a0a2fc58701e57e",
+      "type": "tree"
+    },
+    {
+      "path": "L4/AUTHOR_WORKSHOP_PENDING.md",
+      "sha": "94322e09bcacd51babeb1a3a0af057a0d4fb9383",
+      "type": "blob",
+      "size": 1297
+    },
+    {
+      "path": "L4/README.md",
+      "sha": "c0f6e21043eb970130b85b21e48c8407a8ce3350",
+      "type": "blob",
+      "size": 640
+    },
+    {
+      "path": "L4/STORY_ENGINE.md",
+      "sha": "e1e6418c180ae1904dcae313410a2190ff2a3f29",
+      "type": "blob",
+      "size": 1705
+    },
+    {
+      "path": "LICENSE_PENDING.md",
+      "sha": "70452437922a803836b20c526e5ef84b90a746cf",
+      "type": "blob",
+      "size": 607
+    },
+    {
+      "path": "MANIFEST.json",
+      "sha": "2dde260f330c51ed553c1f9b508addcf7ffc4c8a",
+      "type": "blob",
+      "size": 9238
+    },
+    {
+      "path": "NEXT_THREAD_HANDOFF.md",
+      "sha": "798552689b4d57dc583fea5b8cedd25ef8d25b4c",
+      "type": "blob",
+      "size": 20914
+    },
+    {
+      "path": "PROPHECIES.md",
+      "sha": "c0cdd36531f20bdbfba92d8d6dc2af225470f70e",
+      "type": "blob",
+      "size": 5979
+    },
+    {
+      "path": "README.md",
+      "sha": "2f1fc0068cc74eef7cf66bb5ec2e0119edd21fa6",
+      "type": "blob",
+      "size": 11121
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "sha": "7483aee0934216f3a1032406da03b3ce814ef78e",
+      "type": "blob",
+      "size": 5143
+    },
+    {
+      "path": "START_HERE.md",
+      "sha": "97d59d008d2422661555787955a3d767ce4f22bb",
+      "type": "blob",
+      "size": 3402
+    },
+    {
+      "path": "WORLD_CLOCK.md",
+      "sha": "ca243e190755967cbba52cad34757b4b553d6456",
+      "type": "blob",
+      "size": 2554
+    },
+    {
+      "path": "chat-thread",
+      "sha": "a3c5a5c1345fb152277032e11938cae182f9685c",
+      "type": "tree"
+    },
+    {
+      "path": "chat-thread/CHAT_THREAD_CONSTITUTION.md",
+      "sha": "32cb1bd52904309e5da434debc1a2a770116daac",
+      "type": "blob",
+      "size": 74393
+    },
+    {
+      "path": "examples",
+      "sha": "9efabcd772bb503d065272aece801e0304fa6273",
+      "type": "tree"
+    },
+    {
+      "path": "examples/MK231",
+      "sha": "62cea62894b03dbf74b21208d226969ae18f209d",
+      "type": "tree"
+    },
+    {
+      "path": "examples/MK231/KIRA_BLACK_PHOENIX.md",
+      "sha": "5c1b2c6cdd876cffdae062c492fa35d4ee36cbed",
+      "type": "blob",
+      "size": 3022
+    },
+    {
+      "path": "examples/MK231/README.md",
+      "sha": "76d48fc0ca379559ec74dfcb8c77d144de0c863e",
+      "type": "blob",
+      "size": 1164
+    },
+    {
+      "path": "examples/MK231/REALM_TIME_AND_TRUST.md",
+      "sha": "230b5a000ce6864a4d2a1027b23318f8d24e5221",
+      "type": "blob",
+      "size": 2637
+    },
+    {
+      "path": "examples/MK231/SEVEN_BOOKS_AND_COMPANIONS.md",
+      "sha": "52aad40c694070709a0728cda2903fcc4068a39b",
+      "type": "blob",
+      "size": 2356
+    },
+    {
+      "path": "examples/MK231/SEVEN_REALMS_AND_SPECIES.md",
+      "sha": "250bead19798864bd3e736e4725cfbd0db8fa814",
+      "type": "blob",
+      "size": 2602
+    },
+    {
+      "path": "history",
+      "sha": "85011156daab60fd125bcceb7b22b6e84ad8c896",
+      "type": "tree"
+    },
+    {
+      "path": "history/README.md",
+      "sha": "1d35b7a2deaa87bb73c3937fe4ccbc38f4fcc54b",
+      "type": "blob",
+      "size": 324
+    },
+    {
+      "path": "prophecies",
+      "sha": "feb5d25dca464ff278f3354c17631148d1349d24",
+      "type": "tree"
+    },
+    {
+      "path": "prophecies/01_THE_SEVEN_REALMS.md",
+      "sha": "36641348202b6c7f84edd0802525fbd55203e477",
+      "type": "blob",
+      "size": 17224
+    },
+    {
+      "path": "prophecies/02_THE_UNWRITTEN.md",
+      "sha": "2a231b05a15f567a146499791562cad0cabe8da3",
+      "type": "blob",
+      "size": 10044
+    },
+    {
+      "path": "prophecies/03_BORROWED_HOURS.md",
+      "sha": "e5c8dbd04f1c72e513cc3b6d5ddbf87823f50550",
+      "type": "blob",
+      "size": 15930
+    },
+    {
+      "path": "prophecies/04_THE_THOUSAND_THREADS.md",
+      "sha": "ecdab31b02e404ac1e26dfc17627fbb12e199f26",
+      "type": "blob",
+      "size": 14948
+    },
+    {
+      "path": "prophecies/05_THE_COVENANT_GARDEN.md",
+      "sha": "d7ee08da5c83e82ea525de53d15c45dd95f26174",
+      "type": "blob",
+      "size": 12442
+    },
+    {
+      "path": "prophecies/06_THE_LIVING_ART.md",
+      "sha": "ff58e83a9d7621975274b8105e63bc0174d496df",
+      "type": "blob",
+      "size": 13377
+    },
+    {
+      "path": "prophecies/07_THE_CARTOGRAPHERS.md",
+      "sha": "74409db1d5ea44dffca318c7805771249cc06c19",
+      "type": "blob",
+      "size": 10514
+    },
+    {
+      "path": "prophecies/08_THE_BLACK_PROPHECY.md",
+      "sha": "9e0b407d37d8952fc69c6b297fc9053a74b6c0f0",
+      "type": "blob",
+      "size": 17514
+    },
+    {
+      "path": "prophecies/README.md",
+      "sha": "1a27343afe9159b6f7f54d9929c256d99990af47",
+      "type": "blob",
+      "size": 1353
+    },
+    {
+      "path": "provenance",
+      "sha": "9edf81dcd8be30f53d454e31dd77a67837e09999",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/AENITH_LEXICON_DECISION_v1.md",
+      "sha": "17e3febff31cf49f72d6aa293ad3657083671d18",
+      "type": "blob",
+      "size": 730
+    },
+    {
+      "path": "provenance/AEN_LONGEVITY_DECISION_2026-10-13.md",
+      "sha": "10c3ba260afa88defc51ccaf7b4da179ff559373",
+      "type": "blob",
+      "size": 676
+    },
+    {
+      "path": "provenance/AE_AI_NAMING_CONVENTION_v1.0.md",
+      "sha": "c8b00201c15ed0bace8ac4064445c5688277abde",
+      "type": "blob",
+      "size": 1159
+    },
+    {
+      "path": "provenance/AFFLICTED_DECISION_RECORD_v1.md",
+      "sha": "20e76a7aaea431ac9b72e2be19c8a35b63250443",
+      "type": "blob",
+      "size": 673
+    },
+    {
+      "path": "provenance/CHROMATIC_DENIZENS_DECISION_RECORD_v1.0.md",
+      "sha": "4c917d1b335d208aa2ab4b3838696e70278d377b",
+      "type": "blob",
+      "size": 1050
+    },
+    {
+      "path": "provenance/CHROMATIC_DENIZENS_PUBLICATION_AUDIT_v1.0.md",
+      "sha": "1f7417aa36affad98a58403054dd4f17f1830c72",
+      "type": "blob",
+      "size": 19367
+    },
+    {
+      "path": "provenance/DECISION_LEDGER.md",
+      "sha": "6a4fcff1c5d9d33a1614c555b1b15f9e20666038",
+      "type": "blob",
+      "size": 16392
+    },
+    {
+      "path": "provenance/ENCHANTING_DECISION_RECORD_v1.md",
+      "sha": "19e7d5fb15ed814772c792d9eb0875e04f986efa",
+      "type": "blob",
+      "size": 639
+    },
+    {
+      "path": "provenance/GENESIS_CARDS_CURRENT_AUTHORITY_2026-10-13.md",
+      "sha": "b57b1e6318f1a55df52514160e25d2d92698f2e5",
+      "type": "blob",
+      "size": 1125
+    },
+    {
+      "path": "provenance/HUMAN_NEUROGENESIS_VARIATION_DECISION_2026-10-13.md",
+      "sha": "4b6d9d4216ace46e0bf539f6f0c450681900bd5c",
+      "type": "blob",
+      "size": 853
+    },
+    {
+      "path": "provenance/OPEN_AND_SOURCE_RECOVERY.md",
+      "sha": "77babb864072f78629f935b6846a3a8cab170ad9",
+      "type": "blob",
+      "size": 3898
+    },
+    {
+      "path": "provenance/PROPHECIES_SEMANTIC_PASS_v0.9.0.md",
+      "sha": "447c93a8dc4666b2f3d6c8d7802490316ba53985",
+      "type": "blob",
+      "size": 8428
+    },
+    {
+      "path": "provenance/PUBLICATION_RECEIPT_v0.4.0.json",
+      "sha": "5ba7154767aa61cc35cc0cdce64552ab5a8c76f9",
+      "type": "blob",
+      "size": 7789
+    },
+    {
+      "path": "provenance/PUBLICATION_RECEIPT_v0.5.0.json",
+      "sha": "47084e3ae41ca842ca8aeacb3e562ae8ff8fe626",
+      "type": "blob",
+      "size": 39459
+    },
+    {
+      "path": "provenance/PUBLICATION_RECEIPT_v0.6.0.json",
+      "sha": "e9e784a570bf0099b21702b5d0b6e1ee8c965164",
+      "type": "blob",
+      "size": 14199
+    },
+    {
+      "path": "provenance/PUBLICATION_RECEIPT_v0.7.0.json",
+      "sha": "2a09c6cc82824164312a9e789709a49eed2c9d9f",
+      "type": "blob",
+      "size": 14283
+    },
+    {
+      "path": "provenance/PUBLICATION_RECEIPT_v0.9.0.json",
+      "sha": "9ddd63cc1cb740ba5fc79255f44e81cfb2097acb",
+      "type": "blob",
+      "size": 50825
+    },
+    {
+      "path": "provenance/RELEASE_SCOPE_AND_AUDIT.md",
+      "sha": "05e9219836571953fd82df25e90905b9494627ef",
+      "type": "blob",
+      "size": 2396
+    },
+    {
+      "path": "provenance/SEMANTIC_AUDIT.md",
+      "sha": "ec14260642be260323ed10c614f8b9f96d5cbc83",
+      "type": "blob",
+      "size": 3150
+    },
+    {
+      "path": "provenance/SOURCE_REGISTER.md",
+      "sha": "21244a968cb288a13231c549ee2bf540337ebdbf",
+      "type": "blob",
+      "size": 3846
+    },
+    {
+      "path": "provenance/THREE_INTERFACES_PUBLICATION_AUDIT_v1.0.md",
+      "sha": "0808e0c0892d0f6b05adc21d1bedc05c29421f31",
+      "type": "blob",
+      "size": 8941
+    },
+    {
+      "path": "provenance/THREE_INTERFACES_SOURCE_PASS_v1.0.md",
+      "sha": "179b49d58bea3eef08d273b37aa2680672460b19",
+      "type": "blob",
+      "size": 765
+    },
+    {
+      "path": "provenance/aen-longevity-v1",
+      "sha": "ab0576e08ba3613feb287908cff2b9392a7f4d82",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/aen-longevity-v1/Executable.md",
+      "sha": "56c22f09c1a4eb74b3a29edc9d8ab765eee30f76",
+      "type": "blob",
+      "size": 2611
+    },
+    {
+      "path": "provenance/aen-longevity-v1/MANIFEST.json",
+      "sha": "922f7f5e3ab8a8c496dba0e216024b47189d8ef5",
+      "type": "blob",
+      "size": 1022
+    },
+    {
+      "path": "provenance/aen-longevity-v1/SEMANTIC_AUDIT.md",
+      "sha": "c6ee7688f1a115c23740919d989aee6608dc9a37",
+      "type": "blob",
+      "size": 10542
+    },
+    {
+      "path": "provenance/aenith-lexicon-v1",
+      "sha": "6f72a59671dfbb1b83e4cddbc3f936797fe4b5be",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/aenith-lexicon-v1/Executable.md",
+      "sha": "050c59db207ae189d2c3c3056a95020f5f15acc3",
+      "type": "blob",
+      "size": 3187
+    },
+    {
+      "path": "provenance/aenith-lexicon-v1/MANIFEST.json",
+      "sha": "f6099abaeb6d7989cd4e860f37f3570999222521",
+      "type": "blob",
+      "size": 517
+    },
+    {
+      "path": "provenance/aenith-lexicon-v1/SEMANTIC_AUDIT.md",
+      "sha": "77823c2ef56e2cc79daca72c27af77cb5831f60d",
+      "type": "blob",
+      "size": 9068
+    },
+    {
+      "path": "provenance/afflicted-v1",
+      "sha": "5e96c7333c2c224f62b7dc5a9db666173f57e59e",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/afflicted-v1/Executable.md",
+      "sha": "80b7e03dfeed589aefcd8db78c36c0bc54fbee20",
+      "type": "blob",
+      "size": 1765
+    },
+    {
+      "path": "provenance/afflicted-v1/MANIFEST.json",
+      "sha": "3a2a525814ca913caa4a520c41544b0275bd8a3a",
+      "type": "blob",
+      "size": 414
+    },
+    {
+      "path": "provenance/afflicted-v1/SEMANTIC_AUDIT.md",
+      "sha": "eaeab21f0289f3e17e93d4a47cfeb06c068287ae",
+      "type": "blob",
+      "size": 8498
+    },
+    {
+      "path": "provenance/afflicted-v1/sources",
+      "sha": "8d0db65a902bef82429b2d4828597f02b01bf49d",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/afflicted-v1/sources/05_AFFLICTED.md",
+      "sha": "1093c3fe9153a5d73677918a1d97087a35ac00fa",
+      "type": "blob",
+      "size": 4024
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07",
+      "sha": "5349c709fabe3f5beccf4e294dcde04e4ec15ece",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/CATALOGUE_COUNTS.json",
+      "sha": "187723ea83704dcca3369b3a9987279622848a3f",
+      "type": "blob",
+      "size": 1526
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/CATALOGUE_VALIDATION.json",
+      "sha": "a633982021b7635127d6fba57fa536e202dca86e",
+      "type": "blob",
+      "size": 2691
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/EXPECTED_CHANGES.json",
+      "sha": "54faf936c88e8d8335323ae57fc86e3ddac7d7a9",
+      "type": "blob",
+      "size": 7244
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/INDEPENDENT_CURRENT_REVIEW.json",
+      "sha": "51d32687a23840a5d3a30ed0ce1d7d87553f8e67",
+      "type": "blob",
+      "size": 1213
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/INDEPENDENT_SOURCE_AUDIT.json",
+      "sha": "7cab3cddb7fe2ffacfe7f216fb5d01f6dc363501",
+      "type": "blob",
+      "size": 19940
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/INDEPENDENT_SOURCE_AUDIT.md",
+      "sha": "926cc10542658f497011f0476dc8ec26df8975c4",
+      "type": "blob",
+      "size": 5592
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/INTEGRATION_REPORT.md",
+      "sha": "09d820bfbb344fee686574d6b1f08435b976edd2",
+      "type": "blob",
+      "size": 4297
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/MATHEMATICAL_SOURCE_AUDIT.md",
+      "sha": "999097396ae024b7bad466c05299efb972f39e31",
+      "type": "blob",
+      "size": 4143
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/OPEN_ITEMS.md",
+      "sha": "f5632baef29b39dd6299c4e147cd2cbef3cf6734",
+      "type": "blob",
+      "size": 4548
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/PACKAGE_VALIDATION.json",
+      "sha": "0890b918486c87e1331e4af7c3daf239cde54750",
+      "type": "blob",
+      "size": 194
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/READ_ONLY_SOURCE_PINS.json",
+      "sha": "5f651125e0f74bc8ae4cc6fa8b674febb86b4bcd",
+      "type": "blob",
+      "size": 2201
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/RESEARCH_VALIDATION.json",
+      "sha": "0516ffd4ab9e82755f381f9d7e24f30dae62554b",
+      "type": "blob",
+      "size": 3810
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/REVERSE_SEMANTIC_AUDIT.md",
+      "sha": "a8ee2275330b7dbcb13e68dcd89b9dd4a2153a76",
+      "type": "blob",
+      "size": 4246
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/SOURCE_MAP.json",
+      "sha": "d911d5b0cc09540d94027f350b7de099bc564caa",
+      "type": "blob",
+      "size": 17366
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/STARTING_STATE.json",
+      "sha": "404dcf3b043406d53b549e4325fff6081a17cf8e",
+      "type": "blob",
+      "size": 670
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/VALIDATION.json",
+      "sha": "8ee3fd68a518db295d8bbdf952bd289681b25fba",
+      "type": "blob",
+      "size": 74047
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources",
+      "sha": "f3ec76b7267c6f6562a6c9971b316174b590e820",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/AUTHOR_DECISIONS_r07.md",
+      "sha": "e04045635ef69e8e952d5acd214357e8cd2ea4e0",
+      "type": "blob",
+      "size": 2851
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06",
+      "sha": "7bb30d5aded9fbca826fa0225fb6463edfabe68d",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/AUTHOR_DECISIONS_r06.md",
+      "sha": "738e84904d59b5816a9f2ec4b27d011d15682f97",
+      "type": "blob",
+      "size": 2560
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05",
+      "sha": "c3120e22f05acc38d97ab89844ccc04838f97ad2",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/AERA_Black_Realm_Framework_r05.md",
+      "sha": "2efbc4c00923c040c3b0c55567e2a0fe8756f5c8",
+      "type": "blob",
+      "size": 29642
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/AERA_Magical_Effects_Compendium_r05.md",
+      "sha": "ba654dc0f5dafd8a79f559fddaaeb1029a26a97a",
+      "type": "blob",
+      "size": 166030
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/AUTHOR_DECISIONS.md",
+      "sha": "b596d82e7a5bf8374bf923ee3b6c03eb28a5caeb",
+      "type": "blob",
+      "size": 634
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive",
+      "sha": "19e9b9252802a26737f3d73d2c1b90fce1cf42d1",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r02.zip",
+      "sha": "78b719320dd4224cd003d42a61d3300699dd0e95",
+      "type": "blob",
+      "size": 505783
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/AERA_Black_Realm_Compendium_r04.zip",
+      "sha": "d083e1941e59b8b03fdf67d688cc8a07c0629bd2",
+      "type": "blob",
+      "size": 912968
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/AERA_Magical_Effects_Compendium_r01.md",
+      "sha": "506a12fb63719d76a8624e149a9664304a36a5fa",
+      "type": "blob",
+      "size": 11671
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/MASTER_2.pdf",
+      "sha": "927de21da72bd2035ce6e44f6bc19bf931f2b7d8",
+      "type": "blob",
+      "size": 306762
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Archive/README.md",
+      "sha": "b5233c7a39de9ca546e657ceeb4e4a4d7018e661",
+      "type": "blob",
+      "size": 688
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data",
+      "sha": "c73a7be6c0a6569d655e6065dfd72eef3e02e39e",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.csv",
+      "sha": "8986f7dcc00c71e51eb35f835724e3c11f3db1b0",
+      "type": "blob",
+      "size": 43838
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json",
+      "sha": "ceb0b1f9ab2e064239d501cb3c5d6d225f9e7a6e",
+      "type": "blob",
+      "size": 108555
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json",
+      "sha": "17e6fb65e1c606b5c93e105978f43b98cc6f31e8",
+      "type": "blob",
+      "size": 144840
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Organism_Index_r05.csv",
+      "sha": "3bac60622e7a361ca173c5f4057be96e3dba1df8",
+      "type": "blob",
+      "size": 125800
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Executable.md",
+      "sha": "0605e9fcc6ca9720d53d9ca55b8c159d7a9189b1",
+      "type": "blob",
+      "size": 790
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Magical_Identities_r05.md",
+      "sha": "059ce704c0ce78b1b07d76c66515110cd45009df",
+      "type": "blob",
+      "size": 28507
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Manifest_r05.json",
+      "sha": "34bb2931d3ccaa9d2e8d1fe67e7f86605f830a94",
+      "type": "blob",
+      "size": 2749
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/README.md",
+      "sha": "20a2df6ce701aa4d221f8760bf9c7d90ea605089",
+      "type": "blob",
+      "size": 422
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References",
+      "sha": "2f8626d9d7d5236e81e9bd30365c871a85d23c3b",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA",
+      "sha": "8e0855948faad075a5cb1f784bbccfaea6484cff",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/ALCHEMY_VAEN.md",
+      "sha": "8e6c2421976f74535772b584b2b58dc3692689df",
+      "type": "blob",
+      "size": 7779
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/CHROMATIC_EXISTENCE.md",
+      "sha": "de5299fdb1e0fbd58880ac8d295df3fecb6f547e",
+      "type": "blob",
+      "size": 3624
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/DUNGEONS.md",
+      "sha": "dd8e10bead09f261bb531b8f4fd5ac5877f86ac6",
+      "type": "blob",
+      "size": 5792
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_CONFIGURATIONS.md",
+      "sha": "1cf1489002924049af6f377cd8bbe0e1c5310d3f",
+      "type": "blob",
+      "size": 2309
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/ENCHANTING_ENERGY_SOURCES.md",
+      "sha": "25e649036b865d8f38d5457ea0da206878a923f5",
+      "type": "blob",
+      "size": 2045
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/GENESIS_BIOLOGY.md",
+      "sha": "19c4f662972b640d778048e031d2f1368485b20b",
+      "type": "blob",
+      "size": 8287
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/NATIVE_TRANSDUCTION_ASSIGNMENTS.md",
+      "sha": "f67e3d791aade512f679cc4863bf32010a563519",
+      "type": "blob",
+      "size": 4226
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/AERA/SPRITES.md",
+      "sha": "4a1f7e5aba4c376cbdf6ad15188c9cf586c16511",
+      "type": "blob",
+      "size": 3577
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/MK163",
+      "sha": "184b9bf32d176379365360a95e1bf2161c6412a8",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/MK163/GREEN_FAUNA_REGISTER.md",
+      "sha": "c18d3006e767a3c966c970b181dde76fb30e550f",
+      "type": "blob",
+      "size": 3338
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/MK163/GREEN_FLORA_REGISTER.md",
+      "sha": "37b14909a4ef1b9d1c5d60666c2812aceb4e2cbf",
+      "type": "blob",
+      "size": 4113
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/References/MK163/NYX.md",
+      "sha": "b73193dc288e1c97d50c11f19e3999a928a031c2",
+      "type": "blob",
+      "size": 19520
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Data",
+      "sha": "f25bc35bffecf8b411ecd28ed09783aa69779dd6",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Data/Resolution_and_Modifiers_r06.csv",
+      "sha": "57228ab6498e986a306a0a3a7da8cd01f6a39c3b",
+      "type": "blob",
+      "size": 9492
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Data/Resolution_and_Modifiers_r06.json",
+      "sha": "922f5fee4e6c6c92936c9b20df30d9419038032e",
+      "type": "blob",
+      "size": 16556
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Executable.md",
+      "sha": "46ee1a236d18fd283583757076aceb29a6827820",
+      "type": "blob",
+      "size": 1408
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md",
+      "sha": "9c59e98df4af70857cbc26fa455f8ff81bb9ad38",
+      "type": "blob",
+      "size": 2241
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Manifest_r06.json",
+      "sha": "44fcea5da4b8dda9f95514336f64fe5a96f98373",
+      "type": "blob",
+      "size": 3895
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/README.md",
+      "sha": "f50ff2f2d92679f2b5fe264f0894875d01fc387b",
+      "type": "blob",
+      "size": 397
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md",
+      "sha": "461c9d8712b99c75b8a19e4785641fb7ff7d4448",
+      "type": "blob",
+      "size": 11117
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Data",
+      "sha": "bb1e54d409db2df2f21ac69bcfc0e2cd6ce8a765",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Data/Working_Register_r07.csv",
+      "sha": "47a6bd26ebad1c8d96a1648d2add566d016fb6f7",
+      "type": "blob",
+      "size": 14265
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Data/Working_Register_r07.json",
+      "sha": "91eda31e3dd229f45facf717ab68f73c2009579b",
+      "type": "blob",
+      "size": 24133
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Executable.md",
+      "sha": "100211fdb6c4a85ff578f143fba957dd410a9c61",
+      "type": "blob",
+      "size": 2979
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/MANIFEST.json",
+      "sha": "8907d3ea8c1a700fbba4997b42d45851324ddb97",
+      "type": "blob",
+      "size": 5126
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Mathematical_and_Narrative_Provenance.md",
+      "sha": "657705ced1d46cdf774c513898410c5ca6f805f9",
+      "type": "blob",
+      "size": 1664
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/README.md",
+      "sha": "3d756443752b54b0aae966b9bb7d6afb1c348afb",
+      "type": "blob",
+      "size": 242
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md",
+      "sha": "2bd82ec6122e2c51c417519624df452f6a272573",
+      "type": "blob",
+      "size": 16502
+    },
+    {
+      "path": "provenance/black-realm-compendium-r07/validate_integration.py",
+      "sha": "904bd3c94bfb5aa0ef4f47857c5d4419ca1f64db",
+      "type": "blob",
+      "size": 11380
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08",
+      "sha": "81673fdd231af690ea320c264eb1e49c6353a211",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/BASELINE_AUDIT.json",
+      "sha": "b92e7be79ab1eb6a05e133814084f4059b8523a6",
+      "type": "blob",
+      "size": 4584
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/EXPECTED_CHANGES.json",
+      "sha": "a78c5a4d56e90eb30404c45ceaa7e322507d1230",
+      "type": "blob",
+      "size": 7499
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/INTEGRATION_REPORT.md",
+      "sha": "6dbbd9d80984a01a6fa1bbbd211b87029e9db5bd",
+      "type": "blob",
+      "size": 5291
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/OPEN_ITEMS.md",
+      "sha": "a54a29355807a82169f575d6b46484c9ceae69bd",
+      "type": "blob",
+      "size": 4046
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/PACKAGE_VALIDATION.json",
+      "sha": "1d7a68d5063f358f5efdc8e062ff6c3eb1967129",
+      "type": "blob",
+      "size": 428
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/README.md",
+      "sha": "caacb4f33ce53179e9fd12b150200241d82c20fb",
+      "type": "blob",
+      "size": 1762
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/READ_ONLY_REPOSITORIES.json",
+      "sha": "6d7ae6943e0f3871eb78690b75d59d3f7ebdd236",
+      "type": "blob",
+      "size": 281
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/REVERSE_SEMANTIC_AUDIT.md",
+      "sha": "cf4e530ff8865e277fdeb92eeda6c64a989476bb",
+      "type": "blob",
+      "size": 6011
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/SOURCE_MAP.json",
+      "sha": "d3cc19dd142cdbcef8ee3e30a39427a311dd3a89",
+      "type": "blob",
+      "size": 43799
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/VALIDATION.json",
+      "sha": "9948a1adefbb5c1a7d89cdc7b8dc56434d218ff5",
+      "type": "blob",
+      "size": 435
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources",
+      "sha": "787227c9a225285365044a4d6a8fee84324628a0",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/AUTHOR_DECISIONS_r08.md",
+      "sha": "5e8fb9900c39876f40e8eb21e18c99d54f42ac75",
+      "type": "blob",
+      "size": 10691
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/BASIN_ASSIGNMENT_METHOD.md",
+      "sha": "74ab982a66cd86cc94ad0e4684d1f1554423ae8b",
+      "type": "blob",
+      "size": 7943
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/CHANGELOG_r08.md",
+      "sha": "af385a94a4f4712409daea6d563e7caf35a4e5fe",
+      "type": "blob",
+      "size": 1202
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Codex_Prompt.md",
+      "sha": "c3e927921fb4533c6cd8b365612973d51c2281a6",
+      "type": "blob",
+      "size": 931
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data",
+      "sha": "45fa6af56105663e36e942b0799699e8d64a204d",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Baseline_r07_Member_Inventory.json",
+      "sha": "a58ecd7bca7aed484ae66fc6777839a2acae89da",
+      "type": "blob",
+      "size": 13916
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Basin_Assignments_r08.json",
+      "sha": "b9c4cb0c8dffd75d74786fc67e7ccafdf061a06b",
+      "type": "blob",
+      "size": 67947
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/CATALOGUE_COUNTS_r08.json",
+      "sha": "b1b3f7cb4ac63e9eae7c9fbcd63a90d03df9cc1a",
+      "type": "blob",
+      "size": 1199
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Master_Catalogue_Additions_r08.csv",
+      "sha": "f90af172648448f07efc9a3eb3017e234c775e50",
+      "type": "blob",
+      "size": 16676
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Name_Aliases_and_Applications_r08.csv",
+      "sha": "41fdaa3a18b08237575d497b7224adce4c39fa8a",
+      "type": "blob",
+      "size": 1082
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Protected_Basin_Reference_Strings.json",
+      "sha": "369186b1c2a245a426ee5fe5e1ad10269d480b87",
+      "type": "blob",
+      "size": 510
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Ranked_Shapings_r08.csv",
+      "sha": "e9ba7fbe7f28de00f28b2b8b3b7d99fe0a62f265",
+      "type": "blob",
+      "size": 29913
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Ranked_Shapings_r08.json",
+      "sha": "f9f92036025391b4a3d717c6846f33f1be567119",
+      "type": "blob",
+      "size": 107016
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Repository_Source_Inventory.json",
+      "sha": "975124a7aa4221d5159bdd9197b7931db753379c",
+      "type": "blob",
+      "size": 7883
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Resolution_Architecture_Progressions_r08.csv",
+      "sha": "c0fe9c49aa60b04c3c4e756e7614f744db8986de",
+      "type": "blob",
+      "size": 12439
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Resolution_Architecture_Progressions_r08.json",
+      "sha": "d0b3833af4aa4c2ec7bc19561e5e2c30a4297794",
+      "type": "blob",
+      "size": 8524
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/SHAPINGS_MASTER_preview.csv",
+      "sha": "4c1e40a913ee30b17eef44b5a314915451f998d9",
+      "type": "blob",
+      "size": 65360
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Source_Dispositions_r08.csv",
+      "sha": "87b6e00b3b78e4dbb28da169b60530befb7b29f9",
+      "type": "blob",
+      "size": 31937
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Source_Dispositions_r08.json",
+      "sha": "c0b7b463457c5c702887f1a22b18b4828cd33b64",
+      "type": "blob",
+      "size": 121814
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Data/Source_to_Master_Crosswalk_r08.csv",
+      "sha": "3ab439d7161151e119ad6e7cf983acdb87d22258",
+      "type": "blob",
+      "size": 5956
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Executable.md",
+      "sha": "4c3ef69fe2bbe985d530518841afe47c8106353c",
+      "type": "blob",
+      "size": 12722
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/MANIFEST.json",
+      "sha": "dcbbe0d0d492b0b8a9917ba1ba49cb770da6be0c",
+      "type": "blob",
+      "size": 17298
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Post_r07_Candidate_Queue.md",
+      "sha": "46c0dd2da646530406f7830828eb8f6faa4b9d0a",
+      "type": "blob",
+      "size": 743
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/RANKED_SHAPINGS_r08.md",
+      "sha": "bafa298683f30009579dda10a1098b4e285604ed",
+      "type": "blob",
+      "size": 54148
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/README.md",
+      "sha": "09bc19f348006d2885ec6a606beb373d0c75cedc",
+      "type": "blob",
+      "size": 3430
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/RESOLUTION_ARCHITECTURES_AND_RANKS.md",
+      "sha": "08a5d97fcee59a06b3afc4e64be243fcb5b227e9",
+      "type": "blob",
+      "size": 19986
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Repository_Integration_Map.md",
+      "sha": "202eff787620c77ef4d99e8ed999e7f33693bd55",
+      "type": "blob",
+      "size": 5098
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/SOURCE_REGISTER.md",
+      "sha": "498c5294733f21d8d6185d197e260ea03b639d7f",
+      "type": "blob",
+      "size": 3645
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Dispositions_r08.md",
+      "sha": "eba7816a1c1409cced3aac615c932d4895cf0063",
+      "type": "blob",
+      "size": 27984
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots",
+      "sha": "b1a523ea2af4c25512beeebbf7dd94061f30e1c9",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA",
+      "sha": "e3a6bb10e84d3e512b74e3023282e1c0c5971d67",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/AGENTS.md",
+      "sha": "37b3774290836ab783c188372830d86357e346b4",
+      "type": "blob",
+      "size": 3177
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/CONSTITUTION.md",
+      "sha": "673b5a04416a2f5b26503dfb44a7f677e30eb68f",
+      "type": "blob",
+      "size": 13445
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/FRAMEWORK_INDEX.md",
+      "sha": "6f0ad46bb4acc7aa40f33d3fb5abf4b04e0ee1c1",
+      "type": "blob",
+      "size": 11120
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/HEAD.json",
+      "sha": "d65b43b5d1a223af2c18272ec5c620566ae11853",
+      "type": "blob",
+      "size": 365
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L0",
+      "sha": "7e5cf7c2585f0ac532b1c92a107d63cfdb7825a3",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L0/CHROMATIC_EXISTENCE.md",
+      "sha": "de5299fdb1e0fbd58880ac8d295df3fecb6f547e",
+      "type": "blob",
+      "size": 3624
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1",
+      "sha": "44b839597f626a0576b6a9d85dd3cd835ad097cc",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/GENESIS_ACCESS.md",
+      "sha": "33c9b5e9bd4006c97ef4564b8dd6f2dbb83dbb71",
+      "type": "blob",
+      "size": 5039
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/OPERATIONS.md",
+      "sha": "21a9449f16213a9569cbbdcce8b5b7d29576998d",
+      "type": "blob",
+      "size": 4518
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/RESOLUTION.md",
+      "sha": "8cb8ad2ee66ac336faca13ac38e39dffcaebb071",
+      "type": "blob",
+      "size": 8479
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS",
+      "sha": "ee702fca2f6df542dcdbaa01b1f62ec44dea31db",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "sha": "f79872165e13dbf68260f2cb70aa6d5291900497",
+      "type": "blob",
+      "size": 5012
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "sha": "6243dfdcefbb03cd84bc9929b900631b378de5ee",
+      "type": "blob",
+      "size": 9300
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "sha": "434c9d6b9c7063f35c2d0c83200756230daf7fcb",
+      "type": "blob",
+      "size": 2919
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH",
+      "sha": "c2a8522a6c6dc3a45fb27790b4e504f016b33fa5",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MANIFOLD_INTERFERENCE.md",
+      "sha": "0936fc069a7906efb0926c25674a9da5b0a9a4e4",
+      "type": "blob",
+      "size": 4166
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/MODIFIERS.md",
+      "sha": "2788c45d8e03a385774aaba368eed50a342f790e",
+      "type": "blob",
+      "size": 3430
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/SELECTED_RESEARCH.md",
+      "sha": "c6629efbcd6f3edd8d3f23aceaf1c27ef1999ebd",
+      "type": "blob",
+      "size": 25491
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/RESEARCH/WORKING_REGISTER_R07.json",
+      "sha": "7f189c2336ceb415b6c322780c366a44c40183f6",
+      "type": "blob",
+      "size": 183570
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "sha": "690499727edb0b69f48f61059994554151abd888",
+      "type": "blob",
+      "size": 48778
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/L1/SHAPINGS/TERMINOLOGY.md",
+      "sha": "05abab47589efe51f53156c0a4d8a02eb9c43c1b",
+      "type": "blob",
+      "size": 1928
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/README.md",
+      "sha": "a44d09359fd2879c4050626ec87985cee5e23638",
+      "type": "blob",
+      "size": 9612
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/provenance",
+      "sha": "d864e0893de66be3ddc0552b85abf0a1cdb8e7f8",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/Source_Snapshots/AERA/provenance/DECISION_LEDGER.md",
+      "sha": "00d425d7a8aed0130888d5cd029b5e171ff8d517",
+      "type": "blob",
+      "size": 13311
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/VALIDATION.json",
+      "sha": "1d7a68d5063f358f5efdc8e062ff6c3eb1967129",
+      "type": "blob",
+      "size": 428
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/sources/validate_package.py",
+      "sha": "c612544408f438fe2c5b709b6f566c457d48be41",
+      "type": "blob",
+      "size": 12079
+    },
+    {
+      "path": "provenance/black-realm-compendium-r08/validate.py",
+      "sha": "368a295f5efd33f567a0a906942e8c09914412a9",
+      "type": "blob",
+      "size": 14729
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05",
+      "sha": "57d6f200a291ca5f2a3030c3158fff3faaaa8455",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/EXPECTED_CHANGES.json",
+      "sha": "1958eee58fa72738f32e223cdec9443d4f340fd2",
+      "type": "blob",
+      "size": 2445
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/HISTORICAL_REFERENCES.json",
+      "sha": "ff1effb2530a4f7adeb0452236954ac43d3a1aca",
+      "type": "blob",
+      "size": 7601
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/HISTORICAL_TEST_RESULT.json",
+      "sha": "994ce3700c3302e2a304a45d6ec14f584c1c8d08",
+      "type": "blob",
+      "size": 487
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/INDEPENDENT_CATALOGUE_VALIDATION.json",
+      "sha": "cc8450b385fb644d0ba5a6d64faf6eec04fc94d1",
+      "type": "blob",
+      "size": 2791
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/INTEGRATION_REPORT.md",
+      "sha": "e6cb067fef3ad35713d4f772f98d273398a7f0fc",
+      "type": "blob",
+      "size": 4473
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/INTEGRITY.json",
+      "sha": "62f00d6f0c4845e8184d7a6d9d27223130acf4fe",
+      "type": "blob",
+      "size": 1165
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/REVERSE_SEMANTIC_AUDIT.md",
+      "sha": "96d9781bf143811c885e98c7a990d78ba7da8b7c",
+      "type": "blob",
+      "size": 4441
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/VALIDATION.json",
+      "sha": "cd7d0f1d2793a8c4924c3afebfe9e0b4c8b35014",
+      "type": "blob",
+      "size": 519
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/sources",
+      "sha": "0d38bf0af95fdd0d0477e3361df0df0bf4805e8b",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/sources/OPEN.md",
+      "sha": "e22644200c49f8d4b6b708cd0292d23bf64ffa67",
+      "type": "blob",
+      "size": 1448
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/sources/REALM_AND_RULES.md",
+      "sha": "d4d3d9d07258978e6d2a95e9afc3ef2ebb4e95b3",
+      "type": "blob",
+      "size": 4396
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/sources/SHAPINGS_MASTER.csv",
+      "sha": "690499727edb0b69f48f61059994554151abd888",
+      "type": "blob",
+      "size": 48778
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/sources/VALIDATION.md",
+      "sha": "52ecd54009bfcc37bd4c2f9568b4a43cdd86938f",
+      "type": "blob",
+      "size": 162
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/sources/executable.md",
+      "sha": "99b42c013bdd0b2d854d3ba92f13cad62a55c690",
+      "type": "blob",
+      "size": 2536
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/validate_catalogue.py",
+      "sha": "e096eee82787f15ed90667223ce31b038d725797",
+      "type": "blob",
+      "size": 12036
+    },
+    {
+      "path": "provenance/catalogue-replacement-2026-12-05/validate_integration.py",
+      "sha": "f790ada3a94b301c7e574b57a2222da71d614640",
+      "type": "blob",
+      "size": 6835
+    },
+    {
+      "path": "provenance/chromatic-denizens-v1.0",
+      "sha": "bac31701c01e7368d580fbe473821ea5c6ea8716",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/chromatic-denizens-v1.0/Executable.md",
+      "sha": "5b046f9eaea72659e219636062cdddb2e4278389",
+      "type": "blob",
+      "size": 4109
+    },
+    {
+      "path": "provenance/chromatic-denizens-v1.0/MANIFEST.json",
+      "sha": "13a496d0050f3d797832c1251f03fde531f6f6ca",
+      "type": "blob",
+      "size": 1860
+    },
+    {
+      "path": "provenance/chromatic-denizens-v1.0/PRESERVATION_BASELINE.json",
+      "sha": "49af21e87644e63085b1696d1348131f7694c3a9",
+      "type": "blob",
+      "size": 33486
+    },
+    {
+      "path": "provenance/chromatic-denizens-v1.0/validate.py",
+      "sha": "f31c670ef963bf7ad18f9cb7ead061b99ffc700d",
+      "type": "blob",
+      "size": 12838
+    },
+    {
+      "path": "provenance/chromatic-native-2026-11-23",
+      "sha": "95f611b0e3ff95c3298079e1fb79256c0894cddd",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/chromatic-native-2026-11-23/INTEGRITY.json",
+      "sha": "977dd83c411259661c3c547bba3610fc0ab5f1d1",
+      "type": "blob",
+      "size": 1247
+    },
+    {
+      "path": "provenance/chromatic-native-2026-11-23/PACKAGE_README.md",
+      "sha": "019b70067a6b688419c9973111ec2065f60950cd",
+      "type": "blob",
+      "size": 1884
+    },
+    {
+      "path": "provenance/chromatic-native-2026-11-23/SEMANTIC_AUDIT.md",
+      "sha": "9ca8401ced74354521550df5c6da464d78b29837",
+      "type": "blob",
+      "size": 6373
+    },
+    {
+      "path": "provenance/chromatic-native-2026-11-23/apply_update.py",
+      "sha": "c0d215cbe62a93489a064cbba66d48db893a6870",
+      "type": "blob",
+      "size": 7533
+    },
+    {
+      "path": "provenance/enchanting-v1",
+      "sha": "5d26f26e5ee6d33d1baadb723ae4cb3aaa703352",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/enchanting-v1/Executable.md",
+      "sha": "5e9da822cd56b06703b2ac976bc3384a0d056db8",
+      "type": "blob",
+      "size": 3004
+    },
+    {
+      "path": "provenance/enchanting-v1/MANIFEST.json",
+      "sha": "cd3e88a26832888e021a3dd7183abec91d1cb39d",
+      "type": "blob",
+      "size": 1260
+    },
+    {
+      "path": "provenance/enchanting-v1/SEMANTIC_AUDIT.md",
+      "sha": "2c6bf3e642fbb946ff282bafc12d1aefa406444f",
+      "type": "blob",
+      "size": 11552
+    },
+    {
+      "path": "provenance/environment-v0.5.0",
+      "sha": "0c3530e1cd7f1a48542931887db3b8aadc0c83a9",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/environment-v0.5.0/AUDIT_COVERAGE.json",
+      "sha": "db79f345ebd05dfe9fb88d551b5e9ec97b90eed0",
+      "type": "blob",
+      "size": 18011
+    },
+    {
+      "path": "provenance/environment-v0.5.0/AUDIT_COVERAGE.md",
+      "sha": "170e235014435433328dee0afcf9dd54df51bc93",
+      "type": "blob",
+      "size": 10694
+    },
+    {
+      "path": "provenance/environment-v0.5.0/CHANGE_RECORD.md",
+      "sha": "9c3573b979fe6e3d87d57e6f79fdbd7160970b46",
+      "type": "blob",
+      "size": 2163
+    },
+    {
+      "path": "provenance/environment-v0.5.0/MASTER_SECTION_MAP.md",
+      "sha": "caeb826180f922044c2b8fabf967dc864de89a4a",
+      "type": "blob",
+      "size": 3935
+    },
+    {
+      "path": "provenance/environment-v0.5.0/PREVIOUS_ENVIRONMENT_AUDIT.md",
+      "sha": "76769c52366741b7f042136fe896c14c71ca02b2",
+      "type": "blob",
+      "size": 21286
+    },
+    {
+      "path": "provenance/environment-v0.5.0/SOURCE_BOUNDARIES.md",
+      "sha": "8ecc161dddc92d1a90cd3787777bc591438b544c",
+      "type": "blob",
+      "size": 4227
+    },
+    {
+      "path": "provenance/environment-v0.5.0/SOURCE_CONTEXT_NOTES.md",
+      "sha": "dcbcae97c3ccc7190a8f023444e468f7a6c3540d",
+      "type": "blob",
+      "size": 3315
+    },
+    {
+      "path": "provenance/environment-v0.5.0/SOURCE_REGISTER.json",
+      "sha": "95b1ecb5213afafcb4386c6f96c2eb73b9df80d4",
+      "type": "blob",
+      "size": 3937
+    },
+    {
+      "path": "provenance/environment-v0.5.0/SOURCE_REGISTER.md",
+      "sha": "49a7b9a5b6e89bf1e55f3975124e042e87fcd3df",
+      "type": "blob",
+      "size": 4717
+    },
+    {
+      "path": "provenance/environment-v0.5.0/sources",
+      "sha": "83e2c1e91fc8d21fab23c8d40c6452c58befef9f",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/environment-v0.5.0/sources/ELDRIS_MASTER_EXTRACTED.txt",
+      "sha": "4fbd6ebe9c8f484bdc8022be2c0fab1dfba23ab6",
+      "type": "blob",
+      "size": 17638
+    },
+    {
+      "path": "provenance/environment-v0.5.0/sources/ELDRIS_MASTER_LRS.pdf",
+      "sha": "25a46509f02ec0985d6f5e35c7c6a80f6ae01f02",
+      "type": "blob",
+      "size": 129675
+    },
+    {
+      "path": "provenance/environment-v0.5.0/sources/mk147_authority.txt",
+      "sha": "2fd9dded65b9421e308258c33af8050879121f7e",
+      "type": "blob",
+      "size": 688
+    },
+    {
+      "path": "provenance/environment-v0.5.0/sources/mk147_dungeons.txt",
+      "sha": "9c3328f9c0e158ffd5333b1c8ebe40ac1e8efedf",
+      "type": "blob",
+      "size": 1427
+    },
+    {
+      "path": "provenance/environment-v0.5.0/sources/mk147_settlements.txt",
+      "sha": "bbe9c86bd09098f2d5fbe10e0f6acf62d0188794",
+      "type": "blob",
+      "size": 2147
+    },
+    {
+      "path": "provenance/environment-v0.5.0/sources/mk147_storms.txt",
+      "sha": "16cacdb88e0e16cdfe3ecb756e5d8afaed7c785f",
+      "type": "blob",
+      "size": 2456
+    },
+    {
+      "path": "provenance/fireball-terminology-2026-12-08",
+      "sha": "a505baab06e1c1e11f1736a59fa3407882df4267",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/fireball-terminology-2026-12-08/AUTHOR_DIRECTIVE.md",
+      "sha": "1497fb624773d956e1a2470df721113c7f05f9a2",
+      "type": "blob",
+      "size": 1388
+    },
+    {
+      "path": "provenance/fireball-terminology-2026-12-08/CATALOGUE_VALIDATION.json",
+      "sha": "a633982021b7635127d6fba57fa536e202dca86e",
+      "type": "blob",
+      "size": 2691
+    },
+    {
+      "path": "provenance/fireball-terminology-2026-12-08/EXPECTED_CHANGES.json",
+      "sha": "89384375fdaa0c32618526266aeea2d4090f04fc",
+      "type": "blob",
+      "size": 2728
+    },
+    {
+      "path": "provenance/fireball-terminology-2026-12-08/GR_085_SUPERSESSION.json",
+      "sha": "e69f60114f5eca0e868b995598b258f997133d4e",
+      "type": "blob",
+      "size": 3636
+    },
+    {
+      "path": "provenance/fireball-terminology-2026-12-08/INTEGRATION_REPORT.md",
+      "sha": "3f708e6048d155126b55d87018431ac659e98957",
+      "type": "blob",
+      "size": 4070
+    },
+    {
+      "path": "provenance/fireball-terminology-2026-12-08/OCCURRENCE_AUDIT.json",
+      "sha": "44860f14224cefba93b3f8c4400a62e322ac8536",
+      "type": "blob",
+      "size": 51134
+    },
+    {
+      "path": "provenance/fireball-terminology-2026-12-08/READ_ONLY_REPOSITORIES.json",
+      "sha": "6d7ae6943e0f3871eb78690b75d59d3f7ebdd236",
+      "type": "blob",
+      "size": 281
+    },
+    {
+      "path": "provenance/fireball-terminology-2026-12-08/VALIDATION.json",
+      "sha": "d6a117551486e0d59b183bda090399b41c584450",
+      "type": "blob",
+      "size": 91876
+    },
+    {
+      "path": "provenance/fireball-terminology-2026-12-08/validate.py",
+      "sha": "a4de71115c950a1cc00a6276175bb61c627bebd7",
+      "type": "blob",
+      "size": 8583
+    },
+    {
+      "path": "provenance/genesis-cards-human-variation-v2",
+      "sha": "071cb2239c23c165957e4d0d1a4a903d2f576aa5",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/genesis-cards-human-variation-v2/Executable.md",
+      "sha": "35c783d69f02f3790d0f284c644e111e87315325",
+      "type": "blob",
+      "size": 3678
+    },
+    {
+      "path": "provenance/genesis-cards-human-variation-v2/MANIFEST.json",
+      "sha": "108f1c7a533faa2859f03081e9ddc3854cc2a3fe",
+      "type": "blob",
+      "size": 949
+    },
+    {
+      "path": "provenance/genesis-cards-human-variation-v2/SEMANTIC_AUDIT.md",
+      "sha": "00ec4a8e945a04590f8016b9f347acc02cae740e",
+      "type": "blob",
+      "size": 6270
+    },
+    {
+      "path": "provenance/genesis-mines-v1",
+      "sha": "21947d591f75ad59c9b67e7bd2bbf28462e820da",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/genesis-mines-v1/Executable.md",
+      "sha": "6798c44f1ef56eb527a88ac78cbc8b78bac9f4ef",
+      "type": "blob",
+      "size": 2499
+    },
+    {
+      "path": "provenance/genesis-mines-v1/MANIFEST.json",
+      "sha": "b92d77adcbdf248fba04e140059e66c9e00c4866",
+      "type": "blob",
+      "size": 686
+    },
+    {
+      "path": "provenance/genesis-mines-v1/SEMANTIC_AUDIT.md",
+      "sha": "f731254102a05771b6d83b75a4d57e00341bc4e6",
+      "type": "blob",
+      "size": 8577
+    },
+    {
+      "path": "provenance/genesis-mines-v1/SOURCE_AND_MIGRATION.md",
+      "sha": "dd97010bfe6e933a1d5ce55a04a39c2a66f437dd",
+      "type": "blob",
+      "size": 1563
+    },
+    {
+      "path": "provenance/genesis-mines-v1/sources",
+      "sha": "64202957cfc9661d71e7ece1a6ff9556a29d66de",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/genesis-mines-v1/sources/GENESIS_POINT_MINING_HISTORICAL.pdf",
+      "sha": "1838e5b5f47f5f41cea2b7dfd990131beeee535a",
+      "type": "blob",
+      "size": 87945
+    },
+    {
+      "path": "provenance/neurogenesis-awakening-rings-v1.0",
+      "sha": "92edf91a6069ae88f4cd7ac5858a744d52e60480",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/neurogenesis-awakening-rings-v1.0/DECISION_RECORD.md",
+      "sha": "b99aa32ab3f74dd9980e2e2eedf04141c3ad84f3",
+      "type": "blob",
+      "size": 1023
+    },
+    {
+      "path": "provenance/neurogenesis-awakening-rings-v1.0/Executable.md",
+      "sha": "891a81888c6720118ae58d58e2083fe15314af94",
+      "type": "blob",
+      "size": 3300
+    },
+    {
+      "path": "provenance/neurogenesis-awakening-rings-v1.0/MANIFEST.json",
+      "sha": "0c007b0b0c0929475b50dfe7ccde1b632df46bdf",
+      "type": "blob",
+      "size": 1200
+    },
+    {
+      "path": "provenance/neurogenesis-awakening-rings-v1.0/SEMANTIC_AUDIT.md",
+      "sha": "1cdc5ac80b5d8bf57a200702b58de80cc1099e0a",
+      "type": "blob",
+      "size": 7989
+    },
+    {
+      "path": "provenance/neurogenesis-awakening-rings-v1.0/SOURCE_REGISTER.md",
+      "sha": "617dc87e9f752d8fe0ddc2d136397a9887095b26",
+      "type": "blob",
+      "size": 2898
+    },
+    {
+      "path": "provenance/neurogenesis-awakening-rings-v1.0/sources",
+      "sha": "3b61073dd5ca3f93b4e8884ec23eccaf6ecbfe3d",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/neurogenesis-awakening-rings-v1.0/sources/Dimensional Ring(1).pdf",
+      "sha": "cad0386ee27e7791a6d040cc9594a25cbfadb45c",
+      "type": "blob",
+      "size": 98946
+    },
+    {
+      "path": "provenance/source-pass-v0.7.0",
+      "sha": "3d3a67603e9e2cc1be477b3b27251071cfeedf33",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/source-pass-v0.7.0/SOURCE_DIFF.md",
+      "sha": "8551243221d64cd696222b079ec47f673f2b1e75",
+      "type": "blob",
+      "size": 1904
+    },
+    {
+      "path": "provenance/technology-v0.6.0",
+      "sha": "5c3477e07a2e68e8586ed46a7f5a22b5063292db",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/technology-v0.6.0/SOURCE_REGISTER.md",
+      "sha": "f9f734e3263549a392cbd0fc52510260ed1e401b",
+      "type": "blob",
+      "size": 1186
+    },
+    {
+      "path": "provenance/technology-v0.6.0/sources",
+      "sha": "a86595697e033721e29df962f0e6141666be9056",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/technology-v0.6.0/sources/DIMENSIONAL_RING_MASTER.pdf",
+      "sha": "cad0386ee27e7791a6d040cc9594a25cbfadb45c",
+      "type": "blob",
+      "size": 98946
+    },
+    {
+      "path": "provenance/technology-v0.6.0/sources/DIMENSIONAL_RING_MASTER.txt",
+      "sha": "71e0c4ad921fd6c1182fbd33c115ba870270330f",
+      "type": "blob",
+      "size": 14366
+    },
+    {
+      "path": "provenance/technology-v0.6.0/sources/GENESIS_DIAMOND_MASTER.pdf",
+      "sha": "be8446bdd4a3779d0d80afadee0032c2471f067f",
+      "type": "blob",
+      "size": 92298
+    },
+    {
+      "path": "provenance/technology-v0.6.0/sources/GENESIS_DIAMOND_MASTER.txt",
+      "sha": "4f564f278dffbb9e3cec1b56723e90dae8ac1509",
+      "type": "blob",
+      "size": 5344
+    },
+    {
+      "path": "provenance/three-interfaces-v1.0",
+      "sha": "6d3179ff6bdd551d5fab3aa668e0790541731d20",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/three-interfaces-v1.0/Executable.md",
+      "sha": "cf5d42828d55f54000c3a54ff5406f61a6ed5ec5",
+      "type": "blob",
+      "size": 2505
+    },
+    {
+      "path": "provenance/three-interfaces-v1.0/MANIFEST.json",
+      "sha": "0e796e51eb24bc65ecf4eb2096e25b0ddc1cc211",
+      "type": "blob",
+      "size": 1210
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001",
+      "sha": "46c0d196edc0389f58c9212520eeec1efd823850",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/INTEGRATION_REPORT.md",
+      "sha": "24a61bb827123acb590943b6a887d8f23764de1b",
+      "type": "blob",
+      "size": 13416
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/INTEGRITY.json",
+      "sha": "b659f7715919f68a4fe49813acf9f54ecaf9a805",
+      "type": "blob",
+      "size": 3759
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/package",
+      "sha": "534c130cae05b6d53d63f62509879a10a5f0a6bc",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/package/AUDIT_LEDGER.md",
+      "sha": "acbda5bc1d78a8d3dfe247a0ef48195bcaed33bd",
+      "type": "blob",
+      "size": 2903
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/package/EXECUTABLE.md",
+      "sha": "a3b6c2c4dd1e9777978981523a3145516c24aad1",
+      "type": "blob",
+      "size": 3436
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/package/MANIFEST.json",
+      "sha": "e106be1848cf76fcf9f3ec9b54e50753814de734",
+      "type": "blob",
+      "size": 935
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/package/README.md",
+      "sha": "fda7729a1471bf6791725d1449b3e5d32a1806d7",
+      "type": "blob",
+      "size": 591
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/package/validate.py",
+      "sha": "c1ba8b4e47f854ed8db00d901d3c443a0906ae6e",
+      "type": "blob",
+      "size": 1304
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/sources",
+      "sha": "36ea2ff9f31709deb950a6d0e4ebccf124a6c934",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/sources/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md",
+      "sha": "632e741fb027b4b94fd06e3a574ddf1fce939624",
+      "type": "blob",
+      "size": 5215
+    },
+    {
+      "path": "provenance/upstream-reconciliation-001/sources/CSR_AND_DIMENSIONAL_EXPEDITION_EQUIPMENT.md",
+      "sha": "ea1173d9c152b2c818e0a2b58d08c9978924a82c",
+      "type": "blob",
+      "size": 1881
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08",
+      "sha": "1ea3f13b816e2aae6ffb94a35aa32dd523a62adf",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08/SEMANTIC_AUDIT.md",
+      "sha": "3bc25f74be1e44d5ff4dccfc512f78afbcd40550",
+      "type": "blob",
+      "size": 9173
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08/VALIDATION.json",
+      "sha": "47d9f4ece76877a49999a0949743a3e5c89d90af",
+      "type": "blob",
+      "size": 2785
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08/sources",
+      "sha": "cc63facff2edf79941e5a8f365a600755934bb47",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08/sources/02_AERA",
+      "sha": "3f372e64027bbca53319ebe104d4ef12baca2a41",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08/sources/02_AERA/01_VAEN_FRAMEWORK_UPDATE.md",
+      "sha": "9bc8c641d7d0dd123c6b86ea3ead950103d3575a",
+      "type": "blob",
+      "size": 4323
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08/sources/02_AERA/02_RED_REALM_ELEMENTAL_TRANSDUCTION_CORRECTION.md",
+      "sha": "8ff54cde1a32a518b79492673e573231dbee7ec3",
+      "type": "blob",
+      "size": 3255
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08/sources/03_AUDIT",
+      "sha": "05728b0a3d3124f7fe677404de61a920bb52e58c",
+      "type": "tree"
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08/sources/03_AUDIT/REPO_BASELINES_AND_SCOPE.md",
+      "sha": "41a91eb3e7f8dc383d2b1d9b2be1fa546893edf2",
+      "type": "blob",
+      "size": 1294
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08/sources/MANIFEST.json",
+      "sha": "73c6c741495cf67d1ee99d5225af6e36fbf544fc",
+      "type": "blob",
+      "size": 1222
+    },
+    {
+      "path": "provenance/vaen-dual-2026-11-08/sources/executable.md",
+      "sha": "15939d7c780e9e25045bb553efdb880ca80f321e",
+      "type": "blob",
+      "size": 4907
+    },
+    {
+      "path": "visuals",
+      "sha": "adf3d4d45a50da3558560fd4fceca5e0d3a11412",
+      "type": "tree"
+    },
+    {
+      "path": "visuals/README.md",
+      "sha": "ddf6bde84c961918c739a44facfdecbe2e18ff35",
+      "type": "blob",
+      "size": 440
+    },
+    {
+      "path": "visuals/chromatic_configurations_screenshot.jpeg",
+      "sha": "c359228365da3e80fe24b7bbb38627c79f50eea5",
+      "type": "blob",
+      "size": 262595
+    },
+    {
+      "path": "visuals/chromatic_denizens",
+      "sha": "62ee72b764552462b5eb8bf93f6cb5c5003501ac",
+      "type": "tree"
+    },
+    {
+      "path": "visuals/chromatic_denizens/BLACK_SPRITE_CRYSTAL_LOCKED.jpg",
+      "sha": "59650069ff12a051a071b87636e4d348549d7996",
+      "type": "blob",
+      "size": 262354
+    },
+    {
+      "path": "visuals/chromatic_denizens/README.md",
+      "sha": "0b8e781b4e83e5f70f860ea93fe7601c28aab664",
+      "type": "blob",
+      "size": 3137
+    },
+    {
+      "path": "visuals/chromatic_denizens/SPRITE_NATIVE_AND_BLACK_REFERENCE.jpg",
+      "sha": "f5e9cc6e4a0b7111bd7ff02400311d4234515703",
+      "type": "blob",
+      "size": 207474
+    },
+    {
+      "path": "visuals/chromatic_denizens/VAELITH_ACCEPTED_CONCEPT.png",
+      "sha": "6fff4209f6b2a174309395c5292745736632db0c",
+      "type": "blob",
+      "size": 2284803
+    },
+    {
+      "path": "visuals/five_layer_world_clock.png",
+      "sha": "377b8ceeb5351b5b271d8978f43538b8ce7e66c4",
+      "type": "blob",
+      "size": 331795
+    },
+    {
+      "path": "visuals/genesis_flora_01.jpeg",
+      "sha": "e1d4f9ee33ce0f2fad8535e0eded50f79a171df8",
+      "type": "blob",
+      "size": 283793
+    },
+    {
+      "path": "visuals/genesis_flora_02.jpeg",
+      "sha": "d2110d23c8df57c24c0a55330ebfd415624c81a2",
+      "type": "blob",
+      "size": 465467
+    },
+    {
+      "path": "visuals/prophecies_historical_screenshot.jpeg",
+      "sha": "9fde944af33964d5131439861d6a92f7bdcdefd6",
+      "type": "blob",
+      "size": 398487
+    },
+    {
+      "path": "visuals/raeon_board_reference.jpeg",
+      "sha": "3b092f278522a38b91689a4b6fc420dbbbbb4c5d",
+      "type": "blob",
+      "size": 469472
+    }
+  ]
+}

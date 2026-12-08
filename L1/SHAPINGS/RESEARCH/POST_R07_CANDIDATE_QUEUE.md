@@ -25,4 +25,4 @@ These twenty assistant-proposed names were mentioned after r07. They have no ind
 
 ## Current repository scope — r08, 2026-12-08
 
-These twenty names are separate from the 134 original source records, the 43 accepted additions and MI-061–130. No new IDs, definitions, ranks or recipes are invented. The [exact original queue](../../../provenance/black-realm-compendium-r08/sources/Post_r07_Candidate_Queue.md) remains in provenance; [current dispositions](README.md) govern the accepted catalogue.
+These twenty names are separate from the 134 original source records, the historical 43 r08 additions and MI-061–130. The [r09 completion](../COMPLETENESS/README.md) reconciles the approved source capabilities without approving this later name-only queue. No new IDs, definitions, ranks or recipes are invented. The [exact original queue](../../../provenance/black-realm-compendium-r08/sources/Post_r07_Candidate_Queue.md) remains in provenance; [current dispositions](README.md) govern the accepted catalogue.

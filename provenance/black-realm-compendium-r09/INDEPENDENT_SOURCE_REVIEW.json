@@ -1,0 +1,727 @@
+{
+  "status": "PASS",
+  "checks": 164,
+  "failures": [],
+  "link_count": 79,
+  "missing_links": [],
+  "missing_anchors": [],
+  "named_dispositions": {
+    "canonical_shaping": 70,
+    "application": 26,
+    "modifier": 12,
+    "alias": 9,
+    "rejected": 7,
+    "non_shaping_system": 2,
+    "explicitly_deferred": 8
+  },
+  "biological_dispositions": {
+    "new_shaping": 79,
+    "existing_shaping_application": 15,
+    "biological_process": 3
+  },
+  "ordinary_process_ids": [
+    "FA-041",
+    "FA-047",
+    "FA-048"
+  ],
+  "checks_detail": [
+    {
+      "label": "134 unique named source records in ledger and overlay",
+      "pass": true
+    },
+    {
+      "label": "Exact named disposition counts",
+      "pass": true
+    },
+    {
+      "label": "All original four named fields preserved verbatim",
+      "pass": true
+    },
+    {
+      "label": "All 96 r06 predecessors retained exactly",
+      "pass": true
+    },
+    {
+      "label": "Named reconciliation repeats source fields verbatim",
+      "pass": true
+    },
+    {
+      "label": "Current working register routes match complete named ledger",
+      "pass": true
+    },
+    {
+      "label": "97 unique approved biological profiles",
+      "pass": true
+    },
+    {
+      "label": "All original organism fields preserved verbatim",
+      "pass": true
+    },
+    {
+      "label": "Biological crosswalk repeats original behavior/status/title/review",
+      "pass": true
+    },
+    {
+      "label": "Only FA-041/047/048 ordinary-process exceptions",
+      "pass": true
+    },
+    {
+      "label": "Exactly 94 biological profiles linked",
+      "pass": true
+    },
+    {
+      "label": "Every biological approval and mapping reason explicit",
+      "pass": true
+    },
+    {
+      "label": "48 flora and 49 fauna",
+      "pass": true
+    },
+    {
+      "label": "Removed organism profiles not restored",
+      "pass": true
+    },
+    {
+      "label": "Organism register routes match complete biological ledger",
+      "pass": true
+    },
+    {
+      "label": "Every target ID and name resolves to current master",
+      "pass": true
+    },
+    {
+      "label": "70 canonical named destinations are distinct",
+      "pass": true
+    },
+    {
+      "label": "Rejected/deferred/system rows have no fabricated master target",
+      "pass": true
+    },
+    {
+      "label": "Eight explicit deferrals exact",
+      "pass": true
+    },
+    {
+      "label": "Formal Fireball record remains inactive",
+      "pass": true
+    },
+    {
+      "label": "50 unique new operations and 421 master rows",
+      "pass": true
+    },
+    {
+      "label": "27 recovered named and 23 biological operations",
+      "pass": true
+    },
+    {
+      "label": "New definitions and master ranks/basins agree",
+      "pass": true
+    },
+    {
+      "label": "River remains Blue Genesis Expression, rank 3",
+      "pass": true
+    },
+    {
+      "label": "Protected r08 special ranks retained",
+      "pass": true
+    },
+    {
+      "label": "All 371 original master rows/metadata preserved",
+      "pass": true
+    },
+    {
+      "label": "Baseline master byte prefix preserved",
+      "pass": true
+    },
+    {
+      "label": "Complete named reading contains every source and disposition field",
+      "pass": true
+    },
+    {
+      "label": "Complete biology reading contains every behavior and mapping reason",
+      "pass": true
+    },
+    {
+      "label": "Biology reading preserves all original prose fields",
+      "pass": true
+    },
+    {
+      "label": "All 50 full definitions present in active reading",
+      "pass": true
+    },
+    {
+      "label": "Exact active data L1/SHAPINGS/COMPLETENESS/data/Named_Source_Reconciliation.json",
+      "pass": true
+    },
+    {
+      "label": "Exact active data L1/SHAPINGS/COMPLETENESS/data/Biological_Capability_Crosswalk.json",
+      "pass": true
+    },
+    {
+      "label": "Exact active data L1/SHAPINGS/COMPLETENESS/data/New_Operations.json",
+      "pass": true
+    },
+    {
+      "label": "All named/biology/research linked files resolve against overlay plus current repo",
+      "pass": true
+    },
+    {
+      "label": "All canonical target anchors resolve",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-001",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-002A",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-002B",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-003A",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-003B",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-004",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-005",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-006",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-007",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-008",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-009",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-010",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-011",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-012",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-013",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-014",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-015",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-016",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-017",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-018",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-020",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-021",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-022",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-023",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-024",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-025",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-026",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-027",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-028",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-029",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-030",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-031",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-032",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-033",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-034",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-035",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-036",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-037",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-038",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-039",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-040",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-042",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-043",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-045",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-046",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-047",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-048",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-049",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-050",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-051",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-052",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-053",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-054",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-055",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-056",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-057",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-058",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-059",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-060",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-061",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-062",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-063",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-064",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-065",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-066",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-067",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-068",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-069",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-070",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-071",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-072",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-073",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-074",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-075",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-076",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-077",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-078",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-079",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-080",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-081",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-082",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-083",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR-084",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner INT-01",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner INT-02",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner INT-03",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner INT-04",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner INT-05",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner MOD-01",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner MOD-02",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner MOD-03",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner MOD-04",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-001",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-002",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-003",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-004",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-005",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-006",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-007",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-008",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-009",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-010",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-011",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-012",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-013",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-014",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-016",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-017",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-018",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner GR7-020",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-001",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-002",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-003",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-004",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-005",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-006",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-007",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-008",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-009",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-010",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-011",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-012",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-013",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-014",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-015",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-016",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-017",
+      "pass": true
+    },
+    {
+      "label": "Named definition owner RH-018",
+      "pass": true
+    }
+  ],
+  "consumer_findings": [
+    {
+      "path": "L1/INTERFACES/00_READ_FIRST.md",
+      "line": 21,
+      "issue": "Unqualified current master count remains 371; update to 421 preserving prior scope."
+    },
+    {
+      "path": "L1/INTERFACES/03_GENESIS_CARDS.md",
+      "line": 18,
+      "issue": "Current catalogue header/link remains 371-record; update to r09 421."
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/README.md",
+      "line": 14,
+      "issue": "Current Shaping catalogue table remains 371; update to 421."
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md",
+      "line": 20,
+      "issue": "Clarify GR-054 current Morphic application versus conditional later ambient-space Dimensional review; old broad route now stale."
+    }
+  ],
+  "csv_source_field_checks": [
+    {
+      "file": "L1/SHAPINGS/RESEARCH/ALIASES_AND_DISPOSITIONS.csv",
+      "rows": 134,
+      "source_field_mismatches": []
+    },
+    {
+      "file": "L2/BIOLOGY/BLACK_REALM/data/ORGANISM_INDEX.csv",
+      "rows": 97,
+      "source_field_mismatches": []
+    }
+  ],
+  "resolved_consumer_findings": [
+    "L1/INTERFACES/00_READ_FIRST.md",
+    "L1/INTERFACES/03_GENESIS_CARDS.md",
+    "L2/MAGICAL_IDENTITIES/README.md",
+    "L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md"
+  ],
+  "remaining_consumer_findings": [],
+  "semantic_review": "All complete named and biological mapping reasons and 50 new definitions reviewed. No unexplained candidate quarantine or unhandled capability gap found; historical and proposed mechanism boundaries remain explicit. Three current-count discrepancies and the Knot routing consumer were repaired and rechecked in the actual checkout."
+}

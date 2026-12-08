@@ -25,3 +25,6 @@ provenance/black-realm-compendium-r08/sources/** -text -whitespace
 
 # Retain exact author-supplied Resolution structured views.
 L1/SHAPINGS/RESOLUTION/data/** -text -whitespace
+
+# Preserve exact r09 completion-source records.
+provenance/black-realm-compendium-r09/sources/** -text -whitespace

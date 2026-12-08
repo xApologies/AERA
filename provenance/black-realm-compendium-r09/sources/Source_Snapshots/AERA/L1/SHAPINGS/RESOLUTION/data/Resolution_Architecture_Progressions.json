@@ -1,0 +1,314 @@
+[
+  {
+    "architecture": "Botanical",
+    "definition": "Flower-like, growth-like, or branching organization. Its functional geometry is expressed through blooms, stems, branches, roots, or gardens, without requiring that every manifestation be a biological plant.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Simple individual bloom"
+      },
+      {
+        "rank": 2,
+        "description": "Functional bloom"
+      },
+      {
+        "rank": 3,
+        "description": "Multiple coordinated blooms"
+      },
+      {
+        "rank": 4,
+        "description": "Unified functional garden"
+      },
+      {
+        "rank": 5,
+        "description": "Adaptive or highly sophisticated garden"
+      }
+    ]
+  },
+  {
+    "architecture": "Collective",
+    "definition": "Several discrete manifestations operate as a group. Their arrangement, coordinated behavior, or delegated action is central to the Shaping's identity.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Small group of manifestations"
+      },
+      {
+        "rank": 2,
+        "description": "Caster-controlled collective"
+      },
+      {
+        "rank": 3,
+        "description": "Coordinated distributed collective"
+      },
+      {
+        "rank": 4,
+        "description": "Semi-autonomous collective"
+      },
+      {
+        "rank": 5,
+        "description": "Complex autonomous collective organization"
+      }
+    ]
+  },
+  {
+    "architecture": "Precipitation",
+    "definition": "Distributed manifestations descend through an area. The descending organization is functionally important, rather than simply the trajectory of a single conventional projectile.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Simple localized descent"
+      },
+      {
+        "rank": 2,
+        "description": "Multiple falling manifestations"
+      },
+      {
+        "rank": 3,
+        "description": "Distributed precipitation"
+      },
+      {
+        "rank": 4,
+        "description": "Coordinated precipitation with specialized effects"
+      },
+      {
+        "rank": 5,
+        "description": "Complex responsive precipitation system"
+      }
+    ]
+  },
+  {
+    "architecture": "Pyric",
+    "definition": "Flame-like manifestations with unconventional organization or behavior. Their identity extends beyond the visual outline of an ordinary flame.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Simple unconventional flame"
+      },
+      {
+        "rank": 2,
+        "description": "Controlled specialized flame"
+      },
+      {
+        "rank": 3,
+        "description": "Sustained energetic interaction"
+      },
+      {
+        "rank": 4,
+        "description": "Interaction with active manifolds"
+      },
+      {
+        "rank": 5,
+        "description": "Adaptive or highly complex energetic behavior"
+      }
+    ]
+  },
+  {
+    "architecture": "Nebular",
+    "definition": "A diffuse cloud-like volume whose distributed presence carries the function of the Shaping.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Localized mist"
+      },
+      {
+        "rank": 2,
+        "description": "Mist with a specialized property"
+      },
+      {
+        "rank": 3,
+        "description": "Sustained functional volume"
+      },
+      {
+        "rank": 4,
+        "description": "Coordinated or adaptive volume"
+      },
+      {
+        "rank": 5,
+        "description": "Complex responsive volumetric realization"
+      }
+    ]
+  },
+  {
+    "architecture": "Fluidic",
+    "definition": "A liquid-like or flowing Genesis manifestation. Its flow, redistribution, or maintained fluid configuration is central to its function.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Simple liquid-like expression"
+      },
+      {
+        "rank": 2,
+        "description": "Controlled functional flow"
+      },
+      {
+        "rank": 3,
+        "description": "Sustained fluid configuration"
+      },
+      {
+        "rank": 4,
+        "description": "Adaptive or mechanically interactive fluid"
+      },
+      {
+        "rank": 5,
+        "description": "Complex self-organizing fluid system"
+      }
+    ]
+  },
+  {
+    "architecture": "Optical",
+    "definition": "The organization of visible or electromagnetic appearance, concealment, or apparent images. These entries operate through the displayed or transmitted appearance specified in their definitions.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Simple visual projection"
+      },
+      {
+        "rank": 2,
+        "description": "Localized illusion"
+      },
+      {
+        "rank": 3,
+        "description": "Detailed or moving illusion"
+      },
+      {
+        "rank": 4,
+        "description": "Dynamic concealment or environmental illusion"
+      },
+      {
+        "rank": 5,
+        "description": "Complex responsive optical environment"
+      }
+    ]
+  },
+  {
+    "architecture": "Constructive",
+    "definition": "Organized geometry with mechanical interaction, support, containment, flexibility, or rigidity as a central function.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Simple interactive geometry"
+      },
+      {
+        "rank": 2,
+        "description": "Controlled rigid or flexible structure"
+      },
+      {
+        "rank": 3,
+        "description": "Complex mechanical structure"
+      },
+      {
+        "rank": 4,
+        "description": "Adaptive mechanical manifestation"
+      },
+      {
+        "rank": 5,
+        "description": "Highly sophisticated reorganizing structure"
+      }
+    ]
+  },
+  {
+    "architecture": "Relational",
+    "definition": "The effect depends on organized relationships among manifestations or nodes. Their coordination is more important to the Shaping's identity than the outline of an individual component.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Simple paired relationship"
+      },
+      {
+        "rank": 2,
+        "description": "Controlled interaction between nodes"
+      },
+      {
+        "rank": 3,
+        "description": "Coordinated multiple nodes"
+      },
+      {
+        "rank": 4,
+        "description": "Dynamic interconnected network"
+      },
+      {
+        "rank": 5,
+        "description": "Complex responsive relational system"
+      }
+    ]
+  },
+  {
+    "architecture": "Biological",
+    "definition": "Directly realizes or alters biological configuration or function. The classified function acts upon a biological subject rather than being defined primarily by a bloom, pool, mist, or other delivery structure.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Superficial biological adjustment"
+      },
+      {
+        "rank": 2,
+        "description": "Localized tissue restoration"
+      },
+      {
+        "rank": 3,
+        "description": "Sustained biological restoration"
+      },
+      {
+        "rank": 4,
+        "description": "Complex tissue reorganization"
+      },
+      {
+        "rank": 5,
+        "description": "Extensive biological reconstruction"
+      }
+    ]
+  },
+  {
+    "architecture": "Morphic",
+    "definition": "Geometry changes while the manifestation's operative identity remains coherent through the change. The transformation itself is central to the Shaping's identity.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Minor geometric alteration"
+      },
+      {
+        "rank": 2,
+        "description": "Localized transformation"
+      },
+      {
+        "rank": 3,
+        "description": "Complex geometric transformation"
+      },
+      {
+        "rank": 4,
+        "description": "Dynamic structural transformation"
+      },
+      {
+        "rank": 5,
+        "description": "Extensive identity-preserving transformation"
+      }
+    ]
+  },
+  {
+    "architecture": "Interference",
+    "definition": "Interaction with active manifolds, their energy, or access to the Genesis field. The interaction is the essential function of the Shaping.",
+    "ranks": [
+      {
+        "rank": 1,
+        "description": "Minor energetic interference"
+      },
+      {
+        "rank": 2,
+        "description": "Localized manifold interaction"
+      },
+      {
+        "rank": 3,
+        "description": "Sustained manifold interference"
+      },
+      {
+        "rank": 4,
+        "description": "Complex disruption or redirection"
+      },
+      {
+        "rank": 5,
+        "description": "Advanced field-access or manifold intervention"
+      }
+    ]
+  }
+]

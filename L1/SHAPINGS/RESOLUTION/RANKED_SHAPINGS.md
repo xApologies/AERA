@@ -1,3 +1,65 @@
+# Current Resolution catalogue — r09
+
+The active master contains **92 Resolution operations**: 43 retained r08 records and 49 r09 additions. The 43 original definitions below remain unchanged. Complete new definitions are owned by [the completeness correction](../COMPLETENESS/NEW_OPERATIONS.md); the combined current [JSON](data/Ranked_Shapings.json) and [CSV](data/Ranked_Shapings.csv) include all 92.
+
+Genesis River is a separate Blue Genesis Expression / Field entry and is not counted as Resolution. The original headings and r08 counts below identify the preserved r08 section, not the current total.
+
+## Added Resolution operations
+
+| ID | Operation | Architecture | Rank | Working basins |
+| --- | --- | --- | --- | --- |
+| AERA-S-0372 | [Genesis Bloom](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0372) | Botanical | 1 | Green, Blue |
+| AERA-S-0374 | [Genesis Arbor](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0374) | Botanical | 3 | Orange, Green, Blue |
+| AERA-S-0375 | [Genesis Lattice](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0375) | Constructive | 3 | Red, Green, Blue, Violet |
+| AERA-S-0376 | [Genesis Cascade](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0376) | Collective | 3 | Red, Yellow, Blue, Violet |
+| AERA-S-0377 | [Genesis Echo](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0377) | Collective | 3 | Red, Blue, Violet |
+| AERA-S-0378 | [Genesis Fractal](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0378) | Morphic | 4 | Red, Green, Blue, Violet |
+| AERA-S-0379 | [Genesis Threads](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0379) | Constructive | 2 | Green, Blue, Violet |
+| AERA-S-0380 | [Genesis Cocoon](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0380) | Constructive | 3 | Yellow, Green, Blue, Violet |
+| AERA-S-0381 | [Genesis Mirror](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0381) | Interference | 4 | Orange, Yellow, Green, Blue |
+| AERA-S-0382 | [Genesis Fountain](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0382) | Precipitation | 3 | Red, Yellow, Blue, Violet |
+| AERA-S-0383 | [Genesis Rain](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0383) | Precipitation | 3 | Red, Yellow, Blue, Violet |
+| AERA-S-0384 | [Genesis Weave](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0384) | Constructive | 3 | Red, Green, Blue, Violet |
+| AERA-S-0385 | [Genesis Prism](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0385) | Interference | 4 | Red, Orange, Yellow, Blue, Violet |
+| AERA-S-0386 | [Genesis Nebula](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0386) | Nebular | 4 | Orange, Green, Blue, Violet |
+| AERA-S-0387 | [Genesis Fusion](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0387) | Morphic | 4 | Red, Orange, Green, Blue, Violet |
+| AERA-S-0388 | [Genesis Division](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0388) | Morphic | 3 | Red, Blue, Violet |
+| AERA-S-0389 | [Genesis Labyrinth](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0389) | Constructive | 4 | Orange, Yellow, Green, Blue, Violet |
+| AERA-S-0390 | [Genesis Resonant Array](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0390) | Relational | 3 | Red, Green, Blue, Violet |
+| AERA-S-0391 | [Genesis Animation](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0391) | Constructive | 3 | Red, Green, Blue, Violet |
+| AERA-S-0392 | [Genesis Differentiation](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0392) | Morphic | 4 | Orange, Yellow, Green, Blue, Violet |
+| AERA-S-0393 | [Genesis Collective](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0393) | Collective | 3 | Red, Green, Blue, Violet |
+| AERA-S-0394 | [Genesis Imprisonment](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0394) | Constructive | 4 | Orange, Yellow, Green, Blue, Violet |
+| AERA-S-0395 | [Genesis Silence](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0395) | Nebular | 3 | Orange, Green, Violet |
+| AERA-S-0396 | [Genesis Meteor](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0396) | Precipitation | 4 | Red, Yellow, Blue, Violet |
+| AERA-S-0397 | [Briar](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0397) | Botanical | 3 | Orange, Green, Blue, Violet |
+| AERA-S-0398 | [Fracture](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0398) | Interference | 3 | Red, Violet |
+| AERA-S-0399 | [Genesis Collection](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0399) | Interference | 2 | Orange, Green, Violet |
+| AERA-S-0400 | [Genesis Luminescence](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0400) | Optical | 1 | Green, Blue |
+| AERA-S-0401 | [Genesis Cultivation](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0401) | Botanical | 5 | Red, Yellow, Green, Blue, Violet |
+| AERA-S-0402 | [Genesis Reserve](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0402) | Constructive | 2 | Orange, Green, Blue |
+| AERA-S-0403 | [Genesis Routing](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0403) | Relational | 3 | Red, Green, Blue, Violet |
+| AERA-S-0404 | [Genesis Buffering](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0404) | Relational | 3 | Orange, Yellow, Green, Blue |
+| AERA-S-0405 | [Genesis Detection](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0405) | Biological | 2 | Yellow, Blue, Violet |
+| AERA-S-0406 | [Genesis Signal](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0406) | Relational | 2 | Red, Green, Blue, Violet |
+| AERA-S-0407 | [Genesis Transfer](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0407) | Relational | 2 | Red, Green, Blue, Violet |
+| AERA-S-0408 | [Genesis Coupling](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0408) | Relational | 3 | Red, Green, Blue, Violet |
+| AERA-S-0409 | [Genesis Imprint](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0409) | Constructive | 2 | Orange, Green, Blue |
+| AERA-S-0410 | [Genesis Energy Parcel](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0410) | Constructive | 3 | Orange, Green, Blue |
+| AERA-S-0411 | [Genesis Siphon](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0411) | Interference | 3 | Orange, Yellow, Green, Blue |
+| AERA-S-0412 | [Compatible Guidance](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0412) | Biological | 2 | Yellow, Blue, Violet |
+| AERA-S-0413 | [Genesis Intake Regulation](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0413) | Biological | 3 | Orange, Green, Blue |
+| AERA-S-0414 | [Genesis Pulse Sensing](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0414) | Relational | 3 | Red, Yellow, Blue, Violet |
+| AERA-S-0415 | [Genesis Reference Recognition](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0415) | Relational | 2 | Orange, Green, Blue |
+| AERA-S-0416 | [Genesis Signature Decoy](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0416) | Constructive | 2 | Orange, Green, Blue |
+| AERA-S-0417 | [Genesis Reinforcement](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0417) | Constructive | 3 | Orange, Yellow, Green, Blue |
+| AERA-S-0418 | [Reactive Genesis Reinforcement](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0418) | Constructive | 4 | Orange, Yellow, Green, Blue |
+| AERA-S-0419 | [Genesis Impact Distribution](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0419) | Relational | 3 | Red, Green, Blue, Violet |
+| AERA-S-0420 | [Genesis Support Regulation](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0420) | Biological | 3 | Orange, Yellow, Green, Blue |
+| AERA-S-0421 | [Genesis Contact Hold](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0421) | Constructive | 2 | Orange, Green, Blue |
+
+---
+
 # Resolution Shapings — ranks and energy basins, r08
 
 **43 accepted independent Shapings · 12 architectures · ranks 1–5 · explicit basin configurations**

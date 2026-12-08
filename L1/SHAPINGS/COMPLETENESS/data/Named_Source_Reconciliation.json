@@ -1,0 +1,2839 @@
+[
+  {
+    "source_id": "GR-001",
+    "source_name": "Genesis Fall",
+    "source_description": "Red through Violet orbs rain down; Blue composite Genesis Expression.",
+    "source_status": "Author-selected behavior; reclassify Blue",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0329"
+    ],
+    "target_names": [
+      "Genesis Fall"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0329",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-001"
+  },
+  {
+    "source_id": "GR-002A",
+    "source_name": "Genesis Orbit — Kinetic",
+    "source_description": "Orbiting orbs exchange kinetic energy.",
+    "source_status": "Blue/composite review; selected behavior",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0330"
+    ],
+    "target_names": [
+      "Genesis Orbit — Kinetic"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0330",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-002A"
+  },
+  {
+    "source_id": "GR-002B",
+    "source_name": "Genesis Orbit — Rupture",
+    "source_description": "Orbiting orbs explode on contact.",
+    "source_status": "Blue/composite review; selected behavior",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0331"
+    ],
+    "target_names": [
+      "Genesis Orbit — Rupture"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0331",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-002B"
+  },
+  {
+    "source_id": "GR-003A",
+    "source_name": "Genesis Bloom",
+    "source_description": "Flower-like Genesis geometries unfold.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0372"
+    ],
+    "target_names": [
+      "Genesis Bloom"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0372",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The accepted Botanical progression explicitly includes a simple individual bloom. The generic bloom does not inherit healing or eruption from its separate functional variants.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-003A"
+  },
+  {
+    "source_id": "GR-003B",
+    "source_name": "Genesis Bloom — Eruption",
+    "source_description": "Blooms rupture outward on activation.",
+    "source_status": "Author-selected behavior; mechanics open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0332"
+    ],
+    "target_names": [
+      "Genesis Bloom — Eruption"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0332",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-003B"
+  },
+  {
+    "source_id": "GR-004",
+    "source_name": "Genesis River",
+    "source_description": "Continuous flowing Genesis energy; Blue Expression.",
+    "source_status": "Reclassify Blue; candidate",
+    "previous_disposition": "conventional_review",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0373"
+    ],
+    "target_names": [
+      "Genesis River"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0373",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The r07 author decision expressly places River within Blue Genesis Expression. Its ordinary realization is a maintained flowing Field, so the conventional Field rank remains 3. Fluidic describes its appearance without assigning it to Resolution.",
+    "authority": "Author-decision affirmation of River as Blue Genesis Expression; r09 completeness reconciliation",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-004"
+  },
+  {
+    "source_id": "GR-005",
+    "source_name": "Genesis Constellation",
+    "source_description": "Nodes share energy via damaging connections.",
+    "source_status": "Blue/composite review; selected behavior",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0333"
+    ],
+    "target_names": [
+      "Genesis Constellation"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0333",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-005"
+  },
+  {
+    "source_id": "GR-006",
+    "source_name": "Genesis Veil",
+    "source_description": "Flowing energy curtain across a boundary; distinguish optical veiling.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0002",
+      "AERA-S-0373"
+    ],
+    "target_names": [
+      "Genesis Plane",
+      "Genesis River"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-006",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [
+      "AERA-S-0002",
+      "AERA-S-0373"
+    ],
+    "modifier_source_ids": [],
+    "reason": "Working composite application: Genesis River supplies the flowing expression and Genesis Plane supplies the boundary presentation. The source selects a flowing curtain, not optical concealment. Neither component alone is asserted to cover both properties.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-006"
+  },
+  {
+    "source_id": "GR-007",
+    "source_name": "Genesis Arbor",
+    "source_description": "Branching energy geometry.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0374"
+    ],
+    "target_names": [
+      "Genesis Arbor"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0374",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Multiple connected branches form a coordinated botanical organization. This does not automatically make a living tree or add healing, attacks, or energy sharing.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-007"
+  },
+  {
+    "source_id": "GR-008",
+    "source_name": "Genesis Spiral",
+    "source_description": "Expressions rotate in expanding or contracting spiral.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-008",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Expanding or contracting spiral geometry is a named Morphic configuration, not a second identity-preserving transformation operator.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-008"
+  },
+  {
+    "source_id": "GR-009",
+    "source_name": "Genesis Lattice",
+    "source_description": "Three-dimensional interconnected energy geometry.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0375"
+    ],
+    "target_names": [
+      "Genesis Lattice"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0375",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "A three-dimensional connected framework fits complex constructive organization. The definition does not promise an impenetrable barrier or any unselected effect for its cells.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-009"
+  },
+  {
+    "source_id": "GR-010",
+    "source_name": "Genesis Cascade",
+    "source_description": "Successive expressions propagate outward.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0376"
+    ],
+    "target_names": [
+      "Genesis Cascade"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0376",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Coordinated distributed sequencing distinguishes the effect from a single emitted manifestation. It is not automatically the contact-explosive Garden cascade.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-010"
+  },
+  {
+    "source_id": "GR-011",
+    "source_name": "Genesis Echo",
+    "source_description": "Secondary manifestations follow original trajectory.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0377"
+    ],
+    "target_names": [
+      "Genesis Echo"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0377",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "A coordinated repeated trajectory is the distinct function. This does not copy another practitioner, reproduce arbitrary magic, or create biological duplicates.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-011"
+  },
+  {
+    "source_id": "GR-012",
+    "source_name": "Genesis Fractal",
+    "source_description": "Recursive branching into smaller expressions.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0378"
+    ],
+    "target_names": [
+      "Genesis Fractal"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0378",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Repeated structural reorganization across several scales supports a working rank of 4. The source describes recursive geometry, not an infinite supply or an infinite number of manifestations.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-012"
+  },
+  {
+    "source_id": "GR-013",
+    "source_name": "Genesis Vortex",
+    "source_description": "Persistent circulating energy.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0373"
+    ],
+    "target_names": [
+      "Genesis River"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-013",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Circulating flow is the Vortex application of the new River flowing-field entry. No suction, gravity manipulation or dimensional vortex is inferred.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-013"
+  },
+  {
+    "source_id": "GR-014",
+    "source_name": "Genesis Convergence",
+    "source_description": "Expressions converge; reconcile existing Kaira card systems.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "conventional_review",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-014",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Multiple expressions can be brought together within an existing composite Card or Shaping system. This is a composition relationship, not another independent operation.",
+    "authority": "Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-014"
+  },
+  {
+    "source_id": "GR-015",
+    "source_name": "Genesis Pulse",
+    "source_description": "Periodic concentric expressions.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-015",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Periodic repeated release of compatible concentric manifestations is a cadence applied to supported Ring or Wave operations, not another master entry.",
+    "authority": "Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-015"
+  },
+  {
+    "source_id": "GR-016",
+    "source_name": "Genesis Chains",
+    "source_description": "Flexible connected energy segments; distinguish Arc.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "alias",
+    "disposition": "alias",
+    "target_master_ids": [
+      "AERA-S-0006"
+    ],
+    "target_names": [
+      "Genesis Arc"
+    ],
+    "definition_owner": "L1/SHAPINGS/SHAPINGS_MASTER.csv",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Explicit r06 author decision folds Chains into the existing Genesis Arc.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-016"
+  },
+  {
+    "source_id": "GR-017",
+    "source_name": "Genesis Wings",
+    "source_description": "Wing-like flight geometry; reconcile flight.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "conventional_review",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0015"
+    ],
+    "target_names": [
+      "Genesis Flight"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-017",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Wing-like presentation remains a Genesis Flight application. It does not add a fifth fundamental flight operation.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-017"
+  },
+  {
+    "source_id": "GR-018",
+    "source_name": "Genesis Bridge",
+    "source_description": "Supportive energy structure; review item-like geometry.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0353"
+    ],
+    "target_names": [
+      "Hard Light"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-018",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "A supported bridge arrangement uses Hard Light's mechanically resistant Genesis structure. Bridge shape alone does not create a separate operation or conjure a manufactured object.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-018"
+  },
+  {
+    "source_id": "GR-019",
+    "source_name": "Genesis Stairway",
+    "source_description": "Removed by author.",
+    "source_status": "Rejected",
+    "previous_disposition": "rejected",
+    "disposition": "rejected",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": null,
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-019"
+  },
+  {
+    "source_id": "GR-020",
+    "source_name": "Genesis Hands",
+    "source_description": "Hand-like physical interaction; review shape-only duplication.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0353"
+    ],
+    "target_names": [
+      "Hard Light"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-020",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Hand-like interaction is a configured Hard Light structure. No independent animate hand, biological organ or additional shape-only Shaping is created.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-020"
+  },
+  {
+    "source_id": "GR-021",
+    "source_name": "Genesis Threads",
+    "source_description": "Fine flexible energy strands.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0379"
+    ],
+    "target_names": [
+      "Genesis Threads"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0379",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Controlled flexible structures fit Constructive rank 2. Cutting, biological stitching, energy conduction and restraint are not automatic additional functions.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-021"
+  },
+  {
+    "source_id": "GR-022",
+    "source_name": "Genesis Cocoon",
+    "source_description": "Layered enveloping energy.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0380"
+    ],
+    "target_names": [
+      "Genesis Cocoon"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0380",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "A layered envelope has more organized internal structure than a single surface. It supplies no automatic regeneration, stasis, invulnerability or completed biological transformation.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-022"
+  },
+  {
+    "source_id": "GR-023",
+    "source_name": "Genesis Mirror",
+    "source_description": "Redirects compatible expressions; reconcile Reflection.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0381"
+    ],
+    "target_names": [
+      "Genesis Mirror"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0381",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The source selects redirection for Mirror, whereas INT-02 selects absorption and re-emission. Keep those functions distinct rather than silently equating their mechanisms.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-023"
+  },
+  {
+    "source_id": "GR-024",
+    "source_name": "Genesis Motes (Swarm)",
+    "source_description": "Small multicolored motes directly controlled by caster; natural counterpart purpose unknown.",
+    "source_status": "Author-selected",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0334"
+    ],
+    "target_names": [
+      "Genesis Motes"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0334",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-024"
+  },
+  {
+    "source_id": "GR-025",
+    "source_name": "Genesis Tide",
+    "source_description": "Advancing and retreating energy.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0373"
+    ],
+    "target_names": [
+      "Genesis River"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-025",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Advancing and retreating flow is a Tide application of River. It does not control astronomical tides or grant another elemental discipline.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-025"
+  },
+  {
+    "source_id": "GR-026",
+    "source_name": "Genesis Fountain",
+    "source_description": "Upward projection descends around origin.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0382"
+    ],
+    "target_names": [
+      "Genesis Fountain"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0382",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The organized ascent-and-descent pattern is the retained function. It does not manufacture ordinary water or inherit restorative effects.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-026"
+  },
+  {
+    "source_id": "GR-027",
+    "source_name": "Genesis Comet",
+    "source_description": "Moving energy formation with luminous tail.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0014"
+    ],
+    "target_names": [
+      "Genesis Projectile"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-027",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "A moving Genesis formation with a luminous tail is a Projectile presentation. Tail appearance supplies no distinct additional function.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-027"
+  },
+  {
+    "source_id": "GR-028",
+    "source_name": "Genesis Aurora",
+    "source_description": "Evolving suspended chromatic ribbons.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-028",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "An evolving arrangement of suspended chromatic ribbons is retained as a Morphic presentation. It does not revive rejected Ribbon as an independent Shaping.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-028"
+  },
+  {
+    "source_id": "GR-029",
+    "source_name": "Genesis Halo",
+    "source_description": "External energy conduit behind practitioner; three increasing diameters, mist present at all stages and increasingly pronounced. Retain alongside aen; fatigue and concurrency open.",
+    "source_status": "Author-selected behavior; mechanics open",
+    "previous_disposition": "non_shaping_system",
+    "disposition": "non_shaping_system",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/NEUROGENESIS/07_GENESIS_HALO.md",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Genesis Halo is an external conduit governed in Neurogenesis.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-029"
+  },
+  {
+    "source_id": "GR-030",
+    "source_name": "Genesis Rain",
+    "source_description": "Fine descending energy droplets.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0383"
+    ],
+    "target_names": [
+      "Genesis Rain"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0383",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Distributed precipitation fits rank 3. Rain remains distinct from the authored rank-5 orb Fall and from specialized restorative Healing Rain.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-030"
+  },
+  {
+    "source_id": "GR-031",
+    "source_name": "Genesis Garden",
+    "source_description": "Multiple botanical manifestations; contact with flower can detonate it and neighboring flowers in a local cascade; optional Reconstitution from available energy.",
+    "source_status": "Author-selected behavior; mechanics open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0335"
+    ],
+    "target_names": [
+      "Genesis Garden"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0335",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-031"
+  },
+  {
+    "source_id": "GR-032",
+    "source_name": "Genesis Drift",
+    "source_description": "Luminous configurations drift independently of wind.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-032",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "A supported manifestation drifts independently of ambient wind. This is an application within the movement/Propagation modifier scope and does not approve every proposed Propagation use.",
+    "authority": "Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-032"
+  },
+  {
+    "source_id": "GR-033",
+    "source_name": "Genesis Dew",
+    "source_description": "Energy spheres accumulate on vegetation.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0003"
+    ],
+    "target_names": [
+      "Genesis Orb"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-033",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Energy spheres deposited on vegetation are an Orb placement/accumulation application. No water production, biological nutrition or new harvesting law follows.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-033"
+  },
+  {
+    "source_id": "GR-034",
+    "source_name": "Genesis Weave",
+    "source_description": "Filaments spontaneously interweave.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0384"
+    ],
+    "target_names": [
+      "Genesis Weave"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0384",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Coordinated assembly of strands is more than their individual existence. No manufactured garment, self-aware fabric or automatic enchantment is created by the definition.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-034"
+  },
+  {
+    "source_id": "GR-035",
+    "source_name": "Genesis Prism",
+    "source_description": "Separates chromatic components.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0385"
+    ],
+    "target_names": [
+      "Genesis Prism"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0385",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Chromatic separation is the retained source function, now specified as a bounded expression-level operation. This does not rewrite a White singularity, alter its basin positions, or claim unrestricted control of the entire Genesis Field.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-035"
+  },
+  {
+    "source_id": "GR-036",
+    "source_name": "Genesis Nebula",
+    "source_description": "Suspended reorganizing energy cloud.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0386"
+    ],
+    "target_names": [
+      "Genesis Nebula"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0386",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Reorganization throughout a maintained volume supports rank 4. The source does not supply automatic concealment, movement obstruction, healing or biological intelligence.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-036"
+  },
+  {
+    "source_id": "GR-037",
+    "source_name": "Genesis Cradle",
+    "source_description": "Contains smaller manifestations.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0380"
+    ],
+    "target_names": [
+      "Genesis Cocoon"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-037",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Containing smaller manifestations is a Cradle application of the layered Genesis Cocoon envelope; no additional restorative or nurturing effect was selected.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-037"
+  },
+  {
+    "source_id": "GR-038",
+    "source_name": "Genesis Reflection",
+    "source_description": "Mirrored geometry proposal superseded by functional absorption and re-emission; reconcile.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "alias",
+    "disposition": "alias",
+    "target_master_ids": [
+      "AERA-S-0345"
+    ],
+    "target_names": [
+      "Reflection Shield"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0345",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The old mirrored-geometry record is superseded by the functional Reflection record; do not count another Shaping.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-038"
+  },
+  {
+    "source_id": "GR-039",
+    "source_name": "Genesis Tapestry",
+    "source_description": "Evolving patterned surface; review shape-only status.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0002",
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Plane",
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-039",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [
+      "AERA-S-0002",
+      "AERA-S-0336"
+    ],
+    "modifier_source_ids": [],
+    "reason": "Working composite application: a Plane supplies the patterned surface and Morphic supplies the evolution of its supported geometry. Artistic pattern does not establish a separate independent operator or revive rejected Canvas/Script identities.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-039"
+  },
+  {
+    "source_id": "GR-040",
+    "source_name": "Genesis Migration",
+    "source_description": "Independent manifestations travel together.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0393"
+    ],
+    "target_names": [
+      "Genesis Collective"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-040",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Moving together is the Migration application of Genesis Collective. Coordination does not imply autonomous target acquisition or consciousness.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-040"
+  },
+  {
+    "source_id": "GR-041",
+    "source_name": "Genesis Crystallization",
+    "source_description": "Removed; crystal growth environmental only.",
+    "source_status": "Rejected",
+    "previous_disposition": "rejected",
+    "disposition": "rejected",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": null,
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-041"
+  },
+  {
+    "source_id": "GR-042",
+    "source_name": "Genesis Serpent",
+    "source_description": "Serpentine geometry; review against animal-shape exclusion.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "rejected",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-042",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Serpent is only an animal-shaped geometry in the source. The prior exclusion of separate animal-shape identities remains in force; no independently selected Serpent function justifies a new operation.",
+    "authority": "Prior explicit exclusion of separate animal-shape identities; retained as historical source evidence",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-042"
+  },
+  {
+    "source_id": "GR-043",
+    "source_name": "Genesis Pursuit",
+    "source_description": "Consolidate as modifier.",
+    "source_status": "Modifier alias",
+    "previous_disposition": "alias",
+    "disposition": "alias",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-01",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Pursuit is a cross-architecture modifier, not an independent Shaping.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-043"
+  },
+  {
+    "source_id": "GR-044",
+    "source_name": "Genesis Interception",
+    "source_description": "Rejected.",
+    "source_status": "Rejected",
+    "previous_disposition": "rejected",
+    "disposition": "rejected",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": null,
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-044"
+  },
+  {
+    "source_id": "GR-045",
+    "source_name": "Genesis Rebound",
+    "source_description": "Rebounds while retaining organization.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-045",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "A compatible manifestation retains its organization through a change of direction after an interaction. The modifier does not imply lossless rebound, unlimited bounces or guaranteed compatibility.",
+    "authority": "Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-045"
+  },
+  {
+    "source_id": "GR-046",
+    "source_name": "Genesis Suspension",
+    "source_description": "Suspended expressions; reconcile dimensional geometry.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "conventional_review",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0191"
+    ],
+    "target_names": [
+      "Spatial Lock"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-046",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Working application specification using the existing provisional Spatial Lock route: retain the position of an already supported Genesis expression relative to a selected local reference. The catalogue target does not itself prove this suspension mechanism. The mapping is a current technical proposal, not verified operator equivalence, arbitrary motion arrest or support of any physical load.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Provisional implementation mapping with explicit bounded suspension behavior; existing rank and basin set are inherited as working configuration, not a demonstrated mechanism",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-046"
+  },
+  {
+    "source_id": "GR-047",
+    "source_name": "Genesis Replication",
+    "source_description": "Additional energy geometries; no resource duplication.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-047",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Additional instances of a supported Genesis geometry require support for each instance. Treat this as a multiplicity/replication modifier, not resource creation or another standalone operation.",
+    "authority": "Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-047"
+  },
+  {
+    "source_id": "GR-048",
+    "source_name": "Genesis Fusion",
+    "source_description": "Expressions combine.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0387"
+    ],
+    "target_names": [
+      "Genesis Fusion"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0387",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Combining maintained expressions is a structural transformation. Compatibility and the resulting identity must be specified; the name does not grant arbitrary transmutation, unlimited absorption, or synthesis of any requested effect.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-048"
+  },
+  {
+    "source_id": "GR-049",
+    "source_name": "Genesis Division",
+    "source_description": "Expression divides.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0388"
+    ],
+    "target_names": [
+      "Genesis Division"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0388",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Controlled partition of a manifestation is the retained geometric transformation. Division does not multiply matter, energy, resources or persons.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-049"
+  },
+  {
+    "source_id": "GR-050",
+    "source_name": "Genesis Morphic",
+    "source_description": "Geometry changes while identity persists.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "R08 explicitly includes the identity-preserving geometry function as Genesis Morphic. The older candidate source status is historical; reproducible intrinsic item identities remain a separate question.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-050"
+  },
+  {
+    "source_id": "GR-051",
+    "source_name": "Genesis Restoration",
+    "source_description": "Consolidate with Reconstitution where manifold repair.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "alias",
+    "disposition": "alias",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-02",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The described repair of a destabilized manifestation is Reconstitution; no general biological or object restoration is merged into this alias.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-051"
+  },
+  {
+    "source_id": "GR-052",
+    "source_name": "Genesis Sphere Within",
+    "source_description": "Nested evolving spheres.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0003",
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Orb",
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-052",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [
+      "AERA-S-0003",
+      "AERA-S-0336"
+    ],
+    "modifier_source_ids": [
+      "GR-064"
+    ],
+    "reason": "Working composite application: supported Genesis Orbs provide the nested nodes; Morphic accounts for evolving geometry; the Multiplicity pattern records simultaneous support. Every instance must remain supported. The Orb entry alone is not claimed to provide the full nested evolving arrangement.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-052"
+  },
+  {
+    "source_id": "GR-053",
+    "source_name": "Genesis Möbius",
+    "source_description": "Circulating ribbon geometry; review shape-only status.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-053",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The supplied circulating ribbon geometry is a Morphic presentation. No Möbius theorem, new spatial passage or special Black-realm power is inferred.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-053"
+  },
+  {
+    "source_id": "GR-054",
+    "source_name": "Genesis Knot",
+    "source_description": "Knotted energy geometry; reconcile dimensional geometry.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "conventional_review",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-054",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The selected knotted Genesis-manifold shape is a Morphic configuration. A knotted energy shape does not by itself change ambient space. The source reminder to reconcile Dimensional Geometry is retained: a future interpretation that changes spatial relationships would require its own supported implementation, and is not silently granted here.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-054"
+  },
+  {
+    "source_id": "GR-055",
+    "source_name": "Genesis Labyrinth",
+    "source_description": "Changing boundary arrangement.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0389"
+    ],
+    "target_names": [
+      "Genesis Labyrinth"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0389",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "A reconfiguring boundary system fits rank 4. This is not mind manipulation, an infinite maze, a new dimension, or an automatic alteration of external space.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-055"
+  },
+  {
+    "source_id": "GR-056",
+    "source_name": "Genesis Pendulum",
+    "source_description": "Suspended oscillation.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-056",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "A supported suspended manifestation follows an oscillating motion pattern. This remains a movement configuration, without a new consciousness, force law or independent master entry.",
+    "authority": "Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-056"
+  },
+  {
+    "source_id": "GR-057",
+    "source_name": "Genesis Shell",
+    "source_description": "Outer geometry contains internal expression.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0380"
+    ],
+    "target_names": [
+      "Genesis Cocoon"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-057",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "An enclosing outer geometry is a Shell application of Genesis Cocoon. The single-versus-layered presentation does not by itself add a new function.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-057"
+  },
+  {
+    "source_id": "GR-058",
+    "source_name": "Genesis Interlace",
+    "source_description": "Independent overlapping geometries.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-058",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Compatible independent geometries overlap while retaining their separate identities. This composition modifier does not guarantee that arbitrary manifolds can coexist.",
+    "authority": "Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-058"
+  },
+  {
+    "source_id": "GR-059",
+    "source_name": "Genesis Inversion",
+    "source_description": "Inward/outward reorganization.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-059",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Inward/outward reorganization is a Morphic transformation configuration, not Chirality inversion or unmaking.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-059"
+  },
+  {
+    "source_id": "GR-060",
+    "source_name": "Genesis Resonant Array",
+    "source_description": "Coordinated oscillations; reconcile Resonance.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "conventional_review",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0390"
+    ],
+    "target_names": [
+      "Genesis Resonant Array"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0390",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Coordinated nodes fit Relational rank 3. This is a structural oscillation pattern, not an alias for the named Resonance personal-augmentation composite and not new Chirality use.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-060"
+  },
+  {
+    "source_id": "GR-061",
+    "source_name": "Genesis Unfolding",
+    "source_description": "Compact expression unfolds.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-061",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Unfolding is the compact-to-expanded application of Genesis Morphic. The named operation remains searchable without duplicating the same identity-preserving function.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-061"
+  },
+  {
+    "source_id": "GR-062",
+    "source_name": "Genesis Sculpting",
+    "source_description": "Shapes existing expression; review abstract capability.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-062",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Shaping the geometry of an existing expression is the supplied Morphic function; the abstract action of sculpting is not another independent spell.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-062"
+  },
+  {
+    "source_id": "GR-063",
+    "source_name": "Genesis Animation",
+    "source_description": "Coordinated movement without consciousness.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0391"
+    ],
+    "target_names": [
+      "Genesis Animation"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0391",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Organized moving structure fits rank 3. The scope is the manifested Genesis structure, not a general power to animate arbitrary corpses, objects or people.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-063"
+  },
+  {
+    "source_id": "GR-064",
+    "source_name": "Genesis Multiplicity",
+    "source_description": "Simultaneous distinct manifestations.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#gr-064",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Several supported manifestations are maintained concurrently as an application pattern. This does not waive personal-basin occupation, interface exclusivity, source energy or existing concurrency rules.",
+    "authority": "Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-064"
+  },
+  {
+    "source_id": "GR-065",
+    "source_name": "Genesis Assimilation",
+    "source_description": "Incorporates compatible energy expressions.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0387"
+    ],
+    "target_names": [
+      "Genesis Fusion"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-065",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Incorporating a compatible expression into a maintained host is an Assimilation application of Genesis Fusion. This mapping is limited to the supplied combination function; it grants neither universal absorption nor biological assimilation.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-065"
+  },
+  {
+    "source_id": "GR-066",
+    "source_name": "Genesis Differentiation",
+    "source_description": "Regions with distinct properties.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0392"
+    ],
+    "target_names": [
+      "Genesis Differentiation"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0392",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Regional differentiation is a structural transformation beyond changing an outline. Each property must itself be admissible; the function is not permission to assign any imagined property without limits.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-066"
+  },
+  {
+    "source_id": "GR-067",
+    "source_name": "Genesis Continuity",
+    "source_description": "Function persists through geometric change.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-067",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Preserving function through geometry change is already part of the identity-preserving Morphic definition.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-067"
+  },
+  {
+    "source_id": "GR-068",
+    "source_name": "Genesis Reconstitution",
+    "source_description": "Consolidate as modifier.",
+    "source_status": "Modifier alias",
+    "previous_disposition": "alias",
+    "disposition": "alias",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-02",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Reconstitution is a cross-architecture modifier, not a duplicate Shaping.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-068"
+  },
+  {
+    "source_id": "GR-069",
+    "source_name": "Genesis Living Art",
+    "source_description": "Evolving artistic geometry; review shape-only status.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0336"
+    ],
+    "target_names": [
+      "Genesis Morphic"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-069",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Evolving artistic geometry is a Morphic presentation, not a new operator or an alteration of the separate Living Art prophecy.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-069"
+  },
+  {
+    "source_id": "GR-070",
+    "source_name": "Genesis Collective",
+    "source_description": "Independent expressions organize together.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0393"
+    ],
+    "target_names": [
+      "Genesis Collective"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0393",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Coordinated distributed organization fits Collective rank 3. It does not create minds, promise automatic targeting, or copy the specific damaging links of Constellation.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-070"
+  },
+  {
+    "source_id": "GR-071",
+    "source_name": "Genesis Realization",
+    "source_description": "Foundational capability, not automatically a Shaping.",
+    "source_status": "Workshop candidate",
+    "previous_disposition": "non_shaping_system",
+    "disposition": "non_shaping_system",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/RESOLUTION.md",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Admissible realization is the foundational capability of the discipline, not another named Shaping.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-071"
+  },
+  {
+    "source_id": "GR-072",
+    "source_name": "Illusion",
+    "source_description": "Visible optical expression, not mind manipulation.",
+    "source_status": "Author-selected",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0337"
+    ],
+    "target_names": [
+      "Illusion"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0337",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-072"
+  },
+  {
+    "source_id": "GR-073",
+    "source_name": "Mirage",
+    "source_description": "Three-dimensional field projects alternative environment outward; crossing threshold reveals different interior.",
+    "source_status": "Author-selected",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0338"
+    ],
+    "target_names": [
+      "Mirage"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0338",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-073"
+  },
+  {
+    "source_id": "GR-074",
+    "source_name": "Clone",
+    "source_description": "Illusory duplicate; physical interaction and cloning of magic open.",
+    "source_status": "Research",
+    "previous_disposition": "candidate",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0337"
+    ],
+    "target_names": [
+      "Illusion"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-074",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The supplied nonphysical duplicate is an Illusion application. Physical interaction, independent consciousness and copying another being's magic remain unselected extensions.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-074"
+  },
+  {
+    "source_id": "GR-075",
+    "source_name": "Afterimage",
+    "source_description": "Persistent illusory decoy left at a location.",
+    "source_status": "Author-selected",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0339"
+    ],
+    "target_names": [
+      "Afterimage"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0339",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-075"
+  },
+  {
+    "source_id": "GR-076",
+    "source_name": "Veiling",
+    "source_description": "Reproduces electromagnetic appearance across opposite sides of a surface.",
+    "source_status": "Author-selected",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0340"
+    ],
+    "target_names": [
+      "Veiling"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0340",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-076"
+  },
+  {
+    "source_id": "GR-077",
+    "source_name": "Invisibility",
+    "source_description": "Optical concealment; reconcile Veiling.",
+    "source_status": "Author-selected",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0341"
+    ],
+    "target_names": [
+      "Invisibility"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0341",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Keep accepted Invisibility distinct as whole-subject dynamic concealment, with Veiling as a surface-specific technique. This is a working functional distinction, not a mathematical proof of separate operators.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-077"
+  },
+  {
+    "source_id": "GR-078",
+    "source_name": "Disguise",
+    "source_description": "Changes perceived appearance, not biology or mind.",
+    "source_status": "Author-selected",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0342"
+    ],
+    "target_names": [
+      "Disguise"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0342",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-078"
+  },
+  {
+    "source_id": "GR-079",
+    "source_name": "Genesis Pillar",
+    "source_description": "Vertical energy projection.",
+    "source_status": "Research",
+    "previous_disposition": "conventional_review",
+    "disposition": "application",
+    "target_master_ids": [
+      "AERA-S-0013"
+    ],
+    "target_names": [
+      "Genesis Beam"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr-079",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The supplied vertical energy projection is retained as a directional Genesis Beam application. A mechanically supporting column would instead use Hard Light; the name alone does not establish a separate pillar operation.",
+    "authority": "Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym",
+    "relationship": "Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-079"
+  },
+  {
+    "source_id": "GR-080",
+    "source_name": "Saturation",
+    "source_description": "Collective application of Butterflies accumulating on targets and absorbing energy associated with attempted Shapings; reconcile prior Mote association.",
+    "source_status": "Author-selected direction; interception stage open",
+    "previous_disposition": "alias",
+    "disposition": "alias",
+    "target_master_ids": [
+      "AERA-S-0355"
+    ],
+    "target_names": [
+      "Genesis Butterflies"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0355",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Saturation is the collective accumulation/absorption application of Genesis Butterflies, not another independent Shaping.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-080"
+  },
+  {
+    "source_id": "GR-081",
+    "source_name": "Entanglement",
+    "source_description": "Shield-like expression restricts movement; target can fight resistance. Petrification aliases here.",
+    "source_status": "Author-selected consolidation",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0343"
+    ],
+    "target_names": [
+      "Entanglement"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0343",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-081"
+  },
+  {
+    "source_id": "GR-082",
+    "source_name": "Genesis Imprisonment",
+    "source_description": "Maintained enclosure restricts escape.",
+    "source_status": "Research",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0394"
+    ],
+    "target_names": [
+      "Genesis Imprisonment"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0394",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The r07 decisions distinguish an enclosure from movement restraint. Rank 4 classifies the maintained containment function; it does not make the enclosure inescapable or a new pocket dimension.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-082"
+  },
+  {
+    "source_id": "GR-083",
+    "source_name": "Genesis Silence",
+    "source_description": "Acoustic suppression mechanism unresolved; distinct from access suppression.",
+    "source_status": "Research",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0395"
+    ],
+    "target_names": [
+      "Genesis Silence"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0395",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Sustained acoustic attenuation fits a functional volume at rank 3. It is distinct from field-access Suppression, mind effects, invisibility and a guarantee that every sound vanishes.",
+    "authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-083"
+  },
+  {
+    "source_id": "GR-084",
+    "source_name": "Genesis Meteor",
+    "source_description": "Descending Genesis energy formation, not celestial object.",
+    "source_status": "Author example",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0396"
+    ],
+    "target_names": [
+      "Genesis Meteor"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0396",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Retain the author-example identity as a specialized coherent descent under the completeness instruction. Rank 4 is a working placement, not a claim of celestial mass, a specified blast radius, or an author-locked impact law.",
+    "authority": "Retained author example; current completeness instruction selects a bounded working definition",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-084"
+  },
+  {
+    "source_id": "GR-085",
+    "source_name": "Genesis Fireball",
+    "source_description": "Multicolored flame-like Genesis formation; distinguish elemental Fire Orb.",
+    "source_status": "Author example",
+    "previous_disposition": "rejected",
+    "disposition": "rejected",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": null,
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Retired formal name and historical description only. Fireball / Fire Ball is a colloquial nickname for Fire Orb or Fire Projectile, never a formal catalogue alias. Do not promote or rename the old multicolored description into either operation.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-085"
+  },
+  {
+    "source_id": "INT-01",
+    "source_name": "Genesis Dispel",
+    "source_description": "Disrupt active Genesis manifold organization; Decoherence relationship open.",
+    "source_status": "Author-selected direction; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0344"
+    ],
+    "target_names": [
+      "Genesis Dispel"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0344",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#INT-01"
+  },
+  {
+    "source_id": "INT-02",
+    "source_name": "Genesis Reflection",
+    "source_description": "Field absorbs incoming energy and re-emits it outward; geometry of re-emission open.",
+    "source_status": "Author-selected direction; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0345"
+    ],
+    "target_names": [
+      "Reflection Shield"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0345",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#INT-02"
+  },
+  {
+    "source_id": "INT-03",
+    "source_name": "Genesis Drain",
+    "source_description": "Maintained field extracts energy from passing active manifolds.",
+    "source_status": "Author-selected direction; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0346"
+    ],
+    "target_names": [
+      "Genesis Drain"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0346",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#INT-03"
+  },
+  {
+    "source_id": "INT-04",
+    "source_name": "Genesis Suppression",
+    "source_description": "Interferes with access to Genesis Field; no mind magic.",
+    "source_status": "Author-selected direction; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0347"
+    ],
+    "target_names": [
+      "Genesis Suppression"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0347",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#INT-04"
+  },
+  {
+    "source_id": "INT-05",
+    "source_name": "Genesis Rupture",
+    "source_description": "Investigate directed energy destabilization of target biology or Genesis architecture; not generic Overload.",
+    "source_status": "Author-selected direction; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0348"
+    ],
+    "target_names": [
+      "Genesis Rupture"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0348",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#INT-05"
+  },
+  {
+    "source_id": "MOD-01",
+    "source_name": "Pursuit",
+    "source_description": "Dynamic trajectory or orientation adjustment; Orb, Projectile, Shard, Beam and other compatible architectures.",
+    "source_status": "Author-selected",
+    "previous_disposition": "modifier",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-01",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Retain modifier status; no independent rank, basin set, master count or automatic rank surcharge.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#MOD-01"
+  },
+  {
+    "source_id": "MOD-02",
+    "source_name": "Reconstitution",
+    "source_description": "Repair partially destabilized manifold using available source energy; Orb, Projectile, Shard, Shield, Dome, Plane, Garden and other compatible architectures.",
+    "source_status": "Author-selected",
+    "previous_disposition": "modifier",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-02",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Retain modifier status; no independent rank, basin set, master count or automatic rank surcharge.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#MOD-02"
+  },
+  {
+    "source_id": "MOD-03",
+    "source_name": "Rupture",
+    "source_description": "Deliberate rupture and release of maintained manifestation; distinguish directed Rupture interference.",
+    "source_status": "Proposed modifier",
+    "previous_disposition": "modifier",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-03",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Retain modifier status; no independent rank, basin set, master count or automatic rank surcharge.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#MOD-03"
+  },
+  {
+    "source_id": "MOD-04",
+    "source_name": "Propagation",
+    "source_description": "Movement of otherwise stationary geometry; thin horizontal projected Plane covers Severance.",
+    "source_status": "Proposed modifier",
+    "previous_disposition": "modifier",
+    "disposition": "modifier",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/RESEARCH/MODIFIERS.md#mod-04",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Retain modifier status; no independent rank, basin set, master count or automatic rank surcharge.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#MOD-04"
+  },
+  {
+    "source_id": "GR7-001",
+    "source_name": "Black Flame",
+    "source_description": "Unnatural black flame; orb possible; actual thermal and destructive mechanism open; not Black Neon.",
+    "source_status": "Selected concept",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0349"
+    ],
+    "target_names": [
+      "Black Flame"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0349",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-001"
+  },
+  {
+    "source_id": "GR7-002",
+    "source_name": "Frostfire",
+    "source_description": "Flame-like expression extracts thermal energy rather than heating.",
+    "source_status": "Selected concept; thermal accounting open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0350"
+    ],
+    "target_names": [
+      "Frostfire"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0350",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-002"
+  },
+  {
+    "source_id": "GR7-003",
+    "source_name": "Dreamfire",
+    "source_description": "Flame interacts with compatible active manifolds rather than ordinary combustion.",
+    "source_status": "Selected candidate; may remain portal-only",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0351"
+    ],
+    "target_names": [
+      "Dreamfire"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0351",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-003"
+  },
+  {
+    "source_id": "GR7-004",
+    "source_name": "Mirrorwalk",
+    "source_description": "Reflection emerges as independently moving optical illusion; no spatial passage.",
+    "source_status": "Selected concept",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0352"
+    ],
+    "target_names": [
+      "Mirrorwalk"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0352",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-004"
+  },
+  {
+    "source_id": "GR7-005",
+    "source_name": "Hard Light",
+    "source_description": "Composite electromagnetic appearance and mechanically resistant Genesis manifold; photons not solid. Offensive and defensive applications.",
+    "source_status": "Selected candidate; distinct mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0353"
+    ],
+    "target_names": [
+      "Hard Light"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0353",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-005"
+  },
+  {
+    "source_id": "GR7-006",
+    "source_name": "Solid Mist",
+    "source_description": "Volumetric Genesis field hinders movement; condensed mist-like expression.",
+    "source_status": "Selected concept",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0354"
+    ],
+    "target_names": [
+      "Solid Mist"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0354",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-006"
+  },
+  {
+    "source_id": "GR7-007",
+    "source_name": "Genesis Butterflies",
+    "source_description": "Semi-autonomous target-seeking butterfly-shaped energy manifestations accumulate on targets and absorb energy associated with attempted Shapings; not biological summons or consciousness.",
+    "source_status": "Selected; replaces Moths; target acquisition open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0355"
+    ],
+    "target_names": [
+      "Genesis Butterflies"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0355",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-007"
+  },
+  {
+    "source_id": "GR7-008",
+    "source_name": "Withering",
+    "source_description": "Offensive counterpart to Green healing; impairs biological configuration through Resolution; distinguish Decoherence.",
+    "source_status": "Selected direction",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0356"
+    ],
+    "target_names": [
+      "Withering"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0356",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-008"
+  },
+  {
+    "source_id": "GR7-009",
+    "source_name": "Ravenous Flame",
+    "source_description": "Flame grows by absorbing energy from compatible active Shapings.",
+    "source_status": "Selected concept",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0357"
+    ],
+    "target_names": [
+      "Ravenous Flame"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0357",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-009"
+  },
+  {
+    "source_id": "GR7-010",
+    "source_name": "Briar",
+    "source_description": "Interconnected growths restrict movement; exact behavior open.",
+    "source_status": "Retained for research",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0397"
+    ],
+    "target_names": [
+      "Briar"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0397",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The user expressed interest and deferred detailed Briar work; the current completeness instruction supplies this working retained function. Multiple coordinated growths fit rank 3 without claiming prior individual rank approval.",
+    "authority": "Earlier author interest with detail deferred; working editorial realization under current completeness instruction",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-010"
+  },
+  {
+    "source_id": "GR7-011",
+    "source_name": "Fracture",
+    "source_description": "Localized structural discontinuities; discipline and mechanism open.",
+    "source_status": "Retained for research",
+    "previous_disposition": "candidate",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0398"
+    ],
+    "target_names": [
+      "Fracture"
+    ],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0398",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The user identified Fracture as interesting; the current completeness instruction now records a bounded working function and rank. It remains distinct from universal unmaking and does not relabel Orange Decoherence as Resolution.",
+    "authority": "Earlier author interest; working editorial realization under current completeness instruction",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-011"
+  },
+  {
+    "source_id": "GR7-012",
+    "source_name": "Liquid Aegis",
+    "source_description": "Liquid-like shield; potential deformation and recovery.",
+    "source_status": "Selected concept",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0358"
+    ],
+    "target_names": [
+      "Liquid Aegis"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0358",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-012"
+  },
+  {
+    "source_id": "GR7-013",
+    "source_name": "Aegis Garden",
+    "source_description": "Manifested flowers collectively emit a unified protective dome.",
+    "source_status": "Selected concept",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0359"
+    ],
+    "target_names": [
+      "Aegis Garden"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0359",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-013"
+  },
+  {
+    "source_id": "GR7-014",
+    "source_name": "Eruption Garden",
+    "source_description": "Existing Garden contact-triggered explosive cascade; optional source-powered Reconstitution.",
+    "source_status": "Alias/variant of GR-031; not new count",
+    "previous_disposition": "alias",
+    "disposition": "alias",
+    "target_master_ids": [
+      "AERA-S-0335"
+    ],
+    "target_names": [
+      "Genesis Garden"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0335",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Eruption Garden names the existing contact-triggered Garden cascade.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-014"
+  },
+  {
+    "source_id": "GR7-015",
+    "source_name": "Living Shadow",
+    "source_description": "Removed entirely.",
+    "source_status": "Rejected",
+    "previous_disposition": "rejected",
+    "disposition": "rejected",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": null,
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-015"
+  },
+  {
+    "source_id": "GR7-016",
+    "source_name": "Petrification",
+    "source_description": "Shield-like movement restraint; consolidate into Entanglement.",
+    "source_status": "Alias GR-081",
+    "previous_disposition": "alias",
+    "disposition": "alias",
+    "target_master_ids": [
+      "AERA-S-0343"
+    ],
+    "target_names": [
+      "Entanglement"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0343",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Petrification names the accepted movement restraint of Entanglement; it does not turn tissue to stone.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-016"
+  },
+  {
+    "source_id": "GR7-017",
+    "source_name": "Genesis Moths",
+    "source_description": "Replaced by Genesis Butterflies.",
+    "source_status": "Retired alias GR7-007",
+    "previous_disposition": "alias",
+    "disposition": "alias",
+    "target_master_ids": [
+      "AERA-S-0355"
+    ],
+    "target_names": [
+      "Genesis Butterflies"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0355",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The retired Moths term is retained only as a source crosswalk to Genesis Butterflies.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-017"
+  },
+  {
+    "source_id": "GR7-018",
+    "source_name": "Glassfire",
+    "source_description": "No compelling mechanism.",
+    "source_status": "Set aside",
+    "previous_disposition": "candidate",
+    "disposition": "explicitly_deferred",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr7-018",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Glassfire was explicitly set aside and no replacement function was selected.",
+    "authority": "Explicit earlier unreviewed or set-aside decision preserved under the current correction",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-018"
+  },
+  {
+    "source_id": "GR7-019",
+    "source_name": "Phantom Frost",
+    "source_description": "No phantom or spiritual manifestations.",
+    "source_status": "Rejected",
+    "previous_disposition": "rejected",
+    "disposition": "rejected",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": null,
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-019"
+  },
+  {
+    "source_id": "GR7-020",
+    "source_name": "Liquid Flame",
+    "source_description": "Flame-like liquid flow and adhesion.",
+    "source_status": "Unreviewed candidate",
+    "previous_disposition": "candidate",
+    "disposition": "explicitly_deferred",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#gr7-020",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Liquid Flame was explicitly unreviewed; general completion of the agreed catalogue does not supply a later selection for this extension.",
+    "authority": "Explicit earlier unreviewed or set-aside decision preserved under the current correction",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-020"
+  },
+  {
+    "source_id": "RH-001",
+    "source_name": "Mend",
+    "source_description": "Superficial wound closure.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0360"
+    ],
+    "target_names": [
+      "Mend"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0360",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-001"
+  },
+  {
+    "source_id": "RH-002",
+    "source_name": "Renewal",
+    "source_description": "Sustained restorative Resolution; analogous outcome to Persistent Coherence, distinct route.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0361"
+    ],
+    "target_names": [
+      "Renewal"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0361",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-002"
+  },
+  {
+    "source_id": "RH-003",
+    "source_name": "Rejuvenation",
+    "source_description": "Restores stressed or exhausted biological function; no automatic age reversal or fatigue reset.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0362"
+    ],
+    "target_names": [
+      "Rejuvenation"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0362",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-003"
+  },
+  {
+    "source_id": "RH-004",
+    "source_name": "Regrowth",
+    "source_description": "Reconstruction of missing biological structures; matter, energy and identity constraints open.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0363"
+    ],
+    "target_names": [
+      "Regrowth"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0363",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-004"
+  },
+  {
+    "source_id": "RH-005",
+    "source_name": "Scarless",
+    "source_description": "Resolve scarred tissue toward compatible healthy architecture.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0364"
+    ],
+    "target_names": [
+      "Scarless"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0364",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-005"
+  },
+  {
+    "source_id": "RH-006",
+    "source_name": "Purification",
+    "source_description": "Facilitate metabolism, elimination and recovery from alcohol, toxins or poisons; no disappearance of matter.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0365"
+    ],
+    "target_names": [
+      "Purification"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0365",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-006"
+  },
+  {
+    "source_id": "RH-007",
+    "source_name": "Restorative Stasis",
+    "source_description": "Temporary Genesis structuring maintains realigned fracture or damaged tissue; not automatic repair.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0366"
+    ],
+    "target_names": [
+      "Restorative Stasis"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0366",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-007"
+  },
+  {
+    "source_id": "RH-008",
+    "source_name": "Healing Bloom",
+    "source_description": "Individual manifested flowers emit localized restorative expression.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0367"
+    ],
+    "target_names": [
+      "Healing Bloom"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0367",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-008"
+  },
+  {
+    "source_id": "RH-009",
+    "source_name": "Healing Mist",
+    "source_description": "Volumetric restorative field.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0368"
+    ],
+    "target_names": [
+      "Healing Mist"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0368",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-009"
+  },
+  {
+    "source_id": "RH-010",
+    "source_name": "Healing Rain",
+    "source_description": "Miniature falling restorative projectiles transfer expression on contact.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0369"
+    ],
+    "target_names": [
+      "Healing Rain"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0369",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-010"
+  },
+  {
+    "source_id": "RH-011",
+    "source_name": "Healing Spring",
+    "source_description": "Pool of liquid-like Genesis energy, not ordinary water; immersion delivers healing.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0370"
+    ],
+    "target_names": [
+      "Healing Spring"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0370",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-011"
+  },
+  {
+    "source_id": "RH-012",
+    "source_name": "Restoration Garden",
+    "source_description": "Flowers collectively emit unified healing field.",
+    "source_status": "Author-reviewed concept; mechanism open",
+    "previous_disposition": "canonical_shaping",
+    "disposition": "canonical_shaping",
+    "target_master_ids": [
+      "AERA-S-0371"
+    ],
+    "target_names": [
+      "Restoration Garden"
+    ],
+    "definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0371",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.",
+    "authority": "Retained r08 disposition; the correction does not reinterpret this existing decision",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-012"
+  },
+  {
+    "source_id": "RH-013",
+    "source_name": "Blood Restoration",
+    "source_description": "Support blood volume and composition subject to matter availability.",
+    "source_status": "Unreviewed proposal",
+    "previous_disposition": "candidate",
+    "disposition": "explicitly_deferred",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-013",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.",
+    "authority": "Explicit earlier unreviewed or set-aside decision preserved under the current correction",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-013"
+  },
+  {
+    "source_id": "RH-014",
+    "source_name": "Nerve Restoration",
+    "source_description": "Reconstruct neural pathways preserving identity.",
+    "source_status": "Unreviewed proposal",
+    "previous_disposition": "candidate",
+    "disposition": "explicitly_deferred",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-014",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.",
+    "authority": "Explicit earlier unreviewed or set-aside decision preserved under the current correction",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-014"
+  },
+  {
+    "source_id": "RH-015",
+    "source_name": "Resuscitation",
+    "source_description": "Support viable interrupted biological functions; not resurrection.",
+    "source_status": "Unreviewed proposal",
+    "previous_disposition": "candidate",
+    "disposition": "explicitly_deferred",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-015",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.",
+    "authority": "Explicit earlier unreviewed or set-aside decision preserved under the current correction",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-015"
+  },
+  {
+    "source_id": "RH-016",
+    "source_name": "Disease Purification",
+    "source_description": "Support recovery from pathogens without indiscriminate tissue damage.",
+    "source_status": "Unreviewed proposal",
+    "previous_disposition": "candidate",
+    "disposition": "explicitly_deferred",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-016",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.",
+    "authority": "Explicit earlier unreviewed or set-aside decision preserved under the current correction",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-016"
+  },
+  {
+    "source_id": "RH-017",
+    "source_name": "Hemostasis",
+    "source_description": "Stabilize damaged vessels and limit blood loss.",
+    "source_status": "Unreviewed proposal",
+    "previous_disposition": "candidate",
+    "disposition": "explicitly_deferred",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-017",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.",
+    "authority": "Explicit earlier unreviewed or set-aside decision preserved under the current correction",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-017"
+  },
+  {
+    "source_id": "RH-018",
+    "source_name": "Organ Restoration",
+    "source_description": "Resolve damaged organ toward functional configuration.",
+    "source_status": "Unreviewed proposal",
+    "previous_disposition": "candidate",
+    "disposition": "explicitly_deferred",
+    "target_master_ids": [],
+    "target_names": [],
+    "definition_owner": "L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md#rh-018",
+    "definition_owner_base": "Repository root",
+    "component_master_ids": [],
+    "modifier_source_ids": [],
+    "reason": "The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.",
+    "authority": "Explicit earlier unreviewed or set-aside decision preserved under the current correction",
+    "relationship": "",
+    "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#RH-018"
+  }
+]

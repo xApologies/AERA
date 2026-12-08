@@ -1803,5 +1803,2197 @@
     "implementation_note": "The flowers act collectively; the set supplies neither unlimited restoration nor guaranteed repair of every biological structure.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
     "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+  },
+  "GR-003A": {
+    "source_id": "GR-003A",
+    "source_ids": [
+      "GR-003A"
+    ],
+    "canonical_name": "Genesis Bloom",
+    "master_id": "AERA-S-0372",
+    "basin_count": 2,
+    "basins": [
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "GB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0002"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current two-basin Plane configuration as a simple organized-manifestation precedent; the flower manifold is a new working arrangement within that set.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Bloom realizes the botanical manifestation; Morphic reorganizes an already supported manifestation. This distinction is a working classification, not a previously proved operator theorem.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-007": {
+    "source_id": "GR-007",
+    "source_ids": [
+      "GR-007"
+    ],
+    "canonical_name": "Genesis Arbor",
+    "master_id": "AERA-S-0374",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0012"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Anchor configuration as a maintained-organization precedent. The arbor geometry is specified separately from the basin set.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Arbor realizes and maintains the branching botanical structure; Morphic reorganizes an already supported manifestation. No physical wood, arbitrary living species or independent consciousness is created by this description.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-009": {
+    "source_id": "GR-009",
+    "source_ids": [
+      "GR-009"
+    ],
+    "canonical_name": "Genesis Lattice",
+    "master_id": "AERA-S-0375",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the existing Link configuration for a connected framework; connection topology and any mechanical interaction remain manifold-specific.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-010": {
+    "source_id": "GR-010",
+    "source_ids": [
+      "GR-010"
+    ],
+    "canonical_name": "Genesis Cascade",
+    "master_id": "AERA-S-0376",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0014"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Projectile set as a working outward-propagation precedent. The set does not imply that every part is a rank-5 Projectile or that later stages receive free energy.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-011": {
+    "source_id": "GR-011",
+    "source_ids": [
+      "GR-011"
+    ],
+    "canonical_name": "Genesis Echo",
+    "master_id": "AERA-S-0377",
+    "basin_count": 3,
+    "basins": [
+      "Red",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0008"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0008",
+        "name": "Genesis Shard",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the existing Shard configuration as a precedent for distinct controlled manifestations; the trajectory relation is an additional manifold arrangement.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-012": {
+    "source_id": "GR-012",
+    "source_ids": [
+      "GR-012"
+    ],
+    "canonical_name": "Genesis Fractal",
+    "master_id": "AERA-S-0378",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the existing Link configuration as a working precedent for connected organization at several scales. No universal color-to-recursion rule is asserted.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-021": {
+    "source_id": "GR-021",
+    "source_ids": [
+      "GR-021"
+    ],
+    "canonical_name": "Genesis Threads",
+    "master_id": "AERA-S-0379",
+    "basin_count": 3,
+    "basins": [
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "GBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0002",
+      "AERA-S-0008"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0008",
+        "name": "Genesis Shard",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Choose Green, Blue and Violet for the fine-strand configuration, informed by the current Plane and Shard examples without using a mandatory union formula.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-022": {
+    "source_id": "GR-022",
+    "source_ids": [
+      "GR-022"
+    ],
+    "canonical_name": "Genesis Cocoon",
+    "master_id": "AERA-S-0380",
+    "basin_count": 4,
+    "basins": [
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "YGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0009"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0009",
+        "name": "Genesis Dome",
+        "rank": 3,
+        "basins": [
+          "Yellow",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Dome configuration as the maintained-enclosure precedent. The multilayered cocoon arrangement is specified by its own manifold.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-023": {
+    "source_id": "GR-023",
+    "source_ids": [
+      "GR-023"
+    ],
+    "canonical_name": "Genesis Mirror",
+    "master_id": "AERA-S-0381",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0010",
+      "AERA-S-0345"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      },
+      {
+        "id": "AERA-S-0345",
+        "name": "Reflection Shield",
+        "rank": 5,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Retain the Shield configuration as a working interaction-interface precedent. Equal basin sets do not make direct redirection and absorption-return identical operators.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-026": {
+    "source_id": "GR-026",
+    "source_ids": [
+      "GR-026"
+    ],
+    "canonical_name": "Genesis Fountain",
+    "master_id": "AERA-S-0382",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0014",
+      "AERA-S-0329"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0329",
+        "name": "Genesis Fall",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Projectile/Fall configuration for the supported outgoing and descending manifestations. Supply and trajectory scheduling remain implementation details.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-030": {
+    "source_id": "GR-030",
+    "source_ids": [
+      "GR-030"
+    ],
+    "canonical_name": "Genesis Rain",
+    "master_id": "AERA-S-0383",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0329",
+      "AERA-S-0014"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0329",
+        "name": "Genesis Fall",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the same four-basin working family as Fall while specifying finer geometry and a different manifold. Appearance and rank do not force a new basin count.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-034": {
+    "source_id": "GR-034",
+    "source_ids": [
+      "GR-034"
+    ],
+    "canonical_name": "Genesis Weave",
+    "master_id": "AERA-S-0384",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the Link configuration for connected strand organization. Interweaving does not imply unrestricted compatibility with every other manifold.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-035": {
+    "source_id": "GR-035",
+    "source_ids": [
+      "GR-035"
+    ],
+    "canonical_name": "Genesis Prism",
+    "master_id": "AERA-S-0385",
+    "basin_count": 5,
+    "basins": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "ROYBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0007",
+      "AERA-S-0014"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Select Red, Orange, Yellow, Blue and Violet as a working separation configuration. The visible output colors are not a count of the active input basins; this choice is editorial rather than a proven decomposition theorem.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-036": {
+    "source_id": "GR-036",
+    "source_ids": [
+      "GR-036"
+    ],
+    "canonical_name": "Genesis Nebula",
+    "master_id": "AERA-S-0386",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "OGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0007"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Choose Orange, Green, Blue and Violet as the working reorganizing-volume set, using the current Genesis Field as a precedent.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-048": {
+    "source_id": "GR-048",
+    "source_ids": [
+      "GR-048"
+    ],
+    "canonical_name": "Genesis Fusion",
+    "master_id": "AERA-S-0387",
+    "basin_count": 5,
+    "basins": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "ROGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011",
+      "AERA-S-0012"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Choose the five-basin set as a working configuration informed by connected and anchored-expression precedents. It is not a universal union requirement for all combinations.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-049": {
+    "source_id": "GR-049",
+    "source_ids": [
+      "GR-049"
+    ],
+    "canonical_name": "Genesis Division",
+    "master_id": "AERA-S-0388",
+    "basin_count": 3,
+    "basins": [
+      "Red",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0008"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0008",
+        "name": "Genesis Shard",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the Shard configuration as the working precedent for distinct organized portions, with their common origin described by the manifold.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-055": {
+    "source_id": "GR-055",
+    "source_ids": [
+      "GR-055"
+    ],
+    "canonical_name": "Genesis Labyrinth",
+    "master_id": "AERA-S-0389",
+    "basin_count": 5,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "OYGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0009",
+      "AERA-S-0010"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0009",
+        "name": "Genesis Dome",
+        "rank": 3,
+        "basins": [
+          "Yellow",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "rationale": "Use a five-basin configuration informed by Dome and Shield as maintained-boundary precedents; the set does not impose identical defensive behavior.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-060": {
+    "source_id": "GR-060",
+    "source_ids": [
+      "GR-060"
+    ],
+    "canonical_name": "Genesis Resonant Array",
+    "master_id": "AERA-S-0390",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the Link configuration for a coordinated node network. No automatic amplification, resonance catastrophe or frequency-to-basin formula is supplied.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-063": {
+    "source_id": "GR-063",
+    "source_ids": [
+      "GR-063"
+    ],
+    "canonical_name": "Genesis Animation",
+    "master_id": "AERA-S-0391",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011",
+      "AERA-S-0353"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0353",
+        "name": "Hard Light",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the Link configuration for coordinated moving parts, with Hard Light as a constructive-function comparison rather than a recipe-composition rule.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-066": {
+    "source_id": "GR-066",
+    "source_ids": [
+      "GR-066"
+    ],
+    "canonical_name": "Genesis Differentiation",
+    "master_id": "AERA-S-0392",
+    "basin_count": 5,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "OYGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0010",
+      "AERA-S-0012"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      },
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Select Orange, Yellow, Green, Blue and Violet for the working regional organization, informed by stable maintained-manifold precedents without giving any color a universal property role.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-070": {
+    "source_id": "GR-070",
+    "source_ids": [
+      "FA-037",
+      "FA-039",
+      "FL-023",
+      "FL-039",
+      "GR-070"
+    ],
+    "canonical_name": "Genesis Collective",
+    "master_id": "AERA-S-0393",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011",
+      "AERA-S-0334"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0334",
+        "name": "Genesis Motes",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the Link configuration as a working coordination set; Motes supplies a comparison to a simpler directly controlled collective, not an automatic prerequisite.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-082": {
+    "source_id": "GR-082",
+    "source_ids": [
+      "GR-082"
+    ],
+    "canonical_name": "Genesis Imprisonment",
+    "master_id": "AERA-S-0394",
+    "basin_count": 5,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "OYGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0009",
+      "AERA-S-0010"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0009",
+        "name": "Genesis Dome",
+        "rank": 3,
+        "basins": [
+          "Yellow",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "rationale": "Choose the five-basin maintained-enclosure configuration with Dome and Shield as precedents. The exact passage conditions and breakage behavior remain implementation questions.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-083": {
+    "source_id": "GR-083",
+    "source_ids": [
+      "GR-083"
+    ],
+    "canonical_name": "Genesis Silence",
+    "master_id": "AERA-S-0395",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Violet"
+    ],
+    "basin_code": "OGV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0007"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the Genesis Field configuration for the maintained acoustic volume. Acoustic energy handling and frequency dependence are not derived merely by naming the basins.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR-084": {
+    "source_id": "GR-084",
+    "source_ids": [
+      "GR-084"
+    ],
+    "canonical_name": "Genesis Meteor",
+    "master_id": "AERA-S-0396",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0014",
+      "AERA-S-0329"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0014",
+        "name": "Genesis Projectile",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0329",
+        "name": "Genesis Fall",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Projectile/Fall configuration for an organized descending payload. The basin set does not manufacture a rock, star, planet or other astronomical object.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR7-010": {
+    "source_id": "GR7-010",
+    "source_ids": [
+      "GR7-010"
+    ],
+    "canonical_name": "Briar",
+    "master_id": "AERA-S-0397",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "OGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0012",
+      "AERA-S-0343"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0343",
+        "name": "Entanglement",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use Orange, Green, Blue and Violet as the working connected-growth set, with maintained anchoring and Entanglement as functional comparisons. Briar is not assigned Entanglement's entire mechanism.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "GR7-011": {
+    "source_id": "GR7-011",
+    "source_ids": [
+      "GR7-011"
+    ],
+    "canonical_name": "Fracture",
+    "master_id": "AERA-S-0398",
+    "basin_count": 2,
+    "basins": [
+      "Red",
+      "Violet"
+    ],
+    "basin_code": "RV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0202"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0202",
+        "name": "Directed Decoherence",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Directed Decoherence two-basin configuration as an outcome precedent only. Equal basin sets do not establish identical operators or authorize Chirality.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0399": {
+    "source_id": "R09-OP-0399",
+    "source_ids": [
+      "FA-001",
+      "FA-002",
+      "FA-003",
+      "FA-005",
+      "FA-006",
+      "FA-007",
+      "FA-040",
+      "FA-045",
+      "FL-001",
+      "FL-002",
+      "FL-003",
+      "FL-004",
+      "FL-005",
+      "FL-006",
+      "FL-007",
+      "FL-008",
+      "FL-011",
+      "FL-018",
+      "FL-028",
+      "FL-029",
+      "FL-034",
+      "FL-042",
+      "FL-043",
+      "FL-045",
+      "FL-046",
+      "FL-047"
+    ],
+    "canonical_name": "Genesis Collection",
+    "master_id": "AERA-S-0399",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Violet"
+    ],
+    "basin_code": "OGV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0007"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0007",
+        "name": "Genesis Field",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Green",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Genesis Field configuration as an allocation precedent for local field interaction. The selected collecting operation is a new working Resolution configuration within that set; individual colors are not assigned invented collection subfunctions.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0400": {
+    "source_id": "R09-OP-0400",
+    "source_ids": [
+      "FA-001",
+      "FA-020",
+      "FA-049",
+      "FL-001",
+      "FL-003",
+      "FL-004",
+      "FL-005",
+      "FL-006",
+      "FL-007",
+      "FL-008",
+      "FL-010",
+      "FL-016",
+      "FL-017",
+      "FL-021",
+      "FL-026",
+      "FL-048",
+      "FL-049",
+      "FL-050"
+    ],
+    "canonical_name": "Genesis Luminescence",
+    "master_id": "AERA-S-0400",
+    "basin_count": 2,
+    "basins": [
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "GB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0002"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0002",
+        "name": "Genesis Plane",
+        "rank": 1,
+        "basins": [
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Genesis Plane pair as the precedent for a simple organized manifestation. The choice supplies a working configuration for light expression without deriving a fictional per-color optical role.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0401": {
+    "source_id": "R09-OP-0401",
+    "source_ids": [
+      "FL-002"
+    ],
+    "canonical_name": "Genesis Cultivation",
+    "master_id": "AERA-S-0401",
+    "basin_count": 5,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0363"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0363",
+        "name": "Regrowth",
+        "rank": 5,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Regrowth configuration as a precedent for extensive organized living realization. It is a selected design allocation for this specific cultivation behavior, not proof that the same operation or all biological manufacturing is available.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0402": {
+    "source_id": "R09-OP-0402",
+    "source_ids": [
+      "FA-007",
+      "FL-010",
+      "FL-011",
+      "FL-018"
+    ],
+    "canonical_name": "Genesis Reserve",
+    "master_id": "AERA-S-0402",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0012"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the existing Genesis Anchor configuration as a precedent for maintaining a local organization across an interval. It does not equate reserve storage to spatial anchoring or assign a numerical capacity.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0403": {
+    "source_id": "R09-OP-0403",
+    "source_ids": [
+      "FA-008",
+      "FA-009",
+      "FL-012",
+      "FL-013",
+      "FL-015",
+      "FL-027",
+      "FL-050"
+    ],
+    "canonical_name": "Genesis Routing",
+    "master_id": "AERA-S-0403",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Genesis Link configuration as a precedent for relationships between connected expressive regions. The routing function is a selected organization within the same set, without a new color-to-function law.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0404": {
+    "source_id": "R09-OP-0404",
+    "source_ids": [
+      "FA-010",
+      "FL-016",
+      "FL-017"
+    ],
+    "canonical_name": "Genesis Buffering",
+    "master_id": "AERA-S-0404",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0010"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "rationale": "Use the locked Genesis Shield allocation as an existing precedent involving managed interaction with incoming energy. The new configuration regulates local supply rather than inheriting the Shield's entire protective function.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0405": {
+    "source_id": "R09-OP-0405",
+    "source_ids": [
+      "FA-014",
+      "FA-015",
+      "FA-017",
+      "FA-018",
+      "FA-020",
+      "FL-019",
+      "FL-020",
+      "FL-030"
+    ],
+    "canonical_name": "Genesis Detection",
+    "master_id": "AERA-S-0405",
+    "basin_count": 3,
+    "basins": [
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "YBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0197"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0197",
+        "name": "Directed Coherence",
+        "rank": 2,
+        "basins": [
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the existing Directed Coherence configuration as a practical allocation precedent for a localized supported biological function. This is not a claim that sensing is Coherence or that those basins each encode a sense.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0406": {
+    "source_id": "R09-OP-0406",
+    "source_ids": [
+      "FA-035",
+      "FA-036",
+      "FA-049",
+      "FL-022",
+      "FL-025"
+    ],
+    "canonical_name": "Genesis Signal",
+    "master_id": "AERA-S-0406",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Genesis Link configuration as the relation/transmission precedent. The signal remains limited to the selected perceivable mode and actual connections, rather than assuming unrestricted telepathy.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0407": {
+    "source_id": "R09-OP-0407",
+    "source_ids": [
+      "FL-002",
+      "FL-014"
+    ],
+    "canonical_name": "Genesis Transfer",
+    "master_id": "AERA-S-0407",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Genesis Link configuration as a precedent for organized relationships between distinct participants. The chosen biological transfer behavior does not inherit every projected Link use or prove a common physiological mechanism.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0408": {
+    "source_id": "R09-OP-0408",
+    "source_ids": [
+      "FA-032",
+      "FA-038",
+      "FA-042",
+      "FA-045",
+      "FA-046",
+      "FL-005",
+      "FL-043",
+      "FL-046",
+      "FL-050"
+    ],
+    "canonical_name": "Genesis Coupling",
+    "master_id": "AERA-S-0408",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Genesis Link configuration as an allocation precedent for connected expressive relationships. The new coupled configuration is defined by its shared dependency, not by an invented per-basin biological role.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0409": {
+    "source_id": "R09-OP-0409",
+    "source_ids": [
+      "FA-035",
+      "FA-043",
+      "FA-046",
+      "FL-021",
+      "FL-048"
+    ],
+    "canonical_name": "Genesis Imprint",
+    "master_id": "AERA-S-0409",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0012"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the existing Genesis Anchor configuration as a precedent for maintained organization. The retained pattern is a distinct working function and does not inherit unselected spatial anchoring powers.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0410": {
+    "source_id": "R09-OP-0410",
+    "source_ids": [
+      "FL-047"
+    ],
+    "canonical_name": "Genesis Energy Parcel",
+    "master_id": "AERA-S-0410",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0012"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the existing Genesis Anchor configuration as the maintained-organization precedent. The higher rank concerns the selected detached-carrier function and does not force a larger basin count.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0411": {
+    "source_id": "R09-OP-0411",
+    "source_ids": [
+      "FA-051",
+      "FL-044"
+    ],
+    "canonical_name": "Genesis Siphon",
+    "master_id": "AERA-S-0411",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0346"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0346",
+        "name": "Genesis Drain",
+        "rank": 3,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Genesis Drain configuration as a comparable extraction allocation. The siphon is separately defined because its approved target relationship is an attached expressive host, rather than Drain's passing active manifolds.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0412": {
+    "source_id": "R09-OP-0412",
+    "source_ids": [
+      "FL-024"
+    ],
+    "canonical_name": "Compatible Guidance",
+    "master_id": "AERA-S-0412",
+    "basin_count": 3,
+    "basins": [
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "YBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working configuration; not an individually author-locked or uniquely derived recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0197"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0197",
+        "name": "Directed Coherence",
+        "rank": 2,
+        "basins": [
+          "Yellow",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Use the current Directed Coherence configuration as a localized biological-interaction precedent. This is an explicit working allocation for the selected function, not proof that pollen guidance and restorative Coherence share an operator.",
+    "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0413": {
+    "source_id": "R09-OP-0413",
+    "source_ids": [
+      "FA-011"
+    ],
+    "canonical_name": "Genesis Intake Regulation",
+    "master_id": "AERA-S-0413",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0012",
+      "AERA-S-0200"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0200",
+        "name": "Coherence Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "The approved feedback function coordinates a collector with an internal condition. Rank 3 describes sustained biological regulation; the OGB configuration is a working choice informed by maintained Genesis and restorative anchoring, not a color-function derivation.",
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0414": {
+    "source_id": "R09-OP-0414",
+    "source_ids": [
+      "FA-016"
+    ],
+    "canonical_name": "Genesis Pulse Sensing",
+    "master_id": "AERA-S-0414",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RYBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0003",
+      "AERA-S-0006"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0003",
+        "name": "Genesis Orb",
+        "rank": 2,
+        "basins": [
+          "Red",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      },
+      {
+        "id": "AERA-S-0006",
+        "name": "Genesis Arc",
+        "rank": 3,
+        "basins": [
+          "Red",
+          "Yellow",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Emission, return and comparison form a coordinated relationship. Rank 3 and RYBV are working assignments informed by discrete Genesis nodes and directed connected interaction; the configuration does not assert that any color universally supplies sensing.",
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0415": {
+    "source_id": "R09-OP-0415",
+    "source_ids": [
+      "FA-019"
+    ],
+    "canonical_name": "Genesis Reference Recognition",
+    "master_id": "AERA-S-0415",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0012"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "A current pattern and retained reference form the paired relationship. Rank 2 covers that restricted comparison. OGB is a chosen configuration for maintained reference interaction, using Genesis Anchor as an allocation precedent.",
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0416": {
+    "source_id": "R09-OP-0416",
+    "source_ids": [
+      "FA-031"
+    ],
+    "canonical_name": "Genesis Signature Decoy",
+    "master_id": "AERA-S-0416",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0012"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "The source feature is preserved in an external material configuration. This differs from visible Afterimage, because the target of deception is a compatible Genesis sense. Rank 2 and OGB are working assignments for a bounded retained signature rather than a complete duplicate.",
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0417": {
+    "source_id": "R09-OP-0417",
+    "source_ids": [
+      "FA-012",
+      "FA-024",
+      "FL-031",
+      "FL-032"
+    ],
+    "canonical_name": "Genesis Reinforcement",
+    "master_id": "AERA-S-0417",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0010"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "rationale": "The source cases reinforce existing scales, working tissue, a plant canopy or local material supported through roots. Rank 3 describes organized mechanical support, and the locked Shield allocation OYGB is used as a structural-interaction precedent. This is a distinct function, not a claim that Shield always strengthens its protected material.",
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0418": {
+    "source_id": "R09-OP-0418",
+    "source_ids": [
+      "FA-027"
+    ],
+    "canonical_name": "Reactive Genesis Reinforcement",
+    "master_id": "AERA-S-0418",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0010"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "rationale": "Rank 4 records the approved adaptive localization beyond sustained Reinforcement. The same OYGB set is retained as a working configuration; the increased rank does not require another basin.",
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0419": {
+    "source_id": "R09-OP-0419",
+    "source_ids": [
+      "FA-026"
+    ],
+    "canonical_name": "Genesis Impact Distribution",
+    "master_id": "AERA-S-0419",
+    "basin_count": 4,
+    "basins": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "RGBV",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0011"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0011",
+        "name": "Genesis Link",
+        "rank": 4,
+        "basins": [
+          "Red",
+          "Green",
+          "Blue",
+          "Violet"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Rank 3 reflects coordinated support among multiple contacts. RGBV uses the current Link configuration as a working relational allocation. The identity concerns distribution, not simply a stronger surface.",
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0420": {
+    "source_id": "R09-OP-0420",
+    "source_ids": [
+      "FA-023"
+    ],
+    "canonical_name": "Genesis Support Regulation",
+    "master_id": "AERA-S-0420",
+    "basin_count": 4,
+    "basins": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OYGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0010"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0010",
+        "name": "Genesis Shield",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue"
+        ],
+        "status": "Locked"
+      }
+    ],
+    "rationale": "The source establishes a regulated biological support function but does not select gravity, fluid pressure or another internal route. Rank 3 and OYGB are working configuration choices for sustained support, informed by the existing Shield structural-interaction allocation.",
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+  },
+  "R09-OP-0421": {
+    "source_id": "R09-OP-0421",
+    "source_ids": [
+      "FA-022"
+    ],
+    "canonical_name": "Genesis Contact Hold",
+    "master_id": "AERA-S-0421",
+    "basin_count": 3,
+    "basins": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "basin_code": "OGB",
+    "basin_assignment_status": "Proposed basins",
+    "assignment_authority": "r09 working technical configuration; not a uniquely derived or separately author-locked recipe",
+    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basis_catalogue_ids": [
+      "AERA-S-0012"
+    ],
+    "basis_catalogue_records": [
+      {
+        "id": "AERA-S-0012",
+        "name": "Genesis Anchor",
+        "rank": 4,
+        "basins": [
+          "Orange",
+          "Green",
+          "Blue"
+        ],
+        "status": "Proposed basins"
+      }
+    ],
+    "rationale": "Rank 2 covers a controlled local mechanical relationship. OGB is chosen from the Genesis Anchor allocation as a configuration precedent, while the physical-purchase function is explicitly defined here rather than assumed from the existing row's name.",
+    "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
+    "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
   }
 }

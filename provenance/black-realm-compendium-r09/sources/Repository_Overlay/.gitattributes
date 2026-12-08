@@ -1,0 +1,30 @@
+* text=auto
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.png binary
+*.jpeg binary
+*.jpg binary
+*.zip binary
+
+# Preserve the author-supplied catalogue bytes, including CRLF line endings.
+L1/SHAPINGS/SHAPINGS_MASTER.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+provenance/upstream-reconciliation-001/package/validate.py text eol=lf
+
+# Preserve all December 5 source bytes; the active master remains byte-identical.
+provenance/catalogue-replacement-2026-12-05/sources/** -text -whitespace
+L1/SHAPINGS/SHAPINGS_MASTER.csv -text -whitespace
+
+# Preserve complete Black Realm r07 source bytes, including historical archives.
+provenance/black-realm-compendium-r07/sources/** -text -whitespace
+
+# Preserve exact accumulated r08 package source bytes.
+provenance/black-realm-compendium-r08/sources/** -text -whitespace
+
+# Retain exact author-supplied Resolution structured views.
+L1/SHAPINGS/RESOLUTION/data/** -text -whitespace
+
+# Preserve exact r09 completion-source records.
+provenance/black-realm-compendium-r09/sources/** -text -whitespace
