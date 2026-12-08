@@ -19,7 +19,7 @@ The governing [Resolution owner](../../RESOLUTION.md) distinguishes admissible p
 
 ## Counting and authority
 
-The 96 r06 IDs are all represented among 134 r07 records; r07 adds 38 source identities and changes 15 carried records. These totals count workshop records, not approved Shapings. The status/disposition map includes 7 inactive historical records and 5 aliases/existing-operation dispositions; neither adds a new catalogue entry. The master remains **218 Individual + 106 Summon + 4 Prime = 328**. The ten DG queue rows and eight elemental review families are references/review groupings, not new canonical counts. The original 60 MI and MI-061–130 names belong to the separate Magical Identity owner; four flight aliases keep their established master targets.
+The 96 r06 IDs are all represented among 134 r07 records; r07 adds 38 source identities and changes 15 carried records. These totals count workshop records, not approved Shapings. The status/disposition map includes 8 inactive historical records and 5 aliases/existing-operation dispositions; neither adds a new catalogue entry. The master remains **218 Individual + 106 Summon + 4 Prime = 328**. The ten DG queue rows and eight elemental review families are references/review groupings, not new canonical counts. The original 60 MI and MI-061–130 names belong to the separate Magical Identity owner; four flight aliases keep their established master targets.
 
 Every source description and status is retained in the structured register and disposition map. The selected/candidate reading lists omit rejected or retired entries, which remain historical source evidence with explicit disposition pointers. r06 wording that differs from r07 is preserved as history. Latest explicit author decisions control only their stated scope: notably Motes versus Butterflies, Saturation, Entanglement, Blue classification and Garden aliases. A selected concept can still be unreproducible, portal-only or mechanically unresolved. A source status saying candidate remains visible even when its concept was retained for study.
 
@@ -37,3 +37,7 @@ For each attempted implementation identify: Genesis Field interaction, Resolutio
 - [r06 author decisions](../../../provenance/black-realm-compendium-r07/sources/Baseline_r06/AUTHOR_DECISIONS_r06.md), [full r06 record](../../../provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md), [candidate names](../../../provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md).
 
 MK163 and MK-ULTRA are read-only sources; this register selects no story dates, character acquisitions, clinical claims or changes to their repositories.
+
+## Later terminology supersession — 2026-12-08
+
+The author has retired GR-085's “Genesis Fireball” label from current research use. Its exact source fields and r06 predecessor remain historical evidence; no new formal name, catalogue alias, architecture or independent ability is created. Fireball / Fire Ball may informally describe either distinct Fire Orb or Fire Projectile. Current active reading coverage is 121 entries, including 73 candidate entries; all 134 source records remain accounted for. See [current terminology](../TERMINOLOGY.md) and [inactive dispositions](ALIASES_AND_DISPOSITIONS.md).

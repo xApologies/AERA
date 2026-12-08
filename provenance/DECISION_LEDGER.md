@@ -94,3 +94,7 @@ Source: author-supplied `AERA_Black_Realm_Compendium_r07.zip`, current root hand
 - BR07-09: readout noncreation and the distinction between Resolution and Bandwidth do not prove healing. All application gates and source neon-landmark reconciliation remain OPEN. Preserve original mathematics and narrative evidence; do not alter MK163 or MK-ULTRA.
 
 All earlier source decisions remain intact outside these explicit scopes. [Complete integration report](black-realm-compendium-r07/INTEGRATION_REPORT.md).
+
+## Fireball terminology correction — 2026-12-08
+
+Direct author lock: Fireball and Fire Ball are informal nicknames for either Fire Orb (AERA-S-0034) or Fire Projectile (AERA-S-0035), not formal Shaping names, architectures, catalogue aliases or independent abilities. Remove the exclusive Orb association. The 328-row master, both distinct IDs, all ranks/basins and mathematical specifications remain unchanged. GR-085's former name and description are historical evidence only, excluded from current candidate readings. All other r07 records and earlier source files remain unchanged. [Exact directive and validation](fireball-terminology-2026-12-08/INTEGRATION_REPORT.md).

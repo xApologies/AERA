@@ -1,0 +1,148 @@
+{
+  "status": "PASS",
+  "checks": 3145,
+  "failures": [],
+  "mode": "active catalogue",
+  "source_sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+  "catalogue_sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+  "rows": 328,
+  "kinds": {
+    "Individual": 218,
+    "Summon": 106,
+    "Prime": 4
+  },
+  "statuses": {
+    "Proposed basins": 292,
+    "Locked": 4,
+    "Provisional inclusion": 1,
+    "Proposed curated variant": 27,
+    "Locked rank and basins": 4
+  },
+  "disciplines": {
+    "Genesis Expression": 15,
+    "Elemental Transduction": 170,
+    "Dimensional Geometry": 11,
+    "Coherence": 5,
+    "Decoherence": 5,
+    "Chirality": 11,
+    "Resonance": 1,
+    "Summoning": 110
+  },
+  "architectures": {
+    "Burst": 1,
+    "Plane": 1,
+    "Orb": 2,
+    "Ring": 2,
+    "Wave": 2,
+    "Arc": 3,
+    "Field": 3,
+    "Shard": 3,
+    "Dome": 3,
+    "Shield": 4,
+    "Link": 4,
+    "Anchor": 4,
+    "Beam": 5,
+    "Projectile": 5
+  },
+  "elemental_repertoires": {
+    "Air": [
+      "Beam",
+      "Field",
+      "Orb",
+      "Projectile",
+      "Ring",
+      "Wave"
+    ],
+    "Water": [
+      "Beam",
+      "Burst",
+      "Field",
+      "Orb",
+      "Projectile",
+      "Ring",
+      "Wave"
+    ],
+    "Fire": [
+      "Beam",
+      "Field",
+      "Orb",
+      "Projectile",
+      "Ring",
+      "Shard",
+      "Wave"
+    ],
+    "Earth": [],
+    "Magma": [
+      "Orb",
+      "Projectile"
+    ],
+    "Mercury": [
+      "Orb",
+      "Projectile",
+      "Wave"
+    ],
+    "Tree": [],
+    "Mud": [
+      "Field",
+      "Orb",
+      "Projectile",
+      "Ring",
+      "Wave"
+    ],
+    "Ice": [
+      "Field",
+      "Orb",
+      "Projectile",
+      "Ring",
+      "Shard"
+    ],
+    "Crystal": [
+      "Orb",
+      "Projectile",
+      "Shard"
+    ],
+    "Sand": [
+      "Beam",
+      "Burst",
+      "Field",
+      "Orb",
+      "Projectile",
+      "Ring",
+      "Wave"
+    ],
+    "Obsidian": [
+      "Orb",
+      "Projectile",
+      "Shard"
+    ],
+    "Steam": [
+      "Arc",
+      "Beam",
+      "Burst",
+      "Field",
+      "Orb",
+      "Projectile",
+      "Ring",
+      "Wave"
+    ],
+    "Lightning": [
+      "Arc",
+      "Beam",
+      "Burst",
+      "Field",
+      "Orb",
+      "Projectile",
+      "Ring",
+      "Shard",
+      "Wave"
+    ]
+  },
+  "ordinary_rank_2_variants": 65,
+  "proposed_individual_metals": 87,
+  "archive": null,
+  "limits": [
+    "Proposed basins are working defaults, not author-locked history.",
+    "CSV validation does not settle material compatibility, prices, supply/sustain or OPEN legal questions.",
+    "Historical crosswalk and active-document semantic reconciliation require their separate audit."
+  ]
+}

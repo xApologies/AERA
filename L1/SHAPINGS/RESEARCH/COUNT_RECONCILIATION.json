@@ -6,13 +6,13 @@
   "r06_records_changed_by_r07": 15,
   "disposition_counts": {
     "SELECTED_CONCEPT_OR_BEHAVIOR_MECHANISM_OPEN": 34,
-    "WORKSHOP_CANDIDATE_OR_PROPOSAL": 76,
+    "WORKSHOP_CANDIDATE_OR_PROPOSAL": 75,
     "ALIAS_OR_EXISTING_OPERATION": 5,
-    "INACTIVE_HISTORY": 7,
+    "INACTIVE_HISTORY": 8,
     "REVIEWED_CONCEPT_MECHANISM_OPEN": 12
   },
   "selected_reading_records": 39,
-  "candidate_reading_records": 74,
+  "candidate_reading_records": 73,
   "modifier_records": 4,
   "interference_records": 5,
   "dg_routed_MI_views": 10,
@@ -30,5 +30,7 @@
     "status"
   ],
   "source_id_policy": "Package-local research IDs; no AERA-S identity assigned",
-  "mathematical_closure_claimed": false
+  "mathematical_closure_claimed": false,
+  "active_reading_records": 121,
+  "later_supersession": "2026-12-08: GR-085 inactive historical terminology; no independent Fireball name or formal alias"
 }

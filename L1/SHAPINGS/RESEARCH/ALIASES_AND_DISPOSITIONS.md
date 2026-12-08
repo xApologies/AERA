@@ -17,7 +17,7 @@ The [complete 134-ID disposition map](ALIASES_AND_DISPOSITIONS.csv) preserves so
 | GR-016 Chains / Chain | Existing Arc; Genesis Arc AERA-S-0006 is the catalogue reference | Shape alone adds no new operation |
 | Severance | Thin projected Plane; Genesis Plane AERA-S-0002 is the catalogue reference | Propagation modifier proposed; no independent Severance row |
 | Hardened Air | Air Manipulation AERA-S-0016 | Not a new manufactured-air item |
-| Elemental Fireball | Fire Orb AERA-S-0034 or Fire Projectile AERA-S-0035 according to function | Keep multicolored GR-085 Genesis Fireball example distinct |
+| Fireball / Fire Ball | Informal nickname for either Fire Orb AERA-S-0034 or Fire Projectile AERA-S-0035 | No formal catalogue alias or independent ability; GR-085 is historical-only |
 | Absorption | Existing Genesis Shield AERA-S-0010 | Not automatic equivalence to INT-02 Reflection or INT-03 Drain |
 | Convergence / GR-014 | Existing composite Card systems; reconcile scoped implementation | No independent new standard row or imported character loadout |
 | Transmutation | Alchemy | No duplicate Resolution Shaping |
@@ -31,6 +31,8 @@ The [complete 134-ID disposition map](ALIASES_AND_DISPOSITIONS.csv) preserves so
 The r06 Genesis prefixes on Illusion, Mirage, Clone, Afterimage, Veiling, Invisibility, Disguise, Saturation and Entanglement remain historical aliases to the same unchanged GR IDs. Names are provisional where the author says so. Removing a compulsory prefix does not rename standard master IDs or merge unrelated effects.
 
 ## Rejected or retired records
+
+- **GR-085 — historical “Genesis Fireball” source label:** INACTIVE_HISTORY under the author-locked 2026-12-08 correction. Original description: “Multicolored flame-like Genesis formation; distinguish elemental Fire Orb.” Original source status: “Author example.” This preserves evidence, not an independent current ability or formal alias. Its description is not mapped to either canonical Shaping or renamed to create a replacement. [Current terminology](../TERMINOLOGY.md).
 
 - **GR-019 — Genesis Stairway:** Rejected. Removed by author.
 - **GR-041 — Genesis Crystallization:** Rejected. Removed; crystal growth environmental only.

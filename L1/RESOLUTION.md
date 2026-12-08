@@ -18,7 +18,7 @@ The [research register](SHAPINGS/RESEARCH/README.md) records selected behavior, 
 - Pursuit and source-powered Reconstitution are selected **cross-disciplinary modifiers**. Proposed Rupture and Propagation modifiers remain proposals. Reconstitution can apply to compatible architectures without an unlimited repair or energy source.
 - Interference through Dispel, Reflection, Drain, Suppression and directed Rupture has selected research direction but unresolved mechanisms. Directed interference Rupture is distinct from the proposed release modifier. No thought control or spiritual access is implied.
 
-Existing Fire Orb/Fireball, Shield, Arc, Plane, Flight, Alchemy and composite-system identities are reconciled through the research dispositions rather than silently duplicated. Elemental Air/Fire shielding was requested for review; the additional fluid-element suggestions remain assistant proposals. Neither a full Shield/Plane/Dome permutation nor equal protection against every threat is selected.
+Existing Fire Orb and Fire Projectile, Shield, Arc, Plane, Flight, Alchemy and composite-system identities are reconciled through the research dispositions rather than silently duplicated. Elemental Air/Fire shielding was requested for review; the additional fluid-element suggestions remain assistant proposals. Neither a full Shield/Plane/Dome permutation nor equal protection against every threat is selected.
 
 ## Healing and optical boundaries
 

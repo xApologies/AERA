@@ -1,0 +1,64 @@
+{
+  "source_id": "GR-085",
+  "before": {
+    "id": "GR-085",
+    "name": "Genesis Fireball",
+    "description": "Multicolored flame-like Genesis formation; distinguish elemental Fire Orb.",
+    "status": "Author example",
+    "disposition": "WORKSHOP_CANDIDATE_OR_PROPOSAL",
+    "discipline_route": "Cross-disciplinary research; classification not implied by GR prefix",
+    "standard_catalogue_id": null,
+    "rank": null,
+    "basins": null,
+    "manufacturing_authorization": false,
+    "source": "Data/Working_Register_r07.json#GR-085",
+    "source_markdown": "Working_Register_r07.md",
+    "r06_record": {
+      "id": "GR-085",
+      "name": "Genesis Fireball",
+      "description": "Multicolored flame-like Genesis formation; distinguish elemental Fire Orb.",
+      "status": "Author example"
+    },
+    "r06_source": "Baseline_r06/Data/Resolution_and_Modifiers_r06.json#GR-085",
+    "alias_target": null,
+    "reconciliation": "This multicolored Genesis-expression example is distinct from elemental Fireball, whose technical catalogue identity is Fire Orb/Projectile according to function. Do not equate the two solely by name.",
+    "mathematical_gates": [
+      "Genesis Field interaction",
+      "Resolution admissibility",
+      "Bandwidth organization",
+      "Persistence",
+      "applicable Chirality",
+      "energy source and accounting",
+      "manifold specification",
+      "failure conditions"
+    ],
+    "source_markdown_heading": "## GR-085 — Genesis Fireball"
+  },
+  "after": {
+    "id": "GR-085",
+    "name": "Genesis Fireball",
+    "description": "Multicolored flame-like Genesis formation; distinguish elemental Fire Orb.",
+    "status": "Author example",
+    "disposition": "INACTIVE_HISTORY",
+    "discipline_route": "Historical source terminology only; no independent ability or formal catalogue alias",
+    "standard_catalogue_id": null,
+    "rank": null,
+    "basins": null,
+    "manufacturing_authorization": false,
+    "source": "Data/Working_Register_r07.json#GR-085",
+    "source_markdown": "Working_Register_r07.md",
+    "r06_record": {
+      "id": "GR-085",
+      "name": "Genesis Fireball",
+      "description": "Multicolored flame-like Genesis formation; distinguish elemental Fire Orb.",
+      "status": "Author example"
+    },
+    "r06_source": "Baseline_r06/Data/Resolution_and_Modifiers_r06.json#GR-085",
+    "alias_target": null,
+    "reconciliation": "Superseded by the author-locked 2026-12-08 terminology correction. The name, description, Author example status and r06 record are retained literally as historical evidence only. Fireball / Fire Ball is an informal nickname for either Fire Orb or Fire Projectile, not a formal name, architecture, catalogue alias or independent ability. The old multicolored source description is not mapped to either Shaping, renamed or promoted.",
+    "mathematical_gates": [],
+    "source_markdown_heading": "## GR-085 — Genesis Fireball"
+  },
+  "retired_candidate_reading_verbatim": "<a id=\"gr-085\"></a>\n## GR-085 — Genesis Fireball\n\nMulticolored flame-like Genesis formation; distinguish elemental Fire Orb.\n\n**Source status:** Author example.\n\n**Disposition:** WORKSHOP_CANDIDATE_OR_PROPOSAL. **Route:** Cross-disciplinary research; classification not implied by GR prefix.\n\nThis multicolored Genesis-expression example is distinct from elemental Fireball, whose technical catalogue identity is Fire Orb/Projectile according to function. Do not equate the two solely by name.\n\nNo new rank, basin set, manufacturing permission, automatic mastery or mathematical closure is established.\n\n",
+  "authority": "AUTHOR_DIRECTIVE.md"
+}

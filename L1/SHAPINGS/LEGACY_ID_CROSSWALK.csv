@@ -182,7 +182,7 @@ GE-0053,Sweeping Combustion Jet,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migr
 GE-0054,Piercing Combustion Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
 GE-0055,Staged Combustion Lance,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
 GE-0056,Controlled Combustion Orb,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
-GE-0057,Detonating Combustion Orb,AERA-S-0034,Fire Orb,AUTHOR_SUPERSESSION,Fireball identity; ROY replaced by ROB
+GE-0057,Detonating Combustion Orb,AERA-S-0034,Fire Orb,AUTHOR_SUPERSESSION,Detonating Combustion Orb identity; ROY replaced by ROB
 GE-0058,Overcharged Combustion Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
 GE-0059,Released Combustion Projectile,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit
 GE-0060,Contracting Combustion Ring,,,RETIRED_NO_VERIFIED_EQUIVALENT,No guessed migration; historical record remains at pinned commit

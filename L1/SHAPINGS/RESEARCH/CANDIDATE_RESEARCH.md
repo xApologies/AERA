@@ -840,19 +840,6 @@ An author example of descending Genesis energy, not a celestial body, selected i
 
 No new rank, basin set, manufacturing permission, automatic mastery or mathematical closure is established.
 
-<a id="gr-085"></a>
-## GR-085 — Genesis Fireball
-
-Multicolored flame-like Genesis formation; distinguish elemental Fire Orb.
-
-**Source status:** Author example.
-
-**Disposition:** WORKSHOP_CANDIDATE_OR_PROPOSAL. **Route:** Cross-disciplinary research; classification not implied by GR prefix.
-
-This multicolored Genesis-expression example is distinct from elemental Fireball, whose technical catalogue identity is Fire Orb/Projectile according to function. Do not equate the two solely by name.
-
-No new rank, basin set, manufacturing permission, automatic mastery or mathematical closure is established.
-
 <a id="gr7-010"></a>
 ## GR7-010 — Briar
 

@@ -13,8 +13,12 @@ This is a current **working-default** catalogue, not blanket historical author l
 - [Current interfaces](../INTERFACES/00_READ_FIRST.md) and [native specializations](../../L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md)
 - [Source integrity, reverse semantic audit and validation](../../provenance/catalogue-replacement-2026-12-05/INTEGRATION_REPORT.md)
 
-Standard protected configurations are Fire Orb (Fireball alias) **ROB**, Genesis Shield **OYGB**, CSR Flight **OYBV**, and Genesis Beam **YG**. Current IDs are AERA-S-0034, AERA-S-0010, AERA-S-0188 and AERA-S-0013 respectively. New IDs are local replacement identities, not a claim that an external catalogue has adopted them. Historic names and economics remain evidence in their original scope.
+Standard protected configurations are Fire Orb **ROB**, Genesis Shield **OYGB**, CSR Flight **OYBV**, and Genesis Beam **YG**. Current IDs are AERA-S-0034, AERA-S-0010, AERA-S-0188 and AERA-S-0013 respectively. New IDs are local replacement identities, not a claim that an external catalogue has adopted them. Historic names and economics remain evidence in their original scope.
 
 ## Cumulative r07 research
 
 The [Resolution and cross-disciplinary research register](RESEARCH/README.md) now preserves all 134 r07 workshop records, all 96 carried r06 identities, selected concepts, unreviewed candidates, aliases and inactive history separately. It adds no standard master rows. Fall/River are routed to Blue, Orbit/Constellation require composite review, and modifiers, manifold interference, elemental shielding and the MI-071–080 dimensional queue retain their own status. No new rank, basin assignment, manufacture permission or mathematical closure is asserted. The December 5 statement that Resolution was untouched describes that earlier replacement; the later selected research is now governed by [Resolution](../RESOLUTION.md).
+
+## Author-locked terminology correction — 2026-12-08
+
+[Fireball / Fire Ball terminology](TERMINOLOGY.md): these are informal nicknames for either Fire Orb (AERA-S-0034) or Fire Projectile (AERA-S-0035), never formal catalogue names, aliases, architectures or independent abilities. Fire Orb and Fire Projectile remain distinct with every existing master field unchanged. Historical GR-085 is inactive evidence, not a separate current ability.

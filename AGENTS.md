@@ -15,3 +15,7 @@ When consolidating, preserve exact terms and accepted distinctions, record origi
 Read [Resolution](L1/RESOLUTION.md), the [research register](L1/SHAPINGS/RESEARCH/README.md) and [r07 audit](provenance/black-realm-compendium-r07/INTEGRATION_REPORT.md). Preserve the 328 standard catalogue rows and existing IDs/ranks/basins. The 134 package-local working records are not 134 approved new Shapings; selected concepts, author-reviewed healing, proposals, aliases and retirements remain separate. Preserve all 97 biological records, the original 60 magical identities, the 70-name candidate queue and four flight aliases without duplicating the master.
 
 Green is Resolution; Fall/River are Blue Expression, Orbit/Constellation classification remains OPEN. Functional Butterflies supersede only their prior generic rejection; Motes remain caster-controlled. Keep all mathematical gates, neon landmark reconciliation, aen/three-stage Halo boundaries and no-manufactured-crystal/no-mind-magic restrictions explicit. MK163 and MK-ULTRA are read-only provenance and are not updated by this package.
+
+## Author-locked terminology — 2026-12-08
+
+Fireball / Fire Ball is only an informal nickname for either Fire Orb (AERA-S-0034) or Fire Projectile (AERA-S-0035). Never restore it as a formal Shaping name, architecture, catalogue alias or independent ability. Keep those two canonical records distinct and preserve their metadata. GR-085 is inactive historical evidence. [Terminology owner](L1/SHAPINGS/TERMINOLOGY.md).
