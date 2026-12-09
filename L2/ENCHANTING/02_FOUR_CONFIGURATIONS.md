@@ -23,3 +23,7 @@ An author may model local material Genesis-structure stress, cooldown, maintenan
 ## Control is distinct from supply — 2026-12-09
 
 [Conscious item interaction](05_GENESIS_COUPLING.md#supply-control-and-the-existing-four-configurations) adds the selected compatible-equipment use case and keeps passive identities free of a universal activation requirement. Separate control input to a reservoir-powered or field-powered item is a working engineering proposal. This does not replace any configuration above, add a fifth configuration, or settle a conduit’s energy delivery and reservoir requirements.
+
+## Selected qualitative equipment model — Live 003
+
+The [equipment framework](../EQUIPMENT/EQUIPMENT_FRAMEWORK.md#bandwidth-and-saturation) now supplies an approved qualitative extension of the optional material-fatigue paragraph above. Repeated transduction can accumulate temporary object-structure disturbance; dissipation permits recovery, and inherited identities remain. Stable expression can be limited while energy is still available. The threshold ordering is ordinal: massive weapon > stave > other standard weapon > wand. Shield placement, passive-function saturation, dissipation and failure laws remain OPEN. No quantitative model or fifth enchantment configuration is added, and supply/control remain distinct.

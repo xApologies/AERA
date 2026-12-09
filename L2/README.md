@@ -77,3 +77,11 @@ The [single Shaping master](../L1/SHAPINGS/SHAPINGS_MASTER.csv) now has 423 name
 - [Exact author review](../provenance/magical-identity-author-review-2026-12-09/sources/Executable.md) — 70 reviewed IDs, 64 retained and six retired; 124 active / 130 historical. MI-096 is item-level conditional response only, and MI-026 remains unchanged pending separate review.
 
 The original 60 MI records and four flight aliases retain their existing status. Diamond charging, the four enchantment configurations, safe spatial endpoints, matter/energy accounting and existing prohibitions remain intact. Acceptance does not imply rank, recipe, human mastery or manufacture; the later 20-name queue and 423-row r10 Shaping catalogue remain unchanged.
+
+## Reusable standard equipment — Live 003
+
+- [Equipment catalogue](EQUIPMENT/README.md): 24 stable rows, ten standard/master-crafted pairs and four shield options; craftsmanship is not Shaping rank or guaranteed combat power.
+- [Complete equipment framework](EQUIPMENT/EQUIPMENT_FRAMEWORK.md): physical fabrication and operational distinctions, compatible conscious operation and persistent expression sigils.
+- [Bandwidth and saturation](EQUIPMENT/EQUIPMENT_FRAMEWORK.md#bandwidth-and-saturation): installed capability allocation, operational throughput, energy, biological fatigue and temporary equipment disturbance are separate. The threshold order massive weapon > stave > other standard weapon > wand is qualitative; shields and numerical engineering remain OPEN.
+
+The earlier [four enchanting configurations](ENCHANTING/02_FOUR_CONFIGURATIONS.md), [Coupling mechanism](ENCHANTING/05_GENESIS_COUPLING.md), [423-row Shaping catalogue](../L1/SHAPINGS/README.md), [124 active identities](MAGICAL_IDENTITIES/README.md), and device charge mechanics remain unchanged. Material availability and local valuation remain author choices.

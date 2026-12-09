@@ -1,0 +1,53 @@
+{
+  "archive_filename": "MK163_AERA_Live_003.zip",
+  "archive_sha256": "817308458ca07c58d645c0d2b9d2b1f654cf7b1ed2ecfed10f4102729d880448",
+  "zip_crc_passed": true,
+  "supplied_manifest": false,
+  "supplied_validator": false,
+  "scope": "AERA framework and root orchestration only; downstream prices and narrative payload deliberately excluded",
+  "members": [
+    {
+      "archive_path": "Executable.md",
+      "repository_path": "provenance/equipment-live-003/sources/Executable.md",
+      "size_bytes": 1501,
+      "sha256": "48cec3feda795c1d3d8925d6ac59223d69e935ebbd95447e1dd70317f6c76bbb"
+    },
+    {
+      "archive_path": "README.md",
+      "repository_path": "provenance/equipment-live-003/sources/README.md",
+      "size_bytes": 467,
+      "sha256": "442063b2ae44c4998d2391bf2dca658f58f76bf94268f32c0e896e1ff11aa7e2"
+    },
+    {
+      "archive_path": "AERA/INTEGRATION.md",
+      "repository_path": "provenance/equipment-live-003/sources/AERA/INTEGRATION.md",
+      "size_bytes": 1086,
+      "sha256": "68b60d880e5c0839624c2d10ef16f65d31975fd169b9593e62ff238440ef0984"
+    },
+    {
+      "archive_path": "AERA/EQUIPMENT_FRAMEWORK.md",
+      "repository_path": "provenance/equipment-live-003/sources/AERA/EQUIPMENT_FRAMEWORK.md",
+      "size_bytes": 3605,
+      "sha256": "dd98248ee3e17392775e6ae37cc36e9def67e161e5e13e6866b79fdba8f912e1"
+    },
+    {
+      "archive_path": "AERA/EQUIPMENT_CATALOGUE.csv",
+      "repository_path": "provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv",
+      "size_bytes": 1653,
+      "sha256": "65dbd93596cd001e35ab182071e49bef91f0a7ca42eae9916e90d99ec4205f15"
+    }
+  ],
+  "excluded_member_paths": [
+    "PROVENANCE/Live_002_Executable.md",
+    "Book_Orange/BLUE_RECOVERY.md",
+    "Book_Orange/Executable.md",
+    "Book_Orange/GREEN_CONTINUITY.md",
+    "Book_Red/DAILY_PATCH.csv",
+    "Book_Red/DECISIONS.md",
+    "Book_Red/Executable.md",
+    "MK163/EQUIPMENT_PRICES.csv",
+    "MK163/INTEGRATION.md",
+    "MK163/ORANGE_DELTA.md",
+    "MK163/ECONOMY.md"
+  ]
+}

@@ -1,0 +1,25 @@
+proposed_id,canonical_id,relationship,source_file,source_row
+EQ-SWORD,EQ-SWORD,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,2
+EQ-SWORD-MC,EQ-SWORD-MC,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,3
+EQ-WARAXE,EQ-WARAXE,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,4
+EQ-WARAXE-MC,EQ-WARAXE-MC,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,5
+EQ-WARMAUL,EQ-WARMAUL,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,6
+EQ-WARMAUL-MC,EQ-WARMAUL-MC,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,7
+EQ-MASSIVE_SWORD,EQ-MASSIVE_SWORD,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,8
+EQ-MASSIVE_SWORD-MC,EQ-MASSIVE_SWORD-MC,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,9
+EQ-MASSIVE_AXE,EQ-MASSIVE_AXE,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,10
+EQ-MASSIVE_AXE-MC,EQ-MASSIVE_AXE-MC,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,11
+EQ-MASSIVE_MAUL,EQ-MASSIVE_MAUL,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,12
+EQ-MASSIVE_MAUL-MC,EQ-MASSIVE_MAUL-MC,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,13
+EQ-METAL_STAVE,EQ-METAL_STAVE,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,14
+EQ-METAL_STAVE-MC,EQ-METAL_STAVE-MC,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,15
+EQ-WOOD_STAVE,EQ-WOOD_STAVE,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,16
+EQ-WOOD_STAVE-MC,EQ-WOOD_STAVE-MC,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,17
+EQ-METAL_WAND,EQ-METAL_WAND,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,18
+EQ-METAL_WAND-MC,EQ-METAL_WAND-MC,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,19
+EQ-WOOD_WAND,EQ-WOOD_WAND,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,20
+EQ-WOOD_WAND-MC,EQ-WOOD_WAND-MC,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,21
+EQ-SHIELD_SMITH,EQ-SHIELD_SMITH,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,22
+EQ-SHIELD_SIGIL,EQ-SHIELD_SIGIL,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,23
+EQ-SHIELD_WOOD,EQ-SHIELD_WOOD,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,24
+EQ-SHIELD_MASTER,EQ-SHIELD_MASTER,adopted unchanged; no existing equipment ID collision,provenance/equipment-live-003/sources/AERA/EQUIPMENT_CATALOGUE.csv,25

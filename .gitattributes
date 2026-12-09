@@ -35,3 +35,6 @@ provenance/chromatic-basin-correction-r10/sources/** -text -whitespace
 # Preserve exact magical-identity author review and baseline bytes.
 provenance/magical-identity-author-review-2026-12-09/sources/** -text -whitespace
 provenance/magical-identity-author-review-2026-12-09/baseline/** -text -whitespace
+
+# Preserve exact reusable Live 003 source bytes only.
+provenance/equipment-live-003/sources/** -text -whitespace

@@ -1,0 +1,20 @@
+{
+  "repository": "xApologies/AERA",
+  "branch": "main",
+  "baseline": "e5d003713e64f30ebb29db5f7aa093ff98b7313a",
+  "initial_status": "clean",
+  "external_repositories_at_upstream_stage": {
+    "MK163": {
+      "root": "C:/Users/rando/_MK163",
+      "head": "697941e4e34eeebcd1f8786e89b9cf73c47ada38",
+      "status": "?? _art/"
+    },
+    "MK-ULTRA": {
+      "root": "C:/Users/rando/MK-ULTRA",
+      "head": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+      "status": "?? _work/"
+    }
+  },
+  "master_sha256": "4883f5ad5f81cf7918916815de49ca274ce4b720b97eae4acad64bd18c456c6a",
+  "MI_sha256": "41f11cc7fbfd07039e4a53c511097ef5f7170c9e4974a3351d36c8bb3e38ad5c"
+}

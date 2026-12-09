@@ -10,6 +10,14 @@ When consolidating, preserve exact terms and accepted distinctions, record origi
 
 **Local root `%USERPROFILE%\_AERA`**, Git remote `https://github.com/xApologies/AERA`, branch `main`. `_inbox` is local-only. Extract safely, verify SHA, avoid overwriting unrelated local/remote work, no force push, report actual remote commit and semantic coverage.
 
+## Current reusable equipment — Live 003
+
+Read the [24-row equipment owner](L2/EQUIPMENT/README.md) and [complete framework](L2/EQUIPMENT/EQUIPMENT_FRAMEWORK.md). Adopted EQ identifiers describe equipment forms and craftsmanship only: ten standard/master-crafted pairs plus four shield constructions. They are not Shaping ranks, new MI identities or guaranteed combat power. Staves retain physical melee use; wands are generally functional engineered substrates. Keep exact fabrication distinctions and functional sigil-surface requirements.
+
+Distinguish installed bandwidth, operational throughput, available energy, biological fatigue and equipment Genesis Saturation. The selected qualitative threshold order is **massive weapon > stave > other standard weapon > wand**. Repeated transduction disturbance dissipates naturally, can limit stable expression despite energy, and does not erase inherited identities. Shield placement and numerical/activation engineering remain OPEN; no percentages, cast counts, exponential laws or recovery times are selected. This equipment model extends optional material fatigue, not every author's universal physics.
+
+Preserve the four enchantment configurations and supply/control distinction, Genesis Coupling's equipment/biological/MI-026 separation, ordinary Card locks, all 423 Shaping rows and 124 active MI records. Equipment Saturation is distinct from the Butterfly application GR-080. The full AERA scope contains no downstream price schedule, currency, wood scarcity assumption or narrative payload. [Integration and validation](provenance/equipment-live-003/INTEGRATION_REPORT.md); [exact author framework](provenance/equipment-live-003/sources/AERA/EQUIPMENT_FRAMEWORK.md).
+
 ## Current magical-identity author review — 2026-12-09
 
 The active magical-identity register contains **124 records: the 60 unchanged originals (including four flight aliases) plus 64 author-retained reviewed identities**. The historical record universe remains 130. All 70 IDs MI-061–130 were reviewed; MI-070, MI-074, MI-077, MI-081, MI-082 and MI-086 are retired from active views, preserved as history, and never reused. Their retirement does not delete unrelated functions with similar names. The original 56 item proposals retain their existing provisional status, and the separate later 20-name queue remains unapproved.

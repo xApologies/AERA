@@ -6,3 +6,9 @@ Geometric impulse J = p_final − p_initial = Δp. For a sufficiently isolated c
 ## Catalogue scope — 2026-12-05
 
 Inertial Manipulation belongs to this weapon-enchantment architecture, not the [personal standard Shaping catalogue](../../L1/SHAPINGS/README.md). The replacement does not change the conservation, recoil, recoupling or OPEN engineering constraints above and supplies no new multiplier or price.
+
+## Reusable equipment catalogue — Live 003
+
+The [equipment catalogue](../EQUIPMENT/README.md) now names standard/master-crafted swords, large waraxes, large warmauls and their massive variants, alongside staves, wand substrates and four shield constructions. Its [framework](../EQUIPMENT/EQUIPMENT_FRAMEWORK.md) records the selected general allocation of massive-weapon installed bandwidth primarily to wieldability, using the handling/load/impact distinctions above; optional amplification remains optional. Craftsmanship does not change Shaping rank or guarantee combat power.
+
+The qualitative equipment-saturation model is separate from installed bandwidth, throughput, usable energy and biological fatigue. It does not replace this document's conservation, recoil, material accounting or unresolved topology, and supplies no new reduction factor, damage multiplier or numerical engineering law.

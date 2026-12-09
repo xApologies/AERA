@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "baseline": "e5d003713e64f30ebb29db5f7aa093ff98b7313a",
+  "mode": "working_tree",
+  "checks_run": 92,
+  "failed_checks": [],
+  "equipment_rows": 24,
+  "craftsmanship_pairs": 10,
+  "shield_variants": 4,
+  "shaping_rows": 423,
+  "active_MI_records": 124,
+  "scope": "Reusable equipment only; no engineering completion or publication claim"
+}

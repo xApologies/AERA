@@ -29,6 +29,8 @@ This is the navigation hub for author and AI. Open only the topical documents yo
 | What advanced artifacts? | [`L2/GENESIS_TECHNOLOGY.md`](L2/GENESIS_TECHNOLOGY.md) | optional available technologies |
 | Which Genesis Cards are operational? | [Genesis Card variants](L2/GENESIS_CARD_VARIANTS.md) | collectible-only and operational; operational cards may also be collected, with Raeon separate |
 | How are objects enchanted? | [Enchanting architecture](L2/ENCHANTING/00_READ_FIRST.md) | persistent object identity; two fabrication routes and four combinable configurations, with reservoirs distinct from conduits |
+| Which reusable equipment forms and craftsmanship variants are available? | [24-row equipment catalogue](L2/EQUIPMENT/README.md) | craftsmanship is not Shaping rank or guaranteed combat power |
+| What limits repeated equipment expression? | [Equipment framework](L2/EQUIPMENT/EQUIPMENT_FRAMEWORK.md#bandwidth-and-saturation) | installed bandwidth, throughput, energy, biological fatigue and qualitative equipment saturation remain distinct |
 | What about schools and cultures? | [`L2/CIVILIZATION.md`](L2/CIVILIZATION.md), [`L2/CULTURE_AND_GAMES.md`](L2/CULTURE_AND_GAMES.md) | Institutions of Knowledge vs world-specific institutions |
 | How might longevity affect inheritance? | [Longevity and nobility](L2/CIVILIZATION/LONGEVITY_AND_NOBILITY.md) | optional social consequences; biological status, skill and political rank remain distinct |
 | Who are the characters? | [`L3/CHARACTER_ENGINE.md`](L3/CHARACTER_ENGINE.md) | author-defined biology, choices, identity |
@@ -110,4 +112,8 @@ Current totals: **423 named rows / 422 functional identity groups**, including 9
 
 The separate [2026-12-09 magical-identity review](provenance/magical-identity-author-review-2026-12-09/sources/Executable.md) retains 64 of 70 reviewed IDs and retires six, producing 124 active records from 130 historical IDs. The original 60 records (including four flight aliases) remain unchanged. The above Shaping counts, r10 basin requirements and later unapproved 20-name queue remain unchanged.
 
-Current acceptance gate: [magical-identity author-review validator](provenance/magical-identity-author-review-2026-12-09/validate.py). Historical release validators retain their original pinned scope.
+Current acceptance gate: [Live 003 equipment validator](provenance/equipment-live-003/validate.py). The [magical-identity review validator](provenance/magical-identity-author-review-2026-12-09/validate.py) and earlier release validators retain their original pinned scope.
+
+## Equipment Live 003
+
+The [equipment master](L2/EQUIPMENT/data/EQUIPMENT_MASTER.csv) and [source-ID crosswalk](L2/EQUIPMENT/data/SOURCE_ID_CROSSWALK.csv) preserve 24 supplied identities. Read the [complete framework](L2/EQUIPMENT/EQUIPMENT_FRAMEWORK.md), [integration audit](provenance/equipment-live-003/INTEGRATION_REPORT.md), [reverse semantic audit](provenance/equipment-live-003/REVERSE_SEMANTIC_AUDIT.md) and [OPEN engineering](provenance/equipment-live-003/OPEN_ITEMS.md). The selected saturation relation is qualitative only; shields remain unplaced. Equipment forms do not expand either the Shaping or magical-identity register.
