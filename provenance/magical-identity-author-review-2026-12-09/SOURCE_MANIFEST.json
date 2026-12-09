@@ -1,0 +1,28 @@
+{
+  "archive_filename": "AERA_Magical_Identity_Author_Review_revised.zip",
+  "archive_size_bytes": 5349,
+  "archive_sha256": "32e9617a5bbc0ddca84eab16127612ba1f96c06553f4c0e321ec436c6e1ae501",
+  "zip_crc_passed": true,
+  "supplied_manifest": false,
+  "supplied_validator": false,
+  "members": [
+    {
+      "path": "decisions.csv",
+      "repository_path": "provenance/magical-identity-author-review-2026-12-09/sources/decisions.csv",
+      "size_bytes": 7789,
+      "sha256": "c02c0e0f68dbebaa9e86bd75535db214b2ad612c4f25ff6cf5dff0f22a9a0322"
+    },
+    {
+      "path": "COUPLING.md",
+      "repository_path": "provenance/magical-identity-author-review-2026-12-09/sources/COUPLING.md",
+      "size_bytes": 2240,
+      "sha256": "0d9da7fee3deac50ced5a948220d6e773c5bb4430b362643fa4295c055d73c50"
+    },
+    {
+      "path": "Executable.md",
+      "repository_path": "provenance/magical-identity-author-review-2026-12-09/sources/Executable.md",
+      "size_bytes": 2617,
+      "sha256": "d20ad4699902abf33625834a866a7ac657c406abef1d6c9f213ba2b4378288f4"
+    }
+  ]
+}

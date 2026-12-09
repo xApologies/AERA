@@ -1,0 +1,145 @@
+{
+  "scope": "Manual source-to-owner semantic review plus reproducible excerpt checks; structured descriptions are validated independently against all author rows",
+  "source_files": [
+    "sources/Executable.md",
+    "sources/decisions.csv",
+    "sources/COUPLING.md"
+  ],
+  "checks": [
+    {
+      "requirement": "Native White energy and competence are distinct",
+      "owner": "L2/GENESIS_BIOLOGY.md",
+      "review": "PASS",
+      "evidence": [
+        "native biological Genesis energy under **White superposition**",
+        "not necessarily equal",
+        "competence ranges from basic ability to mastery"
+      ]
+    },
+    {
+      "requirement": "Personal circulation, compatible transfer and bounded illustrative reach",
+      "owner": "L2/GENESIS_BIOLOGY.md",
+      "review": "PASS",
+      "evidence": [
+        "circulate and direct their own energy",
+        "transfer it into compatible objects",
+        "About one foot is illustrative, not a universal hard limit; control diminishes with distance."
+      ]
+    },
+    {
+      "requirement": "Boots Surface Adhesion through conscious coupling without casting geometry",
+      "owner": "L2/ENCHANTING/05_GENESIS_COUPLING.md",
+      "review": "PASS",
+      "evidence": [
+        "boots",
+        "Surface Adhesion, MI-062",
+        "does **not** require the wearer to cast the corresponding Shaping or know its geometry"
+      ]
+    },
+    {
+      "requirement": "Passive properties need not be activated",
+      "owner": "L2/ENCHANTING/05_GENESIS_COUPLING.md",
+      "review": "PASS",
+      "evidence": [
+        "Passive intrinsic identities need not be activated."
+      ]
+    },
+    {
+      "requirement": "Separate supply/control remains bounded engineering proposal",
+      "owner": "L2/ENCHANTING/05_GENESIS_COUPLING.md",
+      "review": "PASS",
+      "evidence": [
+        "Energy supply and control input are distinct.",
+        "reservoir-powered or field-powered item",
+        "working engineering proposal"
+      ]
+    },
+    {
+      "requirement": "Working equipment term is not new Shaping or mandatory identity",
+      "owner": "L2/ENCHANTING/05_GENESIS_COUPLING.md",
+      "review": "PASS",
+      "evidence": [
+        "not a new Shaping or a mandatory separate intrinsic item identity",
+        "AERA-S-0408",
+        "MI-026 Consciousness Coupling",
+        "remains preserved pending separate review"
+      ]
+    },
+    {
+      "requirement": "Four configurations and Diamond mechanics preserved",
+      "owner": "L2/ENCHANTING/05_GENESIS_COUPLING.md",
+      "review": "PASS",
+      "evidence": [
+        "four existing configurations",
+        "remain combinable and unchanged",
+        "not a fifth configuration",
+        "visible charge color describes average density rather than necessarily identifying a source basin"
+      ]
+    },
+    {
+      "requirement": "All supplied compound examples are illustrative and bounded",
+      "owner": "L2/ENCHANTING/05_GENESIS_COUPLING.md",
+      "review": "PASS",
+      "evidence": [
+        "Sword/spear configurations",
+        "Experiential artifacts",
+        "Genesis-field viewing helmet",
+        "Self-moving fantasy orbs",
+        "Flaming-edge property mimicry",
+        "One sword into two",
+        "not approved manufacturing recipes",
+        "subject to material accounting"
+      ]
+    },
+    {
+      "requirement": "Natural Black artifacts need not be civilization-reproducible",
+      "owner": "L2/ENCHANTING/05_GENESIS_COUPLING.md",
+      "review": "PASS",
+      "evidence": [
+        "Natural Black portal artifacts need not be reproducible by civilization."
+      ]
+    },
+    {
+      "requirement": "Boundary Expansion is general spatial-region identity, not object-only",
+      "owner": "L2/MAGICAL_IDENTITIES/README.md",
+      "review": "PASS",
+      "evidence": [
+        "open or enclosed, natural or engineered",
+        "no physical enclosure, enchanted object or item coupling is required",
+        "without unlimited space or free matter"
+      ]
+    },
+    {
+      "requirement": "Spatial Folding safe endpoints and prepared systems boundary",
+      "owner": "L2/ENCHANTING/05_GENESIS_COUPLING.md",
+      "review": "PASS",
+      "evidence": [
+        "requires known admissible endpoints and safe arrival",
+        "Line of sight is the ordinary local case, not proof",
+        "blind remote connections are not authorized",
+        "remain separate and unchanged"
+      ]
+    },
+    {
+      "requirement": "MI-096 item response does not restore standalone Interception",
+      "owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md",
+      "review": "PASS",
+      "evidence": [
+        "MI-096 is now retained specifically for item-level detection and conditional response",
+        "standalone Interception remains rejected",
+        "unlimited targeting is not selected"
+      ]
+    },
+    {
+      "requirement": "Eight spatial records are same MI identities, with retirements historical",
+      "owner": "L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md",
+      "review": "PASS",
+      "evidence": [
+        "not eight additional records or new Shapings",
+        "Retired history, excluded from the active table",
+        "MI-074 Spatial Aperture",
+        "MI-077 Directional Passage"
+      ]
+    }
+  ]
+}

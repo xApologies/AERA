@@ -62,9 +62,18 @@ These are optional source-derived expansions. Diamond density conversions and ri
 ## Black Realm compendium — cumulative r07
 
 - [Black seven-realm framework and complete biological register](BIOLOGY/BLACK_REALM/README.md) — optional setting implementation, source-qualified organisms and preserved realm blueprints.
-- [Magical identities](MAGICAL_IDENTITIES/README.md) — 60 original identity records, 70 unapproved candidate names, four flight aliases and links to the single current Shaping master.
+- [Magical identities](MAGICAL_IDENTITIES/README.md) — 124 active records: 60 originals including four flight aliases and 64 reviewed identities; all 130 historical IDs preserved, with six retired from current views and links to the unchanged Shaping master.
 - [Current Resolution discipline](../L1/RESOLUTION.md) — separate from intrinsic properties, natural observations and automatic human mastery.
 
 ## Current catalogue consumers — revised r10
 
-The [single Shaping master](../L1/SHAPINGS/SHAPINGS_MASTER.csv) now has 423 named rows and 422 functional groups under the explicit Motes/Swarm shared-function decision. [Black Realm biological links](BIOLOGY/BLACK_REALM/README.md) retain all 97 complete approved profiles and expose current per-operation basin modes; [magical identities](MAGICAL_IDENTITIES/README.md) remain a separate provisional item register. Fixed, full-spectrum and explicitly dynamic 1–6 requirements do not establish organism anatomy or new manufacture permissions.
+The [single Shaping master](../L1/SHAPINGS/SHAPINGS_MASTER.csv) now has 423 named rows and 422 functional groups under the explicit Motes/Swarm shared-function decision. [Black Realm biological links](BIOLOGY/BLACK_REALM/README.md) retain all 97 complete approved profiles and expose current per-operation basin modes; [magical identities](MAGICAL_IDENTITIES/README.md) remain a separate identity register with 64 newly author-retained records, unchanged original proposals/aliases and six preserved retirements; they are not new Shaping rows. Fixed, full-spectrum and explicitly dynamic 1–6 requirements do not establish organism anatomy or new manufacture permissions.
+
+## Native energy, coupling and reviewed identities — 2026-12-09
+
+- [Native human Genesis energy](GENESIS_BIOLOGY.md#native-human-genesis-energy-and-control) — White-superposed biological energy, variable skill and declining external control; no universal one-foot hard limit.
+- [Genesis Coupling](ENCHANTING/05_GENESIS_COUPLING.md#genesis-coupling) — conscious interaction with compatible intrinsic equipment properties, distinct from casting their corresponding Shaping and from the energy source.
+- [Boundary Expansion](MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-075) — general Dimensional Geometry of open or enclosed spatial regions; neither an enchanted object nor a physical enclosure is required.
+- [Exact author review](../provenance/magical-identity-author-review-2026-12-09/sources/Executable.md) — 70 reviewed IDs, 64 retained and six retired; 124 active / 130 historical. MI-096 is item-level conditional response only, and MI-026 remains unchanged pending separate review.
+
+The original 60 MI records and four flight aliases retain their existing status. Diamond charging, the four enchantment configurations, safe spatial endpoints, matter/energy accounting and existing prohibitions remain intact. Acceptance does not imply rank, recipe, human mastery or manufacture; the later 20-name queue and 423-row r10 Shaping catalogue remain unchanged.

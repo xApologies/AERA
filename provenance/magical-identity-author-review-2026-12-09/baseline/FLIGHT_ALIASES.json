@@ -1,0 +1,30 @@
+[
+  {
+    "id": "MI-035",
+    "name": "Genesis Flight",
+    "alias_of": "AERA-S-0015",
+    "status": "Working exact flight alias; not an additional capability",
+    "source_file": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json"
+  },
+  {
+    "id": "MI-036",
+    "name": "CSR Flight",
+    "alias_of": "AERA-S-0188",
+    "status": "Working exact flight alias; not an additional capability",
+    "source_file": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json"
+  },
+  {
+    "id": "MI-037",
+    "name": "Gravity Flight",
+    "alias_of": "AERA-S-0194",
+    "status": "Working exact flight alias; not an additional capability",
+    "source_file": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json"
+  },
+  {
+    "id": "MI-038",
+    "name": "Air Flight",
+    "alias_of": "AERA-S-0096",
+    "status": "Working exact flight alias; not an additional capability",
+    "source_file": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Magical_Identities_r05.json"
+  }
+]

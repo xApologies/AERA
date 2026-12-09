@@ -36,7 +36,7 @@ R09 adds 27 named operations and 23 distinct functions from the approved flora/f
 
 The [134-record named crosswalk](COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md) resolves to 71 canonical source records, 25 applications, nine aliases, 12 modifiers/system patterns, seven rejected, eight explicitly deferred and two non-Shaping systems. All 97 surviving biological capabilities were approved in r05; the [biological crosswalk](COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md) links 94 profiles to operations and records three ordinary-biological contexts. Older candidate labels and unknown human casting do not revoke approval. Multiple organisms can share one operation, and one profile can combine several functions.
 
-R08's [audit](../../provenance/black-realm-compendium-r08/INTEGRATION_REPORT.md) remains a valid import-fidelity checkpoint. R09 repairs its incomplete source coverage. The 130 item-identity records, later 20-name queue, explicit deferrals and rejected names retain their scopes; no new price, fatigue law, universal manufacturing permission or mathematical closure is implied.
+R08's [audit](../../provenance/black-realm-compendium-r08/INTEGRATION_REPORT.md) remains a valid import-fidelity checkpoint. R09 repairs its incomplete source coverage. The separate MI author review now yields 124 active records from 130 historical IDs (60 unchanged originals including four flight aliases, plus 64 retained reviewed identities; six retired). The later 20-name queue, explicit deferrals and rejected standalone Shapings retain their scopes; no new price, fatigue law, universal manufacturing permission or mathematical closure is implied.
 
 ## Author-locked terminology correction — 2026-12-08
 

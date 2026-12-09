@@ -1,6 +1,6 @@
 # Explicitly deferred named extensions — r09
 
-The current r07-source deferral set is limited to the eight records below. Approved capabilities and newly reconciled named operations are no longer held out of the master by stale candidate labels. This page does not encompass the separate provisional item-identity work or the later name-only queue.
+The current r07-source deferral set is limited to the eight records below. Approved capabilities and newly reconciled named operations are no longer held out of the master by stale candidate labels. This page does not encompass the separately reviewed [magical-identity register](../../../L2/MAGICAL_IDENTITIES/README.md), its original provisional item proposals, or the later unapproved 20-name queue. The MI review does not promote these eight Shaping extensions.
 
 | Source | Name | Reason for continued deferral |
 | --- | --- | --- |

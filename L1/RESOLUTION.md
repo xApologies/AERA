@@ -38,7 +38,7 @@ The [ranked definitions and recipes](SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md) and
 
 - **Fall, both Orbit variants and Constellation** now have the selected Resolution classification for these r08 manifestations. This supersedes their earlier Blue/composite routing, while engineering questions remain OPEN.
 - **Genesis River** retains its catalogue identity under **Genesis Expression**, Field architecture and rank 3, with dynamic 1–6-basin selection replacing proposed OGBV. This honors the earlier Blue-native direction; a Fluidic resemblance does not force Green classification.
-- Spatial and topological MI-071–080 proposals belong in the **Dimensional Geometry upgrade queue**, not as ten independent approved Resolution Shapings.
+- The reviewed spatial identities MI-071–080 route to the [Dimensional Geometry review view](SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md): eight are author-retained and MI-074/077 are retired history. They do not add independent Resolution Shapings. Boundary Expansion MI-075 applies to open or enclosed, natural or engineered spatial regions without an object or physical-enclosure requirement.
 - Pursuit and source-powered Reconstitution are selected **cross-disciplinary modifiers**. Proposed Rupture and Propagation modifiers remain proposals. Reconstitution can apply to compatible architectures without an unlimited repair or energy source.
 - Interference through Genesis Dispel, Reflection Shield, Genesis Drain, Genesis Suppression and directed Genesis Rupture now has five accepted catalogue identities with working ranks/recipes and unresolved implementation details. Directed interference Rupture is distinct from the proposed release modifier. No thought control or spiritual access is implied.
 

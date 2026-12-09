@@ -64,7 +64,7 @@
     "RH-017",
     "RH-018"
   ],
-  "provisional_magical_identity_records": 130,
+  "provisional_magical_identity_records": 56,
   "later_unapproved_name_only_queue": 20,
   "unapproved_records_are_not_additions": true,
   "historical_master_counts": {
@@ -286,5 +286,31 @@
     "r07_integration_history",
     "r08_disposition_record",
     "r09_record_history"
-  ]
+  ],
+  "magical_identity_review": {
+    "authority": "2026-12-09 revised author review",
+    "decision_source": "provenance/magical-identity-author-review-2026-12-09/sources/decisions.csv",
+    "active_records": 124,
+    "historical_records": 130,
+    "original_records_preserved": 60,
+    "original_provisional_item_records": 56,
+    "original_flight_aliases": 4,
+    "reviewed_records": 70,
+    "author_retained_reviewed_records": 64,
+    "retired_records": 6,
+    "retired_ids": [
+      "MI-070",
+      "MI-074",
+      "MI-077",
+      "MI-081",
+      "MI-082",
+      "MI-086"
+    ],
+    "shaping_catalogue_additions": 0,
+    "scope": "Identity review, not manufacture, rank, basin recipe or human mastery. Original statuses are preserved separately."
+  },
+  "r10_magical_identity_count_history": {
+    "provisional_magical_identity_records": 130,
+    "scope": "Historical r10 snapshot before the 2026-12-09 MI author review; not the current provisional count."
+  }
 }

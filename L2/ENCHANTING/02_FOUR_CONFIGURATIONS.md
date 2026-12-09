@@ -19,3 +19,7 @@ An enchanted sword may simultaneously have an intrinsic reduced-mass property, a
 
 ## Optional material fatigue
 An author may model local material Genesis-structure stress, cooldown, maintenance or reduced throughput after sustained activation. This is optional and must not automatically erase the permanently modified identity. No quantitative fatigue law is supplied.
+
+## Control is distinct from supply — 2026-12-09
+
+[Conscious item interaction](05_GENESIS_COUPLING.md#supply-control-and-the-existing-four-configurations) adds the selected compatible-equipment use case and keeps passive identities free of a universal activation requirement. Separate control input to a reservoir-powered or field-powered item is a working engineering proposal. This does not replace any configuration above, add a fifth configuration, or settle a conduit’s energy delivery and reservoir requirements.

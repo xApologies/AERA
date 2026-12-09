@@ -94,7 +94,9 @@ The [Aenith / Aineth / Ain lexicon](L2/LANGUAGE/AENITH_AINETH_AIN.md) locks the 
 | How do fixed, full-spectrum and dynamic inputs differ from function and rank? | [Schema and parser](L1/SHAPINGS/PRICING_AND_SCHEMA.md) and [basin assignment method](L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md) |
 | Which workshop concepts are promoted, proposed, aliases or retired? | [Current research dispositions](L1/SHAPINGS/RESEARCH/README.md) |
 | Which biological records and Black-realm blueprints are preserved? | [Black framework and organisms](L2/BIOLOGY/BLACK_REALM/README.md) |
-| Which identities are intrinsic examples or unapproved candidate names? | [Magical identities](L2/MAGICAL_IDENTITIES/README.md) |
+| Which magical identities are reviewed, provisional or retired? | [124 active identities and preserved historical register](L2/MAGICAL_IDENTITIES/README.md) |
+| How does conscious energy contact control compatible equipment? | [Genesis Coupling](L2/ENCHANTING/05_GENESIS_COUPLING.md#genesis-coupling) and [native human energy](L2/GENESIS_BIOLOGY.md#native-human-genesis-energy-and-control) |
+| Can Boundary Expansion apply without a container or enchanted object? | [MI-075 general spatial-region identity](L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-075) and [Dimensional Geometry review view](L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md) |
 | How does Halo differ from aen and Collapse? | [Halo owner](L1/NEUROGENESIS/07_GENESIS_HALO.md) |
 | What completes the earlier catalogue subset? | [Completeness owner](L1/SHAPINGS/COMPLETENESS/README.md) and [r09 author decisions](provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md) |
 | Which fifty operations did r09 add and why? | [New operations](L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md) |
@@ -105,3 +107,7 @@ The [Aenith / Aineth / Ain lexicon](L2/LANGUAGE/AENITH_AINETH_AIN.md) locks the 
 | Which chromatic requirements and named inclusions supersede r09? | [Revised r10 source](provenance/chromatic-basin-correction-r10/sources/Executable.md), [integration audit](provenance/chromatic-basin-correction-r10/INTEGRATION_REPORT.md), and [terminology](L1/SHAPINGS/TERMINOLOGY.md) |
 
 Current totals: **423 named rows / 422 functional identity groups**, including 94 Resolution rows; **408 fixed / 9 full-spectrum / 6 dynamic**. Dynamic rows admit all 63 nonempty subsets of the six-basin universe. Swarm and Motes remain separately searchable names for their shared function.
+
+The separate [2026-12-09 magical-identity review](provenance/magical-identity-author-review-2026-12-09/sources/Executable.md) retains 64 of 70 reviewed IDs and retires six, producing 124 active records from 130 historical IDs. The original 60 records (including four flight aliases) remain unchanged. The above Shaping counts, r10 basin requirements and later unapproved 20-name queue remain unchanged.
+
+Current acceptance gate: [magical-identity author-review validator](provenance/magical-identity-author-review-2026-12-09/validate.py). Historical release validators retain their original pinned scope.

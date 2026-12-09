@@ -1,0 +1,144 @@
+{
+  "scope": "Historical-only author-retired identities; IDs remain reserved and are excluded from active views",
+  "count": 6,
+  "records": [
+    {
+      "id": "MI-070",
+      "review_decision": {
+        "id": "MI-070",
+        "name": "Material Separation",
+        "description": "Retired by author.",
+        "review_decision": "retired"
+      },
+      "previous_source_record": {
+        "id": "MI-070",
+        "name": "Material Separation",
+        "discipline": "",
+        "description": "",
+        "source_status": "r06 name-only proposal",
+        "review_status": "Not approved",
+        "alias_of": "",
+        "restriction": "",
+        "integration_status": "Unapproved name-only candidate",
+        "route": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md",
+        "integration_notes": "Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review.",
+        "source_file": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+      }
+    },
+    {
+      "id": "MI-074",
+      "review_decision": {
+        "id": "MI-074",
+        "name": "Spatial Aperture",
+        "description": "Retired; overlaps Spatial Folding and complex corridor requirements.",
+        "review_decision": "retired"
+      },
+      "previous_source_record": {
+        "id": "MI-074",
+        "name": "Spatial Aperture",
+        "discipline": "",
+        "description": "",
+        "source_status": "r06 name-only proposal",
+        "review_status": "Not approved",
+        "alias_of": "",
+        "restriction": "",
+        "integration_status": "Unapproved name-only candidate",
+        "route": "L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md",
+        "integration_notes": "Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review. Proposed Dimensional Geometry upgrade, not an independent Resolution Shaping. The L1 queue is a routed view of this same ID, not an additional identity.",
+        "source_file": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+      }
+    },
+    {
+      "id": "MI-077",
+      "review_decision": {
+        "id": "MI-077",
+        "name": "Directional Passage",
+        "description": "Retired; overlaps spatial traversal.",
+        "review_decision": "retired"
+      },
+      "previous_source_record": {
+        "id": "MI-077",
+        "name": "Directional Passage",
+        "discipline": "",
+        "description": "",
+        "source_status": "r06 name-only proposal",
+        "review_status": "Not approved",
+        "alias_of": "",
+        "restriction": "",
+        "integration_status": "Unapproved name-only candidate",
+        "route": "L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md",
+        "integration_notes": "Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review. Proposed Dimensional Geometry upgrade, not an independent Resolution Shaping. The L1 queue is a routed view of this same ID, not an additional identity.",
+        "source_file": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+      }
+    },
+    {
+      "id": "MI-081",
+      "review_decision": {
+        "id": "MI-081",
+        "name": "Replication",
+        "description": "Retired by author.",
+        "review_decision": "retired"
+      },
+      "previous_source_record": {
+        "id": "MI-081",
+        "name": "Replication",
+        "discipline": "",
+        "description": "",
+        "source_status": "r06 name-only proposal",
+        "review_status": "Not approved",
+        "alias_of": "",
+        "restriction": "",
+        "integration_status": "Unapproved name-only candidate",
+        "route": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md",
+        "integration_notes": "Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review.",
+        "source_file": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+      }
+    },
+    {
+      "id": "MI-082",
+      "review_decision": {
+        "id": "MI-082",
+        "name": "Identity Fusion",
+        "description": "Retired; already represented by Binding circles.",
+        "review_decision": "retired"
+      },
+      "previous_source_record": {
+        "id": "MI-082",
+        "name": "Identity Fusion",
+        "discipline": "",
+        "description": "",
+        "source_status": "r06 name-only proposal",
+        "review_status": "Not approved",
+        "alias_of": "",
+        "restriction": "",
+        "integration_status": "Unapproved name-only candidate",
+        "route": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md",
+        "integration_notes": "Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review.",
+        "source_file": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+      }
+    },
+    {
+      "id": "MI-086",
+      "review_decision": {
+        "id": "MI-086",
+        "name": "Property Exchange",
+        "description": "Retired by author.",
+        "review_decision": "retired"
+      },
+      "previous_source_record": {
+        "id": "MI-086",
+        "name": "Property Exchange",
+        "discipline": "",
+        "description": "",
+        "source_status": "r06 name-only proposal",
+        "review_status": "Not approved",
+        "alias_of": "",
+        "restriction": "",
+        "integration_status": "Unapproved name-only candidate",
+        "route": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md",
+        "integration_notes": "Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review.",
+        "source_file": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+      }
+    }
+  ]
+}

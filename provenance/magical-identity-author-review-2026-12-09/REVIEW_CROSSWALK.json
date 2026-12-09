@@ -1,0 +1,709 @@
+{
+  "source": "sources/decisions.csv",
+  "baseline_commit": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+  "reviewed": 70,
+  "retained": 64,
+  "retired": 6,
+  "records": [
+    {
+      "id": "MI-061",
+      "name": "Selective Solidity",
+      "decision": "author_retained",
+      "description": "Permits selected materials or expressions to pass while resisting others.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-061",
+      "source": "sources/decisions.csv#MI-061"
+    },
+    {
+      "id": "MI-062",
+      "name": "Surface Adhesion",
+      "decision": "author_retained",
+      "description": "Establishes or releases attachment to compatible surfaces under conscious coupling.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-062",
+      "source": "sources/decisions.csv#MI-062"
+    },
+    {
+      "id": "MI-063",
+      "name": "Friction Modulation",
+      "decision": "author_retained",
+      "description": "Changes resistance between contacting surfaces.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-063",
+      "source": "sources/decisions.csv#MI-063"
+    },
+    {
+      "id": "MI-064",
+      "name": "Inertial Reduction",
+      "decision": "author_retained",
+      "description": "Reduces resistance to changes in motion.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-064",
+      "source": "sources/decisions.csv#MI-064"
+    },
+    {
+      "id": "MI-065",
+      "name": "Inertial Amplification",
+      "decision": "author_retained",
+      "description": "Increases resistance to changes in motion.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-065",
+      "source": "sources/decisions.csv#MI-065"
+    },
+    {
+      "id": "MI-066",
+      "name": "Kinetic Retention",
+      "decision": "author_retained",
+      "description": "Retains bounded encountered kinetic energy for later release.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-066",
+      "source": "sources/decisions.csv#MI-066"
+    },
+    {
+      "id": "MI-067",
+      "name": "Directional Resistance",
+      "decision": "author_retained",
+      "description": "Provides direction-dependent structural resistance.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-067",
+      "source": "sources/decisions.csv#MI-067"
+    },
+    {
+      "id": "MI-068",
+      "name": "Momentum Redirection",
+      "decision": "author_retained",
+      "description": "Redirects encountered momentum through organized Genesis interaction.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-068",
+      "source": "sources/decisions.csv#MI-068"
+    },
+    {
+      "id": "MI-069",
+      "name": "Surface Extension",
+      "decision": "author_retained",
+      "description": "Extends a functional surface beyond its physical boundary.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-069",
+      "source": "sources/decisions.csv#MI-069"
+    },
+    {
+      "id": "MI-070",
+      "name": "Material Separation",
+      "decision": "retired",
+      "description": "Retired by author.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "provenance/magical-identity-author-review-2026-12-09/RETIRED_IDENTITIES.json",
+      "source": "sources/decisions.csv#MI-070"
+    },
+    {
+      "id": "MI-071",
+      "name": "Spatial Fixation",
+      "decision": "author_retained",
+      "description": "Maintains a selected spatial position.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-071",
+      "source": "sources/decisions.csv#MI-071"
+    },
+    {
+      "id": "MI-072",
+      "name": "Relative Fixation",
+      "decision": "author_retained",
+      "description": "Maintains position relative to another established identity.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-072",
+      "source": "sources/decisions.csv#MI-072"
+    },
+    {
+      "id": "MI-073",
+      "name": "Spatial Exchange",
+      "decision": "author_retained",
+      "description": "Exchanges positions of compatible identities subject to safe established endpoints.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-073",
+      "source": "sources/decisions.csv#MI-073"
+    },
+    {
+      "id": "MI-074",
+      "name": "Spatial Aperture",
+      "decision": "retired",
+      "description": "Retired; overlaps Spatial Folding and complex corridor requirements.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "provenance/magical-identity-author-review-2026-12-09/RETIRED_IDENTITIES.json",
+      "source": "sources/decisions.csv#MI-074"
+    },
+    {
+      "id": "MI-075",
+      "name": "Boundary Expansion",
+      "decision": "author_retained",
+      "description": "Expands the accessible spatial region associated with a boundary so that its interior spatial extent exceeds that implied by its external geometry. Applies to open or enclosed regions, natural or engineered, including fields, gardens, rooms, houses and containers. No physical enclosure or enchanted object is required; the container is only an example. Dimensional Geometry.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-075",
+      "source": "sources/decisions.csv#MI-075"
+    },
+    {
+      "id": "MI-076",
+      "name": "Spatial Repetition",
+      "decision": "author_retained",
+      "description": "Establishes repeated spatial arrangements within a bounded region.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-076",
+      "source": "sources/decisions.csv#MI-076"
+    },
+    {
+      "id": "MI-077",
+      "name": "Directional Passage",
+      "decision": "retired",
+      "description": "Retired; overlaps spatial traversal.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "provenance/magical-identity-author-review-2026-12-09/RETIRED_IDENTITIES.json",
+      "source": "sources/decisions.csv#MI-077"
+    },
+    {
+      "id": "MI-078",
+      "name": "Spatial Folding",
+      "decision": "author_retained",
+      "description": "Alters traversable distance by spatial reorganization with known admissible endpoints; no blind remote connections.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-078",
+      "source": "sources/decisions.csv#MI-078"
+    },
+    {
+      "id": "MI-079",
+      "name": "Geometric Locking",
+      "decision": "author_retained",
+      "description": "Maintains established geometry against disruption, distinct from spatial position locking.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-079",
+      "source": "sources/decisions.csv#MI-079"
+    },
+    {
+      "id": "MI-080",
+      "name": "Topological Separation",
+      "decision": "author_retained",
+      "description": "Separates selected spatial relationships while preserving supported structures.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-080",
+      "source": "sources/decisions.csv#MI-080"
+    },
+    {
+      "id": "MI-081",
+      "name": "Replication",
+      "decision": "retired",
+      "description": "Retired by author.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "provenance/magical-identity-author-review-2026-12-09/RETIRED_IDENTITIES.json",
+      "source": "sources/decisions.csv#MI-081"
+    },
+    {
+      "id": "MI-082",
+      "name": "Identity Fusion",
+      "decision": "retired",
+      "description": "Retired; already represented by Binding circles.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "provenance/magical-identity-author-review-2026-12-09/RETIRED_IDENTITIES.json",
+      "source": "sources/decisions.csv#MI-082"
+    },
+    {
+      "id": "MI-083",
+      "name": "Identity Partition",
+      "decision": "author_retained",
+      "description": "Separates a composite item into functional components, e.g. one sword into two.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-083",
+      "source": "sources/decisions.csv#MI-083"
+    },
+    {
+      "id": "MI-084",
+      "name": "Property Mimicry",
+      "decision": "author_retained",
+      "description": "Reproduces a compatible encountered property, e.g. a flaming edge after sword contact.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-084",
+      "source": "sources/decisions.csv#MI-084"
+    },
+    {
+      "id": "MI-085",
+      "name": "Property Suppression",
+      "decision": "author_retained",
+      "description": "Restricts expression of a selected intrinsic property.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-085",
+      "source": "sources/decisions.csv#MI-085"
+    },
+    {
+      "id": "MI-086",
+      "name": "Property Exchange",
+      "decision": "retired",
+      "description": "Retired by author.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "provenance/magical-identity-author-review-2026-12-09/RETIRED_IDENTITIES.json",
+      "source": "sources/decisions.csv#MI-086"
+    },
+    {
+      "id": "MI-087",
+      "name": "Morphological Recording",
+      "decision": "author_retained",
+      "description": "Retains previous physical configurations for use with other identities, e.g. sword to spear.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-087",
+      "source": "sources/decisions.csv#MI-087"
+    },
+    {
+      "id": "MI-088",
+      "name": "Conditional Morphic",
+      "decision": "author_retained",
+      "description": "Changes physical geometry when an established condition is satisfied.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-088",
+      "source": "sources/decisions.csv#MI-088"
+    },
+    {
+      "id": "MI-089",
+      "name": "Scale Modulation",
+      "decision": "author_retained",
+      "description": "Changes physical dimensions subject to material accounting.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-089",
+      "source": "sources/decisions.csv#MI-089"
+    },
+    {
+      "id": "MI-090",
+      "name": "Identity Reversion",
+      "decision": "author_retained",
+      "description": "Returns to a previously established compatible configuration, not time reversal.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-090",
+      "source": "sources/decisions.csv#MI-090"
+    },
+    {
+      "id": "MI-091",
+      "name": "Autonomous Movement",
+      "decision": "author_retained",
+      "description": "Produces organized movement without continuous direction.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-091",
+      "source": "sources/decisions.csv#MI-091"
+    },
+    {
+      "id": "MI-092",
+      "name": "Directed Pursuit",
+      "decision": "author_retained",
+      "description": "Adjusts movement or expression toward an established target.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-092",
+      "source": "sources/decisions.csv#MI-092"
+    },
+    {
+      "id": "MI-093",
+      "name": "Conditional Expression",
+      "decision": "author_retained",
+      "description": "Activates a supported expression when specified conditions occur.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-093",
+      "source": "sources/decisions.csv#MI-093"
+    },
+    {
+      "id": "MI-094",
+      "name": "Sequential Expression",
+      "decision": "author_retained",
+      "description": "Performs supported expressions in an established order.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-094",
+      "source": "sources/decisions.csv#MI-094"
+    },
+    {
+      "id": "MI-095",
+      "name": "Repetitive Expression",
+      "decision": "author_retained",
+      "description": "Repeats an expression while sufficient energy remains.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-095",
+      "source": "sources/decisions.csv#MI-095"
+    },
+    {
+      "id": "MI-096",
+      "name": "Autonomous Interception",
+      "decision": "author_retained",
+      "description": "Item-level detection and conditional response to compatible incoming manifestations; no standalone Interception permission.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-096",
+      "source": "sources/decisions.csv#MI-096"
+    },
+    {
+      "id": "MI-097",
+      "name": "Delayed Expression",
+      "decision": "author_retained",
+      "description": "Activates a prepared expression after an established interval.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-097",
+      "source": "sources/decisions.csv#MI-097"
+    },
+    {
+      "id": "MI-098",
+      "name": "Remote Activation",
+      "decision": "author_retained",
+      "description": "Activates through an established remote Genesis relationship.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-098",
+      "source": "sources/decisions.csv#MI-098"
+    },
+    {
+      "id": "MI-099",
+      "name": "Expression Recording",
+      "decision": "author_retained",
+      "description": "Retains organizational information about an encountered expression.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-099",
+      "source": "sources/decisions.csv#MI-099"
+    },
+    {
+      "id": "MI-100",
+      "name": "Expression Reproduction",
+      "decision": "author_retained",
+      "description": "Reconstructs a recorded compatible expression using available energy.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-100",
+      "source": "sources/decisions.csv#MI-100"
+    },
+    {
+      "id": "MI-101",
+      "name": "Remote Perception",
+      "decision": "author_retained",
+      "description": "Receives sensory information through an established relationship; may support a Genesis-field viewing helmet.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-101",
+      "source": "sources/decisions.csv#MI-101"
+    },
+    {
+      "id": "MI-102",
+      "name": "Sensory Recording",
+      "decision": "author_retained",
+      "description": "Retains selected sensory information for compound experiential artifacts.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-102",
+      "source": "sources/decisions.csv#MI-102"
+    },
+    {
+      "id": "MI-103",
+      "name": "Sensory Reproduction",
+      "decision": "author_retained",
+      "description": "Reconstructs retained sensory information, potentially with visual projection.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-103",
+      "source": "sources/decisions.csv#MI-103"
+    },
+    {
+      "id": "MI-104",
+      "name": "Visual Projection",
+      "decision": "author_retained",
+      "description": "Produces an externally visible image.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-104",
+      "source": "sources/decisions.csv#MI-104"
+    },
+    {
+      "id": "MI-105",
+      "name": "Volumetric Projection",
+      "decision": "author_retained",
+      "description": "Produces an organized three-dimensional visual manifestation.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-105",
+      "source": "sources/decisions.csv#MI-105"
+    },
+    {
+      "id": "MI-106",
+      "name": "Geometric Mapping",
+      "decision": "author_retained",
+      "description": "Represents sensed environmental geometry.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-106",
+      "source": "sources/decisions.csv#MI-106"
+    },
+    {
+      "id": "MI-107",
+      "name": "Trajectory Perception",
+      "decision": "author_retained",
+      "description": "Reveals observed motion and estimated trajectories.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-107",
+      "source": "sources/decisions.csv#MI-107"
+    },
+    {
+      "id": "MI-108",
+      "name": "Energy Visualization",
+      "decision": "author_retained",
+      "description": "Makes otherwise imperceptible energy organization visible.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-108",
+      "source": "sources/decisions.csv#MI-108"
+    },
+    {
+      "id": "MI-109",
+      "name": "Resonance Detection",
+      "decision": "author_retained",
+      "description": "Detects compatible resonance patterns.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-109",
+      "source": "sources/decisions.csv#MI-109"
+    },
+    {
+      "id": "MI-110",
+      "name": "Perceptual Translation",
+      "decision": "author_retained",
+      "description": "Converts one supported sensory representation into another.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-110",
+      "source": "sources/decisions.csv#MI-110"
+    },
+    {
+      "id": "MI-111",
+      "name": "Thermal Retention",
+      "decision": "author_retained",
+      "description": "Retains thermal energy within a supported structure.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-111",
+      "source": "sources/decisions.csv#MI-111"
+    },
+    {
+      "id": "MI-112",
+      "name": "Acoustic Retention",
+      "decision": "author_retained",
+      "description": "Retains bounded acoustic excitation for later release.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-112",
+      "source": "sources/decisions.csv#MI-112"
+    },
+    {
+      "id": "MI-113",
+      "name": "Optical Redirection",
+      "decision": "author_retained",
+      "description": "Redirects light through organized interaction.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-113",
+      "source": "sources/decisions.csv#MI-113"
+    },
+    {
+      "id": "MI-114",
+      "name": "Optical Separation",
+      "decision": "author_retained",
+      "description": "Separates incident light into distinguishable components.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-114",
+      "source": "sources/decisions.csv#MI-114"
+    },
+    {
+      "id": "MI-115",
+      "name": "Selective Permeability",
+      "decision": "author_retained",
+      "description": "Permits selected substances to traverse a material boundary.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-115",
+      "source": "sources/decisions.csv#MI-115"
+    },
+    {
+      "id": "MI-116",
+      "name": "Density Modulation",
+      "decision": "author_retained",
+      "description": "Changes density within mass and volume constraints.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-116",
+      "source": "sources/decisions.csv#MI-116"
+    },
+    {
+      "id": "MI-117",
+      "name": "Elasticity Modulation",
+      "decision": "author_retained",
+      "description": "Alters material response to deformation.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-117",
+      "source": "sources/decisions.csv#MI-117"
+    },
+    {
+      "id": "MI-118",
+      "name": "Corrosion Restoration",
+      "decision": "author_retained",
+      "description": "Restores compatible material configurations affected by corrosion.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-118",
+      "source": "sources/decisions.csv#MI-118"
+    },
+    {
+      "id": "MI-119",
+      "name": "Internal Isolation",
+      "decision": "author_retained",
+      "description": "Restricts interaction between selected internal regions.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-119",
+      "source": "sources/decisions.csv#MI-119"
+    },
+    {
+      "id": "MI-120",
+      "name": "Material Integration",
+      "decision": "author_retained",
+      "description": "Establishes functional structural relationships between compatible materials.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-120",
+      "source": "sources/decisions.csv#MI-120"
+    },
+    {
+      "id": "MI-121",
+      "name": "Shared Energy Reserve",
+      "decision": "author_retained",
+      "description": "Makes an established reserve accessible to multiple compatible identities.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-121",
+      "source": "sources/decisions.csv#MI-121"
+    },
+    {
+      "id": "MI-122",
+      "name": "Distributed Expression",
+      "decision": "author_retained",
+      "description": "Coordinates multiple identities to produce a shared expression.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-122",
+      "source": "sources/decisions.csv#MI-122"
+    },
+    {
+      "id": "MI-123",
+      "name": "Relational Reinforcement",
+      "decision": "author_retained",
+      "description": "Reinforces a compatible identity through an established relationship.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-123",
+      "source": "sources/decisions.csv#MI-123"
+    },
+    {
+      "id": "MI-124",
+      "name": "Relational Restoration",
+      "decision": "author_retained",
+      "description": "Supports restoration of a connected compatible identity.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-124",
+      "source": "sources/decisions.csv#MI-124"
+    },
+    {
+      "id": "MI-125",
+      "name": "Shared Activation",
+      "decision": "author_retained",
+      "description": "Coordinates activation across related identities.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-125",
+      "source": "sources/decisions.csv#MI-125"
+    },
+    {
+      "id": "MI-126",
+      "name": "Relative Orientation",
+      "decision": "author_retained",
+      "description": "Maintains or adjusts orientation relative to another identity.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-126",
+      "source": "sources/decisions.csv#MI-126"
+    },
+    {
+      "id": "MI-127",
+      "name": "Relational Distance Perception",
+      "decision": "author_retained",
+      "description": "Determines separation between established related identities.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-127",
+      "source": "sources/decisions.csv#MI-127"
+    },
+    {
+      "id": "MI-128",
+      "name": "Relational Direction Perception",
+      "decision": "author_retained",
+      "description": "Determines direction toward an established related identity.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-128",
+      "source": "sources/decisions.csv#MI-128"
+    },
+    {
+      "id": "MI-129",
+      "name": "Collective Geometry",
+      "decision": "author_retained",
+      "description": "Establishes functional geometry through multiple connected identities.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-129",
+      "source": "sources/decisions.csv#MI-129"
+    },
+    {
+      "id": "MI-130",
+      "name": "Relational Isolation",
+      "decision": "author_retained",
+      "description": "Restricts interaction through a selected established relationship.",
+      "previous_source_status": "r06 name-only proposal",
+      "previous_review_status": "Not approved",
+      "current_owner": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md#mi-130",
+      "source": "sources/decisions.csv#MI-130"
+    }
+  ]
+}

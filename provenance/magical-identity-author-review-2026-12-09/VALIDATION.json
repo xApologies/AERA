@@ -1,0 +1,16 @@
+{
+  "revision": "Magical identity author review revised, 2026-12-09",
+  "baseline": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+  "mode": "working_tree",
+  "result": "PASS",
+  "checks_run": 3591,
+  "failed_checks": [],
+  "active_identities": 124,
+  "retired_identities": 6,
+  "historical_identities": 130,
+  "original_records": 60,
+  "original_flight_aliases": 4,
+  "reviewed_retained": 64,
+  "shaping_master_rows": 423,
+  "scope": "Source/record/view consistency, reviewed semantic boundaries, r10 preservation, links and repository isolation; not engineering closure or publication proof"
+}

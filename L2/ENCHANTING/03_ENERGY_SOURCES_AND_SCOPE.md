@@ -15,3 +15,7 @@
 **Existing device separation:** Dimensional Rings use recursive topology and inheritance reassignment; enchantment is object-local identity/property modification. Related foundational concepts, different device operations.
 
 **AERA inheritance:** Authors may choose their own availability, rarity, economies, materials, professions, recipes, activation modes, energy supply, cooling, and degree of engineering sophistication.
+
+## Personal energy and equipment control — 2026-12-09
+
+The [human biological-energy owner](../GENESIS_BIOLOGY.md#native-human-genesis-energy-and-control) records transfer of native energy into compatible objects, including Diamonds. [Genesis Coupling](05_GENESIS_COUPLING.md) owns the distinction between conscious control of compatible intrinsic properties and their energy supply. Separate control of reservoir-powered or field-powered equipment remains a working proposal, not a new universal power architecture. Diamond density/charge states, storage behavior and source charging references above remain unchanged.

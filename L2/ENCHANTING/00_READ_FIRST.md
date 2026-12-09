@@ -22,3 +22,7 @@ These methods can yield the **same persistent identity modification**. Do not tr
 Optional material fatigue/stress/cooldown is **author-configurable**, not a mandatory law and not biological fatigue by default.
 
 See other files for mechanism, energy source distinctions, and guardrails.
+
+## Conscious item interaction — author review, 2026-12-09
+
+Read [Genesis Coupling](05_GENESIS_COUPLING.md) for operating a compatible intrinsic identity through conscious energetic contact, without needing to cast that identity's corresponding Shaping or know its geometry. The new working term does not add a Shaping or require a separate item identity. Passive properties, the four configurations, two fabrication methods and persistent identity remain as documented above. [Native biological energy and individual control](../GENESIS_BIOLOGY.md#native-human-genesis-energy-and-control) have their own owner; [reviewed item definitions](../MAGICAL_IDENTITIES/README.md) retain the distinction between acceptance and manufacture.

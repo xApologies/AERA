@@ -5,7 +5,7 @@ This optional L2 realization preserves the cumulative biological workshop and th
 - [Full Black Realm framework](FRAMEWORK.md): finite pockets, White anchors, portal access, seven-realm blueprints, resources, research and unresolved cognition.
 - [Complete biological records](ORGANISM_REGISTER.md): 48 flora and 49 fauna, with every supplied behavior, proposed geometry, research use, material value and open question.
 - [Machine-readable JSON](data/ORGANISM_REGISTER.json) and [full-field CSV](data/ORGANISM_INDEX.csv): the same 97 records, preserving every original field plus explicit integration status and source mapping.
-- [Magical identities](../../MAGICAL_IDENTITIES/README.md): the 60 original identity records and the 70-name unapproved extension, kept separate from approved biology and from the canonical Shaping master.
+- [Magical identities](../../MAGICAL_IDENTITIES/README.md): 124 active records: the 60 originals at their existing statuses plus 64 reviewed additions; all 130 historical records, including six retirements, remain preserved. Item approval is separate from approved biology, the Shaping master and manufacture.
 - [Biological capability crosswalk](../../../L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md): every approved profile linked to its current operation or ordinary-biological context.
 - [Catalogue completeness](../../../L1/SHAPINGS/COMPLETENESS/README.md) and [source reading views](../../../L1/SHAPINGS/RESEARCH/README.md): current identities, applications, modifiers, explicit deferrals and rejected history.
 

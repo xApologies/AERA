@@ -1,0 +1,10 @@
+{
+  "repository": "xApologies/AERA",
+  "branch": "main",
+  "baseline_commit": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+  "fetched_origin_main": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+  "initial_working_tree": "clean, observed before integration",
+  "master_sha256": "4883f5ad5f81cf7918916815de49ca274ce4b720b97eae4acad64bd18c456c6a",
+  "original_identity_records": 130,
+  "review_scope": "MI-061 through MI-130; original MI-001 through MI-060 preserved"
+}

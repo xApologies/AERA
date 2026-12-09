@@ -1,0 +1,71 @@
+id,name,description,review_decision
+MI-061,Selective Solidity,Permits selected materials or expressions to pass while resisting others.,author_retained
+MI-062,Surface Adhesion,Establishes or releases attachment to compatible surfaces under conscious coupling.,author_retained
+MI-063,Friction Modulation,Changes resistance between contacting surfaces.,author_retained
+MI-064,Inertial Reduction,Reduces resistance to changes in motion.,author_retained
+MI-065,Inertial Amplification,Increases resistance to changes in motion.,author_retained
+MI-066,Kinetic Retention,Retains bounded encountered kinetic energy for later release.,author_retained
+MI-067,Directional Resistance,Provides direction-dependent structural resistance.,author_retained
+MI-068,Momentum Redirection,Redirects encountered momentum through organized Genesis interaction.,author_retained
+MI-069,Surface Extension,Extends a functional surface beyond its physical boundary.,author_retained
+MI-070,Material Separation,Retired by author.,retired
+MI-071,Spatial Fixation,Maintains a selected spatial position.,author_retained
+MI-072,Relative Fixation,Maintains position relative to another established identity.,author_retained
+MI-073,Spatial Exchange,Exchanges positions of compatible identities subject to safe established endpoints.,author_retained
+MI-074,Spatial Aperture,Retired; overlaps Spatial Folding and complex corridor requirements.,retired
+MI-075,Boundary Expansion,"Expands the accessible spatial region associated with a boundary so that its interior spatial extent exceeds that implied by its external geometry. Applies to open or enclosed regions, natural or engineered, including fields, gardens, rooms, houses and containers. No physical enclosure or enchanted object is required; the container is only an example. Dimensional Geometry.",author_retained
+MI-076,Spatial Repetition,Establishes repeated spatial arrangements within a bounded region.,author_retained
+MI-077,Directional Passage,Retired; overlaps spatial traversal.,retired
+MI-078,Spatial Folding,Alters traversable distance by spatial reorganization with known admissible endpoints; no blind remote connections.,author_retained
+MI-079,Geometric Locking,"Maintains established geometry against disruption, distinct from spatial position locking.",author_retained
+MI-080,Topological Separation,Separates selected spatial relationships while preserving supported structures.,author_retained
+MI-081,Replication,Retired by author.,retired
+MI-082,Identity Fusion,Retired; already represented by Binding circles.,retired
+MI-083,Identity Partition,"Separates a composite item into functional components, e.g. one sword into two.",author_retained
+MI-084,Property Mimicry,"Reproduces a compatible encountered property, e.g. a flaming edge after sword contact.",author_retained
+MI-085,Property Suppression,Restricts expression of a selected intrinsic property.,author_retained
+MI-086,Property Exchange,Retired by author.,retired
+MI-087,Morphological Recording,"Retains previous physical configurations for use with other identities, e.g. sword to spear.",author_retained
+MI-088,Conditional Morphic,Changes physical geometry when an established condition is satisfied.,author_retained
+MI-089,Scale Modulation,Changes physical dimensions subject to material accounting.,author_retained
+MI-090,Identity Reversion,"Returns to a previously established compatible configuration, not time reversal.",author_retained
+MI-091,Autonomous Movement,Produces organized movement without continuous direction.,author_retained
+MI-092,Directed Pursuit,Adjusts movement or expression toward an established target.,author_retained
+MI-093,Conditional Expression,Activates a supported expression when specified conditions occur.,author_retained
+MI-094,Sequential Expression,Performs supported expressions in an established order.,author_retained
+MI-095,Repetitive Expression,Repeats an expression while sufficient energy remains.,author_retained
+MI-096,Autonomous Interception,Item-level detection and conditional response to compatible incoming manifestations; no standalone Interception permission.,author_retained
+MI-097,Delayed Expression,Activates a prepared expression after an established interval.,author_retained
+MI-098,Remote Activation,Activates through an established remote Genesis relationship.,author_retained
+MI-099,Expression Recording,Retains organizational information about an encountered expression.,author_retained
+MI-100,Expression Reproduction,Reconstructs a recorded compatible expression using available energy.,author_retained
+MI-101,Remote Perception,Receives sensory information through an established relationship; may support a Genesis-field viewing helmet.,author_retained
+MI-102,Sensory Recording,Retains selected sensory information for compound experiential artifacts.,author_retained
+MI-103,Sensory Reproduction,"Reconstructs retained sensory information, potentially with visual projection.",author_retained
+MI-104,Visual Projection,Produces an externally visible image.,author_retained
+MI-105,Volumetric Projection,Produces an organized three-dimensional visual manifestation.,author_retained
+MI-106,Geometric Mapping,Represents sensed environmental geometry.,author_retained
+MI-107,Trajectory Perception,Reveals observed motion and estimated trajectories.,author_retained
+MI-108,Energy Visualization,Makes otherwise imperceptible energy organization visible.,author_retained
+MI-109,Resonance Detection,Detects compatible resonance patterns.,author_retained
+MI-110,Perceptual Translation,Converts one supported sensory representation into another.,author_retained
+MI-111,Thermal Retention,Retains thermal energy within a supported structure.,author_retained
+MI-112,Acoustic Retention,Retains bounded acoustic excitation for later release.,author_retained
+MI-113,Optical Redirection,Redirects light through organized interaction.,author_retained
+MI-114,Optical Separation,Separates incident light into distinguishable components.,author_retained
+MI-115,Selective Permeability,Permits selected substances to traverse a material boundary.,author_retained
+MI-116,Density Modulation,Changes density within mass and volume constraints.,author_retained
+MI-117,Elasticity Modulation,Alters material response to deformation.,author_retained
+MI-118,Corrosion Restoration,Restores compatible material configurations affected by corrosion.,author_retained
+MI-119,Internal Isolation,Restricts interaction between selected internal regions.,author_retained
+MI-120,Material Integration,Establishes functional structural relationships between compatible materials.,author_retained
+MI-121,Shared Energy Reserve,Makes an established reserve accessible to multiple compatible identities.,author_retained
+MI-122,Distributed Expression,Coordinates multiple identities to produce a shared expression.,author_retained
+MI-123,Relational Reinforcement,Reinforces a compatible identity through an established relationship.,author_retained
+MI-124,Relational Restoration,Supports restoration of a connected compatible identity.,author_retained
+MI-125,Shared Activation,Coordinates activation across related identities.,author_retained
+MI-126,Relative Orientation,Maintains or adjusts orientation relative to another identity.,author_retained
+MI-127,Relational Distance Perception,Determines separation between established related identities.,author_retained
+MI-128,Relational Direction Perception,Determines direction toward an established related identity.,author_retained
+MI-129,Collective Geometry,Establishes functional geometry through multiple connected identities.,author_retained
+MI-130,Relational Isolation,Restricts interaction through a selected established relationship.,author_retained

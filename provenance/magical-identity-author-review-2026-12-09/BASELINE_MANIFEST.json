@@ -1,0 +1,40 @@
+{
+  "baseline_commit": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+  "files": [
+    {
+      "baseline_commit": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+      "original_path": "L2/MAGICAL_IDENTITIES/README.md",
+      "preserved_path": "provenance/magical-identity-author-review-2026-12-09/baseline/README.md",
+      "sha256": "0a23671b50989c39cec9f1ebe5cab00ec43f6a5a79e4a9c91ff4c9a309577b17",
+      "size_bytes": 6571
+    },
+    {
+      "baseline_commit": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+      "original_path": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md",
+      "preserved_path": "provenance/magical-identity-author-review-2026-12-09/baseline/MAGICAL_IDENTITY_REGISTER.md",
+      "sha256": "4d0fc6ab250abdb7bde5ae397e28b97d20847dd683a04c504323233a5b5c1724",
+      "size_bytes": 57821
+    },
+    {
+      "baseline_commit": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+      "original_path": "L2/MAGICAL_IDENTITIES/data/MAGICAL_IDENTITIES.json",
+      "preserved_path": "provenance/magical-identity-author-review-2026-12-09/baseline/MAGICAL_IDENTITIES.json",
+      "sha256": "e573ff99c67b069ba1cc1f466848f0a3a37195b47951d8898ea195a50268e9fd",
+      "size_bytes": 117195
+    },
+    {
+      "baseline_commit": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+      "original_path": "L2/MAGICAL_IDENTITIES/data/MAGICAL_IDENTITIES.csv",
+      "preserved_path": "provenance/magical-identity-author-review-2026-12-09/baseline/MAGICAL_IDENTITIES.csv",
+      "sha256": "23aab948eb8fc50335a785280ec413c929f33fe2c1026db9ab5c44d7f102e314",
+      "size_bytes": 83397
+    },
+    {
+      "baseline_commit": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+      "original_path": "L2/MAGICAL_IDENTITIES/data/FLIGHT_ALIASES.json",
+      "preserved_path": "provenance/magical-identity-author-review-2026-12-09/baseline/FLIGHT_ALIASES.json",
+      "sha256": "c8c71789ecc2ba687a4ca87e124dc0688939d6322862c0122c93bc916a58fca5",
+      "size_bytes": 1155
+    }
+  ]
+}

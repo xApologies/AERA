@@ -1,0 +1,244 @@
+{
+  "baseline": "053ac5af4ceeba90aba9ec1ca5a49e5051301a11",
+  "retired_ids": [
+    "MI-070",
+    "MI-074",
+    "MI-077",
+    "MI-081",
+    "MI-082",
+    "MI-086"
+  ],
+  "scope": "All tracked active Markdown/JSON/CSV owners, excluding dated provenance/history/chat snapshots",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "before": [],
+      "after": [
+        {
+          "line": 15,
+          "text": "The active magical-identity register contains **124 records: the 60 unchanged originals (including four flight aliases) plus 64 author-retained reviewed identities**. The historical record universe remains 130. All 70 IDs MI-061–130 were reviewed; MI-070, MI-074, MI-077, MI-081, MI-082 and MI-086 are retired from active views, preserved as history, and never reused. Their retirement does not delete unrelated functions with similar names. The original 56 item proposals retain their existing provisional status, and the separate later 20-name queue remains unapproved."
+        }
+      ],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    },
+    {
+      "path": "CONSTITUTION.md",
+      "before": [],
+      "after": [
+        {
+          "line": 107,
+          "text": "The active magical-identity register contains **124 records: the 60 unchanged originals (including four flight aliases) plus 64 author-retained reviewed identities**. The historical record universe remains 130. All 70 IDs MI-061–130 were reviewed; MI-070, MI-074, MI-077, MI-081, MI-082 and MI-086 are retired from active views, preserved as history, and never reused. Their retirement does not delete unrelated functions with similar names. The original 56 item proposals retain their existing provisional status, and the separate later 20-name queue remains unapproved."
+        }
+      ],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    },
+    {
+      "path": "L1/RESOLUTION.md",
+      "before": [],
+      "after": [
+        {
+          "line": 41,
+          "text": "- The reviewed spatial identities MI-071–080 route to the [Dimensional Geometry review view](SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md): eight are author-retained and MI-074/077 are retired history. They do not add independent Resolution Shapings. Boundary Expansion MI-075 applies to open or enclosed, natural or engineered spatial regions without an object or physical-enclosure requirement."
+        }
+      ],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    },
+    {
+      "path": "L1/SHAPINGS/COMPLETENESS/data/Catalogue_Counts.json",
+      "before": [],
+      "after": [
+        {
+          "line": 201,
+          "text": "      \"MI-070\","
+        },
+        {
+          "line": 202,
+          "text": "      \"MI-074\","
+        },
+        {
+          "line": 203,
+          "text": "      \"MI-077\","
+        },
+        {
+          "line": 204,
+          "text": "      \"MI-081\","
+        },
+        {
+          "line": 205,
+          "text": "      \"MI-082\","
+        },
+        {
+          "line": 206,
+          "text": "      \"MI-086\""
+        }
+      ],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/COUNT_RECONCILIATION.json",
+      "before": [],
+      "after": [
+        {
+          "line": 302,
+          "text": "      \"MI-070\","
+        },
+        {
+          "line": 303,
+          "text": "      \"MI-074\","
+        },
+        {
+          "line": 304,
+          "text": "      \"MI-077\","
+        },
+        {
+          "line": 305,
+          "text": "      \"MI-081\","
+        },
+        {
+          "line": 306,
+          "text": "      \"MI-082\","
+        },
+        {
+          "line": 307,
+          "text": "      \"MI-086\""
+        }
+      ],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    },
+    {
+      "path": "L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md",
+      "before": [
+        {
+          "line": 10,
+          "text": "| MI-074 | Spatial Aperture | Dimensional Geometry upgrade review; unapproved |"
+        },
+        {
+          "line": 13,
+          "text": "| MI-077 | Directional Passage | Dimensional Geometry upgrade review; unapproved |"
+        }
+      ],
+      "after": [
+        {
+          "line": 16,
+          "text": "**Retired history, excluded from the active table:** MI-074 Spatial Aperture overlaps Spatial Folding and complex corridor requirements; MI-077 Directional Passage overlaps spatial traversal. Preserve both historical records and never reuse their IDs. Their retirement does not delete existing Spatial Corridor, Spatial Adjacency or other unrelated traversal functions. [Exact review decisions](../../../provenance/magical-identity-author-review-2026-12-09/sources/decisions.csv)."
+        }
+      ],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md",
+      "before": [
+        {
+          "line": 653,
+          "text": "| MI-070 | Material Separation | Unapproved identity research; description OPEN |"
+        },
+        {
+          "line": 657,
+          "text": "| MI-074 | Spatial Aperture | Dimensional Geometry upgrade review; no independent Resolution Shaping |"
+        },
+        {
+          "line": 660,
+          "text": "| MI-077 | Directional Passage | Dimensional Geometry upgrade review; no independent Resolution Shaping |"
+        },
+        {
+          "line": 664,
+          "text": "| MI-081 | Replication | Unapproved identity research; description OPEN |"
+        },
+        {
+          "line": 665,
+          "text": "| MI-082 | Identity Fusion | Unapproved identity research; description OPEN |"
+        },
+        {
+          "line": 669,
+          "text": "| MI-086 | Property Exchange | Unapproved identity research; description OPEN |"
+        }
+      ],
+      "after": [],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/README.md",
+      "before": [],
+      "after": [
+        {
+          "line": 19,
+          "text": "The six retired IDs are **MI-070, MI-074, MI-077, MI-081, MI-082 and MI-086**. They are absent from active data and register entries. Consult [their full historical records and decisions](../../provenance/magical-identity-author-review-2026-12-09/RETIRED_IDENTITIES.json) and the [exact 130-record baseline](../../provenance/magical-identity-author-review-2026-12-09/baseline/MAGICAL_IDENTITIES.json). Never reuse these IDs or delete unrelated functions because a former name overlapped them. The separate later 20-name queue remains outside this 70-record review and keeps its prior scope."
+        }
+      ],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/data/MAGICAL_IDENTITIES.csv",
+      "before": [
+        {
+          "line": 71,
+          "text": "MI-070,Material Separation,,,r06 name-only proposal,Not approved,,,Unapproved name-only candidate,L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md,\"Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review.\",provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+        },
+        {
+          "line": 75,
+          "text": "MI-074,Spatial Aperture,,,r06 name-only proposal,Not approved,,,Unapproved name-only candidate,L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md,\"Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review. Proposed Dimensional Geometry upgrade, not an independent Resolution Shaping. The L1 queue is a routed view of this same ID, not an additional identity.\",provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+        },
+        {
+          "line": 78,
+          "text": "MI-077,Directional Passage,,,r06 name-only proposal,Not approved,,,Unapproved name-only candidate,L1/SHAPINGS/RESEARCH/DIMENSIONAL_GEOMETRY_QUEUE.md,\"Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review. Proposed Dimensional Geometry upgrade, not an independent Resolution Shaping. The L1 queue is a routed view of this same ID, not an additional identity.\",provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+        },
+        {
+          "line": 82,
+          "text": "MI-081,Replication,,,r06 name-only proposal,Not approved,,,Unapproved name-only candidate,L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md,\"Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review.\",provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+        },
+        {
+          "line": 83,
+          "text": "MI-082,Identity Fusion,,,r06 name-only proposal,Not approved,,,Unapproved name-only candidate,L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md,\"Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review.\",provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+        },
+        {
+          "line": 87,
+          "text": "MI-086,Property Exchange,,,r06 name-only proposal,Not approved,,,Unapproved name-only candidate,L2/MAGICAL_IDENTITIES/MAGICAL_IDENTITY_REGISTER.md,\"Name only: no description or mechanism was supplied. Unapproved; no new established Shaping or item permission. Descriptions, compatibility and semantic overlaps require review.\",provenance/black-realm-compendium-r07/sources/Baseline_r06/Magical_Identity_Candidate_Index.md"
+        }
+      ],
+      "after": [],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    },
+    {
+      "path": "L2/MAGICAL_IDENTITIES/data/MAGICAL_IDENTITIES.json",
+      "before": [
+        {
+          "line": 969,
+          "text": "    \"id\": \"MI-070\","
+        },
+        {
+          "line": 1025,
+          "text": "    \"id\": \"MI-074\","
+        },
+        {
+          "line": 1067,
+          "text": "    \"id\": \"MI-077\","
+        },
+        {
+          "line": 1123,
+          "text": "    \"id\": \"MI-081\","
+        },
+        {
+          "line": 1137,
+          "text": "    \"id\": \"MI-082\","
+        },
+        {
+          "line": 1193,
+          "text": "    \"id\": \"MI-086\","
+        }
+      ],
+      "after": [],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    },
+    {
+      "path": "NEXT_THREAD_HANDOFF.md",
+      "before": [],
+      "after": [
+        {
+          "line": 119,
+          "text": "The active magical-identity register contains **124 records: the 60 unchanged originals (including four flight aliases) plus 64 author-retained reviewed identities**. The historical record universe remains 130. All 70 IDs MI-061–130 were reviewed; MI-070, MI-074, MI-077, MI-081, MI-082 and MI-086 are retired from active views, preserved as history, and never reused. Their retirement does not delete unrelated functions with similar names. The original 56 item proposals retain their existing provisional status, and the separate later 20-name queue remains unapproved."
+        }
+      ],
+      "review": "No retired active record or DG row remains; retained matches are explicit retirement/history metadata"
+    }
+  ]
+}
