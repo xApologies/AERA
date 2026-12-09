@@ -11,19 +11,23 @@
     "architecture": "Botanical",
     "rank": 1,
     "basins": [
+      "Red",
+      "Orange",
+      "Yellow",
       "Green",
-      "Blue"
+      "Blue",
+      "Violet"
     ],
-    "basin_count": 2,
-    "basin_code": "GB",
+    "basin_count": 6,
+    "basin_code": "ROYGBV",
     "definition": "Realizes and maintains an individual flower-like Genesis manifestation that can unfold into its supported form. This is the base botanical manifestation, without an implied healing or eruption function.",
     "function_status": "Working editorial function under current completeness instruction",
     "function_authority": "Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry",
     "rank_authority": "r09 working assignment under author instruction",
     "rank_rationale": "The accepted Botanical progression explicitly includes a simple individual bloom. The generic bloom does not inherit healing or eruption from its separate functional variants.",
-    "basin_status": "Proposed basins",
-    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
-    "basin_rationale": "Use the current two-basin Plane configuration as a simple organized-manifestation precedent; the flower manifold is a new working arrangement within that set.",
+    "basin_status": "Author-required basins",
+    "basin_assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basin_rationale": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
     "basin_precedent_ids": [
       "AERA-S-0002"
     ],
@@ -43,7 +47,7 @@
     "source_description": "Flower-like Genesis geometries unfold.",
     "source_status": "Workshop candidate",
     "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-003A",
-    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Bloom realizes the botanical manifestation; Morphic reorganizes an already supported manifestation. This distinction is a working classification, not a previously proved operator theorem.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Bloom realizes the botanical manifestation; Morphic reorganizes an already supported manifestation. This distinction is a working classification, not a previously proved operator theorem. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.",
     "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
     "id": "AERA-S-0372",
     "catalogue_revision": "r09",
@@ -53,7 +57,40 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-003A"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "r09_basin_history": {
+      "basins": [
+        "Green",
+        "Blue"
+      ],
+      "basin_count": 2,
+      "basin_code": "GB",
+      "basin_status": "Proposed basins",
+      "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+      "basin_rationale": "Use the current two-basin Plane configuration as a simple organized-manifestation precedent; the flower manifold is a new working arrangement within that set.",
+      "basin_precedent_ids": [
+        "AERA-S-0002"
+      ],
+      "basin_precedent_records": [
+        {
+          "id": "AERA-S-0002",
+          "name": "Genesis Plane",
+          "rank": 1,
+          "basins": [
+            "Green",
+            "Blue"
+          ],
+          "status": "Proposed basins"
+        }
+      ],
+      "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Bloom realizes the botanical manifestation; Morphic reorganizes an already supported manifestation. This distinction is a working classification, not a previously proved operator theorem."
+    },
+    "basin_precedent_scope": "Historical recipe-comparison snapshots retained from r08/r09; these are not current required configurations or a basin-inheritance rule.",
+    "basin_decision_source": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basin_change_source": "provenance/chromatic-basin-correction-r10/sources/changes.csv",
+    "basin_mode": "full-spectrum",
+    "basin_min": 6,
+    "basin_max": 6
   },
   {
     "key": "genesis_river",
@@ -67,21 +104,23 @@
     "architecture": "Field",
     "rank": 3,
     "basins": [
+      "Red",
       "Orange",
+      "Yellow",
       "Green",
       "Blue",
       "Violet"
     ],
-    "basin_count": 4,
-    "basin_code": "OGBV",
+    "basin_count": "Dynamic",
+    "basin_code": "ROYGBV",
     "definition": "A maintained Genesis expression flows continuously along a defined course as a coherent volume.",
     "function_status": "Author-decision affirmation of existence; r09 working realization",
     "function_authority": "Author-decision affirmation of River as Blue Genesis Expression; r09 completeness reconciliation",
     "rank_authority": "r09 working assignment under author instruction",
     "rank_rationale": "The r07 author decision expressly places River within Blue Genesis Expression. Its ordinary realization is a maintained flowing Field, so the conventional Field rank remains 3. Fluidic describes its appearance without assigning it to Resolution.",
-    "basin_status": "Proposed basins",
-    "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
-    "basin_rationale": "Select Orange, Green, Blue and Violet as the working flowing-field configuration, using Genesis Field as a precedent without treating color names as functions.",
+    "basin_status": "Author-selected dynamic basins",
+    "basin_assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basin_rationale": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
     "basin_precedent_ids": [
       "AERA-S-0007"
     ],
@@ -104,7 +143,7 @@
     "source_description": "Continuous flowing Genesis energy; Blue Expression.",
     "source_status": "Reclassify Blue; candidate",
     "source_path": "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-004",
-    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.",
     "approval_note": "This is a current working specification under the authorized completeness correction, not a claim that the author individually approved every detail in the earlier workshop.",
     "id": "AERA-S-0373",
     "catalogue_revision": "r09",
@@ -114,7 +153,44 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-004"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "r09_basin_history": {
+      "basins": [
+        "Orange",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_count": 4,
+      "basin_code": "OGBV",
+      "basin_status": "Proposed basins",
+      "basin_assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+      "basin_rationale": "Select Orange, Green, Blue and Violet as the working flowing-field configuration, using Genesis Field as a precedent without treating color names as functions.",
+      "basin_precedent_ids": [
+        "AERA-S-0007"
+      ],
+      "basin_precedent_records": [
+        {
+          "id": "AERA-S-0007",
+          "name": "Genesis Field",
+          "rank": 3,
+          "basins": [
+            "Orange",
+            "Green",
+            "Violet"
+          ],
+          "status": "Proposed basins"
+        }
+      ],
+      "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience."
+    },
+    "basin_precedent_scope": "Historical recipe-comparison snapshots retained from r08/r09; these are not current required configurations or a basin-inheritance rule.",
+    "basin_decision_source": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basin_change_source": "provenance/chromatic-basin-correction-r10/sources/changes.csv",
+    "expressed_color_rule": "Expressed colors correspond to the selected active basins.",
+    "basin_mode": "dynamic",
+    "basin_min": 1,
+    "basin_max": 6
   },
   {
     "key": "genesis_arbor",
@@ -172,7 +248,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-007"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_lattice",
@@ -232,7 +311,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-009"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_cascade",
@@ -292,7 +374,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-010"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_echo",
@@ -350,7 +435,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-011"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_fractal",
@@ -410,7 +498,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-012"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_threads",
@@ -479,7 +570,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-021"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_cocoon",
@@ -539,7 +633,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-022"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_mirror",
@@ -612,7 +709,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-023"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_fountain",
@@ -685,7 +785,11 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-026"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4,
+    "basin_precedent_scope": "Pinned r08/r09 historical comparison records; any changed current requirement is read from the master. A comparison does not impose inheritance of selectable subsets or full-spectrum requirements."
   },
   {
     "key": "genesis_rain",
@@ -758,7 +862,11 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-030"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4,
+    "basin_precedent_scope": "Pinned r08/r09 historical comparison records; any changed current requirement is read from the master. A comparison does not impose inheritance of selectable subsets or full-spectrum requirements."
   },
   {
     "key": "genesis_weave",
@@ -818,7 +926,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-034"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_prism",
@@ -891,7 +1002,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-035"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
   {
     "key": "genesis_nebula",
@@ -950,7 +1064,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-036"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_fusion",
@@ -1023,7 +1140,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-048"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
   {
     "key": "genesis_division",
@@ -1081,7 +1201,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-049"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_labyrinth",
@@ -1155,7 +1278,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-055"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
   {
     "key": "genesis_resonant_array",
@@ -1215,7 +1341,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-060"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_animation",
@@ -1288,7 +1417,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-063"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_differentiation",
@@ -1361,7 +1493,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-066"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
   {
     "key": "genesis_collective",
@@ -1440,7 +1575,11 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-070"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4,
+    "basin_precedent_scope": "Pinned r08/r09 historical comparison records; any changed current requirement is read from the master. A comparison does not impose inheritance of selectable subsets or full-spectrum requirements."
   },
   {
     "key": "genesis_imprisonment",
@@ -1514,7 +1653,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-082"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
   {
     "key": "genesis_silence",
@@ -1572,7 +1714,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-083"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_meteor",
@@ -1645,7 +1790,11 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-084"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4,
+    "basin_precedent_scope": "Pinned r08/r09 historical comparison records; any changed current requirement is read from the master. A comparison does not impose inheritance of selectable subsets or full-spectrum requirements."
   },
   {
     "key": "briar",
@@ -1717,7 +1866,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-010"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "fracture",
@@ -1773,7 +1925,10 @@
       "Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR7-011"
     ],
     "capability_boundaries": [],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 2,
+    "basin_max": 2
   },
   {
     "key": "genesis_collection",
@@ -1888,7 +2043,10 @@
       "Compatibility and location follow the particular approved organism application; this is not unrestricted extraction from any active Shaping or every nearby crystal.",
       "Using expressive remains does not authorize conversion of arbitrary dead matter into energy or make ordinary decay a separate magical power."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_luminescence",
@@ -1985,7 +2143,10 @@
       "The quieting mode reduces the source's own visible expression. It does not make its physical body invisible or suppress another being's Genesis access.",
       "A returning visible sequence does not prove perpetual energy recirculation."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 2,
+    "basin_max": 2
   },
   {
     "key": "collector_cultivation",
@@ -2056,7 +2217,10 @@
       "The relationship supplies compatible nonlethal absorption, not universal nourishment for any person or device.",
       "New establishment is supported by the source; exact tissue, substrate, matter and energy mechanisms remain implementation questions."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
   {
     "key": "genesis_reserve",
@@ -2127,7 +2291,10 @@
       "A reserve is not a manufactured Genesis crystal, an infinite battery, or automatic replenishment.",
       "Retaining energy is distinct from retaining an information-bearing pattern and from transferring energy into a detached edible parcel."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_routing",
@@ -2206,7 +2373,10 @@
       "Routing carries or redistributes existing expression; it does not create energy or recover every function lost in an injury.",
       "Actual connection and source-specific geometry matter. A gap may interrupt some paths even if another route survives."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_buffering",
@@ -2277,7 +2447,10 @@
       "The overflow-fungus application releases harmless light and does not imply a damaging attack.",
       "Buffering is distinct from a large long-term reserve and does not guarantee protection against every disturbance."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_detection",
@@ -2356,7 +2529,10 @@
       "Physical posture and ordinary growth can express the response without becoming separate magical movement or growth abilities.",
       "Selective views of overlapping expressions retain their source-specific bounds; they do not reveal every operation or prove complete separation. Active returned-pulse sensing and acquired-reference recognition have distinct catalogue operations."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_signal",
@@ -2431,7 +2607,10 @@
       "Disconnected roots, obstacles, missing participants or incompatible senses can prevent the selected propagation.",
       "Animals learning to interpret a light pattern is not mind magic."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_transfer",
@@ -2500,7 +2679,10 @@
       "Compatibility and the actual source relationship remain explicit. Nearby unconnected organisms do not automatically receive nourishment.",
       "This function is distinct from storing a detached consumable parcel and from an attached parasite diverting a host's expression."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_connection",
@@ -2583,7 +2765,10 @@
       "The specified actual partner, contact or position can matter; an ordinary object of similar shape does not automatically substitute.",
       "Genesis Collective separately describes coordinated activity and a combined output where those functions are selected."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_pattern_imprint",
@@ -2656,7 +2841,10 @@
       "The exposure trace may relax; the resin's selected light pattern persists after recovery into White without implying every pattern lasts indefinitely.",
       "Pattern retention is distinct from the amount of stored usable energy."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "energy_parcel",
@@ -2721,7 +2909,10 @@
       "The reserve is bounded, and compatibility does not make every luminous nectar edible or nourishing to every organism.",
       "The selected transfer survives separation and recovery into White; exact shelf life and universal manufacture remain unselected."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_siphon",
@@ -2790,7 +2981,10 @@
       "Actual attachment and compatibility remain part of the approved applications.",
       "A weakened local expression does not establish inevitable death, universal access suppression or unmaking."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "compatible_guidance",
@@ -2855,7 +3049,10 @@
       "The actual pollen and receptive tissue already exist. No pollen, tissue or life is created by this operation.",
       "The configuration's exact compatibility test and transport mechanism remain open without revoking the approved behavior."
     ],
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_intake_regulation",
@@ -2956,7 +3153,10 @@
       "This regulates an existing compatible intake. It does not create energy, define a numerical capacity threshold or provide universal overload immunity."
     ],
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_pulse_sensing",
@@ -3056,7 +3256,10 @@
       "This is local active sensing with an organism-held reference. Its range, resolution, compatibility and interference limits remain specific to the realization."
     ],
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_reference_recognition",
@@ -3133,7 +3336,10 @@
       "The reference is the organism's own acquired sensory pattern. This reads no other mind and grants no universal identity authentication, perfect recall or exact navigation."
     ],
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_signature_decoy",
@@ -3210,7 +3416,10 @@
       "Only selected detectable features are reproduced. It is not a living copy, a copy of all magic, complete energetic invisibility or guaranteed deception of every sense."
     ],
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
   {
     "key": "genesis_reinforcement",
@@ -3296,7 +3505,10 @@
       "The existing material remains present. This does not create a free-standing Hard Light object, restore a wound, grant generic personal augmentation or guarantee persistence after separation."
     ],
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_reactive_reinforcement",
@@ -3376,7 +3588,10 @@
       "The response is localized and conditional. It does not automatically absorb the incoming energy, make the entire organism rigid or prevent every injury."
     ],
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_impact_distribution",
@@ -3456,7 +3671,10 @@
       "Useful posture and receiving contacts remain necessary. The operation neither erases momentum nor establishes universal fall protection; its exact mechanical route remains open."
     ],
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_support_regulation",
@@ -3536,7 +3754,10 @@
       "The approved case is a swimmer regulating its own depth. It does not establish free flight, general Gravity Manipulation, pressure creation or support in arbitrary surroundings."
     ],
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
   {
     "key": "genesis_contact_hold",
@@ -3613,6 +3834,9 @@
       "Compatibility, available support and applied forces limit the hold. This is not unlimited adhesion, remote imprisonment or a spatial lock that freezes arbitrary objects."
     ],
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
-    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits."
+    "availability": "Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   }
 ]

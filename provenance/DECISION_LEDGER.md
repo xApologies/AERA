@@ -127,3 +127,13 @@ The author asked whether the catalogue contained the original repertoire and all
 - **BR09-07 — Accumulated history:** retain the complete r08 and earlier sources and their historical validators at their pinned scopes. Approved function, proposed mechanism, current editorial identity and technical assignment remain separately identified. MK163 and MK-ULTRA remain read-only; no unrelated source mathematics, story chronology or ecological law is changed.
 
 The [named source reconciliation](../L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md), [biological capability crosswalk](../L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md) and [new operation definitions](../L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md) provide the complete current destinations and reasons.
+
+## Revised chromatic basin correction — r10, 2026-12-09
+
+The revised author package explicitly supersedes earlier proposed recipes in nine existing rows and any earlier mandatory-six r10 reading for Fall, Motes, Butterflies and Swarm. [Exact instructions](chromatic-basin-correction-r10/sources/Executable.md), [changed rows](chromatic-basin-correction-r10/CHANGED_ROWS.json), [integration report](chromatic-basin-correction-r10/INTEGRATION_REPORT.md).
+
+- **R10-01:** Fall, Motes, Butterflies and River become dynamic 1–6. The three Gardens and both Genesis Blooms require all six basins without becoming Primes. Existing identities, functions, ranks, disciplines and architectures remain.
+- **R10-02:** add explicit Genesis Swarm AERA-S-0422 and Genesis Veil AERA-S-0423. Swarm shares Motes' function and GR-024 provenance; Veil preserves GR-006's flowing curtain, separately from optical Veiling. Current count is 423 named rows / 422 explicitly declared functional groups; Resolution has 94 named rows.
+- **R10-03:** fourteen-column master and current consumers distinguish 408 fixed, nine full-spectrum and six dynamic rows. Dynamic legacy count is literal `Dynamic`; its listed basins are the allowed universe. All 63 nonempty selections are permitted, no empty or seventh basin. Dynamic Cards occupy selected basins under existing interface rules; unspecified engineering remains open.
+- **R10-04:** audit related manifestations by source rather than name. Saturation and retired Moths inherit dynamic Butterflies; Eruption Garden inherits full-spectrum Garden. Other reviewed recipes remain unchanged where source does not establish a new requirement.
+- **R10-05:** preserve all historical sources and r09 validators, Fireball correction, original mathematical requirements and unrelated canon. MK163 and MK-ULTRA remain read-only. Earlier dated decisions above retain their historical scope where explicitly superseded.

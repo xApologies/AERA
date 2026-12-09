@@ -79,26 +79,29 @@ The [Aenith / Aineth / Ain lexicon](L2/LANGUAGE/AENITH_AINETH_AIN.md) locks the 
 ## Upstream reconciliation — 2026-11-25
 
 - [White Genesis Collapse](L1/NEUROGENESIS/05_WHITE_GENESIS_COLLAPSE.md) and [bodily augmentation](L1/NEUROGENESIS/06_BODILY_AUGMENTATION.md) — distinct trained applications with unchanged foundations.
-- [Single Shaping master catalogue](L1/SHAPINGS/README.md) and [authority/open records](L1/SHAPINGS/AUTHORITY_AND_OPEN.md) — current 421-row catalogue, preserving the 371-row r08 baseline and adding 50 functionally reconciled Individual operations; the prior 1,245-row source catalogue remains historical. Approved function, working ranks and proposed recipes have separate authority.
+- [Single Shaping master catalogue](L1/SHAPINGS/README.md) and [authority/open records](L1/SHAPINGS/AUTHORITY_AND_OPEN.md) — current 423-row catalogue with 313 Individual, 106 Summon and 4 Prime rows; revised r10 adds named Swarm/Veil and explicit fixed/full-spectrum/dynamic basin modes; the prior 1,245-row source catalogue remains historical. Approved function, working ranks and proposed recipes have separate authority.
 - [Binding supply and CSR](L1/INTERFACES/05_BINDING_CARD_BASIN_SUPPLY_AND_CSR.md) — shared O/Y/B/V requirements, distinct Binding bandwidth and Card exclusivity.
 - [Enhanced weapons](L2/TECHNOLOGY/GENESIS_ENHANCED_WEAPONS.md) and [expedition equipment](L2/TECHNOLOGY/CSR_AND_DIMENSIONAL_EXPEDITION_EQUIPMENT.md) — optional L2 applications, with engineering and local economics qualified.
 - [Integration report and remaining audit backlog](provenance/upstream-reconciliation-001/INTEGRATION_REPORT.md).
 
-## Current Black Realm, catalogue completeness and research — r09
+## Current Black Realm, catalogue completeness and chromatic requirements — revised r10
 
 | Question | Current owner |
 |---|---|
 | What is the Resolution discipline and what is still mathematically required? | [Resolution](L1/RESOLUTION.md) |
 | Which accepted abilities have ranks, recipes and current master identities? | [Resolution catalogue](L1/SHAPINGS/RESOLUTION/README.md) and [full ranked definitions](L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md) |
 | What are the twelve families and sixty numeric-rank progressions? | [Architectures and ranks](L1/SHAPINGS/RESOLUTION/ARCHITECTURES_AND_RANKS.md) |
-| How do proposed basin recipes differ from approved function? | [Basin assignment method](L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md) |
+| How do fixed, full-spectrum and dynamic inputs differ from function and rank? | [Schema and parser](L1/SHAPINGS/PRICING_AND_SCHEMA.md) and [basin assignment method](L1/SHAPINGS/RESOLUTION/BASIN_ASSIGNMENT_METHOD.md) |
 | Which workshop concepts are promoted, proposed, aliases or retired? | [Current research dispositions](L1/SHAPINGS/RESEARCH/README.md) |
 | Which biological records and Black-realm blueprints are preserved? | [Black framework and organisms](L2/BIOLOGY/BLACK_REALM/README.md) |
 | Which identities are intrinsic examples or unapproved candidate names? | [Magical identities](L2/MAGICAL_IDENTITIES/README.md) |
 | How does Halo differ from aen and Collapse? | [Halo owner](L1/NEUROGENESIS/07_GENESIS_HALO.md) |
 | What completes the earlier catalogue subset? | [Completeness owner](L1/SHAPINGS/COMPLETENESS/README.md) and [r09 author decisions](provenance/black-realm-compendium-r09/sources/AUTHOR_DECISIONS_r09.md) |
-| Which fifty operations are added and why? | [New operations](L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md) |
+| Which fifty operations did r09 add and why? | [New operations](L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md) |
 | Where does every named source identity belong? | [134-record reconciliation](L1/SHAPINGS/COMPLETENESS/NAMED_SOURCE_RECONCILIATION.md) |
 | Where do all 97 approved biological profiles lead? | [Biological capability crosswalk](L1/SHAPINGS/COMPLETENESS/BIOLOGICAL_CAPABILITY_CROSSWALK.md) |
 | What are the exact authored basin display strings? | [Chromatic existence](L0/CHROMATIC_EXISTENCE.md) |
 | What was tested or left OPEN in the earlier cumulative import? | [Historical r07 integration report](provenance/black-realm-compendium-r07/INTEGRATION_REPORT.md) |
+| Which chromatic requirements and named inclusions supersede r09? | [Revised r10 source](provenance/chromatic-basin-correction-r10/sources/Executable.md), [integration audit](provenance/chromatic-basin-correction-r10/INTEGRATION_REPORT.md), and [terminology](L1/SHAPINGS/TERMINOLOGY.md) |
+
+Current totals: **423 named rows / 422 functional identity groups**, including 94 Resolution rows; **408 fixed / 9 full-spectrum / 6 dynamic**. Dynamic rows admit all 63 nonempty subsets of the six-basin universe. Swarm and Motes remain separately searchable names for their shared function.

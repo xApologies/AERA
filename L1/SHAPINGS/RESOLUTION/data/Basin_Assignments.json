@@ -1,18 +1,20 @@
 {
-  "GR-001": {
+  "AERA-S-0329": {
     "source_id": "GR-001",
     "canonical_name": "Genesis Fall",
-    "basin_count": 4,
+    "basin_count": "Dynamic",
     "basins": [
       "Red",
+      "Orange",
       "Yellow",
+      "Green",
       "Blue",
       "Violet"
     ],
-    "basin_code": "RYBV",
-    "basin_assignment_status": "Proposed basins",
-    "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
-    "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+    "basin_code": "ROYGBV",
+    "basin_assignment_status": "Author-selected dynamic basins",
+    "assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "assignment_method": "Explicit revised r10 requirement; full-spectrum mandatory occupancy or dynamic nonempty-subset selection as stated.",
     "basis_catalogue_ids": [
       "AERA-S-0003",
       "AERA-S-0014"
@@ -41,12 +43,69 @@
         "status": "Proposed basins"
       }
     ],
-    "rationale": "Select the existing Genesis Projectile configuration for the organized descending payload system, with Genesis Orb as the node-shape precedent. Rank 5 expresses the authored system complexity; the four-basin working configuration does not come from counting ranks or visible colors.",
-    "implementation_note": "The displayed Red-through-Violet range does not by itself require six active basins. Exact production and scheduling of the falling manifestations remain implementation questions.",
+    "rationale": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+    "implementation_note": "Selected active basins determine the visible colors of the falling orbs. Exact production and scheduling of the falling manifestations remain implementation questions. The full Red-through-Violet range is available, not compulsory on every use.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "r09_assignment_history": {
+      "source_id": "GR-001",
+      "canonical_name": "Genesis Fall",
+      "basin_count": 4,
+      "basins": [
+        "Red",
+        "Yellow",
+        "Blue",
+        "Violet"
+      ],
+      "basin_code": "RYBV",
+      "basin_assignment_status": "Proposed basins",
+      "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+      "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+      "basis_catalogue_ids": [
+        "AERA-S-0003",
+        "AERA-S-0014"
+      ],
+      "basis_catalogue_records": [
+        {
+          "id": "AERA-S-0003",
+          "name": "Genesis Orb",
+          "rank": 2,
+          "basins": [
+            "Red",
+            "Blue"
+          ],
+          "status": "Proposed basins"
+        },
+        {
+          "id": "AERA-S-0014",
+          "name": "Genesis Projectile",
+          "rank": 5,
+          "basins": [
+            "Red",
+            "Yellow",
+            "Blue",
+            "Violet"
+          ],
+          "status": "Proposed basins"
+        }
+      ],
+      "rationale": "Select the existing Genesis Projectile configuration for the organized descending payload system, with Genesis Orb as the node-shape precedent. Rank 5 expresses the authored system complexity; the four-basin working configuration does not come from counting ranks or visible colors.",
+      "implementation_note": "The displayed Red-through-Violet range does not by itself require six active basins. Exact production and scheduling of the falling manifestations remain implementation questions.",
+      "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
+      "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    },
+    "id": "AERA-S-0329",
+    "master_id": "AERA-S-0329",
+    "source_ids": [
+      "GR-001"
+    ],
+    "basin_mode": "dynamic",
+    "basin_min": 1,
+    "basin_max": 6,
+    "source_decision": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basis_catalogue_scope": "Historical recipe-comparison snapshots retained from r08/r09; these are not current required configurations or a basin-inheritance rule."
   },
-  "GR-002A": {
+  "AERA-S-0330": {
     "source_id": "GR-002A",
     "canonical_name": "Genesis Orbit — Kinetic",
     "basin_count": 4,
@@ -90,9 +149,17 @@
     "rationale": "Select a four-basin configuration combining the current Orb and Ring precedent sets for retained nodes organized around a common center. This is a chosen configuration for this Orbit implementation, not a mandatory set-union rule.",
     "implementation_note": "Kinetic exchange and maintained orbiting geometry require compatible realization; their coupling and limits are not mathematically solved by listing the basins.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0330",
+    "master_id": "AERA-S-0330",
+    "source_ids": [
+      "GR-002A"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-002B": {
+  "AERA-S-0331": {
     "source_id": "GR-002B",
     "canonical_name": "Genesis Orbit — Rupture",
     "basin_count": 4,
@@ -136,21 +203,32 @@
     "rationale": "Keep the same working configuration as Kinetic Orbit. Contact-triggered energetic release changes the behavior of the orbiting nodes without an automatic extra-basin requirement.",
     "implementation_note": "This is the accepted contact-release Orbit variant. It does not promote the general proposed Rupture modifier to an approved independent Shaping.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0331",
+    "master_id": "AERA-S-0331",
+    "source_ids": [
+      "GR-002B"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-003B": {
+  "AERA-S-0332": {
     "source_id": "GR-003B",
     "canonical_name": "Genesis Bloom — Eruption",
-    "basin_count": 3,
+    "basin_count": 6,
     "basins": [
       "Red",
       "Orange",
-      "Blue"
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
     ],
-    "basin_code": "ROB",
-    "basin_assignment_status": "Proposed basins",
-    "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
-    "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+    "basin_code": "ROYGBV",
+    "basin_assignment_status": "Author-required basins",
+    "assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "assignment_method": "Explicit revised r10 requirement; full-spectrum mandatory occupancy or dynamic nonempty-subset selection as stated.",
     "basis_catalogue_ids": [
       "AERA-S-0001",
       "AERA-S-0003"
@@ -177,12 +255,66 @@
         "status": "Proposed basins"
       }
     ],
-    "rationale": "Select Red, Orange and Blue using the current Burst and Orb configurations as precedents for a discrete manifested bloom with an outward release. Botanical geometry and activation distinguish it from either conventional operation.",
-    "implementation_note": "A single erupting bloom is not the collective Garden cascade, and the set does not specify limitless stored energy.",
+    "rationale": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
+    "implementation_note": "A single erupting bloom is not the collective Garden cascade, and the set does not specify limitless stored energy. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "r09_assignment_history": {
+      "source_id": "GR-003B",
+      "canonical_name": "Genesis Bloom — Eruption",
+      "basin_count": 3,
+      "basins": [
+        "Red",
+        "Orange",
+        "Blue"
+      ],
+      "basin_code": "ROB",
+      "basin_assignment_status": "Proposed basins",
+      "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+      "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+      "basis_catalogue_ids": [
+        "AERA-S-0001",
+        "AERA-S-0003"
+      ],
+      "basis_catalogue_records": [
+        {
+          "id": "AERA-S-0001",
+          "name": "Genesis Burst",
+          "rank": 1,
+          "basins": [
+            "Red",
+            "Orange"
+          ],
+          "status": "Proposed basins"
+        },
+        {
+          "id": "AERA-S-0003",
+          "name": "Genesis Orb",
+          "rank": 2,
+          "basins": [
+            "Red",
+            "Blue"
+          ],
+          "status": "Proposed basins"
+        }
+      ],
+      "rationale": "Select Red, Orange and Blue using the current Burst and Orb configurations as precedents for a discrete manifested bloom with an outward release. Botanical geometry and activation distinguish it from either conventional operation.",
+      "implementation_note": "A single erupting bloom is not the collective Garden cascade, and the set does not specify limitless stored energy.",
+      "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
+      "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    },
+    "id": "AERA-S-0332",
+    "master_id": "AERA-S-0332",
+    "source_ids": [
+      "GR-003B"
+    ],
+    "basin_mode": "full-spectrum",
+    "basin_min": 6,
+    "basin_max": 6,
+    "source_decision": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basis_catalogue_scope": "Historical recipe-comparison snapshots retained from r08/r09; these are not current required configurations or a basin-inheritance rule."
   },
-  "GR-005": {
+  "AERA-S-0333": {
     "source_id": "GR-005",
     "canonical_name": "Genesis Constellation",
     "basin_count": 5,
@@ -228,20 +360,32 @@
     "rationale": "Select the five-basin configuration suggested by considering the current Link and Beam configurations together: distinct nodes share energy through active damaging connections. This explicit choice is not a rule that all composites use the union of their precedents.",
     "implementation_note": "The links, energy-sharing relationships and damaging connections still need an implementation-specific manifold; no extra autonomous intelligence is implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0333",
+    "master_id": "AERA-S-0333",
+    "source_ids": [
+      "GR-005"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "GR-024": {
+  "AERA-S-0334": {
     "source_id": "GR-024",
     "canonical_name": "Genesis Motes",
-    "basin_count": 2,
+    "basin_count": "Dynamic",
     "basins": [
       "Red",
-      "Blue"
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
     ],
-    "basin_code": "RB",
-    "basin_assignment_status": "Proposed basins",
-    "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
-    "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+    "basin_code": "ROYGBV",
+    "basin_assignment_status": "Author-selected dynamic basins",
+    "assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "assignment_method": "Explicit revised r10 requirement; full-spectrum mandatory occupancy or dynamic nonempty-subset selection as stated.",
     "basis_catalogue_ids": [
       "AERA-S-0003"
     ],
@@ -257,26 +401,70 @@
         "status": "Proposed basins"
       }
     ],
-    "rationale": "Reuse the Genesis Orb configuration as the working starting set for small directly controlled energy manifestations. Their collective arrangement differs from a single Orb without automatically requiring another basin.",
-    "implementation_note": "This assignment covers caster-controlled Motes; it does not grant the target-seeking behavior of Butterflies.",
+    "rationale": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+    "implementation_note": "This assignment covers caster-controlled Motes; it does not grant the target-seeking behavior of Butterflies. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "r09_assignment_history": {
+      "source_id": "GR-024",
+      "canonical_name": "Genesis Motes",
+      "basin_count": 2,
+      "basins": [
+        "Red",
+        "Blue"
+      ],
+      "basin_code": "RB",
+      "basin_assignment_status": "Proposed basins",
+      "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+      "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+      "basis_catalogue_ids": [
+        "AERA-S-0003"
+      ],
+      "basis_catalogue_records": [
+        {
+          "id": "AERA-S-0003",
+          "name": "Genesis Orb",
+          "rank": 2,
+          "basins": [
+            "Red",
+            "Blue"
+          ],
+          "status": "Proposed basins"
+        }
+      ],
+      "rationale": "Reuse the Genesis Orb configuration as the working starting set for small directly controlled energy manifestations. Their collective arrangement differs from a single Orb without automatically requiring another basin.",
+      "implementation_note": "This assignment covers caster-controlled Motes; it does not grant the target-seeking behavior of Butterflies.",
+      "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
+      "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    },
+    "id": "AERA-S-0334",
+    "master_id": "AERA-S-0334",
+    "source_ids": [
+      "GR-024"
+    ],
+    "basin_mode": "dynamic",
+    "basin_min": 1,
+    "basin_max": 6,
+    "source_decision": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basis_catalogue_scope": "Historical recipe-comparison snapshots retained from r08/r09; these are not current required configurations or a basin-inheritance rule.",
+    "shared_function_id": "AERA-S-0334"
   },
-  "GR-031": {
+  "AERA-S-0335": {
     "source_id": "GR-031",
     "canonical_name": "Genesis Garden",
-    "basin_count": 5,
+    "basin_count": 6,
     "basins": [
       "Red",
+      "Orange",
       "Yellow",
       "Green",
       "Blue",
       "Violet"
     ],
-    "basin_code": "RYGBV",
-    "basin_assignment_status": "Proposed basins",
-    "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
-    "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+    "basin_code": "ROYGBV",
+    "basin_assignment_status": "Author-required basins",
+    "assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "assignment_method": "Explicit revised r10 requirement; full-spectrum mandatory occupancy or dynamic nonempty-subset selection as stated.",
     "basis_catalogue_ids": [
       "AERA-S-0001",
       "AERA-S-0003",
@@ -327,12 +515,92 @@
         "status": "Locked"
       }
     ],
-    "rationale": "Select a five-basin configuration for multiple contact-responsive blooms and their organized cascade. Orb, Burst, Link and Beam are functional precedents for discrete manifestations, release and interconnection; this is a new chosen recipe, not their full set union.",
-    "implementation_note": "Optional Reconstitution remains source-powered and conditional on compatibility. The basin set does not itself create free regeneration or an unlimited cascade.",
+    "rationale": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
+    "implementation_note": "Optional Reconstitution remains source-powered and conditional on compatibility. The basin set does not itself create free regeneration or an unlimited cascade. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "r09_assignment_history": {
+      "source_id": "GR-031",
+      "canonical_name": "Genesis Garden",
+      "basin_count": 5,
+      "basins": [
+        "Red",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_code": "RYGBV",
+      "basin_assignment_status": "Proposed basins",
+      "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+      "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+      "basis_catalogue_ids": [
+        "AERA-S-0001",
+        "AERA-S-0003",
+        "AERA-S-0011",
+        "AERA-S-0013"
+      ],
+      "basis_catalogue_records": [
+        {
+          "id": "AERA-S-0001",
+          "name": "Genesis Burst",
+          "rank": 1,
+          "basins": [
+            "Red",
+            "Orange"
+          ],
+          "status": "Proposed basins"
+        },
+        {
+          "id": "AERA-S-0003",
+          "name": "Genesis Orb",
+          "rank": 2,
+          "basins": [
+            "Red",
+            "Blue"
+          ],
+          "status": "Proposed basins"
+        },
+        {
+          "id": "AERA-S-0011",
+          "name": "Genesis Link",
+          "rank": 4,
+          "basins": [
+            "Red",
+            "Green",
+            "Blue",
+            "Violet"
+          ],
+          "status": "Proposed basins"
+        },
+        {
+          "id": "AERA-S-0013",
+          "name": "Genesis Beam",
+          "rank": 5,
+          "basins": [
+            "Yellow",
+            "Green"
+          ],
+          "status": "Locked"
+        }
+      ],
+      "rationale": "Select a five-basin configuration for multiple contact-responsive blooms and their organized cascade. Orb, Burst, Link and Beam are functional precedents for discrete manifestations, release and interconnection; this is a new chosen recipe, not their full set union.",
+      "implementation_note": "Optional Reconstitution remains source-powered and conditional on compatibility. The basin set does not itself create free regeneration or an unlimited cascade.",
+      "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
+      "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    },
+    "id": "AERA-S-0335",
+    "master_id": "AERA-S-0335",
+    "source_ids": [
+      "GR-031"
+    ],
+    "basin_mode": "full-spectrum",
+    "basin_min": 6,
+    "basin_max": 6,
+    "source_decision": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basis_catalogue_scope": "Historical recipe-comparison snapshots retained from r08/r09; these are not current required configurations or a basin-inheritance rule."
   },
-  "GR-050": {
+  "AERA-S-0336": {
     "source_id": "GR-050",
     "canonical_name": "Genesis Morphic",
     "basin_count": 3,
@@ -376,9 +644,17 @@
     "rationale": "Select the existing Ring/Anchor configuration as a precedent for a maintained Genesis organization whose geometry changes while identity persists. The Morphic realization is a distinct operation using that same chosen set.",
     "implementation_note": "This entry covers the accepted geometry-and-identity behavior. It is not universal material transmutation, biological metamorphosis or permission to reproduce every Black-realm item.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0336",
+    "master_id": "AERA-S-0336",
+    "source_ids": [
+      "GR-050"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "GR-072": {
+  "AERA-S-0337": {
     "source_id": "GR-072",
     "canonical_name": "Illusion",
     "basin_count": 2,
@@ -408,9 +684,17 @@
     "rationale": "Use the current Genesis Plane configuration as the starting choice for a localized displayed optical expression. The shared pair is a catalogue design precedent; it does not assert that a mechanical plane is itself an illusion.",
     "implementation_note": "The configuration must realize outward electromagnetic appearance, not an effect inside an observer's mind.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0337",
+    "master_id": "AERA-S-0337",
+    "source_ids": [
+      "GR-072"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 2,
+    "basin_max": 2
   },
-  "GR-073": {
+  "AERA-S-0338": {
     "source_id": "GR-073",
     "canonical_name": "Mirage",
     "basin_count": 4,
@@ -454,9 +738,17 @@
     "rationale": "Select Orange, Green, Blue and Violet after comparing the current Plane and Field configurations, for a maintained three-dimensional environmental optical presentation. The configuration is selected explicitly rather than inferred from the word Optical.",
     "implementation_note": "The authored outside/inside appearance distinction is retained. This is not a portal or a change in the actual environment behind the appearance.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0338",
+    "master_id": "AERA-S-0338",
+    "source_ids": [
+      "GR-073"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-075": {
+  "AERA-S-0339": {
     "source_id": "GR-075",
     "canonical_name": "Afterimage",
     "basin_count": 2,
@@ -486,9 +778,17 @@
     "rationale": "Keep the same two-basin starting set as Illusion for a localized visible decoy. Persistence and position are encoded in the realization; their addition does not automatically increase the basin count.",
     "implementation_note": "This does not duplicate a person, acquire independent consciousness or copy the original's magic.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0339",
+    "master_id": "AERA-S-0339",
+    "source_ids": [
+      "GR-075"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 2,
+    "basin_max": 2
   },
-  "GR-076": {
+  "AERA-S-0340": {
     "source_id": "GR-076",
     "canonical_name": "Veiling",
     "basin_count": 3,
@@ -531,9 +831,17 @@
     "rationale": "Select the existing Anchor configuration for a maintained surface that reproduces the electromagnetic appearance available on its opposite side. Plane supplies the surface precedent without fixing the operation.",
     "implementation_note": "The source-to-opposite-surface optical relationship is the selected mechanism direction; exact sensing and viewpoint handling remain open.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0340",
+    "master_id": "AERA-S-0340",
+    "source_ids": [
+      "GR-076"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "GR-077": {
+  "AERA-S-0341": {
     "source_id": "GR-077",
     "canonical_name": "Invisibility",
     "basin_count": 4,
@@ -567,9 +875,17 @@
     "rationale": "Use the locked Shield configuration as a practical precedent for a maintained subject-associated envelope, while assigning a wholly different optical function to this realization. A shared set does not make Invisibility a Shield variant.",
     "implementation_note": "Whole-subject optical concealment is the working distinction from surface Veiling. This assignment grants no protection, mind effect or universal concealment from every sense.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0341",
+    "master_id": "AERA-S-0341",
+    "source_ids": [
+      "GR-077"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-078": {
+  "AERA-S-0342": {
     "source_id": "GR-078",
     "canonical_name": "Disguise",
     "basin_count": 3,
@@ -601,9 +917,17 @@
     "rationale": "Reuse the selected maintained-presentation set used for Veiling, with a different optical configuration for an apparent identity or appearance. Individual Shapings may share a basin set while performing different functions.",
     "implementation_note": "Disguise changes outward appearance only; the underlying organism and consciousness are not replaced.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0342",
+    "master_id": "AERA-S-0342",
+    "source_ids": [
+      "GR-078"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "GR-081": {
+  "AERA-S-0343": {
     "source_id": "GR-081",
     "canonical_name": "Entanglement",
     "basin_count": 4,
@@ -637,9 +961,17 @@
     "rationale": "Retain the locked Genesis Shield set for the author's explicitly shield-like movement restraint. The change from interception to opposing motion is represented in manifold behavior, not a fabricated new basin function.",
     "implementation_note": "The target can resist the restraint. Petrification is an alias here, not literal manufacture of stone or another independent Shaping.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0343",
+    "master_id": "AERA-S-0343",
+    "source_ids": [
+      "GR-081"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "INT-01": {
+  "AERA-S-0344": {
     "source_id": "INT-01",
     "canonical_name": "Genesis Dispel",
     "basin_count": 4,
@@ -684,9 +1016,17 @@
     "rationale": "Select Red, Yellow, Blue and Violet after comparing organized discrete Genesis interaction with the current Decoherence Field configuration. The set is a working choice for disrupting an active manifold, not an assertion that Resolution Dispel is ordinary Decoherence.",
     "implementation_note": "Compatibility, interception stage and the exact distinction from Decoherence need further specification. No guaranteed dispel of any target follows.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0344",
+    "master_id": "AERA-S-0344",
+    "source_ids": [
+      "INT-01"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "INT-02": {
+  "AERA-S-0345": {
     "source_id": "INT-02",
     "canonical_name": "Reflection Shield",
     "basin_count": 4,
@@ -720,9 +1060,17 @@
     "rationale": "Keep the ordinary Shield's locked Orange, Yellow, Green and Blue set. Absorption followed by outward re-emission is a more organized realization within the chosen set, so rank rises to 5 without an automatic fifth basin.",
     "implementation_note": "The return direction, conversion losses and interception limits remain implementation details. This does not reflect every possible attack or imply independent target pursuit.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0345",
+    "master_id": "AERA-S-0345",
+    "source_ids": [
+      "INT-02"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "INT-03": {
+  "AERA-S-0346": {
     "source_id": "INT-03",
     "canonical_name": "Genesis Drain",
     "basin_count": 4,
@@ -756,9 +1104,17 @@
     "rationale": "Use the Shield absorption precedent's existing configuration for selective extraction from passing compatible active manifolds. Drain's maintained extraction behavior distinguishes it from a protective Shield.",
     "implementation_note": "Extraction does not mean biological life drain, unrestricted access suppression or arbitrary energy multiplication.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0346",
+    "master_id": "AERA-S-0346",
+    "source_ids": [
+      "INT-03"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "INT-04": {
+  "AERA-S-0347": {
     "source_id": "INT-04",
     "canonical_name": "Genesis Suppression",
     "basin_count": 5,
@@ -805,9 +1161,17 @@
     "rationale": "Select a five-basin configuration after comparing the current maintained Field and Shield configurations, for the selected intervention at field access. This is an explicit working allocation for a new interaction, not a proven closure from those two precedents.",
     "implementation_note": "The relationship between the target and the Genesis Field still needs mechanism-level work. No mind control or unconditional denial of access is established.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0347",
+    "master_id": "AERA-S-0347",
+    "source_ids": [
+      "INT-04"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "INT-05": {
+  "AERA-S-0348": {
     "source_id": "INT-05",
     "canonical_name": "Genesis Rupture",
     "basin_count": 4,
@@ -841,9 +1205,17 @@
     "rationale": "Use the current Decoherence Beam configuration as a structural allocation precedent for a directed destabilizing intervention. Resolution Rupture keeps its own selected identity and need not inherit the comparison operation's mechanism.",
     "implementation_note": "This is directed destabilization of a target's biological or structural organization, distinct from releasing the caster's own manifestation. It is not Chirality unmaking.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0348",
+    "master_id": "AERA-S-0348",
+    "source_ids": [
+      "INT-05"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR7-001": {
+  "AERA-S-0349": {
     "source_id": "GR7-001",
     "canonical_name": "Black Flame",
     "basin_count": 3,
@@ -875,9 +1247,17 @@
     "rationale": "Select the current Fire Beam configuration as a catalogue starting point for an unconventional sustained flame-like expression. Its black appearance is not a seventh or eighth basin requirement.",
     "implementation_note": "Black Flame is not the full Black Neon spectrum. Its specific destructive behavior remains open; this set does not create a new dark-magic discipline.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0349",
+    "master_id": "AERA-S-0349",
+    "source_ids": [
+      "GR7-001"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "GR7-002": {
+  "AERA-S-0350": {
     "source_id": "GR7-002",
     "canonical_name": "Frostfire",
     "basin_count": 3,
@@ -919,9 +1299,17 @@
     "rationale": "Select Red, Yellow and Blue after comparing Thermal Manipulation and an organized Genesis node. This configuration is chosen for flame-like expression with thermal extraction; Blue is not being defined as cold.",
     "implementation_note": "Thermal energy must have a destination. The recipe does not establish a numerical heat-transfer rate or create cold as a material.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0350",
+    "master_id": "AERA-S-0350",
+    "source_ids": [
+      "GR7-002"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "GR7-003": {
+  "AERA-S-0351": {
     "source_id": "GR7-003",
     "canonical_name": "Dreamfire",
     "basin_count": 5,
@@ -967,9 +1355,17 @@
     "rationale": "Select Red, Orange, Green, Blue and Violet after comparing a flame-like functional precedent and maintained Genesis relationships, for interaction with compatible active manifolds. The set is an editorial working allocation, not a composite formula.",
     "implementation_note": "Dreamfire may remain a natural or portal-only manifestation. Canonical existence and a basin assignment do not make human reproduction available.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0351",
+    "master_id": "AERA-S-0351",
+    "source_ids": [
+      "GR7-003"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "GR7-004": {
+  "AERA-S-0352": {
     "source_id": "GR7-004",
     "canonical_name": "Mirrorwalk",
     "basin_count": 4,
@@ -1003,9 +1399,17 @@
     "rationale": "Use the current Link configuration as a precedent for maintaining a moving optical reflection relative to its source. It is a chosen optical relationship, not a transported body.",
     "implementation_note": "Mirrorwalk creates a moving reflection illusion. No dimensional passage, independent organism or mind reading follows.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0352",
+    "master_id": "AERA-S-0352",
+    "source_ids": [
+      "GR7-004"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR7-005": {
+  "AERA-S-0353": {
     "source_id": "GR7-005",
     "canonical_name": "Hard Light",
     "basin_count": 4,
@@ -1050,9 +1454,17 @@
     "rationale": "Choose the locked Shield configuration as the maintained mechanical-interaction precedent, with Plane as a simpler organized-manifold comparison. Hard Light adds its selected electromagnetic appearance while retaining its distinct construct function.",
     "implementation_note": "The resistance belongs to a Genesis manifold, not solid photons. The entry does not automatically inherit all protective Shield behavior.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0353",
+    "master_id": "AERA-S-0353",
+    "source_ids": [
+      "GR7-005"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR7-006": {
+  "AERA-S-0354": {
     "source_id": "GR7-006",
     "canonical_name": "Solid Mist",
     "basin_count": 4,
@@ -1098,22 +1510,32 @@
     "rationale": "Choose the Shield configuration for sustained mechanical opposition distributed through a mist-like Genesis volume. Field is the volumetric precedent; appearance does not turn the effect into ordinary water or air.",
     "implementation_note": "Motion is hindered, not universally stopped. Interaction strength and behavior through gaps remain unspecified.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0354",
+    "master_id": "AERA-S-0354",
+    "source_ids": [
+      "GR7-006"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR7-007": {
+  "AERA-S-0355": {
     "source_id": "GR7-007",
     "canonical_name": "Genesis Butterflies",
-    "basin_count": 4,
+    "basin_count": "Dynamic",
     "basins": [
       "Red",
+      "Orange",
       "Yellow",
+      "Green",
       "Blue",
       "Violet"
     ],
-    "basin_code": "RYBV",
-    "basin_assignment_status": "Proposed basins",
-    "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
-    "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+    "basin_code": "ROYGBV",
+    "basin_assignment_status": "Author-selected dynamic basins",
+    "assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "assignment_method": "Explicit revised r10 requirement; full-spectrum mandatory occupancy or dynamic nonempty-subset selection as stated.",
     "basis_catalogue_ids": [
       "AERA-S-0008",
       "AERA-S-0006"
@@ -1142,12 +1564,69 @@
         "status": "Proposed basins"
       }
     ],
-    "rationale": "Select Red, Yellow, Blue and Violet after comparing discrete Shard organization with connected Genesis interaction. This is the chosen configuration for the semi-autonomous target-seeking and absorption collective; no color is assigned a universal targeting function.",
-    "implementation_note": "Acquisition, compatible energy and the interception stage remain open. The Butterflies are energy manifestations, not biological summons or conscious beings.",
+    "rationale": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+    "implementation_note": "Acquisition, compatible energy and the interception stage remain open. The Butterflies are energy manifestations, not biological summons or conscious beings. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "r09_assignment_history": {
+      "source_id": "GR7-007",
+      "canonical_name": "Genesis Butterflies",
+      "basin_count": 4,
+      "basins": [
+        "Red",
+        "Yellow",
+        "Blue",
+        "Violet"
+      ],
+      "basin_code": "RYBV",
+      "basin_assignment_status": "Proposed basins",
+      "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+      "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+      "basis_catalogue_ids": [
+        "AERA-S-0008",
+        "AERA-S-0006"
+      ],
+      "basis_catalogue_records": [
+        {
+          "id": "AERA-S-0008",
+          "name": "Genesis Shard",
+          "rank": 3,
+          "basins": [
+            "Red",
+            "Blue",
+            "Violet"
+          ],
+          "status": "Proposed basins"
+        },
+        {
+          "id": "AERA-S-0006",
+          "name": "Genesis Arc",
+          "rank": 3,
+          "basins": [
+            "Red",
+            "Yellow",
+            "Violet"
+          ],
+          "status": "Proposed basins"
+        }
+      ],
+      "rationale": "Select Red, Yellow, Blue and Violet after comparing discrete Shard organization with connected Genesis interaction. This is the chosen configuration for the semi-autonomous target-seeking and absorption collective; no color is assigned a universal targeting function.",
+      "implementation_note": "Acquisition, compatible energy and the interception stage remain open. The Butterflies are energy manifestations, not biological summons or conscious beings.",
+      "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
+      "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    },
+    "id": "AERA-S-0355",
+    "master_id": "AERA-S-0355",
+    "source_ids": [
+      "GR7-007"
+    ],
+    "basin_mode": "dynamic",
+    "basin_min": 1,
+    "basin_max": 6,
+    "source_decision": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basis_catalogue_scope": "Historical recipe-comparison snapshots retained from r08/r09; these are not current required configurations or a basin-inheritance rule."
   },
-  "GR7-008": {
+  "AERA-S-0356": {
     "source_id": "GR7-008",
     "canonical_name": "Withering",
     "basin_count": 4,
@@ -1191,9 +1670,17 @@
     "rationale": "Select Red, Yellow, Blue and Violet after comparing current directed restorative and destabilizing allocations. The chosen Resolution configuration concerns adverse biological realization, not an automatic switch to the Decoherence discipline.",
     "implementation_note": "Keep the biological target and identity constraints explicit. The set establishes neither universal biological collapse nor unmaking.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0356",
+    "master_id": "AERA-S-0356",
+    "source_ids": [
+      "GR7-008"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR7-009": {
+  "AERA-S-0357": {
     "source_id": "GR7-009",
     "canonical_name": "Ravenous Flame",
     "basin_count": 5,
@@ -1239,9 +1726,17 @@
     "rationale": "Select Red, Orange, Yellow, Green and Blue after comparing the current Fire Manipulation and Shield absorption sets. This is a deliberate working allocation for a flame-like manifestation that grows by receiving compatible Shaping energy.",
     "implementation_note": "Compatible energy intake, disposition and growth need a supported realization. The set does not authorize limitless growth or absorption of every interaction.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0357",
+    "master_id": "AERA-S-0357",
+    "source_ids": [
+      "GR7-009"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "GR7-012": {
+  "AERA-S-0358": {
     "source_id": "GR7-012",
     "canonical_name": "Liquid Aegis",
     "basin_count": 4,
@@ -1275,23 +1770,32 @@
     "rationale": "Retain the locked Shield configuration for a shield-like manifestation expressed with liquid-like geometry. The changed geometry alone does not require an additional basin.",
     "implementation_note": "Deformation and recovery remain bounded by the supported realization; no ordinary water source, automatic healing or unlimited repair is implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0358",
+    "master_id": "AERA-S-0358",
+    "source_ids": [
+      "GR7-012"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR7-013": {
+  "AERA-S-0359": {
     "source_id": "GR7-013",
     "canonical_name": "Aegis Garden",
-    "basin_count": 5,
+    "basin_count": 6,
     "basins": [
+      "Red",
       "Orange",
       "Yellow",
       "Green",
       "Blue",
       "Violet"
     ],
-    "basin_code": "OYGBV",
-    "basin_assignment_status": "Proposed basins",
-    "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
-    "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+    "basin_code": "ROYGBV",
+    "basin_assignment_status": "Author-required basins",
+    "assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "assignment_method": "Explicit revised r10 requirement; full-spectrum mandatory occupancy or dynamic nonempty-subset selection as stated.",
     "basis_catalogue_ids": [
       "AERA-S-0009",
       "AERA-S-0010"
@@ -1322,12 +1826,72 @@
         "status": "Locked"
       }
     ],
-    "rationale": "Select Orange, Yellow, Green, Blue and Violet after comparing Genesis Dome and the locked Genesis Shield, for multiple flowers sustaining a unified protective dome. The five-basin selection is specific to this Garden, not required of all rank-5 Shapings.",
-    "implementation_note": "The collective structure and energy supply still require implementation. This does not promise absolute defense or continuous regeneration.",
+    "rationale": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
+    "implementation_note": "The collective structure and energy supply still require implementation. This does not promise absolute defense or continuous regeneration. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "r09_assignment_history": {
+      "source_id": "GR7-013",
+      "canonical_name": "Aegis Garden",
+      "basin_count": 5,
+      "basins": [
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_code": "OYGBV",
+      "basin_assignment_status": "Proposed basins",
+      "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+      "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+      "basis_catalogue_ids": [
+        "AERA-S-0009",
+        "AERA-S-0010"
+      ],
+      "basis_catalogue_records": [
+        {
+          "id": "AERA-S-0009",
+          "name": "Genesis Dome",
+          "rank": 3,
+          "basins": [
+            "Yellow",
+            "Green",
+            "Blue",
+            "Violet"
+          ],
+          "status": "Proposed basins"
+        },
+        {
+          "id": "AERA-S-0010",
+          "name": "Genesis Shield",
+          "rank": 4,
+          "basins": [
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue"
+          ],
+          "status": "Locked"
+        }
+      ],
+      "rationale": "Select Orange, Yellow, Green, Blue and Violet after comparing Genesis Dome and the locked Genesis Shield, for multiple flowers sustaining a unified protective dome. The five-basin selection is specific to this Garden, not required of all rank-5 Shapings.",
+      "implementation_note": "The collective structure and energy supply still require implementation. This does not promise absolute defense or continuous regeneration.",
+      "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
+      "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    },
+    "id": "AERA-S-0359",
+    "master_id": "AERA-S-0359",
+    "source_ids": [
+      "GR7-013"
+    ],
+    "basin_mode": "full-spectrum",
+    "basin_min": 6,
+    "basin_max": 6,
+    "source_decision": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basis_catalogue_scope": "Historical recipe-comparison snapshots retained from r08/r09; these are not current required configurations or a basin-inheritance rule."
   },
-  "RH-001": {
+  "AERA-S-0360": {
     "source_id": "RH-001",
     "canonical_name": "Mend",
     "basin_count": 2,
@@ -1357,9 +1921,17 @@
     "rationale": "Use the existing Coherence Ring pair as a modest allocation precedent for superficial restorative work. The Resolution manifold performs the authored biological adjustment through its own route; the pair does not make the operations identical.",
     "implementation_note": "Mend covers superficial wound closure. Reconstruction of missing organs or limbs is not included.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0360",
+    "master_id": "AERA-S-0360",
+    "source_ids": [
+      "RH-001"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 2,
+    "basin_max": 2
   },
-  "RH-002": {
+  "AERA-S-0361": {
     "source_id": "RH-002",
     "canonical_name": "Renewal",
     "basin_count": 3,
@@ -1391,9 +1963,17 @@
     "rationale": "Use the existing Coherence Anchor configuration as the catalogue precedent for sustained restoration. The author's analogy to Persistent Coherence supports comparison while preserving Renewal as Resolution.",
     "implementation_note": "Persistence needs continued compatible support; this is neither the Coherence operator nor an inexhaustible restorative source.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0361",
+    "master_id": "AERA-S-0361",
+    "source_ids": [
+      "RH-002"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "RH-003": {
+  "AERA-S-0362": {
     "source_id": "RH-003",
     "canonical_name": "Rejuvenation",
     "basin_count": 3,
@@ -1425,9 +2005,17 @@
     "rationale": "Use the Directed Coherence configuration as a baseline allocation for restoring stressed biological function through Resolution. This is a chosen shared structural requirement, not a claim of the same operator.",
     "implementation_note": "No automatic age reversal or fatigue reset is included.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0362",
+    "master_id": "AERA-S-0362",
+    "source_ids": [
+      "RH-003"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "RH-004": {
+  "AERA-S-0363": {
     "source_id": "RH-004",
     "canonical_name": "Regrowth",
     "basin_count": 5,
@@ -1474,9 +2062,17 @@
     "rationale": "Select Red, Yellow, Green, Blue and Violet after comparing directed restoration with organized Genesis relationships, to support extensive reconstruction of missing biological structure. The configuration is an editorial choice for this implementation.",
     "implementation_note": "Reconstruction must account for matter, energy and the organism's identity. Basin possession alone does not supply missing material or guarantee mastery.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0363",
+    "master_id": "AERA-S-0363",
+    "source_ids": [
+      "RH-004"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "RH-005": {
+  "AERA-S-0364": {
     "source_id": "RH-005",
     "canonical_name": "Scarless",
     "basin_count": 3,
@@ -1508,9 +2104,17 @@
     "rationale": "Reuse the Directed Coherence allocation precedent for localized restoration of scarred tissue toward a compatible configuration. The same chosen set can support multiple distinct biological realizations.",
     "implementation_note": "The result concerns tissue configuration, not an unrestricted rewrite of identity or appearance.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0364",
+    "master_id": "AERA-S-0364",
+    "source_ids": [
+      "RH-005"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "RH-006": {
+  "AERA-S-0365": {
     "source_id": "RH-006",
     "canonical_name": "Purification",
     "basin_count": 3,
@@ -1542,9 +2146,17 @@
     "rationale": "Use the same three-basin biological allocation precedent as Rejuvenation, with the authored function focused on supported metabolism, elimination and recovery. There is no special purification color.",
     "implementation_note": "Toxins and alcohol are processed or removed through supported biological pathways; they do not disappear from matter accounting.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0365",
+    "master_id": "AERA-S-0365",
+    "source_ids": [
+      "RH-006"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "RH-007": {
+  "AERA-S-0366": {
     "source_id": "RH-007",
     "canonical_name": "Restorative Stasis",
     "basin_count": 4,
@@ -1590,9 +2202,17 @@
     "rationale": "Select the Shield configuration as the mechanical-support precedent, informed by sustained restorative anchoring. Maintaining a realigned biological structure uses a chosen support manifold rather than automatic reconstruction.",
     "implementation_note": "The temporary support does not itself heal the fracture or guarantee correct initial alignment.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0366",
+    "master_id": "AERA-S-0366",
+    "source_ids": [
+      "RH-007"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "RH-008": {
+  "AERA-S-0367": {
     "source_id": "RH-008",
     "canonical_name": "Healing Bloom",
     "basin_count": 3,
@@ -1624,9 +2244,17 @@
     "rationale": "Use the Coherence Anchor configuration as the allocation precedent for a fixed individual bloom that sustains a local restorative expression. Its flower organization and Resolution route retain their distinct identities.",
     "implementation_note": "One bloom is the baseline. A collective unified field is catalogued separately as Restoration Garden.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0367",
+    "master_id": "AERA-S-0367",
+    "source_ids": [
+      "RH-008"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "RH-009": {
+  "AERA-S-0368": {
     "source_id": "RH-009",
     "canonical_name": "Healing Mist",
     "basin_count": 3,
@@ -1658,9 +2286,17 @@
     "rationale": "Use the existing Coherence Field configuration as the closest allocation precedent for a restorative volume, while preserving the distinct Resolution realization.",
     "implementation_note": "The mist is a Genesis expression. It does not by itself add medicinal chemistry, atmospheric control or automatic healing of every injury.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0368",
+    "master_id": "AERA-S-0368",
+    "source_ids": [
+      "RH-009"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "RH-010": {
+  "AERA-S-0369": {
     "source_id": "RH-010",
     "canonical_name": "Healing Rain",
     "basin_count": 5,
@@ -1707,9 +2343,17 @@
     "rationale": "Select Red, Yellow, Green, Blue and Violet after considering the current Projectile and restorative Field configurations, for falling discrete manifestations that deliver the healing expression on contact.",
     "implementation_note": "Delivery by miniature projectiles remains distinct from volumetric Mist. Appearance and rank do not determine the numerical energy draw.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0369",
+    "master_id": "AERA-S-0369",
+    "source_ids": [
+      "RH-010"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "RH-011": {
+  "AERA-S-0370": {
     "source_id": "RH-011",
     "canonical_name": "Healing Spring",
     "basin_count": 3,
@@ -1741,23 +2385,32 @@
     "rationale": "Keep the restorative-volume allocation used for Healing Mist, with a different sustained pool-like Genesis geometry. A liquid-like form does not automatically require the Water Manipulation recipe.",
     "implementation_note": "The Spring consists of Genesis expression rather than ordinary water. Immersion is the selected delivery relationship, not a new material source.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "id": "AERA-S-0370",
+    "master_id": "AERA-S-0370",
+    "source_ids": [
+      "RH-011"
+    ],
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "RH-012": {
+  "AERA-S-0371": {
     "source_id": "RH-012",
     "canonical_name": "Restoration Garden",
-    "basin_count": 5,
+    "basin_count": 6,
     "basins": [
       "Red",
       "Orange",
+      "Yellow",
       "Green",
       "Blue",
       "Violet"
     ],
-    "basin_code": "ROGBV",
-    "basin_assignment_status": "Proposed basins",
-    "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
-    "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+    "basin_code": "ROYGBV",
+    "basin_assignment_status": "Author-required basins",
+    "assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "assignment_method": "Explicit revised r10 requirement; full-spectrum mandatory occupancy or dynamic nonempty-subset selection as stated.",
     "basis_catalogue_ids": [
       "AERA-S-0199",
       "AERA-S-0200",
@@ -1799,27 +2452,102 @@
         "status": "Proposed basins"
       }
     ],
-    "rationale": "Select Red, Orange, Green, Blue and Violet after comparing restorative Field, sustained Anchor and linked-node organization. This is the chosen multi-flower configuration for a unified healing field.",
-    "implementation_note": "The flowers act collectively; the set supplies neither unlimited restoration nor guaranteed repair of every biological structure.",
+    "rationale": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
+    "implementation_note": "The flowers act collectively; the set supplies neither unlimited restoration nor guaranteed repair of every biological structure. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
-    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1",
+    "r09_assignment_history": {
+      "source_id": "RH-012",
+      "canonical_name": "Restoration Garden",
+      "basin_count": 5,
+      "basins": [
+        "Red",
+        "Orange",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_code": "ROGBV",
+      "basin_assignment_status": "Proposed basins",
+      "assignment_authority": "User-authorized r08 working assignment; not an individually author-locked recipe",
+      "assignment_method": "Editorial selection informed by specific current catalogue configurations; no mathematical derivation claimed",
+      "basis_catalogue_ids": [
+        "AERA-S-0199",
+        "AERA-S-0200",
+        "AERA-S-0011"
+      ],
+      "basis_catalogue_records": [
+        {
+          "id": "AERA-S-0199",
+          "name": "Coherence Field",
+          "rank": 3,
+          "basins": [
+            "Red",
+            "Green",
+            "Blue"
+          ],
+          "status": "Proposed basins"
+        },
+        {
+          "id": "AERA-S-0200",
+          "name": "Coherence Anchor",
+          "rank": 4,
+          "basins": [
+            "Orange",
+            "Green",
+            "Blue"
+          ],
+          "status": "Proposed basins"
+        },
+        {
+          "id": "AERA-S-0011",
+          "name": "Genesis Link",
+          "rank": 4,
+          "basins": [
+            "Red",
+            "Green",
+            "Blue",
+            "Violet"
+          ],
+          "status": "Proposed basins"
+        }
+      ],
+      "rationale": "Select Red, Orange, Green, Blue and Violet after comparing restorative Field, sustained Anchor and linked-node organization. This is the chosen multi-flower configuration for a unified healing field.",
+      "implementation_note": "The flowers act collectively; the set supplies neither unlimited restoration nor guaranteed repair of every biological structure.",
+      "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of all possible implementations.",
+      "source_commit": "c03277066d8a202c9fd2edeb6d6f20915c43e7d1"
+    },
+    "id": "AERA-S-0371",
+    "master_id": "AERA-S-0371",
+    "source_ids": [
+      "RH-012"
+    ],
+    "basin_mode": "full-spectrum",
+    "basin_min": 6,
+    "basin_max": 6,
+    "source_decision": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basis_catalogue_scope": "Historical recipe-comparison snapshots retained from r08/r09; these are not current required configurations or a basin-inheritance rule."
   },
-  "GR-003A": {
+  "AERA-S-0372": {
     "source_id": "GR-003A",
     "source_ids": [
       "GR-003A"
     ],
     "canonical_name": "Genesis Bloom",
     "master_id": "AERA-S-0372",
-    "basin_count": 2,
+    "basin_count": 6,
     "basins": [
+      "Red",
+      "Orange",
+      "Yellow",
       "Green",
-      "Blue"
+      "Blue",
+      "Violet"
     ],
-    "basin_code": "GB",
-    "basin_assignment_status": "Proposed basins",
-    "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
-    "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+    "basin_code": "ROYGBV",
+    "basin_assignment_status": "Author-required basins",
+    "assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "assignment_method": "Explicit revised r10 requirement; full-spectrum mandatory occupancy or dynamic nonempty-subset selection as stated.",
     "basis_catalogue_ids": [
       "AERA-S-0002"
     ],
@@ -1835,12 +2563,54 @@
         "status": "Proposed basins"
       }
     ],
-    "rationale": "Use the current two-basin Plane configuration as a simple organized-manifestation precedent; the flower manifold is a new working arrangement within that set.",
-    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Bloom realizes the botanical manifestation; Morphic reorganizes an already supported manifestation. This distinction is a working classification, not a previously proved operator theorem.",
+    "rationale": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
+    "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Bloom realizes the botanical manifestation; Morphic reorganizes an already supported manifestation. This distinction is a working classification, not a previously proved operator theorem. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "r09_assignment_history": {
+      "source_id": "GR-003A",
+      "source_ids": [
+        "GR-003A"
+      ],
+      "canonical_name": "Genesis Bloom",
+      "master_id": "AERA-S-0372",
+      "basin_count": 2,
+      "basins": [
+        "Green",
+        "Blue"
+      ],
+      "basin_code": "GB",
+      "basin_assignment_status": "Proposed basins",
+      "assignment_authority": "r09 working configuration; not an individually author-locked or mathematically unique recipe",
+      "assignment_method": "Working configuration informed by existing catalogue precedents; no uniquely necessary set claimed",
+      "basis_catalogue_ids": [
+        "AERA-S-0002"
+      ],
+      "basis_catalogue_records": [
+        {
+          "id": "AERA-S-0002",
+          "name": "Genesis Plane",
+          "rank": 1,
+          "basins": [
+            "Green",
+            "Blue"
+          ],
+          "status": "Proposed basins"
+        }
+      ],
+      "rationale": "Use the current two-basin Plane configuration as a simple organized-manifestation precedent; the flower manifold is a new working arrangement within that set.",
+      "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Bloom realizes the botanical manifestation; Morphic reorganizes an already supported manifestation. This distinction is a working classification, not a previously proved operator theorem.",
+      "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
+      "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    },
+    "id": "AERA-S-0372",
+    "basin_mode": "full-spectrum",
+    "basin_min": 6,
+    "basin_max": 6,
+    "source_decision": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basis_catalogue_scope": "Historical recipe-comparison snapshots retained from r08/r09; these are not current required configurations or a basin-inheritance rule."
   },
-  "GR-007": {
+  "AERA-S-0374": {
     "source_id": "GR-007",
     "source_ids": [
       "GR-007"
@@ -1876,9 +2646,13 @@
     "rationale": "Use the current Anchor configuration as a maintained-organization precedent. The arbor geometry is specified separately from the basin set.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Arbor realizes and maintains the branching botanical structure; Morphic reorganizes an already supported manifestation. No physical wood, arbitrary living species or independent consciousness is created by this description.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0374",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "GR-009": {
+  "AERA-S-0375": {
     "source_id": "GR-009",
     "source_ids": [
       "GR-009"
@@ -1916,9 +2690,13 @@
     "rationale": "Use the existing Link configuration for a connected framework; connection topology and any mechanical interaction remain manifold-specific.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0375",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-010": {
+  "AERA-S-0376": {
     "source_id": "GR-010",
     "source_ids": [
       "GR-010"
@@ -1956,9 +2734,13 @@
     "rationale": "Use the current Projectile set as a working outward-propagation precedent. The set does not imply that every part is a rank-5 Projectile or that later stages receive free energy.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0376",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-011": {
+  "AERA-S-0377": {
     "source_id": "GR-011",
     "source_ids": [
       "GR-011"
@@ -1994,9 +2776,13 @@
     "rationale": "Use the existing Shard configuration as a precedent for distinct controlled manifestations; the trajectory relation is an additional manifold arrangement.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0377",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "GR-012": {
+  "AERA-S-0378": {
     "source_id": "GR-012",
     "source_ids": [
       "GR-012"
@@ -2034,9 +2820,13 @@
     "rationale": "Use the existing Link configuration as a working precedent for connected organization at several scales. No universal color-to-recursion rule is asserted.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0378",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-021": {
+  "AERA-S-0379": {
     "source_id": "GR-021",
     "source_ids": [
       "GR-021"
@@ -2083,9 +2873,13 @@
     "rationale": "Choose Green, Blue and Violet for the fine-strand configuration, informed by the current Plane and Shard examples without using a mandatory union formula.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0379",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "GR-022": {
+  "AERA-S-0380": {
     "source_id": "GR-022",
     "source_ids": [
       "GR-022"
@@ -2123,9 +2917,13 @@
     "rationale": "Use the current Dome configuration as the maintained-enclosure precedent. The multilayered cocoon arrangement is specified by its own manifold.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0380",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-023": {
+  "AERA-S-0381": {
     "source_id": "GR-023",
     "source_ids": [
       "GR-023"
@@ -2176,9 +2974,13 @@
     "rationale": "Retain the Shield configuration as a working interaction-interface precedent. Equal basin sets do not make direct redirection and absorption-return identical operators.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0381",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-026": {
+  "AERA-S-0382": {
     "source_id": "GR-026",
     "source_ids": [
       "GR-026"
@@ -2229,9 +3031,14 @@
     "rationale": "Use the current Projectile/Fall configuration for the supported outgoing and descending manifestations. Supply and trajectory scheduling remain implementation details.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0382",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4,
+    "basis_catalogue_scope": "Pinned r08/r09 historical comparison records; any changed current requirement is read from the master. A comparison does not impose inheritance of selectable subsets or full-spectrum requirements."
   },
-  "GR-030": {
+  "AERA-S-0383": {
     "source_id": "GR-030",
     "source_ids": [
       "GR-030"
@@ -2282,9 +3089,14 @@
     "rationale": "Use the same four-basin working family as Fall while specifying finer geometry and a different manifold. Appearance and rank do not force a new basin count.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0383",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4,
+    "basis_catalogue_scope": "Pinned r08/r09 historical comparison records; any changed current requirement is read from the master. A comparison does not impose inheritance of selectable subsets or full-spectrum requirements."
   },
-  "GR-034": {
+  "AERA-S-0384": {
     "source_id": "GR-034",
     "source_ids": [
       "GR-034"
@@ -2322,9 +3134,13 @@
     "rationale": "Use the Link configuration for connected strand organization. Interweaving does not imply unrestricted compatibility with every other manifold.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0384",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-035": {
+  "AERA-S-0385": {
     "source_id": "GR-035",
     "source_ids": [
       "GR-035"
@@ -2375,9 +3191,13 @@
     "rationale": "Select Red, Orange, Yellow, Blue and Violet as a working separation configuration. The visible output colors are not a count of the active input basins; this choice is editorial rather than a proven decomposition theorem.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0385",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "GR-036": {
+  "AERA-S-0386": {
     "source_id": "GR-036",
     "source_ids": [
       "GR-036"
@@ -2414,9 +3234,13 @@
     "rationale": "Choose Orange, Green, Blue and Violet as the working reorganizing-volume set, using the current Genesis Field as a precedent.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0386",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-048": {
+  "AERA-S-0387": {
     "source_id": "GR-048",
     "source_ids": [
       "GR-048"
@@ -2467,9 +3291,13 @@
     "rationale": "Choose the five-basin set as a working configuration informed by connected and anchored-expression precedents. It is not a universal union requirement for all combinations.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0387",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "GR-049": {
+  "AERA-S-0388": {
     "source_id": "GR-049",
     "source_ids": [
       "GR-049"
@@ -2505,9 +3333,13 @@
     "rationale": "Use the Shard configuration as the working precedent for distinct organized portions, with their common origin described by the manifold.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0388",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "GR-055": {
+  "AERA-S-0389": {
     "source_id": "GR-055",
     "source_ids": [
       "GR-055"
@@ -2559,9 +3391,13 @@
     "rationale": "Use a five-basin configuration informed by Dome and Shield as maintained-boundary precedents; the set does not impose identical defensive behavior.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0389",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "GR-060": {
+  "AERA-S-0390": {
     "source_id": "GR-060",
     "source_ids": [
       "GR-060"
@@ -2599,9 +3435,13 @@
     "rationale": "Use the Link configuration for a coordinated node network. No automatic amplification, resonance catastrophe or frequency-to-basin formula is supplied.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0390",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-063": {
+  "AERA-S-0391": {
     "source_id": "GR-063",
     "source_ids": [
       "GR-063"
@@ -2652,9 +3492,13 @@
     "rationale": "Use the Link configuration for coordinated moving parts, with Hard Light as a constructive-function comparison rather than a recipe-composition rule.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0391",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR-066": {
+  "AERA-S-0392": {
     "source_id": "GR-066",
     "source_ids": [
       "GR-066"
@@ -2705,9 +3549,13 @@
     "rationale": "Select Orange, Yellow, Green, Blue and Violet for the working regional organization, informed by stable maintained-manifold precedents without giving any color a universal property role.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0392",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "GR-070": {
+  "AERA-S-0393": {
     "source_id": "GR-070",
     "source_ids": [
       "FA-037",
@@ -2760,9 +3608,14 @@
     "rationale": "Use the Link configuration as a working coordination set; Motes supplies a comparison to a simpler directly controlled collective, not an automatic prerequisite.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0393",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4,
+    "basis_catalogue_scope": "Pinned r08/r09 historical comparison records; any changed current requirement is read from the master. A comparison does not impose inheritance of selectable subsets or full-spectrum requirements."
   },
-  "GR-082": {
+  "AERA-S-0394": {
     "source_id": "GR-082",
     "source_ids": [
       "GR-082"
@@ -2814,9 +3667,13 @@
     "rationale": "Choose the five-basin maintained-enclosure configuration with Dome and Shield as precedents. The exact passage conditions and breakage behavior remain implementation questions.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0394",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "GR-083": {
+  "AERA-S-0395": {
     "source_id": "GR-083",
     "source_ids": [
       "GR-083"
@@ -2852,9 +3709,13 @@
     "rationale": "Use the Genesis Field configuration for the maintained acoustic volume. Acoustic energy handling and frequency dependence are not derived merely by naming the basins.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0395",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "GR-084": {
+  "AERA-S-0396": {
     "source_id": "GR-084",
     "source_ids": [
       "GR-084"
@@ -2905,9 +3766,14 @@
     "rationale": "Use the current Projectile/Fall configuration for an organized descending payload. The basin set does not manufacture a rock, star, planet or other astronomical object.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0396",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4,
+    "basis_catalogue_scope": "Pinned r08/r09 historical comparison records; any changed current requirement is read from the master. A comparison does not impose inheritance of selectable subsets or full-spectrum requirements."
   },
-  "GR7-010": {
+  "AERA-S-0397": {
     "source_id": "GR7-010",
     "source_ids": [
       "GR7-010"
@@ -2957,9 +3823,13 @@
     "rationale": "Use Orange, Green, Blue and Violet as the working connected-growth set, with maintained anchoring and Entanglement as functional comparisons. Briar is not assigned Entanglement's entire mechanism.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0397",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "GR7-011": {
+  "AERA-S-0398": {
     "source_id": "GR7-011",
     "source_ids": [
       "GR7-011"
@@ -2993,9 +3863,13 @@
     "rationale": "Use the current Directed Decoherence two-basin configuration as an outcome precedent only. Equal basin sets do not establish identical operators or authorize Chirality.",
     "implementation_note": "The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0398",
+    "basin_mode": "fixed",
+    "basin_min": 2,
+    "basin_max": 2
   },
-  "R09-OP-0399": {
+  "AERA-S-0399": {
     "source_id": "R09-OP-0399",
     "source_ids": [
       "FA-001",
@@ -3056,9 +3930,13 @@
     "rationale": "Use the current Genesis Field configuration as an allocation precedent for local field interaction. The selected collecting operation is a new working Resolution configuration within that set; individual colors are not assigned invented collection subfunctions.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0399",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "R09-OP-0400": {
+  "AERA-S-0400": {
     "source_id": "R09-OP-0400",
     "source_ids": [
       "FA-001",
@@ -3109,9 +3987,13 @@
     "rationale": "Use the current Genesis Plane pair as the precedent for a simple organized manifestation. The choice supplies a working configuration for light expression without deriving a fictional per-color optical role.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0400",
+    "basin_mode": "fixed",
+    "basin_min": 2,
+    "basin_max": 2
   },
-  "R09-OP-0401": {
+  "AERA-S-0401": {
     "source_id": "R09-OP-0401",
     "source_ids": [
       "FL-002"
@@ -3151,9 +4033,13 @@
     "rationale": "Use the current Regrowth configuration as a precedent for extensive organized living realization. It is a selected design allocation for this specific cultivation behavior, not proof that the same operation or all biological manufacturing is available.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0401",
+    "basin_mode": "fixed",
+    "basin_min": 5,
+    "basin_max": 5
   },
-  "R09-OP-0402": {
+  "AERA-S-0402": {
     "source_id": "R09-OP-0402",
     "source_ids": [
       "FA-007",
@@ -3192,9 +4078,13 @@
     "rationale": "Use the existing Genesis Anchor configuration as a precedent for maintaining a local organization across an interval. It does not equate reserve storage to spatial anchoring or assign a numerical capacity.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0402",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "R09-OP-0403": {
+  "AERA-S-0403": {
     "source_id": "R09-OP-0403",
     "source_ids": [
       "FA-008",
@@ -3238,9 +4128,13 @@
     "rationale": "Use the current Genesis Link configuration as a precedent for relationships between connected expressive regions. The routing function is a selected organization within the same set, without a new color-to-function law.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0403",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0404": {
+  "AERA-S-0404": {
     "source_id": "R09-OP-0404",
     "source_ids": [
       "FA-010",
@@ -3280,9 +4174,13 @@
     "rationale": "Use the locked Genesis Shield allocation as an existing precedent involving managed interaction with incoming energy. The new configuration regulates local supply rather than inheriting the Shield's entire protective function.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0404",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0405": {
+  "AERA-S-0405": {
     "source_id": "R09-OP-0405",
     "source_ids": [
       "FA-014",
@@ -3325,9 +4223,13 @@
     "rationale": "Use the existing Directed Coherence configuration as a practical allocation precedent for a localized supported biological function. This is not a claim that sensing is Coherence or that those basins each encode a sense.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0405",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "R09-OP-0406": {
+  "AERA-S-0406": {
     "source_id": "R09-OP-0406",
     "source_ids": [
       "FA-035",
@@ -3369,9 +4271,13 @@
     "rationale": "Use the current Genesis Link configuration as the relation/transmission precedent. The signal remains limited to the selected perceivable mode and actual connections, rather than assuming unrestricted telepathy.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0406",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0407": {
+  "AERA-S-0407": {
     "source_id": "R09-OP-0407",
     "source_ids": [
       "FL-002",
@@ -3410,9 +4316,13 @@
     "rationale": "Use the current Genesis Link configuration as a precedent for organized relationships between distinct participants. The chosen biological transfer behavior does not inherit every projected Link use or prove a common physiological mechanism.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0407",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0408": {
+  "AERA-S-0408": {
     "source_id": "R09-OP-0408",
     "source_ids": [
       "FA-032",
@@ -3458,9 +4368,13 @@
     "rationale": "Use the current Genesis Link configuration as an allocation precedent for connected expressive relationships. The new coupled configuration is defined by its shared dependency, not by an invented per-basin biological role.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0408",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0409": {
+  "AERA-S-0409": {
     "source_id": "R09-OP-0409",
     "source_ids": [
       "FA-035",
@@ -3500,9 +4414,13 @@
     "rationale": "Use the existing Genesis Anchor configuration as a precedent for maintained organization. The retained pattern is a distinct working function and does not inherit unselected spatial anchoring powers.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0409",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "R09-OP-0410": {
+  "AERA-S-0410": {
     "source_id": "R09-OP-0410",
     "source_ids": [
       "FL-047"
@@ -3538,9 +4456,13 @@
     "rationale": "Use the existing Genesis Anchor configuration as the maintained-organization precedent. The higher rank concerns the selected detached-carrier function and does not force a larger basin count.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0410",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "R09-OP-0411": {
+  "AERA-S-0411": {
     "source_id": "R09-OP-0411",
     "source_ids": [
       "FA-051",
@@ -3579,9 +4501,13 @@
     "rationale": "Use the current Genesis Drain configuration as a comparable extraction allocation. The siphon is separately defined because its approved target relationship is an attached expressive host, rather than Drain's passing active manifolds.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0411",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0412": {
+  "AERA-S-0412": {
     "source_id": "R09-OP-0412",
     "source_ids": [
       "FL-024"
@@ -3617,9 +4543,13 @@
     "rationale": "Use the current Directed Coherence configuration as a localized biological-interaction precedent. This is an explicit working allocation for the selected function, not proof that pollen guidance and restorative Coherence share an operator.",
     "implementation_note": "Catalogue inclusion retains the approved native/environmental function. It does not require known human casting, and it does not independently establish human manufacture, numerical fatigue, prices or a universal energy supply law.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0412",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "R09-OP-0413": {
+  "AERA-S-0413": {
     "source_id": "R09-OP-0413",
     "source_ids": [
       "FA-011"
@@ -3667,9 +4597,13 @@
     "rationale": "The approved feedback function coordinates a collector with an internal condition. Rank 3 describes sustained biological regulation; the OGB configuration is a working choice informed by maintained Genesis and restorative anchoring, not a color-function derivation.",
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0413",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "R09-OP-0414": {
+  "AERA-S-0414": {
     "source_id": "R09-OP-0414",
     "source_ids": [
       "FA-016"
@@ -3717,9 +4651,13 @@
     "rationale": "Emission, return and comparison form a coordinated relationship. Rank 3 and RYBV are working assignments informed by discrete Genesis nodes and directed connected interaction; the configuration does not assert that any color universally supplies sensing.",
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0414",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0415": {
+  "AERA-S-0415": {
     "source_id": "R09-OP-0415",
     "source_ids": [
       "FA-019"
@@ -3755,9 +4693,13 @@
     "rationale": "A current pattern and retained reference form the paired relationship. Rank 2 covers that restricted comparison. OGB is a chosen configuration for maintained reference interaction, using Genesis Anchor as an allocation precedent.",
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0415",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "R09-OP-0416": {
+  "AERA-S-0416": {
     "source_id": "R09-OP-0416",
     "source_ids": [
       "FA-031"
@@ -3793,9 +4735,13 @@
     "rationale": "The source feature is preserved in an external material configuration. This differs from visible Afterimage, because the target of deception is a compatible Genesis sense. Rank 2 and OGB are working assignments for a bounded retained signature rather than a complete duplicate.",
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0416",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
   },
-  "R09-OP-0417": {
+  "AERA-S-0417": {
     "source_id": "R09-OP-0417",
     "source_ids": [
       "FA-012",
@@ -3836,9 +4782,13 @@
     "rationale": "The source cases reinforce existing scales, working tissue, a plant canopy or local material supported through roots. Rank 3 describes organized mechanical support, and the locked Shield allocation OYGB is used as a structural-interaction precedent. This is a distinct function, not a claim that Shield always strengthens its protected material.",
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0417",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0418": {
+  "AERA-S-0418": {
     "source_id": "R09-OP-0418",
     "source_ids": [
       "FA-027"
@@ -3876,9 +4826,13 @@
     "rationale": "Rank 4 records the approved adaptive localization beyond sustained Reinforcement. The same OYGB set is retained as a working configuration; the increased rank does not require another basin.",
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0418",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0419": {
+  "AERA-S-0419": {
     "source_id": "R09-OP-0419",
     "source_ids": [
       "FA-026"
@@ -3916,9 +4870,13 @@
     "rationale": "Rank 3 reflects coordinated support among multiple contacts. RGBV uses the current Link configuration as a working relational allocation. The identity concerns distribution, not simply a stronger surface.",
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0419",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0420": {
+  "AERA-S-0420": {
     "source_id": "R09-OP-0420",
     "source_ids": [
       "FA-023"
@@ -3956,9 +4914,13 @@
     "rationale": "The source establishes a regulated biological support function but does not select gravity, fluid pressure or another internal route. Rank 3 and OYGB are working configuration choices for sustained support, informed by the existing Shield structural-interaction allocation.",
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0420",
+    "basin_mode": "fixed",
+    "basin_min": 4,
+    "basin_max": 4
   },
-  "R09-OP-0421": {
+  "AERA-S-0421": {
     "source_id": "R09-OP-0421",
     "source_ids": [
       "FA-022"
@@ -3994,6 +4956,78 @@
     "rationale": "Rank 2 covers a controlled local mechanical relationship. OGB is chosen from the Genesis Anchor allocation as a configuration precedent, while the physical-purchase function is explicitly defined here rather than assumed from the existing row's name.",
     "implementation_note": "Natural occurrence is sufficient for catalogue inclusion. Human casting or fabrication is not implied.",
     "minimality_and_uniqueness": "Neither a proof of a minimal required set nor an exhaustive list of possible implementations",
-    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998"
+    "source_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "id": "AERA-S-0421",
+    "basin_mode": "fixed",
+    "basin_min": 3,
+    "basin_max": 3
+  },
+  "AERA-S-0422": {
+    "id": "AERA-S-0422",
+    "master_id": "AERA-S-0422",
+    "source_id": "GR-024",
+    "source_ids": [
+      "GR-024"
+    ],
+    "canonical_name": "Genesis Swarm",
+    "basin_count": "Dynamic",
+    "basins": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "ROYGBV",
+    "basin_mode": "dynamic",
+    "basin_min": 1,
+    "basin_max": 6,
+    "basin_assignment_status": "Author-selected dynamic basins",
+    "assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "rationale": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+    "implementation_note": "Swarm and Motes are the same directly caster-controlled function under two explicitly required named rows. Natural counterpart purpose remains unknown. Neither acquires the target-seeking function of Butterflies. Dynamic Cards occupy only the selected active basins under existing interface rules; targeting, reproduction and implementation details remain unresolved.",
+    "assignment_method": "Explicit revised r10 requirement; full-spectrum mandatory occupancy or dynamic nonempty-subset selection as stated.",
+    "basis_catalogue_ids": [
+      "AERA-S-0334"
+    ],
+    "basis_catalogue_records": [],
+    "source_decision": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basis_catalogue_scope": "Current shared-function reference, not a copied fixed recipe.",
+    "shared_function_id": "AERA-S-0334"
+  },
+  "AERA-S-0423": {
+    "id": "AERA-S-0423",
+    "master_id": "AERA-S-0423",
+    "source_id": "GR-006",
+    "source_ids": [
+      "GR-006"
+    ],
+    "canonical_name": "Genesis Veil",
+    "basin_count": "Dynamic",
+    "basins": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet"
+    ],
+    "basin_code": "ROYGBV",
+    "basin_mode": "dynamic",
+    "basin_min": 1,
+    "basin_max": 6,
+    "basin_assignment_status": "Author-selected dynamic basins",
+    "assignment_authority": "Explicit revised r10 author decision; provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "rationale": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+    "implementation_note": "The flowing curtain preserves the GR-006 definition. It does not inherit electromagnetic concealment, guaranteed shielding, unrestricted passage control or an independently invented function. Plane describes the former boundary comparison; River supplies the flowing-expression relationship and remains Genesis Expression / Field / rank 3. Dynamic Cards occupy only the selected active basins under existing interface rules. Exact geometry, energy accounting and engineering remain unresolved.",
+    "assignment_method": "Explicit revised r10 requirement; full-spectrum mandatory occupancy or dynamic nonempty-subset selection as stated.",
+    "basis_catalogue_ids": [
+      "AERA-S-0002",
+      "AERA-S-0373"
+    ],
+    "basis_catalogue_records": [],
+    "source_decision": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+    "basis_catalogue_scope": "Plane and River are retained source/function relationships; the old fixed Plane recipe is not a constraint on Veil."
   }
 }

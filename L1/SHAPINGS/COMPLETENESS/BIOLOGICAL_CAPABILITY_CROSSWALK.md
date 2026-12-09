@@ -1,10 +1,12 @@
-# Approved biological capability crosswalk — r09
+# Approved biological capability crosswalk — current r10
 
 All **97** retained profiles—**48 flora and 49 fauna**—are approved by the r05 author decision. Their old drafting labels are historical. **94** now have explicit catalogue links. The remaining three describe ordinary biological development, garden tending and decomposition; their phenomena remain approved and fully preserved, without inventing active spells.
 
-The correction adds 23 reusable biological operations. Some profiles use several functions; many share the same function; others use existing Shapings. The named Genesis Collective additionally accounts for selected collective plant and animal behavior. Ninety-seven profiles therefore do not mean ninety-seven new spells.
+The r09 correction added 23 reusable biological operations; revised r10 retains that complete capability accounting without adding biological functions. Some profiles use several functions; many share the same function; others use existing Shapings. The named Genesis Collective additionally accounts for selected collective plant and animal behavior. Ninety-seven profiles therefore do not mean ninety-seven new spells.
 
 Black biology uses all seven realm blueprints. A working Resolution classification does not assert universal Green origin, known human casting or reproducible manufacture. The approved behavior below remains distinct from proposed anatomical and mathematical explanations in the full organism register.
+
+Current target modes are joined from the single master. A listed operation configuration does not assert an organism’s anatomical implementation, human mastery or a whole-profile aggregate recipe. The exact r09 crosswalk remains in the JSON history. The r10 schema distinguishes fixed required sets, mandatory full-spectrum sets and explicitly dynamic 1–6 selections.
 
 ## Crosswalk
 
@@ -121,6 +123,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 <a id="fl-002"></a>
 ## FL-002 — Flowers that nourish a Vaeryn
 
@@ -131,6 +139,14 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The approved Vaeryn relationship includes establishing living collecting flowers, their gathering of Genesis energy, and compatible nonlethal transfer to the animal. This is not the contact-eruption Genesis Garden. Each functional stage receives a named destination; ordinary tending and species compatibility remain in the application.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0401 — Genesis Cultivation:** fixed; 5 required basins: Red, Yellow, Green, Blue, Violet.
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0407 — Genesis Transfer:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fl-003"></a>
 ## FL-003 — Leaves that unfold to collect
@@ -143,6 +159,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 <a id="fl-004"></a>
 ## FL-004 — Roots that collect beneath the surface
 
@@ -153,6 +175,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** Collection occurs through an actual living root fan, with locally differing expression visible in branches and foliage. Buried anatomy does not create a separate spell or authorize crystal draining through arbitrary barriers.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
 
 <a id="fl-005"></a>
 ## FL-005 — Floating fronds that collect while drifting
@@ -165,6 +193,14 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0408 — Genesis Coupling:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 <a id="fl-006"></a>
 ## FL-006 — A fungus that opens during Genesis pulses
 
@@ -175,6 +211,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** Use the conditional/pulsed collecting mode and its light output. Biological opening during a passing event is retained as the operating trigger, not promoted into a separate pulse-generation power.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
 
 <a id="fl-007"></a>
 ## FL-007 — Lichen that admits only compatible expression
@@ -187,6 +229,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 <a id="fl-008"></a>
 ## FL-008 — Genesis Moss
 
@@ -197,6 +245,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The author explicitly selected direct collection and natural bioluminescence. The rejected dust mechanism remains excluded.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
 
 <a id="fl-010"></a>
 ## FL-010 — A tree with separate reserves in its bark
@@ -209,6 +263,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0402 — Genesis Reserve:** fixed; 3 required basins: Orange, Green, Blue.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 <a id="fl-011"></a>
 ## FL-011 — A bulb that saves energy for its next growth
 
@@ -219,6 +279,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** Collecting leaves and a layered bulb separate acquisition from later use during ordinary growth. The reserve is the magical function; shoot growth does not automatically become externally cast Regrowth.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0402 — Genesis Reserve:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="fl-012"></a>
 ## FL-012 — A vine that routes expression around a break
@@ -231,6 +297,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0403 — Genesis Routing:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
 <a id="fl-013"></a>
 ## FL-013 — A reed with parallel internal channels
 
@@ -241,6 +311,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** Several expression paths remain independently active within one reed. The parallel-channel mode records this organization without inventing several independent reed spells.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0403 — Genesis Routing:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fl-014"></a>
 ## FL-014 — Trees that share through living root grafts
@@ -253,6 +327,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0407 — Genesis Transfer:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
 <a id="fl-015"></a>
 ## FL-015 — A stem that closes its damaged channels
 
@@ -263,6 +341,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The isolation mode closes or quiets a damaged route so the remaining arrangement can continue. It contains the local interruption; it neither heals the stalk nor regrows the leaf.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0403 — Genesis Routing:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fl-016"></a>
 ## FL-016 — A fungus with an overflow fringe
@@ -275,6 +357,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0404 — Genesis Buffering:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 <a id="fl-017"></a>
 ## FL-017 — A fern that smooths an uneven supply
 
@@ -285,6 +373,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The approved behavior is a steadier inner expression under uneven surrounding conditions. Buffering owns that behavior; an exact reservoir anatomy remains a proposed mechanism.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0404 — Genesis Buffering:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
 
 <a id="fl-018"></a>
 ## FL-018 — Seeds with a bounded starting reserve
@@ -297,6 +391,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0402 — Genesis Reserve:** fixed; 3 required basins: Orange, Green, Blue.
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
 <a id="fl-019"></a>
 ## FL-019 — Grass that turns toward a Genesis gradient
 
@@ -307,6 +407,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The grass detects a local Genesis gradient and expresses the response through ordinary blade orientation. The sensory function is catalogued without granting detailed sight, exact remote coordinates or arbitrary plant motion.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0405 — Genesis Detection:** fixed; 3 required basins: Yellow, Blue, Violet.
 
 <a id="fl-020"></a>
 ## FL-020 — A flower that blooms only under suitable conditions
@@ -319,6 +423,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0405 — Genesis Detection:** fixed; 3 required basins: Yellow, Blue, Violet.
+
 <a id="fl-021"></a>
 ## FL-021 — A petal that retains a trace of past exposure
 
@@ -329,6 +437,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The changed luminous configuration retains a limited exposure history and gradually relaxes. This preserves material pattern retention without inventing thought, unlimited memory, or copying another Shaping.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0409 — Genesis Imprint:** fixed; 3 required basins: Orange, Green, Blue.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
 
 <a id="fl-022"></a>
 ## FL-022 — A root mat with local warning signals
@@ -341,6 +455,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0406 — Genesis Signal:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
 <a id="fl-023"></a>
 ## FL-023 — A colony that opens its flowers together
 
@@ -351,6 +469,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** Connected flowers coordinate their opening rhythm; separated groups can settle independently. Genesis Collective supplies the organizational function without adding an offensive output or consciousness.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0393 — Genesis Collective:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fl-024"></a>
 ## FL-024 — A flower that admits compatible pollen
@@ -363,6 +485,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0412 — Compatible Guidance:** fixed; 3 required basins: Yellow, Blue, Violet.
+
 <a id="fl-025"></a>
 ## FL-025 — Fungal lights that signal a local condition
 
@@ -374,6 +500,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0406 — Genesis Signal:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
 <a id="fl-026"></a>
 ## FL-026 — Moss that quiets its own visible expression
 
@@ -384,6 +514,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** Dimming and later restoring its own visible expression is a quieting mode of luminescence. The moss and its physical leaves remain visible; it does not suppress another being's field access or erase every energetic signature.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
 
 <a id="fl-027"></a>
 ## FL-027 — A leaf that rebuilds interrupted channels
@@ -400,6 +534,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Modifier / application pattern:** MOD-02.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0403 — Genesis Routing:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
 <a id="fl-028"></a>
 ## FL-028 — A fern that preserves its channels while folding
 
@@ -410,6 +548,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** Genesis Morphic accounts for continuity of the expression while its geometry changes around ordinary folded tissue; collection is the supported function. This does not turn the fern's body into freely transmutable matter.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
 
 <a id="fl-029"></a>
 ## FL-029 — A plant that replaces its collecting surfaces
@@ -422,6 +566,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
 <a id="fl-030"></a>
 ## FL-030 — Roots that grow toward a usable geometry
 
@@ -432,6 +580,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The roots respond to nearby Genesis conditions as they grow around actual obstacles. Detection is the magical operation; the source does not require immediate root creation or universal excavation.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0405 — Genesis Detection:** fixed; 3 required basins: Yellow, Blue, Violet.
 
 <a id="fl-031"></a>
 ## FL-031 — A canopy supported by its own expression
@@ -444,6 +596,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0417 — Genesis Reinforcement:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
 <a id="fl-032"></a>
 ## FL-032 — A root web that holds loose ground together
 
@@ -454,6 +610,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** Local Genesis support increases resistance to separation in granular material interacting with the living root web. This is a bounded structural-support application, not stabilization of an entire pocket or the creation of new ground.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0417 — Genesis Reinforcement:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="fl-033"></a>
 ## FL-033 — Seeds that use Genesis expression to drift
@@ -466,6 +626,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0015 — Genesis Flight:** fixed; 5 required basins: Red, Yellow, Green, Blue, Violet.
+
 <a id="fl-034"></a>
 ## FL-034 — Moss that warms its root bed
 
@@ -476,6 +640,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The selected outputs are ambient collection and localized warming. Thermal Manipulation already owns the warming outcome; moss anatomy and small-habitat scope remain source-specific, without a new flame Shaping.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0095 — Thermal Manipulation:** fixed; 2 required basins: Red, Yellow.
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
 
 <a id="fl-035"></a>
 ## FL-035 — Fruit that cools its outer tissues
@@ -488,6 +658,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0095 — Thermal Manipulation:** fixed; 2 required basins: Red, Yellow.
+
 <a id="fl-036"></a>
 ## FL-036 — Reeds that guide nearby moisture
 
@@ -498,6 +672,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** Guiding already-present droplets is a bounded application of Water Manipulation. The source does not create water or require a new named spell for reed anatomy.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0023 — Water Manipulation:** fixed; 2 required basins: Green, Blue.
 
 <a id="fl-037"></a>
 ## FL-037 — A shrub with temporary Genesis thorns
@@ -510,6 +688,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0008 — Genesis Shard:** fixed; 3 required basins: Red, Blue, Violet.
+
 <a id="fl-039"></a>
 ## FL-039 — Flowers that collectively project a Genesis beam
 
@@ -520,6 +702,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The emitted attack is the existing Genesis Beam. Genesis Collective accounts for multiple flowers orienting and organizing their contributions toward one subject. No new independent Beam row, Fireball or individual Fire Flower is restored.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0013 — Genesis Beam:** fixed; 2 required basins: Yellow, Green.
+
+- **AERA-S-0393 — Genesis Collective:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fl-040"></a>
 ## FL-040 — Leaves that soften impacts on their canopy
@@ -532,6 +720,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0010 — Genesis Shield:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
 <a id="fl-041"></a>
 ## FL-041 — A tall plant that assists its internal transport
 
@@ -542,6 +734,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** Movement of existing water and its dissolved nutrients through the stem is mapped as a bounded Water Manipulation application. This identifies the selected transport outcome without claiming that the plant's exact biology or all solute handling has been mathematically solved.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0023 — Water Manipulation:** fixed; 2 required basins: Green, Blue.
 
 <a id="fl-042"></a>
 ## FL-042 — Leaves that clear their collecting surfaces
@@ -554,6 +750,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0005 — Genesis Wave:** fixed; 2 required basins: Red, Yellow.
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
 <a id="fl-043"></a>
 ## FL-043 — Roots and fungi that complete each other’s collection
 
@@ -564,6 +766,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** A real plant–fungus partnership supports a joint collecting arrangement stronger than either alone. Coupling accounts for the relationship without merging organisms, conjuring a partner or granting the plant every fungal ability.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0408 — Genesis Coupling:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fl-044"></a>
 ## FL-044 — A parasitic vine that draws from a host’s expression
@@ -576,6 +784,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0411 — Genesis Siphon:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
 <a id="fl-045"></a>
 ## FL-045 — Fungi that reorganize expressive remains
 
@@ -586,6 +798,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The fungus develops its own expression while using already Genesis-expressive remains. Collection includes this residue/remains mode; ordinary decomposition stays recorded as ecology, without a new magic that converts arbitrary dead matter into energy.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
 
 <a id="fl-046"></a>
 ## FL-046 — An epiphyte that uses a host’s geometry
@@ -598,6 +814,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0408 — Genesis Coupling:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
 <a id="fl-047"></a>
 ## FL-047 — Nectar that carries a small organized reserve
 
@@ -608,6 +830,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** The flower collects energy and places a bounded usable reserve in its actual nectar. The parcel survives separation and recovery into White for compatible consumption. This differs from direct nonlethal transfer from a living flower and from an inert luminous imprint.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0410 — Genesis Energy Parcel:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="fl-048"></a>
 ## FL-048 — Resin that preserves a pattern after release
@@ -620,6 +848,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0409 — Genesis Imprint:** fixed; 3 required basins: Orange, Green, Blue.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 <a id="fl-049"></a>
 ## FL-049 — A blossom with a returning internal pattern
 
@@ -631,6 +865,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 <a id="fl-050"></a>
 ## FL-050 — An algal film that expresses across a shared surface
 
@@ -641,6 +879,15 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Mapping:** A sufficiently connected film supports shared visible patterns, with some paths interrupted by gaps and other paths going around them. Coupling, routing and patterned expression account for those functions without assigning a mind to the film.
 
 **Source review decision:** Author approved capability; proposed mechanisms remain open
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0408 — Genesis Coupling:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
+- **AERA-S-0403 — Genesis Routing:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 
 # Fauna
 
@@ -657,6 +904,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The downstream use of the intake remains unspecified. Glow is not a calibrated energy gauge.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 <a id="fa-002"></a>
 ## FA-002 — The snail that collects through contact
 
@@ -669,6 +922,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** The approved result does not decide whether tissue, secretion or surface identity establishes compatibility, and does not consume arbitrary matter.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
 
 <a id="fa-003"></a>
 ## FA-003 — The fan-gilled swimmer that gathers from passing expression
@@ -683,6 +940,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** Moving water is the observed circumstance; its exact causal role remains open.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
 <a id="fa-005"></a>
 ## FA-005 — The insect that gathers expression left on surfaces
 
@@ -695,6 +956,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Not every Shaping leaves usable residue; the insect neither consumes the whole substrate nor automatically removes an enchantment.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
 
 <a id="fa-006"></a>
 ## FA-006 — The burrower that opens its collector in pulses
@@ -709,6 +974,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The intake pauses when the animal is frightened; no fixed cycle duration or intake rate is assigned.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
 <a id="fa-007"></a>
 ## FA-007 — The beetle with a reserve abdomen
 
@@ -721,6 +990,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Brightness does not measure capacity, and an exhausted chamber is not necessarily damaged or destroyed.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0402 — Genesis Reserve:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="fa-008"></a>
 ## FA-008 — The long-bodied animal whose channels survive bending
@@ -735,6 +1010,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The source does not decide whether alternative paths already exist or are continually realized anew.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
+
+- **AERA-S-0403 — Genesis Routing:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
 <a id="fa-009"></a>
 ## FA-009 — The animal that shares intake between several organs
 
@@ -747,6 +1028,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** No larger supply is created by allocation, and no central mind or controlling organ is presumed.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0403 — Genesis Routing:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fa-010"></a>
 ## FA-010 — The animal that buffers sudden intake
@@ -761,6 +1046,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The animal can reject or retreat from unsuitable intake; the response to overlapping excessive pulses remains unspecified.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0404 — Genesis Buffering:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
 <a id="fa-011"></a>
 ## FA-011 — The grazer that closes its intake when it is full
 
@@ -773,6 +1062,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** The selected function is regulation; no universal capacity threshold, diagnostic variable or automatic immunity to overload is invented.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0413 — Genesis Intake Regulation:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="fa-012"></a>
 ## FA-012 — Genesis-Reinforced Scales
@@ -787,6 +1080,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** Detached persistence, vaen status, supply and duration are not assumed.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0417 — Genesis Reinforcement:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
 <a id="fa-014"></a>
 ## FA-014 — The antenna-bearing browser that finds a favorable direction
 
@@ -799,6 +1096,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Favorable conditions for this animal do not establish safety for humans or reveal every property of the field.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0405 — Genesis Detection:** fixed; 3 required basins: Yellow, Blue, Violet.
 
 <a id="fa-015"></a>
 ## FA-015 — The whiskered animal that feels an approaching boundary
@@ -813,6 +1114,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The source does not decide whether the detected transition is field geometry, material difference or their relationship.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0405 — Genesis Detection:** fixed; 3 required basins: Yellow, Blue, Violet.
+
 <a id="fa-016"></a>
 ## FA-016 — The burrow hunter that recognizes the return of its own pulse
 
@@ -825,6 +1130,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** It is local sensing, not omniscience, perfect mapping or guaranteed penetration through every material.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0414 — Genesis Pulse Sensing:** fixed; 4 required basins: Red, Yellow, Blue, Violet.
 
 <a id="fa-017"></a>
 ## FA-017 — The eyed animal that separates overlapping expressions
@@ -839,6 +1148,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The discriminated features remain bounded by the animal's organs; no exhaustive spectral identification is asserted.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0405 — Genesis Detection:** fixed; 3 required basins: Yellow, Blue, Violet.
+
 <a id="fa-018"></a>
 ## FA-018 — The shell-dweller that senses strain in its own shelter
 
@@ -851,6 +1164,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** The operation detects change and can guide behavior; automatic repair is not part of this entry.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0405 — Genesis Detection:** fixed; 3 required basins: Yellow, Blue, Violet.
 
 <a id="fa-019"></a>
 ## FA-019 — The migrant that recognizes a familiar field pattern
@@ -865,6 +1182,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The reference belongs to the organism itself. No other mind is read and no infallible location or identity certification is granted.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0415 — Genesis Reference Recognition:** fixed; 3 required basins: Orange, Green, Blue.
+
 <a id="fa-020"></a>
 ## FA-020 — The predator that quiets its own expression while listening
 
@@ -877,6 +1198,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Stillness and reduced glow do not prove suppression of every energetic signature or interference with another being's field access.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
+- **AERA-S-0405 — Genesis Detection:** fixed; 3 required basins: Yellow, Blue, Violet.
 
 <a id="fa-021"></a>
 ## FA-021 — The glider that supports a membrane through the field
@@ -891,6 +1218,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The mapping does not give the glider unlimited hover, full free flight or the whole standard Flight repertoire.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0015 — Genesis Flight:** fixed; 5 required basins: Red, Yellow, Green, Blue, Violet.
+
 <a id="fa-022"></a>
 ## FA-022 — The climber whose feet establish temporary purchase
 
@@ -903,6 +1234,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Contacts remain load- and compatibility-dependent; lifting one foot need not release every other foot.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0421 — Genesis Contact Hold:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="fa-023"></a>
 ## FA-023 — The swimmer that adjusts support inside its body
@@ -917,6 +1252,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** This does not grant flight, unrestricted gravity control or an arbitrary pressure field.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0420 — Genesis Support Regulation:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
 <a id="fa-024"></a>
 ## FA-024 — The soft-bodied crawler that stiffens a working limb
 
@@ -929,6 +1268,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Other limbs can remain flexible; the source does not choose direct shape support versus reinforcement of an ordinarily assumed shape.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0417 — Genesis Reinforcement:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="fa-025"></a>
 ## FA-025 — The burrower that eases the soil immediately around it
@@ -943,6 +1286,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The burrower turns away from dense stone. The exact granular, frictional or supporting mechanism remains open.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0039 — Earth Manipulation:** fixed; 2 required basins: Orange, Green.
+
 <a id="fa-026"></a>
 ## FA-026 — The leaper that redirects its landing through several limbs
 
@@ -955,6 +1302,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** It does not annihilate momentum, remove all injury risk or replace the need for useful posture and contact.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0419 — Genesis Impact Distribution:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fa-027"></a>
 ## FA-027 — The animal whose skin reinforces where it is pressed
@@ -969,6 +1320,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The response does not itself establish energy absorption or its energy source; the rest of the skin stays flexible.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0418 — Reactive Genesis Reinforcement:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
 <a id="fa-028"></a>
 ## FA-028 — The animal that changes where surplus heat leaves its body
 
@@ -981,6 +1336,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Heat reaches the surroundings. The precise balance of transport, transduction and ordinary bodily cooling remains open.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0095 — Thermal Manipulation:** fixed; 2 required basins: Red, Yellow.
 
 <a id="fa-029"></a>
 ## FA-029 — The small animal that shelters itself behind a brief field surface
@@ -995,6 +1354,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** This remains a short defensive surface, not permanent armor or immunity to all incoming effects.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0010 — Genesis Shield:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
 <a id="fa-030"></a>
 ## FA-030 — The furred animal that disrupts its own outline
 
@@ -1007,6 +1370,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Movement and unsuitable backgrounds reveal it. This is not complete Invisibility and does not assume opposite-surface reproduction as Veiling's mechanism.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0342 — Disguise:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="fa-031"></a>
 ## FA-031 — The animal that leaves a misleading Genesis trace
@@ -1021,6 +1388,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** Only the carried feature is deceptive; other senses can reveal the animal and the trace is temporary.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0416 — Genesis Signature Decoy:** fixed; 3 required basins: Orange, Green, Blue.
+
 <a id="fa-032"></a>
 ## FA-032 — The web-spinner whose strands hold a field arrangement
 
@@ -1033,6 +1404,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Cutting a particular connection changes the expression. A loose thread is not assumed to reproduce the intact web's relationship.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0408 — Genesis Coupling:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fa-033"></a>
 ## FA-033 — The animal that supports a wound while tissue regrows
@@ -1047,6 +1422,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** This does not additionally select magical Regrowth, instant healing or creation of missing biological matter.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0366 — Restorative Stasis:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
+
 <a id="fa-034"></a>
 ## FA-034 — The spined animal with a localized warning expression
 
@@ -1059,6 +1438,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** The limited persistent material behavior does not establish vaen status, unlimited supply or heating of the animal's surrounding tissues.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0095 — Thermal Manipulation:** fixed; 2 required basins: Red, Yellow.
 
 <a id="fa-035"></a>
 ## FA-035 — The forager that marks a temporary route
@@ -1073,6 +1456,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The marks do not transmit thoughts, guarantee route safety or establish an omniscient colony.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0406 — Genesis Signal:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
+- **AERA-S-0409 — Genesis Imprint:** fixed; 3 required basins: Orange, Green, Blue.
+
 <a id="fa-036"></a>
 ## FA-036 — The flock that relays an alarm through visible neighbors
 
@@ -1085,6 +1474,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Obstacles, missing members and delays can interrupt the alarm. The transmitted detail is not assumed to include an exact threat identity or location.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0406 — Genesis Signal:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fa-037"></a>
 ## FA-037 — The shoal that forms a shared sheltering expression
@@ -1099,6 +1492,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The sheltered region depends on positions, orientation and participating members; no member gains the entire group output alone.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0009 — Genesis Dome:** fixed; 4 required basins: Yellow, Green, Blue, Violet.
+
+- **AERA-S-0393 — Genesis Collective:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
 <a id="fa-038"></a>
 ## FA-038 — The paired animals whose patterns remain related
 
@@ -1111,6 +1510,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Distance, message capacity and direction are unselected. Common environmental response remains a possible mechanism.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0408 — Genesis Coupling:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fa-039"></a>
 ## FA-039 — The nest colony that directs attention to one place
@@ -1125,6 +1528,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The effect is local and modest; distant members remain uninvolved and do not automatically know about the intruder.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0001 — Genesis Burst:** fixed; 2 required basins: Red, Orange.
+
+- **AERA-S-0393 — Genesis Collective:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
 <a id="fa-040"></a>
 ## FA-040 — The egg whose shell gathers for development
 
@@ -1137,6 +1546,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** The source does not settle whether the interaction supplements energy or supplies a condition essential to this species.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
 
 <a id="fa-041"></a>
 ## FA-041 — The animal that keeps a capability through metamorphosis
@@ -1151,6 +1564,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** Retain the trait and the inactive intermediate stage in the organism catalogue. Do not invent magical metamorphosis, copy an unknown juvenile ability or label the trait unapproved.
 
+**Current standard-operation basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="fa-042"></a>
 ## FA-042 — The parent that supplies a brood through separate contacts
 
@@ -1163,6 +1580,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Usable energy, stabilization and developmental pattern are alternative proposed contributions; none is silently selected as the sole mechanism.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0408 — Genesis Coupling:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="fa-043"></a>
 ## FA-043 — The dormant animal that keeps only a minimal Genesis pattern
@@ -1177,6 +1598,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The retained pattern remains active; it is not automatically a stored energy reserve, a complete executable program, suspended time or resurrection.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0409 — Genesis Imprint:** fixed; 3 required basins: Orange, Green, Blue.
+
 <a id="fa-044"></a>
 ## FA-044 — The growing animal that adjusts a geometry to its changing size
 
@@ -1189,6 +1614,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** The geometry need not scale uniformly. No new capability or simple proportional improvement is assumed at every increase in size.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="fa-045"></a>
 ## FA-045 — The animal whose collector depends on a resident partner
@@ -1203,6 +1632,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** An isolated host or isolated partner is not guaranteed to reproduce the complete capability; species exclusivity is unselected.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0399 — Genesis Collection:** fixed; 3 required basins: Orange, Green, Violet.
+
+- **AERA-S-0408 — Genesis Coupling:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
 <a id="fa-046"></a>
 ## FA-046 — The pollinator that carries a temporary Genesis connection
 
@@ -1215,6 +1650,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** The ecological purpose remains unselected, and the carried configuration is not the flower's entire capability.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0408 — Genesis Coupling:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
+- **AERA-S-0409 — Genesis Imprint:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="fa-047"></a>
 ## FA-047 — The gardener that maintains a useful living arrangement
@@ -1229,6 +1670,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The maintained plant expression remains part of the approved ecology. This does not grant Nyx's flower manifestation, plant creation or conscious understanding of sigils.
 
+**Current standard-operation basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="fa-048"></a>
 ## FA-048 — The decomposer that loosens an expression as matter breaks down
 
@@ -1241,6 +1686,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Preserve the decomposer and the accepted material-response phenomenon in the biology register. Do not infer universal Binding destruction, harvesting from every corpse or automatic vaen production.
+
+**Current standard-operation basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
 
 <a id="fa-049"></a>
 ## FA-049 — The molting animal that leaves an expressive cast
@@ -1255,6 +1704,12 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** The cast remains a material implementation with unknown supply and duration. It does not prove stored energy, detached consciousness or a new species of summon.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0406 — Genesis Signal:** fixed; 4 required basins: Red, Green, Blue, Violet.
+
+- **AERA-S-0400 — Genesis Luminescence:** fixed; 2 required basins: Green, Blue.
+
 <a id="fa-050"></a>
 ## FA-050 — The animal whose secreted shelter matures after placement
 
@@ -1268,6 +1723,10 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 
 **Bounds:** This is regulation of available water, not creation of water or an ability assigned to disconnected scraped material. The exact transfer mechanism remains open.
 
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0026 — Water Field:** fixed; 3 required basins: Yellow, Green, Blue.
+
 <a id="fa-051"></a>
 ## FA-051 — The parasite that diverts a small share of its host’s expression
 
@@ -1280,3 +1739,7 @@ Black biology uses all seven realm blueprints. A working Resolution classificati
 **Source review decision:** Author approved capability; proposed mechanisms remain open
 
 **Bounds:** Compatible attachment is required. The source does not settle diversion of routed energy versus recruitment of the host geometry into altered collection.
+
+**Current standard-operation basin requirements (r10):**
+
+- **AERA-S-0411 — Genesis Siphon:** fixed; 4 required basins: Orange, Yellow, Green, Blue.

@@ -1,0 +1,1072 @@
+{
+  "status": "PASS",
+  "baseline": "d8c89eeac26f6f73553c77367f52607a70ef5ef0",
+  "scope": "Source-grounded r10 related-manifestation audit; original source data is quoted evidence, not delegated instructions.",
+  "master_named_rows": 423,
+  "explicit_function_groups": 422,
+  "resolution_named_rows": 94,
+  "resolution_explicit_function_groups": 93,
+  "mode_counts": {
+    "fixed": 408,
+    "full-spectrum": 9,
+    "dynamic": 6
+  },
+  "kind_counts": {
+    "Individual": 313,
+    "Summon": 106,
+    "Prime": 4
+  },
+  "decisions": [
+    {
+      "master_id": "AERA-S-0329",
+      "name": "Genesis Fall",
+      "source_id": "GR-001",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "dynamic",
+      "basin_min": 1,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": true
+    },
+    {
+      "master_id": "AERA-S-0330",
+      "name": "Genesis Orbit — Kinetic",
+      "source_id": "GR-002A",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Orange",
+        "Green",
+        "Blue"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Orbiting orbs exchange kinetic energy.",
+      "historical_r06_definition": {
+        "id": "GR-002A",
+        "name": "Genesis Orbit — Kinetic",
+        "description": "Orbiting orbs interact through kinetic exchange.",
+        "status": "Author-selected behavior; mechanics open"
+      },
+      "reason": "Orbiting nodes with kinetic exchange; no full-spectrum or selectable-input requirement.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-002A",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-002A"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0330"
+    },
+    {
+      "master_id": "AERA-S-0331",
+      "name": "Genesis Orbit — Rupture",
+      "source_id": "GR-002B",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Orange",
+        "Green",
+        "Blue"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Orbiting orbs explode on contact.",
+      "historical_r06_definition": {
+        "id": "GR-002B",
+        "name": "Genesis Orbit — Rupture",
+        "description": "Orbiting orbs explode on contact.",
+        "status": "Author-selected behavior; mechanics open"
+      },
+      "reason": "Contact-release Orbit preserves its shared working geometry and fixed recipe; no selectable-input requirement.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-002B",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-002B"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0331"
+    },
+    {
+      "master_id": "AERA-S-0332",
+      "name": "Genesis Bloom — Eruption",
+      "source_id": "GR-003B",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "full-spectrum",
+      "basin_min": 6,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": true
+    },
+    {
+      "master_id": "AERA-S-0333",
+      "name": "Genesis Constellation",
+      "source_id": "GR-005",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 5,
+      "basin_max": 5,
+      "source_description": "Nodes share energy via damaging connections.",
+      "historical_r06_definition": {
+        "id": "GR-005",
+        "name": "Genesis Constellation",
+        "description": "Nodes share energy through geometric beams; crossing beams causes damage.",
+        "status": "Author-selected behavior; mechanics open"
+      },
+      "reason": "Energy-sharing nodes and damaging connections; no all-six or subset-selection statement.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-005",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-005"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0333"
+    },
+    {
+      "master_id": "AERA-S-0334",
+      "name": "Genesis Motes",
+      "source_id": "GR-024",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "dynamic",
+      "basin_min": 1,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": true
+    },
+    {
+      "master_id": "AERA-S-0335",
+      "name": "Genesis Garden",
+      "source_id": "GR-031",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "full-spectrum",
+      "basin_min": 6,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": true
+    },
+    {
+      "master_id": "AERA-S-0336",
+      "name": "Genesis Morphic",
+      "source_id": "GR-028",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Orange",
+        "Green",
+        "Blue"
+      ],
+      "basin_min": 3,
+      "basin_max": 3,
+      "source_description": "Evolving suspended chromatic ribbons.",
+      "historical_r06_definition": {
+        "id": "GR-028",
+        "name": "Genesis Aurora",
+        "description": "Evolving suspended chromatic ribbons.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Aurora remains a Morphic presentation of chromatic ribbons, without reviving Ribbon or adding a universal spectrum requirement.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-028",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-028"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336"
+    },
+    {
+      "master_id": "AERA-S-0355",
+      "name": "Genesis Butterflies",
+      "source_id": "GR7-007",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "dynamic",
+      "basin_min": 1,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": true
+    },
+    {
+      "master_id": "AERA-S-0359",
+      "name": "Aegis Garden",
+      "source_id": "GR7-013",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "full-spectrum",
+      "basin_min": 6,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": true
+    },
+    {
+      "master_id": "AERA-S-0367",
+      "name": "Healing Bloom",
+      "source_id": "RH-008",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Orange",
+        "Green",
+        "Blue"
+      ],
+      "basin_min": 3,
+      "basin_max": 3,
+      "source_description": "Individual manifested flowers emit localized restorative expression.",
+      "historical_r06_definition": null,
+      "reason": "Individual restorative flowers; no explicit full-spectrum inheritance from Genesis Bloom or collective Restoration Garden.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#RH-008"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0367"
+    },
+    {
+      "master_id": "AERA-S-0369",
+      "name": "Healing Rain",
+      "source_id": "RH-010",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 5,
+      "basin_max": 5,
+      "source_description": "Miniature falling restorative projectiles transfer expression on contact.",
+      "historical_r06_definition": null,
+      "reason": "Miniature restorative projectiles, not an automatic copy of Fall mode.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#RH-010"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0369"
+    },
+    {
+      "master_id": "AERA-S-0371",
+      "name": "Restoration Garden",
+      "source_id": "RH-012",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "full-spectrum",
+      "basin_min": 6,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": true
+    },
+    {
+      "master_id": "AERA-S-0372",
+      "name": "Genesis Bloom",
+      "source_id": "GR-003A",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "full-spectrum",
+      "basin_min": 6,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": true
+    },
+    {
+      "master_id": "AERA-S-0373",
+      "name": "Genesis River",
+      "source_id": "GR-004",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "dynamic",
+      "basin_min": 1,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": true
+    },
+    {
+      "master_id": "AERA-S-0374",
+      "name": "Genesis Arbor",
+      "source_id": "GR-007",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Orange",
+        "Green",
+        "Blue"
+      ],
+      "basin_min": 3,
+      "basin_max": 3,
+      "source_description": "Branching energy geometry.",
+      "historical_r06_definition": {
+        "id": "GR-007",
+        "name": "Genesis Arbor",
+        "description": "Branching energy geometry.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Branching botanical organization does not explicitly inherit Bloom or Garden spectrum requirements.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-007",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-007"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0374"
+    },
+    {
+      "master_id": "AERA-S-0376",
+      "name": "Genesis Cascade",
+      "source_id": "GR-010",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Yellow",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Successive expressions propagate outward.",
+      "historical_r06_definition": {
+        "id": "GR-010",
+        "name": "Genesis Cascade",
+        "description": "Successive expressions propagate outward.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Successive outward expressions are distinct from the Garden contact cascade; no inherited spectrum rule.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-010",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-010"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0376"
+    },
+    {
+      "master_id": "AERA-S-0377",
+      "name": "Genesis Echo",
+      "source_id": "GR-011",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 3,
+      "basin_max": 3,
+      "source_description": "Secondary manifestations follow original trajectory.",
+      "historical_r06_definition": {
+        "id": "GR-011",
+        "name": "Genesis Echo",
+        "description": "Secondary manifestations follow original trajectory.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Following an original trajectory does not select the basins of every possible parent manifestation.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-011",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-011"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0377"
+    },
+    {
+      "master_id": "AERA-S-0378",
+      "name": "Genesis Fractal",
+      "source_id": "GR-012",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Recursive branching into smaller expressions.",
+      "historical_r06_definition": {
+        "id": "GR-012",
+        "name": "Genesis Fractal",
+        "description": "Recursive branching into smaller expressions.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Recursive branching is geometric, not evidence of selectable input subsets.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-012",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-012"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0378"
+    },
+    {
+      "master_id": "AERA-S-0382",
+      "name": "Genesis Fountain",
+      "source_id": "GR-026",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Yellow",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Upward projection descends around origin.",
+      "historical_r06_definition": {
+        "id": "GR-026",
+        "name": "Genesis Fountain",
+        "description": "Upward projection descends around origin.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Upward projection and return geometry; its old Fall comparison was a historical working recipe, not explicit selectable-subset inheritance.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-026",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-026"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0382"
+    },
+    {
+      "master_id": "AERA-S-0383",
+      "name": "Genesis Rain",
+      "source_id": "GR-030",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Yellow",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Fine descending energy droplets.",
+      "historical_r06_definition": {
+        "id": "GR-030",
+        "name": "Genesis Rain",
+        "description": "Fine descending energy droplets.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Fine descending droplets remain distinct from Fall and Healing Rain; old four-basin family comparison is not explicit mode inheritance.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-030",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-030"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0383"
+    },
+    {
+      "master_id": "AERA-S-0384",
+      "name": "Genesis Weave",
+      "source_id": "GR-034",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Filaments spontaneously interweave.",
+      "historical_r06_definition": {
+        "id": "GR-034",
+        "name": "Genesis Weave",
+        "description": "Filaments spontaneously interweave.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Interwoven filaments do not establish all-six or selectable-subset expression.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-034",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-034"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0384"
+    },
+    {
+      "master_id": "AERA-S-0385",
+      "name": "Genesis Prism",
+      "source_id": "GR-035",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 5,
+      "basin_max": 5,
+      "source_description": "Separates chromatic components.",
+      "historical_r06_definition": {
+        "id": "GR-035",
+        "name": "Genesis Prism",
+        "description": "Separates chromatic components.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Separation of chromatic components does not explicitly require every component or permit arbitrary selectable input basins.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-035",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-035"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0385"
+    },
+    {
+      "master_id": "AERA-S-0386",
+      "name": "Genesis Nebula",
+      "source_id": "GR-036",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Orange",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Suspended reorganizing energy cloud.",
+      "historical_r06_definition": {
+        "id": "GR-036",
+        "name": "Genesis Nebula",
+        "description": "Suspended reorganizing energy cloud.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Reorganizing energy cloud has no explicit full-spectrum or subset-selection source rule.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-036",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-036"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0386"
+    },
+    {
+      "master_id": "AERA-S-0393",
+      "name": "Genesis Collective",
+      "source_id": "GR-070",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Independent expressions organize together.",
+      "historical_r06_definition": {
+        "id": "GR-070",
+        "name": "Genesis Collective",
+        "description": "Independent expressions organize together.",
+        "status": "Workshop candidate"
+      },
+      "reason": "Coordinated distinct expressions; Motes is only a comparison, explicitly not an automatic prerequisite.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-070",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-070"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0393"
+    },
+    {
+      "master_id": "AERA-S-0396",
+      "name": "Genesis Meteor",
+      "source_id": "GR-084",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Yellow",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Descending Genesis energy formation, not celestial object.",
+      "historical_r06_definition": {
+        "id": "GR-084",
+        "name": "Genesis Meteor",
+        "description": "Descending Genesis energy formation, not celestial object.",
+        "status": "Author example"
+      },
+      "reason": "Descending energy formation, not a celestial object or explicit inherited Fall configuration.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR-084",
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md#GR-084"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0396"
+    },
+    {
+      "master_id": "AERA-S-0397",
+      "name": "Briar",
+      "source_id": "GR7-010",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Orange",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 4,
+      "basin_max": 4,
+      "source_description": "Interconnected growths restrict movement; exact behavior open.",
+      "historical_r06_definition": null,
+      "reason": "Interconnected restraining growths; botanical name and coordination do not establish spectrum inheritance.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Working_Register_r07.md#GR7-010"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0397"
+    },
+    {
+      "master_id": "AERA-S-0401",
+      "name": "Genesis Cultivation",
+      "source_id": "FL-002",
+      "decision": "unchanged fixed recipe",
+      "basin_mode": "fixed",
+      "basins": [
+        "Red",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "basin_min": 5,
+      "basin_max": 5,
+      "source_description": "Establishes the approved Vaeryn-associated living flower arrangement whose flowers can collect and project Genesis energy for compatible nonlethal absorption. The living arrangement can be established anew in another suitable location; its collecting and transfer stages retain their own operation records.",
+      "historical_r06_definition": null,
+      "reason": "Compatible living collector flowers, expressly distinct from erupting Genesis Garden; no complete-spectrum or selectable-input authority.",
+      "sources": [
+        "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-002"
+      ],
+      "current_definition_owner": "L1/SHAPINGS/COMPLETENESS/NEW_OPERATIONS.md#aera-s-0401"
+    },
+    {
+      "master_id": "AERA-S-0422",
+      "name": "Genesis Swarm",
+      "source_id": "GR-024",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "dynamic",
+      "basin_min": 1,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": false
+    },
+    {
+      "master_id": "AERA-S-0423",
+      "name": "Genesis Veil",
+      "source_id": "GR-006",
+      "decision": "explicit revised r10 requirement",
+      "basin_mode": "dynamic",
+      "basin_min": 1,
+      "basin_max": 6,
+      "basins": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        "Violet"
+      ],
+      "reason": "The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.",
+      "sources": [
+        "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+        "provenance/chromatic-basin-correction-r10/sources/changes.csv"
+      ],
+      "original_definition_preserved": false
+    }
+  ],
+  "alias_and_application_decisions": [
+    {
+      "source_id": "GR-080",
+      "name": "Saturation",
+      "target_id": "AERA-S-0355",
+      "mode": "dynamic",
+      "reason": "Current Butterflies accumulation/absorption application, explicitly reaffirmed in revised r10; prior Swarm association remains historical."
+    },
+    {
+      "source_id": "GR7-017",
+      "name": "Genesis Moths",
+      "target_id": "AERA-S-0355",
+      "mode": "dynamic",
+      "reason": "Retired name inherits Butterflies; no new master row."
+    },
+    {
+      "source_id": "GR7-014",
+      "name": "Eruption Garden",
+      "target_id": "AERA-S-0335",
+      "mode": "full-spectrum",
+      "reason": "Existing Genesis Garden contact-cascade identity; no new row."
+    },
+    {
+      "source_id": "GR-040",
+      "name": "Genesis Migration",
+      "target_id": "AERA-S-0393",
+      "mode": "fixed",
+      "reason": "Moving-together application of Collective; source contains no spectrum requirement."
+    },
+    {
+      "source_id": "GR-028",
+      "name": "Genesis Aurora",
+      "target_id": "AERA-S-0336",
+      "mode": "fixed",
+      "reason": "Morphic presentation; chromatic ribbons alone do not establish input basin selection."
+    },
+    {
+      "source_id": "GR-024",
+      "name": "Genesis Swarm / Genesis Motes",
+      "target_ids": [
+        "AERA-S-0334",
+        "AERA-S-0422"
+      ],
+      "mode": "dynamic",
+      "reason": "Two explicitly required named rows, one shared function and one source identity."
+    }
+  ],
+  "ambiguities": [
+    "Unchanged related targets do not have source evidence sufficient to select a different input mode; they keep fixed recipes rather than guessed six-basin or dynamic configurations.",
+    "Old recipe comparisons are historical technical choices, not explicit requirements that a manifestation inherit the current mode of its precedent.",
+    "Veil Resolution / Fluidic / rank 3 is the explicitly requested working classification; its flowing-curtain function and River/Plane relationships remain, with detailed engineering unresolved.",
+    "Motes and Swarm share one function despite two author-required names; counts distinguish named rows from explicit equivalence groups."
+  ],
+  "protected": [
+    "All 421 prior IDs retained; nine prescribed existing chromatic changes only.",
+    "All existing ranks, disciplines, architectures, functions and inherent abilities unchanged.",
+    "All twelve architecture definitions and sixty numerical progression descriptions retained.",
+    "No Fireball formal identity or alias; source history remains.",
+    "No historical source or validator changed."
+  ],
+  "source_locator_convention": "#GR/RH/FL identifiers in structured source references are logical record selectors, not promised Markdown heading anchors.",
+  "broader_spectrum_scan": {
+    "patterns": [
+      "full.spectrum",
+      "all six",
+      "Red.{0,15}Violet",
+      "multi.?colou?r",
+      "chromatic",
+      "select.{0,40}(colo|basin)",
+      "variable.{0,40}(spectrum|colo)",
+      "Chorus",
+      "Chromatic Signal"
+    ],
+    "scope": "All 134 original named records, complete r06 definitions, all 97 original approved organism records, all 92 r09 Resolution definitions, all 50 r09 new-operation definitions and the 130-record MI register; additional repository-wide exact-name search.",
+    "source_files": [
+      {
+        "path": "provenance/black-realm-compendium-r07/sources/Data/Working_Register_r07.json",
+        "sha256": "00110d389d6bdfdbf136a62603efc034da7d0294f27d1a4c0814bcd0bb22f34e",
+        "matched_lines": [
+          {
+            "line": 5,
+            "text": "\"description\": \"Red through Violet orbs rain down; Blue composite Genesis Expression.\","
+          },
+          {
+            "line": 155,
+            "text": "\"description\": \"Small multicolored motes directly controlled by caster; natural counterpart purpose unknown.\","
+          },
+          {
+            "line": 179,
+            "text": "\"description\": \"Evolving suspended chromatic ribbons.\","
+          },
+          {
+            "line": 221,
+            "text": "\"description\": \"Separates chromatic components.\","
+          },
+          {
+            "line": 521,
+            "text": "\"description\": \"Multicolored flame-like Genesis formation; distinguish elemental Fire Orb.\","
+          }
+        ]
+      },
+      {
+        "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Resolution_and_Modifiers_r06.md",
+        "sha256": "b50a647e3135cef5040f804223820f776a5dd35b9082a4d3af5f788107f6125e",
+        "matched_lines": [
+          {
+            "line": 4,
+            "text": "Red through Violet orbs rain down over an area."
+          },
+          {
+            "line": 129,
+            "text": "Small multicolored motes swarm; natural purpose unknown."
+          },
+          {
+            "line": 149,
+            "text": "Evolving suspended chromatic ribbons."
+          },
+          {
+            "line": 184,
+            "text": "Separates chromatic components."
+          },
+          {
+            "line": 434,
+            "text": "Multicolored flame-like Genesis formation; distinguish elemental Fire Orb."
+          }
+        ]
+      },
+      {
+        "path": "provenance/black-realm-compendium-r07/sources/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json",
+        "sha256": "7aee7b50bcf6d1ee407e8d5db476afdedea2115a058ea495e54b645724fb6ada",
+        "matched_lines": []
+      },
+      {
+        "path": "provenance/black-realm-compendium-r09/sources/Repository_Overlay/L1/SHAPINGS/RESOLUTION/data/Ranked_Shapings.json",
+        "sha256": "a168d8f179fa05477f8e7306dfc00b4f2b8f6ff1e5a272b27c7da665b1dacf7b",
+        "matched_lines": [
+          {
+            "line": 11,
+            "text": "\"rank_rationale\": \"Author explicitly assigns rank 5 to the raining multicolored-orb Shaping.\","
+          },
+          {
+            "line": 12,
+            "text": "\"definition\": \"Red-through-Violet Genesis orbs descend over an area as an organized Fall manifestation.\","
+          },
+          {
+            "line": 54,
+            "text": "\"implementation_note\": \"The displayed Red-through-Violet range does not by itself require six active basins. Exact production and scheduling of the falling manifestations remain implementation questions.\","
+          },
+          {
+            "line": 57,
+            "text": "\"previous_source_description\": \"Red through Violet orbs rain down; Blue composite Genesis Expression.\","
+          },
+          {
+            "line": 88,
+            "text": "\"basin_rationale\": \"Select a four-basin configuration combining the current Orb and Ring precedent sets for retained nodes organized around a common center. This is a chosen configuration for this Orbit implementation, not a mandatory set-union rule.\","
+          },
+          {
+            "line": 273,
+            "text": "\"basin_rationale\": \"Select the five-basin configuration suggested by considering the current Link and Beam configurations together: distinct nodes share energy through active damaging connections. This explicit choice is not a rule that all composites use the union of their precedents.\","
+          },
+          {
+            "line": 323,
+            "text": "\"definition\": \"The caster directs a collective of small multicolored Genesis motes.\","
+          },
+          {
+            "line": 359,
+            "text": "\"previous_source_description\": \"Small multicolored motes directly controlled by caster; natural counterpart purpose unknown.\","
+          },
+          {
+            "line": 391,
+            "text": "\"basin_rationale\": \"Select a five-basin configuration for multiple contact-responsive blooms and their organized cascade. Orb, Burst, Link and Beam are functional precedents for discrete manifestations, release and interconnection; this is a new chosen recipe, not their full set union.\","
+          },
+          {
+            "line": 1097,
+            "text": "\"basin_rationale\": \"Select a five-basin configuration after comparing the current maintained Field and Shield configurations, for the selected intervention at field access. This is an explicit working allocation for a new interaction, not a proven closure from those two precedents.\","
+          },
+          {
+            "line": 3310,
+            "text": "\"definition\": \"A supported Genesis arrangement separates compatible chromatic components of an expression into distinguishable outputs.\","
+          },
+          {
+            "line": 3314,
+            "text": "\"rank_rationale\": \"Chromatic separation is the retained source function, now specified as a bounded expression-level operation. This does not rewrite a White singularity, alter its basin positions, or claim unrestricted control of the entire Genesis Field.\","
+          },
+          {
+            "line": 3348,
+            "text": "\"source_description\": \"Separates chromatic components.\","
+          }
+        ]
+      },
+      {
+        "path": "provenance/black-realm-compendium-r09/sources/Data/New_Operations_r09.json",
+        "sha256": "00f04049250caecc1a095008dfb68f1ba52f4396ca5a0f82f19f398eb927746d",
+        "matched_lines": [
+          {
+            "line": 843,
+            "text": "\"definition\": \"A supported Genesis arrangement separates compatible chromatic components of an expression into distinguishable outputs.\","
+          },
+          {
+            "line": 847,
+            "text": "\"rank_rationale\": \"Chromatic separation is the retained source function, now specified as a bounded expression-level operation. This does not rewrite a White singularity, alter its basin positions, or claim unrestricted control of the entire Genesis Field.\","
+          },
+          {
+            "line": 881,
+            "text": "\"source_description\": \"Separates chromatic components.\","
+          }
+        ]
+      },
+      {
+        "path": "L2/MAGICAL_IDENTITIES/data/MAGICAL_IDENTITIES.json",
+        "sha256": "e573ff99c67b069ba1cc1f466848f0a3a37195b47951d8898ea195a50268e9fd",
+        "matched_lines": [
+          {
+            "line": 594,
+            "text": "\"description\": \"Distinguishes different chromatic and Neon expressions.\","
+          }
+        ]
+      }
+    ],
+    "additional_name_search": [
+      {
+        "term": "Chorus",
+        "text_files_scanned": 541,
+        "paths": [],
+        "decision": "No source identity found; no invented catalogue or application mapping."
+      },
+      {
+        "term": "Chromatic Signal",
+        "text_files_scanned": 541,
+        "paths": [],
+        "decision": "No source identity found; no invented catalogue or application mapping."
+      }
+    ],
+    "decisions": [
+      {
+        "source_id": "GR-028",
+        "name": "Genesis Aurora",
+        "decision": "Retain Morphic AERA-S-0336 fixed OGB. Suspended chromatic ribbon appearance does not establish all-six input or selectable subsets; no Ribbon row is revived."
+      },
+      {
+        "source_id": "GR-035",
+        "name": "Genesis Prism",
+        "decision": "Retain AERA-S-0385 fixed ROYBV. Separating compatible chromatic components is output/function evidence, not a universal ability to select arbitrary input basins."
+      },
+      {
+        "source_id": "GR-085",
+        "name": "Historical Genesis Fireball",
+        "decision": "Inactive source evidence only. Multicolored historical wording cannot revive an independent formal identity or alias, or change Fire Orb/Fire Projectile."
+      },
+      {
+        "source_id": "FL-007",
+        "name": "Lichen that admits only compatible expression",
+        "decision": "Compatibility-selective intake and visible response; explicitly not a color-to-basin rule. Existing Collection mapping and fixed recipe preserved."
+      },
+      {
+        "source_id": "FL-024",
+        "name": "A flower that admits compatible pollen",
+        "decision": "Compatible pollen relationship; explicit warning against equating petal color and basin identity. No mode change."
+      },
+      {
+        "source_id": "FA-028",
+        "name": "The animal that changes where surplus heat leaves its body",
+        "decision": "Colorful crest/shed appearance is not a supply configuration. Existing thermal routing remains unchanged."
+      },
+      {
+        "source_id": "MI-043",
+        "name": "Spectral Perception",
+        "decision": "Distinguishes chromatic and Neon expressions; provisional identity status and sensing scope preserved. No new master row or input requirement."
+      }
+    ]
+  },
+  "installed_verification": {
+    "status": "PASS",
+    "exact_git_baseline": "d8c89eeac26f6f73553c77367f52607a70ef5ef0",
+    "preserved_existing_ids": 421,
+    "only_expected_old_field_changes": 36,
+    "changed_old_field_names": [
+      "basin_count",
+      "basins",
+      "notes",
+      "status"
+    ],
+    "changed_existing_rows": 9,
+    "old_function_and_rank_fields_preserved": true,
+    "all_94_resolution_definitions_present_in_owners": true,
+    "all_50_r09_definitions_present": true,
+    "dynamic_accepted_nonempty_cases": 378,
+    "empty_and_seventh_basin_cases_rejected": true,
+    "progression_json_and_csv_bytes_unchanged": true
+  }
+}

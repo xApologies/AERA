@@ -58,7 +58,7 @@ An individual bloom and a unified garden can belong to the same family while con
 
 **Definition:** Several discrete manifestations operate as a group. Their arrangement, coordinated behavior, or delegated action is central to the Shaping's identity.
 
-**Examples:** Genesis Motes and Genesis Butterflies.
+**Examples:** Genesis Motes, the explicitly included shared-function name Genesis Swarm, and Genesis Butterflies.
 
 | Rank | Progression |
 |---|---|
@@ -122,7 +122,7 @@ Healing Mist and Healing Rain remain distinguishable: one acts through a volume,
 
 **Definition:** A liquid-like or flowing Genesis manifestation. Its flow, redistribution, or maintained fluid configuration is central to its function.
 
-**Examples:** Liquid Aegis, Healing Spring; Genesis River and Liquid Flame where their dispositions permit.
+**Examples:** Liquid Aegis, Healing Spring and Genesis Veil. Genesis River retains its separate Genesis Expression / Field classification; Fluidic resemblance does not reroute it. Liquid Flame keeps its existing deferred disposition.
 
 | Rank | Progression |
 |---|---|
@@ -282,7 +282,7 @@ Use the catalogue's full basin names and preserve the author's protected referen
 
 1. Register these twelve architectures as the additional Resolution architectural section.
 2. Preserve the conventional architecture system and existing identifiers except for explicitly authorized corrections or consolidations.
-3. Apply the individual ranks and basin assignments from the r08 ranked register. Use this document as the explanatory progression, not as an automatic rank calculator.
+3. Apply the retained individual ranks and current basin requirements from the ranked register, including the revised r10 modes. Use this document as the explanatory progression, not as an automatic rank calculator.
 4. Keep the author decision ledger, catalogue entries, register exports, and any validators consistent about numeric ranks and accepted architecture names.
 5. Reconcile aliases and modifiers before adding new master rows. A renamed or consolidated ability should retain traceable source identifiers.
 6. Preserve the accumulated r07 material as historical source evidence. The current r08 author decisions control wherever active instructions conflict with that history.
@@ -295,4 +295,4 @@ The architecture names and progression descriptions reproduce the framework acce
 
 ## Current catalogue navigation
 
-[Full ranked definitions](RANKED_SHAPINGS.md) · [Basin method](BASIN_ASSIGNMENT_METHOD.md) · [All twelve families and sixty progressions as JSON](data/Resolution_Architecture_Progressions.json) · [CSV projection](data/Resolution_Architecture_Progressions.csv). The examples above retain their individual dispositions under the [r09 completion ledger](../COMPLETENESS/README.md). The current master has 92 Resolution operations, preserving all 43 r08 entries and adding 49 reconciled Resolution operations; Genesis River is separately Genesis Expression. These twelve families and sixty progression descriptions are unchanged.
+[Full ranked definitions](RANKED_SHAPINGS.md) · [Basin method](BASIN_ASSIGNMENT_METHOD.md) · [All twelve families and sixty progressions as JSON](data/Resolution_Architecture_Progressions.json) · [CSV projection](data/Resolution_Architecture_Progressions.csv). The examples above retain their individual dispositions under the [r09 completion ledger](../COMPLETENESS/README.md). The current master has 94 named Resolution rows: 43 retained r08 rows, 49 r09 additions and the explicit r10 Swarm and Veil inclusions. Swarm shares the Motes function, giving 93 Resolution functional groups under that equivalence. Genesis River remains separately Genesis Expression. These twelve families and sixty progression descriptions are unchanged; current basin modes are read from the master, not inferred from a family name.

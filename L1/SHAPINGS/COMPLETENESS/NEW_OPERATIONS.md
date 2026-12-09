@@ -1,8 +1,8 @@
-# Newly catalogued operations — r09
+# R09 operations — current revised r10 basin requirements
 
-**50 additions; 421 total master entries.** All 371 starting rows are retained. These entries carry numerical ranks and explicit working basin configurations.
+**50 retained r09 additions; 423 current named master rows.** This scoped view keeps all original r09 functions and ranks. The current full master separately adds Swarm and Veil in [Resolution](../RESOLUTION/RANKED_SHAPINGS.md). Genesis Bloom now requires all six basins; Genesis River permits any nonempty subset of one through six. All other r09 operation recipes remain fixed and unchanged.
 
-The source function and the technical assignment are different claims. Approved biological behavior remains approved even where its anatomy or human reproduction is unknown. Recovered named operations are current completion specifications; their older drafting labels are retained as history. Proposed basin sets are concrete working configurations, not proofs of a minimal or unique implementation.
+The source function and the technical assignment are different claims. Approved biological behavior remains approved even where its anatomy or human reproduction is unknown. Recovered named operations are current completion specifications; their older drafting labels are retained as history. Unchanged proposed basin sets are concrete working configurations, not proofs of a minimal or unique implementation. Revised r10 author-selected requirements supersede only the stated earlier assignments; dynamic basins list the allowed universe rather than mandatory six-way occupancy.
 
 Each record below gives its complete definition, source IDs, classification, rank rationale, basin rationale and limitations. The retained definitions are in [Resolution](../RESOLUTION/RANKED_SHAPINGS.md), with the unchanged [architecture progression](../RESOLUTION/ARCHITECTURES_AND_RANKS.md). Source locators beginning Baseline_r08 refer to the immutable cumulative r09 handoff; repository provenance maps those earlier sources.
 
@@ -10,8 +10,8 @@ Each record below gives its complete definition, source IDs, classification, ran
 
 | ID | Operation | Discipline / architecture | Rank | Working basins |
 | --- | --- | --- | --- | --- |
-| AERA-S-0372 | Genesis Bloom | Resolution / Botanical | 1 | Green, Blue |
-| AERA-S-0373 | Genesis River | Genesis Expression / Field | 3 | Orange, Green, Blue, Violet |
+| AERA-S-0372 | Genesis Bloom | Resolution / Botanical | 1 | Full-spectrum 6; R–V |
+| AERA-S-0373 | Genesis River | Genesis Expression / Field | 3 | Dynamic 1–6; allowed R–V |
 | AERA-S-0374 | Genesis Arbor | Resolution / Botanical | 3 | Orange, Green, Blue |
 | AERA-S-0375 | Genesis Lattice | Resolution / Constructive | 3 | Red, Green, Blue, Violet |
 | AERA-S-0376 | Genesis Cascade | Resolution / Collective | 3 | Red, Yellow, Blue, Violet |
@@ -64,7 +64,7 @@ Each record below gives its complete definition, source IDs, classification, ran
 <a id="aera-s-0372"></a>
 ## AERA-S-0372 — Genesis Bloom
 
-**Resolution / Botanical · rank 1 · 2 basins: Green, Blue.**
+**Resolution / Botanical · rank 1 · Full-spectrum; all six basins required.**
 
 Realizes and maintains an individual flower-like Genesis manifestation that can unfold into its supported form. This is the base botanical manifestation, without an implied healing or eruption function.
 
@@ -74,18 +74,18 @@ Realizes and maintains an individual flower-like Genesis manifestation that can 
 
 **Rank assignment:** The accepted Botanical progression explicitly includes a simple individual bloom. The generic bloom does not inherit healing or eruption from its separate functional variants.
 
-**Basin assignment:** Use the current two-basin Plane configuration as a simple organized-manifestation precedent; the flower manifold is a new working arrangement within that set. Status: Proposed basins. r09 working configuration; not an individually author-locked or mathematically unique recipe.
+**Basin assignment:** The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names. Status: Author-required basins. [Revised r10 source](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
 
-**Existing configuration precedents:** AERA-S-0002 (Genesis Plane).
+**Historical configuration precedents (not current input requirements):** AERA-S-0002 (Genesis Plane).
 
-**Implementation / availability:** The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Bloom realizes the botanical manifestation; Morphic reorganizes an already supported manifestation. This distinction is a working classification, not a previously proved operator theorem. Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.
+**Implementation / availability:** The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Current catalogue boundary: Bloom realizes the botanical manifestation; Morphic reorganizes an already supported manifestation. This distinction is a working classification, not a previously proved operator theorem. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it. Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.
 
 **Source locators:** `Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-003A`.
 
 <a id="aera-s-0373"></a>
 ## AERA-S-0373 — Genesis River
 
-**Genesis Expression / Field · rank 3 · 4 basins: Orange, Green, Blue, Violet.**
+**Genesis Expression / Field · rank 3 · Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet.**
 
 A maintained Genesis expression flows continuously along a defined course as a coherent volume.
 
@@ -95,11 +95,11 @@ A maintained Genesis expression flows continuously along a defined course as a c
 
 **Rank assignment:** The r07 author decision expressly places River within Blue Genesis Expression. Its ordinary realization is a maintained flowing Field, so the conventional Field rank remains 3. Fluidic describes its appearance without assigning it to Resolution.
 
-**Basin assignment:** Select Orange, Green, Blue and Violet as the working flowing-field configuration, using Genesis Field as a precedent without treating color names as functions. Status: Proposed basins. r09 working configuration; not an individually author-locked or mathematically unique recipe.
+**Basin assignment:** The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment. Status: Author-selected dynamic basins. [Revised r10 source](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
 
-**Existing configuration precedents:** AERA-S-0007 (Genesis Field).
+**Historical configuration precedents (not current input requirements):** AERA-S-0007 (Genesis Field).
 
-**Implementation / availability:** The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.
+**Implementation / availability:** The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it. Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.
 
 **Source locators:** `Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-004`.
 
@@ -284,13 +284,15 @@ Genesis expression rises from a localized origin and descends around that origin
 
 **Rank assignment:** The organized ascent-and-descent pattern is the retained function. It does not manufacture ordinary water or inherit restorative effects.
 
-**Basin assignment:** Use the current Projectile/Fall configuration for the supported outgoing and descending manifestations. Supply and trajectory scheduling remain implementation details. Status: Proposed basins. r09 working configuration; not an individually author-locked or mathematically unique recipe.
+**Retained fixed assignment; historical r09 comparison rationale:** Use the current Projectile/Fall configuration for the supported outgoing and descending manifestations. Supply and trajectory scheduling remain implementation details. Status: Proposed basins. r09 working configuration; not an individually author-locked or mathematically unique recipe.
 
-**Existing configuration precedents:** AERA-S-0014 (Genesis Projectile), AERA-S-0329 (Genesis Fall).
+**Pinned historical configuration precedents:** AERA-S-0014 (Genesis Projectile), AERA-S-0329 (Genesis Fall).
 
 **Implementation / availability:** The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.
 
 **Source locators:** `Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-026`.
+
+**Current r10 audit:** This fixed recipe is retained. The cited Fall/Motes/Garden comparison is historical, not evidence that this distinct function inherits a newly selected spectrum or subset rule. Read current modes from the master.
 
 <a id="aera-s-0383"></a>
 ## AERA-S-0383 — Genesis Rain
@@ -305,13 +307,15 @@ Fine Genesis droplets descend over a supported area as a distributed precipitati
 
 **Rank assignment:** Distributed precipitation fits rank 3. Rain remains distinct from the authored rank-5 orb Fall and from specialized restorative Healing Rain.
 
-**Basin assignment:** Use the same four-basin working family as Fall while specifying finer geometry and a different manifold. Appearance and rank do not force a new basin count. Status: Proposed basins. r09 working configuration; not an individually author-locked or mathematically unique recipe.
+**Retained fixed assignment; historical r09 comparison rationale:** Use the same four-basin working family as Fall while specifying finer geometry and a different manifold. Appearance and rank do not force a new basin count. Status: Proposed basins. r09 working configuration; not an individually author-locked or mathematically unique recipe.
 
-**Existing configuration precedents:** AERA-S-0329 (Genesis Fall), AERA-S-0014 (Genesis Projectile).
+**Pinned historical configuration precedents:** AERA-S-0329 (Genesis Fall), AERA-S-0014 (Genesis Projectile).
 
 **Implementation / availability:** The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.
 
 **Source locators:** `Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-030`.
+
+**Current r10 audit:** This fixed recipe is retained. The cited Fall/Motes/Garden comparison is historical, not evidence that this distinct function inherits a newly selected spectrum or subset rule. Read current modes from the master.
 
 <a id="aera-s-0384"></a>
 ## AERA-S-0384 — Genesis Weave
@@ -515,13 +519,15 @@ Several distinct Genesis manifestations organize their activity as a coordinated
 
 **Rank assignment:** Coordinated distributed organization fits Collective rank 3. It does not create minds, promise automatic targeting, or copy the specific damaging links of Constellation.
 
-**Basin assignment:** Use the Link configuration as a working coordination set; Motes supplies a comparison to a simpler directly controlled collective, not an automatic prerequisite. Status: Proposed basins. r09 working configuration; not an individually author-locked or mathematically unique recipe.
+**Retained fixed assignment; historical r09 comparison rationale:** Use the Link configuration as a working coordination set; Motes supplies a comparison to a simpler directly controlled collective, not an automatic prerequisite. Status: Proposed basins. r09 working configuration; not an individually author-locked or mathematically unique recipe.
 
-**Existing configuration precedents:** AERA-S-0011 (Genesis Link), AERA-S-0334 (Genesis Motes).
+**Pinned historical configuration precedents:** AERA-S-0011 (Genesis Link), AERA-S-0334 (Genesis Motes).
 
 **Implementation / availability:** The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.
 
 **Source locators:** `Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-037`; `Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FA-039`; `Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-023`; `Baseline_r08/Baseline_r07/Baseline_r06/Baseline_r05/Data/Organism_Entries_r05.json#FL-039`; `Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-070`.
+
+**Current r10 audit:** This fixed recipe is retained. The cited Fall/Motes/Garden comparison is historical, not evidence that this distinct function inherits a newly selected spectrum or subset rule. Read current modes from the master.
 
 <a id="aera-s-0394"></a>
 ## AERA-S-0394 — Genesis Imprisonment
@@ -578,13 +584,15 @@ One coherent Genesis energy formation descends as a supported falling payload, r
 
 **Rank assignment:** Retain the author-example identity as a specialized coherent descent under the completeness instruction. Rank 4 is a working placement, not a claim of celestial mass, a specified blast radius, or an author-locked impact law.
 
-**Basin assignment:** Use the current Projectile/Fall configuration for an organized descending payload. The basin set does not manufacture a rock, star, planet or other astronomical object. Status: Proposed basins. r09 working configuration; not an individually author-locked or mathematically unique recipe.
+**Retained fixed assignment; historical r09 comparison rationale:** Use the current Projectile/Fall configuration for an organized descending payload. The basin set does not manufacture a rock, star, planet or other astronomical object. Status: Proposed basins. r09 working configuration; not an individually author-locked or mathematically unique recipe.
 
-**Existing configuration precedents:** AERA-S-0014 (Genesis Projectile), AERA-S-0329 (Genesis Fall).
+**Pinned historical configuration precedents:** AERA-S-0014 (Genesis Projectile), AERA-S-0329 (Genesis Fall).
 
 **Implementation / availability:** The retained function is catalogued now. Operator mechanics, compatibility, energy accounting and reproduction remain implementation questions; this entry adds no automatic human mastery, manufacturing permission, price, fatigue number or new sentience. Catalogue inclusion does not establish human casting, fabrication, common availability or in-world recognition. Native biological applications retain their own anatomical and compatibility limits.
 
 **Source locators:** `Baseline_r08/Baseline_r07/Data/Working_Register_r07.json#GR-084`.
+
+**Current r10 audit:** This fixed recipe is retained. The cited Fall/Motes/Garden comparison is historical, not evidence that this distinct function inherits a newly selected spectrum or subset rule. Read current modes from the master.
 
 <a id="aera-s-0397"></a>
 ## AERA-S-0397 — Briar

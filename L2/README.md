@@ -64,3 +64,7 @@ These are optional source-derived expansions. Diamond density conversions and ri
 - [Black seven-realm framework and complete biological register](BIOLOGY/BLACK_REALM/README.md) — optional setting implementation, source-qualified organisms and preserved realm blueprints.
 - [Magical identities](MAGICAL_IDENTITIES/README.md) — 60 original identity records, 70 unapproved candidate names, four flight aliases and links to the single current Shaping master.
 - [Current Resolution discipline](../L1/RESOLUTION.md) — separate from intrinsic properties, natural observations and automatic human mastery.
+
+## Current catalogue consumers — revised r10
+
+The [single Shaping master](../L1/SHAPINGS/SHAPINGS_MASTER.csv) now has 423 named rows and 422 functional groups under the explicit Motes/Swarm shared-function decision. [Black Realm biological links](BIOLOGY/BLACK_REALM/README.md) retain all 97 complete approved profiles and expose current per-operation basin modes; [magical identities](MAGICAL_IDENTITIES/README.md) remain a separate provisional item register. Fixed, full-spectrum and explicitly dynamic 1–6 requirements do not establish organism anatomy or new manufacture permissions.

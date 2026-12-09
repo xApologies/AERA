@@ -23,3 +23,7 @@ Optional expedition practices and relay logistics are in [CSR and dimensional ex
 ## Catalogue authority and engineered basin sets — 2026-12-05
 
 The [2026-12-05 catalogue replacement](../../provenance/catalogue-replacement-2026-12-05/INTEGRATION_REPORT.md) distinguishes standard operation from interface engineering. `vaen`-assisted Bindings and advanced Cardsmithing may reduce required active basins; this does not automatically change the protected standard CSR set or grant a particular practitioner a reduced version. Standard Primes require all six; four or exceptionally three may be possible through engineering, without a guarantee or catalogue insertion. An active Card remains exclusive across its actual required set. Rank 1–5, interface quality, basin count and energy draw are independent; no price or endurance multiplier is derived from basin reduction.
+
+## Revised r10 mode clarification; fixed CSR preserved
+
+CSR remains a **fixed Orange/Yellow/Blue/Violet** configuration with all prior flight and supply limits. The [current schema](../SHAPINGS/PRICING_AND_SCHEMA.md) adds selected dynamic manifestations and mandatory full-spectrum Individuals without turning CSR dynamic or altering its protected set. Dynamic Card exclusivity applies to the selected active subset rather than its six-basin allowed universe. Full-spectrum Individuals require all six without becoming Primes. Historical qualified engineered reductions do not lower the new author-required full-spectrum manifestation, and selection/fabrication mechanics remain OPEN where unspecified.

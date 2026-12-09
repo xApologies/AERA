@@ -1,0 +1,22 @@
+{
+  "archive_filename": "AERA_r10_Chromatic_Basin_Correction_revised.zip",
+  "archive_size_bytes": 2577,
+  "archive_sha256": "4dabab2593105b76a2d3f79415cae6470d9cd99ff02e625d897468c1a0402aff",
+  "zip_crc_passed": true,
+  "members": [
+    {
+      "path": "Executable.md",
+      "repository_path": "provenance/chromatic-basin-correction-r10/sources/Executable.md",
+      "size_bytes": 4667,
+      "sha256": "f1981376e74c9869d46dfbfd00d8e08e07cf46f730970468c095af5d5f408e7e"
+    },
+    {
+      "path": "changes.csv",
+      "repository_path": "provenance/chromatic-basin-correction-r10/sources/changes.csv",
+      "size_bytes": 908,
+      "sha256": "e74da43a257ebd7b241267d438864077eb0b54e62cee3f5649b125b59cd222db"
+    }
+  ],
+  "supplied_manifest": false,
+  "supplied_validator": false
+}

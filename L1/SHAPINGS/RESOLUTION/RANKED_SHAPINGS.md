@@ -1,14 +1,16 @@
-# Current Resolution catalogue — r09
+# Current Resolution catalogue — revised r10
 
-The active master contains **92 Resolution operations**: 43 retained r08 records and 49 r09 additions. The 43 original definitions below remain unchanged. Complete new definitions are owned by [the completeness correction](../COMPLETENESS/NEW_OPERATIONS.md); the combined current [JSON](data/Ranked_Shapings.json) and [CSV](data/Ranked_Shapings.csv) include all 92.
+The active master contains **94 Resolution named rows**, representing **93 distinct functions under the explicit Motes/Swarm equivalence**: 43 retained r08 rows, 49 r09 additions and two r10 named inclusions. All old functions and ranks remain; nine existing master rows receive the revised r10 chromatic requirements. The 49 r09 Resolution definitions remain owned by [the completeness correction](../COMPLETENESS/NEW_OPERATIONS.md). The combined current [JSON](data/Ranked_Shapings.json) and [CSV](data/Ranked_Shapings.csv) include all 94 Resolution rows.
 
-Genesis River is a separate Blue Genesis Expression / Field entry and is not counted as Resolution. The original headings and r08 counts below identify the preserved r08 section, not the current total.
+Genesis River remains Genesis Expression / Field / rank 3 and is separately dynamic. Full-spectrum means six required basins; dynamic means any nonempty selected subset (1–6) of the listed allowed R–V universe. Fixed entries retain their exact recipes. [Current method and source boundaries](BASIN_ASSIGNMENT_METHOD.md).
+
+[Genesis Swarm](#aera-s-0422) and [Genesis Veil](#aera-s-0423) have their full definitions at the end of this register. Swarm shares the Motes function; Veil is distinct from optical Veiling.
 
 ## Added Resolution operations
 
 | ID | Operation | Architecture | Rank | Working basins |
 | --- | --- | --- | --- | --- |
-| AERA-S-0372 | [Genesis Bloom](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0372) | Botanical | 1 | Green, Blue |
+| AERA-S-0372 | [Genesis Bloom](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0372) | Botanical | 1 | Full-spectrum 6; R–V |
 | AERA-S-0374 | [Genesis Arbor](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0374) | Botanical | 3 | Orange, Green, Blue |
 | AERA-S-0375 | [Genesis Lattice](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0375) | Constructive | 3 | Red, Green, Blue, Violet |
 | AERA-S-0376 | [Genesis Cascade](../COMPLETENESS/NEW_OPERATIONS.md#aera-s-0376) | Collective | 3 | Red, Yellow, Blue, Violet |
@@ -60,13 +62,13 @@ Genesis River is a separate Blue Genesis Expression / Field entry and is not cou
 
 ---
 
-# Resolution Shapings — ranks and energy basins, r08
+# Retained r08 Shapings — current chromatic requirements
 
-**43 accepted independent Shapings · 12 architectures · ranks 1–5 · explicit basin configurations**
+**43 retained r08 rows · 12 architectures · ranks 1–5 · current explicit basin requirements**
 
-These entries expand the AERA master. Their selected existence and function are approved; the ranks identified as working assignments and all newly selected basin sets remain deliberate, revisable technical choices. “Proposed basins” qualifies the configuration, not the canon status of the ability.
+These entries originally expanded the AERA master in r08. Their functions and ranks are retained. Current chromatic requirements below incorporate revised r10; unaffected proposed recipes keep their prior status. The immutable original definitions and recipes remain in provenance. “Proposed basins” qualifies a fixed working configuration, not the canon status of its function.
 
-The verified baseline is [AERA commit c032770](https://github.com/xApologies/AERA/commit/c03277066d8a202c9fd2edeb6d6f20915c43e7d1). The integrated IDs below occupy AERA-S-0329 through AERA-S-0371 after its 328 preserved rows. No ID remapping was needed. The current master contains **371** records, with these 43 accepted additions.
+The verified baseline is [AERA commit c032770](https://github.com/xApologies/AERA/commit/c03277066d8a202c9fd2edeb6d6f20915c43e7d1). The integrated IDs below occupy AERA-S-0329 through AERA-S-0371 after its 328 preserved rows. No ID remapping was needed. That historical release contained **371** records, including these 43 additions; the current master has **423** named rows.
 
 Read the [architecture progression](ARCHITECTURES_AND_RANKS.md), [basin method](BASIN_ASSIGNMENT_METHOD.md), and [author decisions](../../../provenance/black-realm-compendium-r08/sources/AUTHOR_DECISIONS_r08.md) together with this register. Detailed data is available in [JSON](data/Ranked_Shapings.json) and [CSV](data/Ranked_Shapings.csv).
 
@@ -74,14 +76,14 @@ Read the [architecture progression](ARCHITECTURES_AND_RANKS.md), [basin method](
 
 | Master ID | Shaping | Architecture | Rank | Basins | Count |
 |---|---|---|---:|---|---:|
-| AERA-S-0332 | Genesis Bloom — Eruption | Botanical | 2 | Red, Orange, Blue | 3 |
-| AERA-S-0335 | Genesis Garden | Botanical | 5 | Red, Yellow, Green, Blue, Violet | 5 |
-| AERA-S-0359 | Aegis Garden | Botanical | 5 | Orange, Yellow, Green, Blue, Violet | 5 |
+| AERA-S-0332 | Genesis Bloom — Eruption | Botanical | 2 | Full-spectrum 6; R–V | 6 |
+| AERA-S-0335 | Genesis Garden | Botanical | 5 | Full-spectrum 6; R–V | 6 |
+| AERA-S-0359 | Aegis Garden | Botanical | 5 | Full-spectrum 6; R–V | 6 |
 | AERA-S-0367 | Healing Bloom | Botanical | 2 | Orange, Green, Blue | 3 |
-| AERA-S-0371 | Restoration Garden | Botanical | 5 | Red, Orange, Green, Blue, Violet | 5 |
-| AERA-S-0334 | Genesis Motes | Collective | 2 | Red, Blue | 2 |
-| AERA-S-0355 | Genesis Butterflies | Collective | 4 | Red, Yellow, Blue, Violet | 4 |
-| AERA-S-0329 | Genesis Fall | Precipitation | 5 | Red, Yellow, Blue, Violet | 4 |
+| AERA-S-0371 | Restoration Garden | Botanical | 5 | Full-spectrum 6; R–V | 6 |
+| AERA-S-0334 | Genesis Motes | Collective | 2 | Dynamic 1–6; allowed R–V | Dynamic |
+| AERA-S-0355 | Genesis Butterflies | Collective | 4 | Dynamic 1–6; allowed R–V | Dynamic |
+| AERA-S-0329 | Genesis Fall | Precipitation | 5 | Dynamic 1–6; allowed R–V | Dynamic |
 | AERA-S-0369 | Healing Rain | Precipitation | 4 | Red, Yellow, Green, Blue, Violet | 5 |
 | AERA-S-0349 | Black Flame | Pyric | 2 | Red, Orange, Violet | 3 |
 | AERA-S-0350 | Frostfire | Pyric | 3 | Red, Yellow, Blue | 3 |
@@ -125,55 +127,55 @@ Read the [architecture progression](ARCHITECTURES_AND_RANKS.md), [basin method](
 <a id="aera-s-0332"></a>
 #### Genesis Bloom — Eruption — AERA-S-0332
 
-**Rank 2 · Botanical · 3 basins: Red, Orange, Blue.**
+**Rank 2 · Botanical · Full-spectrum; all six basins required.**
 
 **Function:** An individual flower-like Genesis manifestation ruptures outward on activation.
 
 **Rank reasoning:** A single functional bloom releases its stored expression; collective cascade behavior belongs to Garden. Rank authority: `working_rank_assignment`.
 
-**Basin reasoning:** Select Red, Orange and Blue using the current Burst and Orb configurations as precedents for a discrete manifested bloom with an outward release. Botanical geometry and activation distinguish it from either conventional operation.
+**Basin reasoning:** The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.
 
-**Catalogue precedents:** AERA-S-0001 Genesis Burst — rank 1, Red, Orange (Proposed basins); AERA-S-0003 Genesis Orb — rank 2, Red, Blue (Proposed basins).
+**Historical recipe-comparison precedents (superseded for the current requirement):** AERA-S-0001 Genesis Burst — rank 1, Red, Orange (Proposed basins); AERA-S-0003 Genesis Orb — rank 2, Red, Blue (Proposed basins).
 
-**Further implementation work:** A single erupting bloom is not the collective Garden cascade, and the set does not specify limitless stored energy.
+**Further implementation work:** A single erupting bloom is not the collective Garden cascade, and the set does not specify limitless stored energy. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.
 
-**Provenance:** source `GR-003B`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Proposed basins**.
+**Provenance:** source `GR-003B`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Author-required basins**. [Revised r10 decision](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
 
 <a id="aera-s-0335"></a>
 #### Genesis Garden — AERA-S-0335
 
-**Rank 5 · Botanical · 5 basins: Red, Yellow, Green, Blue, Violet.**
+**Rank 5 · Botanical · Full-spectrum; all six basins required.**
 
 **Function:** A group of Genesis flowers produces a local contact-triggered detonation cascade. Compatible Reconstitution can restore damaged manifestations using available source energy.
 
 **Rank reasoning:** Author assigns Genesis Gardens rank 5; the accepted contact cascade and optional Reconstitution remain its existing behavior. Rank authority: `author_selected_rank`.
 
-**Basin reasoning:** Select a five-basin configuration for multiple contact-responsive blooms and their organized cascade. Orb, Burst, Link and Beam are functional precedents for discrete manifestations, release and interconnection; this is a new chosen recipe, not their full set union.
+**Basin reasoning:** The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.
 
-**Catalogue precedents:** AERA-S-0001 Genesis Burst — rank 1, Red, Orange (Proposed basins); AERA-S-0003 Genesis Orb — rank 2, Red, Blue (Proposed basins); AERA-S-0011 Genesis Link — rank 4, Red, Green, Blue, Violet (Proposed basins); AERA-S-0013 Genesis Beam — rank 5, Yellow, Green (Locked).
+**Historical recipe-comparison precedents (superseded for the current requirement):** AERA-S-0001 Genesis Burst — rank 1, Red, Orange (Proposed basins); AERA-S-0003 Genesis Orb — rank 2, Red, Blue (Proposed basins); AERA-S-0011 Genesis Link — rank 4, Red, Green, Blue, Violet (Proposed basins); AERA-S-0013 Genesis Beam — rank 5, Yellow, Green (Locked).
 
-**Further implementation work:** Optional Reconstitution remains source-powered and conditional on compatibility. The basin set does not itself create free regeneration or an unlimited cascade.
+**Further implementation work:** Optional Reconstitution remains source-powered and conditional on compatibility. The basin set does not itself create free regeneration or an unlimited cascade. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.
 
-**Provenance:** source `GR-031`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Proposed basins**.
+**Provenance:** source `GR-031`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Author-required basins**. [Revised r10 decision](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
 
 **Associated source records:** GR7-014 — Eruption Garden.
 
 <a id="aera-s-0359"></a>
 #### Aegis Garden — AERA-S-0359
 
-**Rank 5 · Botanical · 5 basins: Orange, Yellow, Green, Blue, Violet.**
+**Rank 5 · Botanical · Full-spectrum; all six basins required.**
 
 **Function:** Manifested flowers collectively emit a unified protective dome.
 
 **Rank reasoning:** Apply the author's Genesis Gardens rank-5 decision to the accepted collective protective dome. Rank authority: `author_selected_family_rank`.
 
-**Basin reasoning:** Select Orange, Yellow, Green, Blue and Violet after comparing Genesis Dome and the locked Genesis Shield, for multiple flowers sustaining a unified protective dome. The five-basin selection is specific to this Garden, not required of all rank-5 Shapings.
+**Basin reasoning:** The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.
 
-**Catalogue precedents:** AERA-S-0009 Genesis Dome — rank 3, Yellow, Green, Blue, Violet (Proposed basins); AERA-S-0010 Genesis Shield — rank 4, Orange, Yellow, Green, Blue (Locked).
+**Historical recipe-comparison precedents (superseded for the current requirement):** AERA-S-0009 Genesis Dome — rank 3, Yellow, Green, Blue, Violet (Proposed basins); AERA-S-0010 Genesis Shield — rank 4, Orange, Yellow, Green, Blue (Locked).
 
-**Further implementation work:** The collective structure and energy supply still require implementation. This does not promise absolute defense or continuous regeneration.
+**Further implementation work:** The collective structure and energy supply still require implementation. This does not promise absolute defense or continuous regeneration. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.
 
-**Provenance:** source `GR7-013`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Proposed basins**.
+**Provenance:** source `GR7-013`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Author-required basins**. [Revised r10 decision](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
 
 <a id="aera-s-0367"></a>
 #### Healing Bloom — AERA-S-0367
@@ -195,57 +197,59 @@ Read the [architecture progression](ARCHITECTURES_AND_RANKS.md), [basin method](
 <a id="aera-s-0371"></a>
 #### Restoration Garden — AERA-S-0371
 
-**Rank 5 · Botanical · 5 basins: Red, Orange, Green, Blue, Violet.**
+**Rank 5 · Botanical · Full-spectrum; all six basins required.**
 
 **Function:** Flowers collectively emit unified healing field.
 
 **Rank reasoning:** Apply the author's Genesis Gardens rank-5 decision to the accepted unified restorative garden. Rank authority: `author_selected_family_rank`.
 
-**Basin reasoning:** Select Red, Orange, Green, Blue and Violet after comparing restorative Field, sustained Anchor and linked-node organization. This is the chosen multi-flower configuration for a unified healing field.
+**Basin reasoning:** The revised r10 author decision requires all six distinct Red-through-Violet basins for this manifestation. This supersedes the earlier proposed recipe. It remains an Individual Shaping at its existing rank, not a Prime; this scoped requirement is not a universal rule inferred from appearance or architecture names.
 
-**Catalogue precedents:** AERA-S-0199 Coherence Field — rank 3, Red, Green, Blue (Proposed basins); AERA-S-0200 Coherence Anchor — rank 4, Orange, Green, Blue (Proposed basins); AERA-S-0011 Genesis Link — rank 4, Red, Green, Blue, Violet (Proposed basins).
+**Historical recipe-comparison precedents (superseded for the current requirement):** AERA-S-0199 Coherence Field — rank 3, Red, Green, Blue (Proposed basins); AERA-S-0200 Coherence Anchor — rank 4, Orange, Green, Blue (Proposed basins); AERA-S-0011 Genesis Link — rank 4, Red, Green, Blue, Violet (Proposed basins).
 
-**Further implementation work:** The flowers act collectively; the set supplies neither unlimited restoration nor guaranteed repair of every biological structure.
+**Further implementation work:** The flowers act collectively; the set supplies neither unlimited restoration nor guaranteed repair of every biological structure. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.
 
-**Provenance:** source `RH-012`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Proposed basins**.
+**Provenance:** source `RH-012`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Author-required basins**. [Revised r10 decision](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
 
 ### Collective
 
 <a id="aera-s-0334"></a>
 #### Genesis Motes — AERA-S-0334
 
-**Rank 2 · Collective · 2 basins: Red, Blue.**
+**Rank 2 · Collective · Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet.**
 
 **Function:** The caster directs a collective of small multicolored Genesis motes.
 
 **Rank reasoning:** A directly caster-controlled collective; semi-autonomous seeking is reserved for Butterflies. Rank authority: `working_rank_assignment`.
 
-**Basin reasoning:** Reuse the Genesis Orb configuration as the working starting set for small directly controlled energy manifestations. Their collective arrangement differs from a single Orb without automatically requiring another basin.
+**Basin reasoning:** The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.
 
-**Catalogue precedents:** AERA-S-0003 Genesis Orb — rank 2, Red, Blue (Proposed basins).
+**Historical recipe-comparison precedents (superseded for the current requirement):** AERA-S-0003 Genesis Orb — rank 2, Red, Blue (Proposed basins).
 
-**Further implementation work:** This assignment covers caster-controlled Motes; it does not grant the target-seeking behavior of Butterflies.
+**Further implementation work:** This assignment covers caster-controlled Motes; it does not grant the target-seeking behavior of Butterflies. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.
 
-**Provenance:** source `GR-024`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Proposed basins**.
+**Provenance:** source `GR-024`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Author-selected dynamic basins**. [Revised r10 decision](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
 
 **Associated source records:** GR-024 — Genesis Swarm.
+
+**Explicit named counterpart:** Genesis Swarm AERA-S-0422 shares this GR-024 function; both are independently searchable master rows.
 
 <a id="aera-s-0355"></a>
 #### Genesis Butterflies — AERA-S-0355
 
-**Rank 4 · Collective · 4 basins: Red, Yellow, Blue, Violet.**
+**Rank 4 · Collective · Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet.**
 
 **Function:** Semi-autonomous target-seeking butterfly-shaped energy manifestations accumulate on targets and absorb energy associated with attempted Shapings; not biological summons or consciousness.
 
 **Rank reasoning:** Semi-autonomous target-seeking manifestations coordinate accumulation and energy absorption. Rank authority: `working_rank_assignment`.
 
-**Basin reasoning:** Select Red, Yellow, Blue and Violet after comparing discrete Shard organization with connected Genesis interaction. This is the chosen configuration for the semi-autonomous target-seeking and absorption collective; no color is assigned a universal targeting function.
+**Basin reasoning:** The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.
 
-**Catalogue precedents:** AERA-S-0008 Genesis Shard — rank 3, Red, Blue, Violet (Proposed basins); AERA-S-0006 Genesis Arc — rank 3, Red, Yellow, Violet (Proposed basins).
+**Historical recipe-comparison precedents (superseded for the current requirement):** AERA-S-0008 Genesis Shard — rank 3, Red, Blue, Violet (Proposed basins); AERA-S-0006 Genesis Arc — rank 3, Red, Yellow, Violet (Proposed basins).
 
-**Further implementation work:** Acquisition, compatible energy and the interception stage remain open. The Butterflies are energy manifestations, not biological summons or conscious beings.
+**Further implementation work:** Acquisition, compatible energy and the interception stage remain open. The Butterflies are energy manifestations, not biological summons or conscious beings. The current chromatic requirement is the scoped revised r10 decision; historical precedent recipes do not override it.
 
-**Provenance:** source `GR7-007`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Proposed basins**.
+**Provenance:** source `GR7-007`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Author-selected dynamic basins**. [Revised r10 decision](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
 
 **Associated source records:** GR-080 — Saturation; GR7-017 — Genesis Moths.
 
@@ -254,19 +258,19 @@ Read the [architecture progression](ARCHITECTURES_AND_RANKS.md), [basin method](
 <a id="aera-s-0329"></a>
 #### Genesis Fall — AERA-S-0329
 
-**Rank 5 · Precipitation · 4 basins: Red, Yellow, Blue, Violet.**
+**Rank 5 · Precipitation · Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet.**
 
 **Function:** Red-through-Violet Genesis orbs descend over an area as an organized Fall manifestation.
 
 **Rank reasoning:** Author explicitly assigns rank 5 to the raining multicolored-orb Shaping. Rank authority: `author_selected_rank`.
 
-**Basin reasoning:** Select the existing Genesis Projectile configuration for the organized descending payload system, with Genesis Orb as the node-shape precedent. Rank 5 expresses the authored system complexity; the four-basin working configuration does not come from counting ranks or visible colors.
+**Basin reasoning:** The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.
 
-**Catalogue precedents:** AERA-S-0003 Genesis Orb — rank 2, Red, Blue (Proposed basins); AERA-S-0014 Genesis Projectile — rank 5, Red, Yellow, Blue, Violet (Proposed basins).
+**Historical recipe-comparison precedents (superseded for the current requirement):** AERA-S-0003 Genesis Orb — rank 2, Red, Blue (Proposed basins); AERA-S-0014 Genesis Projectile — rank 5, Red, Yellow, Blue, Violet (Proposed basins).
 
-**Further implementation work:** The displayed Red-through-Violet range does not by itself require six active basins. Exact production and scheduling of the falling manifestations remain implementation questions.
+**Further implementation work:** Selected active basins determine the visible colors of the falling orbs. Exact production and scheduling of the falling manifestations remain implementation questions. The full Red-through-Violet range is available, not compulsory on every use.
 
-**Provenance:** source `GR-001`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Proposed basins**.
+**Provenance:** source `GR-001`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Author-selected dynamic basins**. [Revised r10 decision](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
 
 **Reconciliation:** Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.
 
@@ -897,10 +901,54 @@ Read the [architecture progression](ARCHITECTURES_AND_RANKS.md), [basin method](
 
 **Provenance:** source `INT-05`; r07 author-selected or author-reviewed function; latest author directs approved Shapings into master. Basin assignment: **Proposed basins**.
 
+## Explicit r10 named inclusions
+
+<a id="aera-s-0422"></a>
+#### Genesis Swarm — AERA-S-0422
+
+**Rank 2 · Collective · Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet.**
+
+**Function:** The caster directs a collective of small multicolored Genesis motes.
+
+**Rank reasoning:** The revised r10 instruction explicitly selects Collective rank 2, preserving the existing directly caster-controlled Swarm/Motes function. Rank authority: `r10 explicit author selection; retained Swarm/Motes rank`.
+
+**Basin reasoning:** The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.
+
+**Further implementation work:** Swarm and Motes are the same directly caster-controlled function under two explicitly required named rows. Natural counterpart purpose remains unknown. Neither acquires the target-seeking function of Butterflies. Dynamic Cards occupy only the selected active basins under existing interface rules; targeting, reproduction and implementation details remain unresolved.
+
+**Provenance:** source `GR-024`; The revised r10 author requires Genesis Swarm as an explicit named master row while retaining Genesis Motes. They share GR-024 and a function; no distinction is invented. Basin assignment: **Author-selected dynamic basins**.
+
+**Shared function:** AERA-S-0334; Motes and Swarm are two explicit named rows for one function.
+
+**Source:** [Revised r10 author instruction](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
+
+<a id="aera-s-0423"></a>
+#### Genesis Veil — AERA-S-0423
+
+**Rank 3 · Fluidic · Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet.**
+
+**Function:** A flowing Genesis-energy curtain extends across a boundary; it is distinct from optical Veiling.
+
+**Rank reasoning:** A maintained flowing curtain is catalogued as Resolution / Fluidic / rank 3 under the explicit revised r10 instruction. This preserves the source behavior without reclassifying Genesis River or optical Veiling. Rank authority: `r10 author-directed working classification`.
+
+**Basin reasoning:** The revised r10 author decision selects any nonempty subset of the six Red-through-Violet basins, from one through six. The basins list is the allowed universe, not mandatory simultaneous occupancy. Expressed colors correspond to the selected active basins. This supersedes the earlier proposed recipe and, for Fall, Motes, Swarm and Butterflies, any earlier r10 mandatory-six assignment.
+
+**Further implementation work:** The flowing curtain preserves the GR-006 definition. It does not inherit electromagnetic concealment, guaranteed shielding, unrestricted passage control or an independently invented function. Plane describes the former boundary comparison; River supplies the flowing-expression relationship and remains Genesis Expression / Field / rank 3. Dynamic Cards occupy only the selected active basins under existing interface rules. Exact geometry, energy accounting and engineering remain unresolved.
+
+**Provenance:** source `GR-006`; Revised r10 explicitly requires the GR-006 flowing-curtain function as a named master row, retaining its River/Plane source relationships. Basin assignment: **Author-selected dynamic basins**.
+
+**Preserved source relationships:**
+
+- AERA-S-0002 Genesis Plane: Earlier boundary/application comparison retained as provenance; no fixed-GB requirement inherited.
+- AERA-S-0373 Genesis River: Flowing-expression source relationship retained; River stays in Blue Genesis Expression.
+- AERA-S-0340 Veiling: Distinct optical operation; no alias or function merger.
+
+**Source:** [Revised r10 author instruction](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
+
 ## Interpreting these entries
 
-No entry receives five automatic rank variants. Appearance is not an input recipe; a multicolored manifestation does not automatically require every visible color as an actively occupied basin. Distinct Shapings can share a basin set and still require different organized manifolds.
+No entry receives five automatic rank variants. Apply the explicit current basin mode. Revised r10 selects six active basins for named Gardens and both Genesis Blooms, and selectable 1–6 configurations for Fall, Motes, Swarm, Butterflies, River and Veil. Their expressed colors correspond to selected basins. Other appearances do not establish a universal input rule, and unchanged fixed recipes stay fixed. Distinct functions can share a set; the explicit Motes/Swarm named pair additionally shares one function.
 
 These author-side specifications can describe unknown natural phenomena. They do not by themselves supply a human skill, manufacturing schematic, price, fatigue coefficient or numerical energy budget. Accepted identities remain in the active master while those implementation questions are refined.
 
-Archived workshop names are reconciled in the [source dispositions](../RESEARCH/ALIASES_AND_DISPOSITIONS.md). They are not additional master entries.
+Archived workshop names are reconciled in the [source dispositions](../RESEARCH/ALIASES_AND_DISPOSITIONS.md). Most remain aliases or applications; the author explicitly requires Swarm as an additional named master row sharing Motes, and Veil as its own flowing-curtain row. Retired Moths and Saturation inherit Butterflies without new rows; Eruption Garden remains Genesis Garden.

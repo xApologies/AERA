@@ -1,0 +1,9 @@
+{
+  "repository": "xApologies/AERA",
+  "base_commit": "d8c89eeac26f6f73553c77367f52607a70ef5ef0",
+  "fetched_origin_main": "d8c89eeac26f6f73553c77367f52607a70ef5ef0",
+  "initial_working_tree_clean": true,
+  "baseline_named_rows": 421,
+  "newer_remote_changes": false,
+  "scope": "Revised r10 supersedes conflicting earlier r10 instructions; no earlier r10 integration present in this baseline."
+}

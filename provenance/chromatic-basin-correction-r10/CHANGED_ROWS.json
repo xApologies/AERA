@@ -1,0 +1,522 @@
+{
+  "baseline": "d8c89eeac26f6f73553c77367f52607a70ef5ef0",
+  "schema_metadata_added_to_all_421_existing_rows": true,
+  "existing_rows_corrected": 9,
+  "named_rows_added": 2,
+  "changes": [
+    {
+      "id": "AERA-S-0329",
+      "name": "Genesis Fall",
+      "action": "correct",
+      "changed_original_fields": {
+        "basin_count": {
+          "before": "4",
+          "after": "Dynamic"
+        },
+        "basins": {
+          "before": "Red;Yellow;Blue;Violet",
+          "after": "Red;Orange;Yellow;Green;Blue;Violet"
+        },
+        "notes": {
+          "before": "Author-approved function; r08 source GR-001. Rank basis: author_selected_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+          "after": "Author-approved function; r08 source GR-001. Rank basis: author_selected_rank. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet."
+        },
+        "status": {
+          "before": "Proposed basins",
+          "after": "Author-selected dynamic basins"
+        }
+      },
+      "before": {
+        "id": "AERA-S-0329",
+        "name": "Genesis Fall",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Precipitation",
+        "rank": "5",
+        "basin_count": "4",
+        "basins": "Red;Yellow;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR-001. Rank basis: author_selected_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+        "status": "Proposed basins"
+      },
+      "after": {
+        "id": "AERA-S-0329",
+        "name": "Genesis Fall",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Precipitation",
+        "rank": "5",
+        "basin_count": "Dynamic",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR-001. Rank basis: author_selected_rank. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet.",
+        "status": "Author-selected dynamic basins",
+        "basin_mode": "dynamic",
+        "basin_min": "1",
+        "basin_max": "6"
+      }
+    },
+    {
+      "id": "AERA-S-0332",
+      "name": "Genesis Bloom — Eruption",
+      "action": "correct",
+      "changed_original_fields": {
+        "basin_count": {
+          "before": "3",
+          "after": "6"
+        },
+        "basins": {
+          "before": "Red;Orange;Blue",
+          "after": "Red;Orange;Yellow;Green;Blue;Violet"
+        },
+        "notes": {
+          "before": "Author-approved function; r08 source GR-003B. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+          "after": "Author-approved function; r08 source GR-003B. Rank basis: working_rank_assignment. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Full-spectrum; all six basins required."
+        },
+        "status": {
+          "before": "Proposed basins",
+          "after": "Author-required basins"
+        }
+      },
+      "before": {
+        "id": "AERA-S-0332",
+        "name": "Genesis Bloom — Eruption",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Botanical",
+        "rank": "2",
+        "basin_count": "3",
+        "basins": "Red;Orange;Blue",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR-003B. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+        "status": "Proposed basins"
+      },
+      "after": {
+        "id": "AERA-S-0332",
+        "name": "Genesis Bloom — Eruption",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Botanical",
+        "rank": "2",
+        "basin_count": "6",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR-003B. Rank basis: working_rank_assignment. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Full-spectrum; all six basins required.",
+        "status": "Author-required basins",
+        "basin_mode": "full-spectrum",
+        "basin_min": "6",
+        "basin_max": "6"
+      }
+    },
+    {
+      "id": "AERA-S-0334",
+      "name": "Genesis Motes",
+      "action": "correct",
+      "changed_original_fields": {
+        "basin_count": {
+          "before": "2",
+          "after": "Dynamic"
+        },
+        "basins": {
+          "before": "Red;Blue",
+          "after": "Red;Orange;Yellow;Green;Blue;Violet"
+        },
+        "notes": {
+          "before": "Author-approved function; r08 source GR-024. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+          "after": "Author-approved function; r08 source GR-024. Rank basis: working_rank_assignment. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet. Explicit named row Genesis Swarm AERA-S-0422 shares this GR-024 function."
+        },
+        "status": {
+          "before": "Proposed basins",
+          "after": "Author-selected dynamic basins"
+        }
+      },
+      "before": {
+        "id": "AERA-S-0334",
+        "name": "Genesis Motes",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Collective",
+        "rank": "2",
+        "basin_count": "2",
+        "basins": "Red;Blue",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR-024. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+        "status": "Proposed basins"
+      },
+      "after": {
+        "id": "AERA-S-0334",
+        "name": "Genesis Motes",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Collective",
+        "rank": "2",
+        "basin_count": "Dynamic",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR-024. Rank basis: working_rank_assignment. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet. Explicit named row Genesis Swarm AERA-S-0422 shares this GR-024 function.",
+        "status": "Author-selected dynamic basins",
+        "basin_mode": "dynamic",
+        "basin_min": "1",
+        "basin_max": "6"
+      }
+    },
+    {
+      "id": "AERA-S-0335",
+      "name": "Genesis Garden",
+      "action": "correct",
+      "changed_original_fields": {
+        "basin_count": {
+          "before": "5",
+          "after": "6"
+        },
+        "basins": {
+          "before": "Red;Yellow;Green;Blue;Violet",
+          "after": "Red;Orange;Yellow;Green;Blue;Violet"
+        },
+        "notes": {
+          "before": "Author-approved function; r08 source GR-031. Rank basis: author_selected_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+          "after": "Author-approved function; r08 source GR-031. Rank basis: author_selected_rank. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Full-spectrum; all six basins required."
+        },
+        "status": {
+          "before": "Proposed basins",
+          "after": "Author-required basins"
+        }
+      },
+      "before": {
+        "id": "AERA-S-0335",
+        "name": "Genesis Garden",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Botanical",
+        "rank": "5",
+        "basin_count": "5",
+        "basins": "Red;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR-031. Rank basis: author_selected_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+        "status": "Proposed basins"
+      },
+      "after": {
+        "id": "AERA-S-0335",
+        "name": "Genesis Garden",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Botanical",
+        "rank": "5",
+        "basin_count": "6",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR-031. Rank basis: author_selected_rank. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Full-spectrum; all six basins required.",
+        "status": "Author-required basins",
+        "basin_mode": "full-spectrum",
+        "basin_min": "6",
+        "basin_max": "6"
+      }
+    },
+    {
+      "id": "AERA-S-0355",
+      "name": "Genesis Butterflies",
+      "action": "correct",
+      "changed_original_fields": {
+        "basin_count": {
+          "before": "4",
+          "after": "Dynamic"
+        },
+        "basins": {
+          "before": "Red;Yellow;Blue;Violet",
+          "after": "Red;Orange;Yellow;Green;Blue;Violet"
+        },
+        "notes": {
+          "before": "Author-approved function; r08 source GR7-007. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+          "after": "Author-approved function; r08 source GR7-007. Rank basis: working_rank_assignment. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet."
+        },
+        "status": {
+          "before": "Proposed basins",
+          "after": "Author-selected dynamic basins"
+        }
+      },
+      "before": {
+        "id": "AERA-S-0355",
+        "name": "Genesis Butterflies",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Collective",
+        "rank": "4",
+        "basin_count": "4",
+        "basins": "Red;Yellow;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR7-007. Rank basis: working_rank_assignment. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+        "status": "Proposed basins"
+      },
+      "after": {
+        "id": "AERA-S-0355",
+        "name": "Genesis Butterflies",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Collective",
+        "rank": "4",
+        "basin_count": "Dynamic",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR7-007. Rank basis: working_rank_assignment. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet.",
+        "status": "Author-selected dynamic basins",
+        "basin_mode": "dynamic",
+        "basin_min": "1",
+        "basin_max": "6"
+      }
+    },
+    {
+      "id": "AERA-S-0359",
+      "name": "Aegis Garden",
+      "action": "correct",
+      "changed_original_fields": {
+        "basin_count": {
+          "before": "5",
+          "after": "6"
+        },
+        "basins": {
+          "before": "Orange;Yellow;Green;Blue;Violet",
+          "after": "Red;Orange;Yellow;Green;Blue;Violet"
+        },
+        "notes": {
+          "before": "Author-approved function; r08 source GR7-013. Rank basis: author_selected_family_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+          "after": "Author-approved function; r08 source GR7-013. Rank basis: author_selected_family_rank. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Full-spectrum; all six basins required."
+        },
+        "status": {
+          "before": "Proposed basins",
+          "after": "Author-required basins"
+        }
+      },
+      "before": {
+        "id": "AERA-S-0359",
+        "name": "Aegis Garden",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Botanical",
+        "rank": "5",
+        "basin_count": "5",
+        "basins": "Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR7-013. Rank basis: author_selected_family_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+        "status": "Proposed basins"
+      },
+      "after": {
+        "id": "AERA-S-0359",
+        "name": "Aegis Garden",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Botanical",
+        "rank": "5",
+        "basin_count": "6",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source GR7-013. Rank basis: author_selected_family_rank. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Full-spectrum; all six basins required.",
+        "status": "Author-required basins",
+        "basin_mode": "full-spectrum",
+        "basin_min": "6",
+        "basin_max": "6"
+      }
+    },
+    {
+      "id": "AERA-S-0371",
+      "name": "Restoration Garden",
+      "action": "correct",
+      "changed_original_fields": {
+        "basin_count": {
+          "before": "5",
+          "after": "6"
+        },
+        "basins": {
+          "before": "Red;Orange;Green;Blue;Violet",
+          "after": "Red;Orange;Yellow;Green;Blue;Violet"
+        },
+        "notes": {
+          "before": "Author-approved function; r08 source RH-012. Rank basis: author_selected_family_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+          "after": "Author-approved function; r08 source RH-012. Rank basis: author_selected_family_rank. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Full-spectrum; all six basins required."
+        },
+        "status": {
+          "before": "Proposed basins",
+          "after": "Author-required basins"
+        }
+      },
+      "before": {
+        "id": "AERA-S-0371",
+        "name": "Restoration Garden",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Botanical",
+        "rank": "5",
+        "basin_count": "5",
+        "basins": "Red;Orange;Green;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source RH-012. Rank basis: author_selected_family_rank. Proposed basin configuration; see the r08 Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion.",
+        "status": "Proposed basins"
+      },
+      "after": {
+        "id": "AERA-S-0371",
+        "name": "Restoration Garden",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Botanical",
+        "rank": "5",
+        "basin_count": "6",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "",
+        "notes": "Author-approved function; r08 source RH-012. Rank basis: author_selected_family_rank. Current author-selected basin requirement; see the Resolution register for definition, rationale and source crosswalk. Human reproduction and interface engineering are not established by catalogue inclusion. Revised r10: Full-spectrum; all six basins required.",
+        "status": "Author-required basins",
+        "basin_mode": "full-spectrum",
+        "basin_min": "6",
+        "basin_max": "6"
+      }
+    },
+    {
+      "id": "AERA-S-0372",
+      "name": "Genesis Bloom",
+      "action": "correct",
+      "changed_original_fields": {
+        "basin_count": {
+          "before": "2",
+          "after": "6"
+        },
+        "basins": {
+          "before": "Green;Blue",
+          "after": "Red;Orange;Yellow;Green;Blue;Violet"
+        },
+        "notes": {
+          "before": "r09 completeness correction. Sources: GR-003A. Working editorial function under current completeness instruction. Rank, basin set and any new technical route are working assignments. Definition owner: COMPLETENESS/NEW_OPERATIONS.md#aera-s-0372. Native applications do not establish human manufacture.",
+          "after": "r09 completeness correction. Sources: GR-003A. Working editorial function under current completeness instruction. Rank and any new technical route retain their existing authority; the revised r10 basin requirement is author-selected. Definition owner: COMPLETENESS/NEW_OPERATIONS.md#aera-s-0372. Native applications do not establish human manufacture. Revised r10: Full-spectrum; all six basins required."
+        },
+        "status": {
+          "before": "Proposed basins",
+          "after": "Author-required basins"
+        }
+      },
+      "before": {
+        "id": "AERA-S-0372",
+        "name": "Genesis Bloom",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Botanical",
+        "rank": "1",
+        "basin_count": "2",
+        "basins": "Green;Blue",
+        "inherent_abilities": "Realizes and maintains an individual flower-like Genesis manifestation that can unfold into its supported form. This is the base botanical manifestation, without an implied healing or eruption function.",
+        "notes": "r09 completeness correction. Sources: GR-003A. Working editorial function under current completeness instruction. Rank, basin set and any new technical route are working assignments. Definition owner: COMPLETENESS/NEW_OPERATIONS.md#aera-s-0372. Native applications do not establish human manufacture.",
+        "status": "Proposed basins"
+      },
+      "after": {
+        "id": "AERA-S-0372",
+        "name": "Genesis Bloom",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Botanical",
+        "rank": "1",
+        "basin_count": "6",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "Realizes and maintains an individual flower-like Genesis manifestation that can unfold into its supported form. This is the base botanical manifestation, without an implied healing or eruption function.",
+        "notes": "r09 completeness correction. Sources: GR-003A. Working editorial function under current completeness instruction. Rank and any new technical route retain their existing authority; the revised r10 basin requirement is author-selected. Definition owner: COMPLETENESS/NEW_OPERATIONS.md#aera-s-0372. Native applications do not establish human manufacture. Revised r10: Full-spectrum; all six basins required.",
+        "status": "Author-required basins",
+        "basin_mode": "full-spectrum",
+        "basin_min": "6",
+        "basin_max": "6"
+      }
+    },
+    {
+      "id": "AERA-S-0373",
+      "name": "Genesis River",
+      "action": "correct",
+      "changed_original_fields": {
+        "basin_count": {
+          "before": "4",
+          "after": "Dynamic"
+        },
+        "basins": {
+          "before": "Orange;Green;Blue;Violet",
+          "after": "Red;Orange;Yellow;Green;Blue;Violet"
+        },
+        "notes": {
+          "before": "r09 completeness correction. Sources: GR-004. Author-decision affirmation of existence; r09 working realization. Rank, basin set and any new technical route are working assignments. Definition owner: COMPLETENESS/NEW_OPERATIONS.md#aera-s-0373. Native applications do not establish human manufacture.",
+          "after": "r09 completeness correction. Sources: GR-004. Author-decision affirmation of existence; r09 working realization. Rank and any new technical route retain their existing authority; the revised r10 basin requirement is author-selected. Definition owner: COMPLETENESS/NEW_OPERATIONS.md#aera-s-0373. Native applications do not establish human manufacture. Revised r10: Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet."
+        },
+        "status": {
+          "before": "Proposed basins",
+          "after": "Author-selected dynamic basins"
+        }
+      },
+      "before": {
+        "id": "AERA-S-0373",
+        "name": "Genesis River",
+        "discipline": "Genesis Expression",
+        "kind": "Individual",
+        "architecture": "Field",
+        "rank": "3",
+        "basin_count": "4",
+        "basins": "Orange;Green;Blue;Violet",
+        "inherent_abilities": "A maintained Genesis expression flows continuously along a defined course as a coherent volume.",
+        "notes": "r09 completeness correction. Sources: GR-004. Author-decision affirmation of existence; r09 working realization. Rank, basin set and any new technical route are working assignments. Definition owner: COMPLETENESS/NEW_OPERATIONS.md#aera-s-0373. Native applications do not establish human manufacture.",
+        "status": "Proposed basins"
+      },
+      "after": {
+        "id": "AERA-S-0373",
+        "name": "Genesis River",
+        "discipline": "Genesis Expression",
+        "kind": "Individual",
+        "architecture": "Field",
+        "rank": "3",
+        "basin_count": "Dynamic",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "A maintained Genesis expression flows continuously along a defined course as a coherent volume.",
+        "notes": "r09 completeness correction. Sources: GR-004. Author-decision affirmation of existence; r09 working realization. Rank and any new technical route retain their existing authority; the revised r10 basin requirement is author-selected. Definition owner: COMPLETENESS/NEW_OPERATIONS.md#aera-s-0373. Native applications do not establish human manufacture. Revised r10: Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue and Violet.",
+        "status": "Author-selected dynamic basins",
+        "basin_mode": "dynamic",
+        "basin_min": "1",
+        "basin_max": "6"
+      }
+    },
+    {
+      "id": "AERA-S-0422",
+      "name": "Genesis Swarm",
+      "action": "add",
+      "changed_original_fields": {},
+      "before": null,
+      "after": {
+        "id": "AERA-S-0422",
+        "name": "Genesis Swarm",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Collective",
+        "rank": "2",
+        "basin_count": "Dynamic",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "The caster directs a collective of small multicolored Genesis motes.",
+        "notes": "Revised r10 explicit named inclusion. Source GR-024. Shares the existing function of Genesis Motes AERA-S-0334; no invented functional difference. Definition owner: RESOLUTION/RANKED_SHAPINGS.md#aera-s-0422. Any nonempty selected subset of the allowed six basins; no manufacture or mastery inference.",
+        "status": "Author-selected dynamic basins",
+        "basin_mode": "dynamic",
+        "basin_min": "1",
+        "basin_max": "6"
+      }
+    },
+    {
+      "id": "AERA-S-0423",
+      "name": "Genesis Veil",
+      "action": "add",
+      "changed_original_fields": {},
+      "before": null,
+      "after": {
+        "id": "AERA-S-0423",
+        "name": "Genesis Veil",
+        "discipline": "Resolution",
+        "kind": "Individual",
+        "architecture": "Fluidic",
+        "rank": "3",
+        "basin_count": "Dynamic",
+        "basins": "Red;Orange;Yellow;Green;Blue;Violet",
+        "inherent_abilities": "A flowing Genesis-energy curtain extends across a boundary; it is distinct from optical Veiling.",
+        "notes": "Revised r10 explicit named inclusion. Source GR-006. Distinct from Optical Veiling; retains River/Plane relationships without inheriting the old Plane recipe. Definition owner: RESOLUTION/RANKED_SHAPINGS.md#aera-s-0423. Any nonempty selected subset of the allowed six basins; no manufacture or mastery inference.",
+        "status": "Author-selected dynamic basins",
+        "basin_mode": "dynamic",
+        "basin_min": "1",
+        "basin_max": "6"
+      }
+    }
+  ]
+}

@@ -1,18 +1,20 @@
-# Complete named-source reconciliation — r09
+# Complete named-source reconciliation — current r10
 
 All **134** r07 source records remain present. Original names, descriptions and drafting statuses are reproduced as historical evidence. Current dispositions below govern catalogue placement. Definition-owner paths in this ledger are relative to the repository root; the original register retains its own Research-relative paths. Composite applications point to every component and have no invented aggregate rank or basin recipe.
 
 | Current disposition | Source records |
 | --- | --- |
 | alias | 9 |
-| application | 26 |
-| canonical_shaping | 70 |
+| application | 25 |
+| canonical_shaping | 71 |
 | explicitly_deferred | 8 |
 | modifier | 12 |
 | non_shaping_system | 2 |
 | rejected | 7 |
 
 Applications are bounded uses or consolidations, not automatically formal synonyms and not additional master rows. Modifier and system patterns have no independent rank or basin recipe. Their component operations retain their own specifications. Explicit rejections and deferrals remain visible.
+
+The revised r10 author instruction adds explicit Genesis Swarm and Genesis Veil names and supersedes only the listed basin requirements. There are 71 canonical source records with 72 named master destinations and 71 functional groups: Motes and Swarm share GR-024 and one function. The full master has 423 named rows and 422 explicitly distinguished functional groups. Each target below carries its own current basin mode; dynamic means any nonempty subset of the allowed six, not required occupancy of all six. Exact r09 records remain nested history in [the JSON ledger](data/Named_Source_Reconciliation.json), with [original r09 evidence](../../../provenance/black-realm-compendium-r09/sources/Data/Named_Source_Reconciliation_r09.json) preserved. [Revised r10 authority](../../../provenance/chromatic-basin-correction-r10/sources/Executable.md).
 
 ## Crosswalk
 
@@ -25,7 +27,7 @@ Applications are bounded uses or consolidations, not automatically formal synony
 | GR-003B | Genesis Bloom — Eruption | canonical_shaping | AERA-S-0332 — Genesis Bloom — Eruption |
 | GR-004 | Genesis River | canonical_shaping | AERA-S-0373 — Genesis River |
 | GR-005 | Genesis Constellation | canonical_shaping | AERA-S-0333 — Genesis Constellation |
-| GR-006 | Genesis Veil | application | AERA-S-0002 — Genesis Plane; AERA-S-0373 — Genesis River |
+| GR-006 | Genesis Veil | canonical_shaping | AERA-S-0423 — Genesis Veil |
 | GR-007 | Genesis Arbor | canonical_shaping | AERA-S-0374 — Genesis Arbor |
 | GR-008 | Genesis Spiral | application | AERA-S-0336 — Genesis Morphic |
 | GR-009 | Genesis Lattice | canonical_shaping | AERA-S-0375 — Genesis Lattice |
@@ -43,7 +45,7 @@ Applications are bounded uses or consolidations, not automatically formal synony
 | GR-021 | Genesis Threads | canonical_shaping | AERA-S-0379 — Genesis Threads |
 | GR-022 | Genesis Cocoon | canonical_shaping | AERA-S-0380 — Genesis Cocoon |
 | GR-023 | Genesis Mirror | canonical_shaping | AERA-S-0381 — Genesis Mirror |
-| GR-024 | Genesis Motes (Swarm) | canonical_shaping | AERA-S-0334 — Genesis Motes |
+| GR-024 | Genesis Motes (Swarm) | canonical_shaping | AERA-S-0334 — Genesis Motes; AERA-S-0422 — Genesis Swarm |
 | GR-025 | Genesis Tide | application | AERA-S-0373 — Genesis River |
 | GR-026 | Genesis Fountain | canonical_shaping | AERA-S-0382 — Genesis Fountain |
 | GR-027 | Genesis Comet | application | AERA-S-0014 — Genesis Projectile |
@@ -160,11 +162,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected behavior; reclassify Blue
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0329 — Genesis Fall.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0329 — Genesis Fall](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0329).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0329 — Genesis Fall:** Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue, Violet. These are allowed basins, not mandatory six-basin occupancy; expressed colors follow the selected active basins.
 
 <a id="gr-002a"></a>
 ## GR-002A — Genesis Orbit — Kinetic
@@ -173,11 +179,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Blue/composite review; selected behavior
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0330 — Genesis Orbit — Kinetic.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0330 — Genesis Orbit — Kinetic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0330).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0330 — Genesis Orbit — Kinetic:** fixed; 4 required basins: Red, Orange, Green, Blue.
 
 <a id="gr-002b"></a>
 ## GR-002B — Genesis Orbit — Rupture
@@ -186,11 +196,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Blue/composite review; selected behavior
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0331 — Genesis Orbit — Rupture.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0331 — Genesis Orbit — Rupture](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0331).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0331 — Genesis Orbit — Rupture:** fixed; 4 required basins: Red, Orange, Green, Blue.
 
 <a id="gr-003a"></a>
 ## GR-003A — Genesis Bloom
@@ -199,11 +213,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0372 — Genesis Bloom.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0372 — Genesis Bloom](NEW_OPERATIONS.md#aera-s-0372).
 
 **Reason:** The accepted Botanical progression explicitly includes a simple individual bloom. The generic bloom does not inherit healing or eruption from its separate functional variants.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0372 — Genesis Bloom:** full-spectrum; 6 required basins: Red, Orange, Yellow, Green, Blue, Violet.
 
 <a id="gr-003b"></a>
 ## GR-003B — Genesis Bloom — Eruption
@@ -212,11 +230,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected behavior; mechanics open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0332 — Genesis Bloom — Eruption.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0332 — Genesis Bloom — Eruption](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0332).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0332 — Genesis Bloom — Eruption:** full-spectrum; 6 required basins: Red, Orange, Yellow, Green, Blue, Violet.
 
 <a id="gr-004"></a>
 ## GR-004 — Genesis River
@@ -225,11 +247,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Reclassify Blue; candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0373 — Genesis River.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0373 — Genesis River](NEW_OPERATIONS.md#aera-s-0373).
 
 **Reason:** The r07 author decision expressly places River within Blue Genesis Expression. Its ordinary realization is a maintained flowing Field, so the conventional Field rank remains 3. Fluidic describes its appearance without assigning it to Resolution.
 
 **Authority:** Author-decision affirmation of River as Blue Genesis Expression; r09 completeness reconciliation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0373 — Genesis River:** Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue, Violet. These are allowed basins, not mandatory six-basin occupancy; expressed colors follow the selected active basins.
 
 <a id="gr-005"></a>
 ## GR-005 — Genesis Constellation
@@ -238,11 +264,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Blue/composite review; selected behavior
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0333 — Genesis Constellation.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0333 — Genesis Constellation](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0333).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Latest Resolution architecture/ranking assignment supersedes stale Blue/composite routing only for this cataloguing scope; it does not add a new fundamental Transduction-domain count.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0333 — Genesis Constellation:** fixed; 5 required basins: Red, Yellow, Green, Blue, Violet.
 
 <a id="gr-006"></a>
 ## GR-006 — Genesis Veil
@@ -251,13 +281,19 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0002 — Genesis Plane; AERA-S-0373 — Genesis River.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0423 — Genesis Veil](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0423).
 
-**Reason:** Working composite application: Genesis River supplies the flowing expression and Genesis Plane supplies the boundary presentation. The source selects a flowing curtain, not optical concealment. Neither component alone is asserted to cover both properties.
+**Reason:** The author explicitly requires Genesis Veil as a separate named master row: a flowing energy curtain across a boundary, distinct from Optical Veiling. Resolution / Fluidic / rank 3 is its working classification. River supplies the inherited flowing-expression relationship and Plane the boundary-presentation relationship; these remain source relationships, not a requirement to union their recipes. Veil allows any nonempty subset of the six basins and is not constrained by the old Plane recipe.
 
-**Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
+**Authority:** Author-directed revised r10 Executable.md and changes.csv; supersedes prior basin assignments only in the stated scope.
 
-**Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+**Source relationship:** Explicit r10 named inclusion. Historical River/Plane application mapping is retained in r09_record_history and source_relationship_master_ids; it no longer replaces the Veil master identity.
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0423 — Genesis Veil:** Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue, Violet. These are allowed basins, not mandatory six-basin occupancy; expressed colors follow the selected active basins.
+
+**r09 mapping history (superseded only in the stated r10 scope):** Working composite application: Genesis River supplies the flowing expression and Genesis Plane supplies the boundary presentation. The source selects a flowing curtain, not optical concealment. Neither component alone is asserted to cover both properties.
 
 <a id="gr-007"></a>
 ## GR-007 — Genesis Arbor
@@ -266,11 +302,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0374 — Genesis Arbor.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0374 — Genesis Arbor](NEW_OPERATIONS.md#aera-s-0374).
 
 **Reason:** Multiple connected branches form a coordinated botanical organization. This does not automatically make a living tree or add healing, attacks, or energy sharing.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0374 — Genesis Arbor:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-008"></a>
 ## GR-008 — Genesis Spiral
@@ -279,13 +319,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** Expanding or contracting spiral geometry is a named Morphic configuration, not a second identity-preserving transformation operator.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-009"></a>
 ## GR-009 — Genesis Lattice
@@ -294,11 +338,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0375 — Genesis Lattice.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0375 — Genesis Lattice](NEW_OPERATIONS.md#aera-s-0375).
 
 **Reason:** A three-dimensional connected framework fits complex constructive organization. The definition does not promise an impenetrable barrier or any unselected effect for its cells.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0375 — Genesis Lattice:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="gr-010"></a>
 ## GR-010 — Genesis Cascade
@@ -307,11 +355,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0376 — Genesis Cascade.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0376 — Genesis Cascade](NEW_OPERATIONS.md#aera-s-0376).
 
 **Reason:** Coordinated distributed sequencing distinguishes the effect from a single emitted manifestation. It is not automatically the contact-explosive Garden cascade.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0376 — Genesis Cascade:** fixed; 4 required basins: Red, Yellow, Blue, Violet.
 
 <a id="gr-011"></a>
 ## GR-011 — Genesis Echo
@@ -320,11 +372,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0377 — Genesis Echo.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0377 — Genesis Echo](NEW_OPERATIONS.md#aera-s-0377).
 
 **Reason:** A coordinated repeated trajectory is the distinct function. This does not copy another practitioner, reproduce arbitrary magic, or create biological duplicates.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0377 — Genesis Echo:** fixed; 3 required basins: Red, Blue, Violet.
 
 <a id="gr-012"></a>
 ## GR-012 — Genesis Fractal
@@ -333,11 +389,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0378 — Genesis Fractal.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0378 — Genesis Fractal](NEW_OPERATIONS.md#aera-s-0378).
 
 **Reason:** Repeated structural reorganization across several scales supports a working rank of 4. The source describes recursive geometry, not an infinite supply or an infinite number of manifestations.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0378 — Genesis Fractal:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="gr-013"></a>
 ## GR-013 — Genesis Vortex
@@ -346,13 +406,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0373 — Genesis River.
+**Current disposition:** application. **Destination:** [AERA-S-0373 — Genesis River](NEW_OPERATIONS.md#aera-s-0373).
 
 **Reason:** Circulating flow is the Vortex application of the new River flowing-field entry. No suction, gravity manipulation or dimensional vortex is inferred.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0373 — Genesis River:** Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue, Violet. These are allowed basins, not mandatory six-basin occupancy; expressed colors follow the selected active basins.
 
 <a id="gr-014"></a>
 ## GR-014 — Genesis Convergence
@@ -367,6 +431,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-015"></a>
 ## GR-015 — Genesis Pulse
 
@@ -380,6 +448,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-016"></a>
 ## GR-016 — Genesis Chains
 
@@ -387,11 +459,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** alias. **Destination:** AERA-S-0006 — Genesis Arc.
+**Current disposition:** alias. **Destination:** [AERA-S-0006 — Genesis Arc](../SHAPINGS_MASTER.csv).
 
 **Reason:** Explicit r06 author decision folds Chains into the existing Genesis Arc.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0006 — Genesis Arc:** fixed; 3 required basins: Red, Yellow, Violet.
 
 <a id="gr-017"></a>
 ## GR-017 — Genesis Wings
@@ -400,13 +476,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0015 — Genesis Flight.
+**Current disposition:** application. **Destination:** [AERA-S-0015 — Genesis Flight](../SHAPINGS_MASTER.csv).
 
 **Reason:** Wing-like presentation remains a Genesis Flight application. It does not add a fifth fundamental flight operation.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0015 — Genesis Flight:** fixed; 5 required basins: Red, Yellow, Green, Blue, Violet.
 
 <a id="gr-018"></a>
 ## GR-018 — Genesis Bridge
@@ -415,13 +495,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0353 — Hard Light.
+**Current disposition:** application. **Destination:** [AERA-S-0353 — Hard Light](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0353).
 
 **Reason:** A supported bridge arrangement uses Hard Light's mechanically resistant Genesis structure. Bridge shape alone does not create a separate operation or conjure a manufactured object.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0353 — Hard Light:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="gr-019"></a>
 ## GR-019 — Genesis Stairway
@@ -436,6 +520,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-020"></a>
 ## GR-020 — Genesis Hands
 
@@ -443,13 +531,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0353 — Hard Light.
+**Current disposition:** application. **Destination:** [AERA-S-0353 — Hard Light](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0353).
 
 **Reason:** Hand-like interaction is a configured Hard Light structure. No independent animate hand, biological organ or additional shape-only Shaping is created.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0353 — Hard Light:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="gr-021"></a>
 ## GR-021 — Genesis Threads
@@ -458,11 +550,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0379 — Genesis Threads.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0379 — Genesis Threads](NEW_OPERATIONS.md#aera-s-0379).
 
 **Reason:** Controlled flexible structures fit Constructive rank 2. Cutting, biological stitching, energy conduction and restraint are not automatic additional functions.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0379 — Genesis Threads:** fixed; 3 required basins: Green, Blue, Violet.
 
 <a id="gr-022"></a>
 ## GR-022 — Genesis Cocoon
@@ -471,11 +567,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0380 — Genesis Cocoon.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0380 — Genesis Cocoon](NEW_OPERATIONS.md#aera-s-0380).
 
 **Reason:** A layered envelope has more organized internal structure than a single surface. It supplies no automatic regeneration, stasis, invulnerability or completed biological transformation.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0380 — Genesis Cocoon:** fixed; 4 required basins: Yellow, Green, Blue, Violet.
 
 <a id="gr-023"></a>
 ## GR-023 — Genesis Mirror
@@ -484,11 +584,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0381 — Genesis Mirror.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0381 — Genesis Mirror](NEW_OPERATIONS.md#aera-s-0381).
 
 **Reason:** The source selects redirection for Mirror, whereas INT-02 selects absorption and re-emission. Keep those functions distinct rather than silently equating their mechanisms.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0381 — Genesis Mirror:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="gr-024"></a>
 ## GR-024 — Genesis Motes (Swarm)
@@ -497,11 +601,19 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0334 — Genesis Motes.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0334 — Genesis Motes](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0334); [AERA-S-0422 — Genesis Swarm](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0422).
 
-**Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
+**Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Revised r10 explicitly adds Genesis Swarm as an independently searchable named master row sharing the complete caster-controlled Motes function and GR-024 provenance. No functional difference or second source record is invented.
 
-**Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+**Authority:** Author-directed revised r10 Executable.md and changes.csv; supersedes prior basin assignments only in the stated scope.
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0334 — Genesis Motes:** Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue, Violet. These are allowed basins, not mandatory six-basin occupancy; expressed colors follow the selected active basins.
+
+- **AERA-S-0422 — Genesis Swarm:** Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue, Violet. These are allowed basins, not mandatory six-basin occupancy; expressed colors follow the selected active basins.
+
+**r09 mapping history (superseded only in the stated r10 scope):** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 <a id="gr-025"></a>
 ## GR-025 — Genesis Tide
@@ -510,13 +622,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0373 — Genesis River.
+**Current disposition:** application. **Destination:** [AERA-S-0373 — Genesis River](NEW_OPERATIONS.md#aera-s-0373).
 
 **Reason:** Advancing and retreating flow is a Tide application of River. It does not control astronomical tides or grant another elemental discipline.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0373 — Genesis River:** Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue, Violet. These are allowed basins, not mandatory six-basin occupancy; expressed colors follow the selected active basins.
 
 <a id="gr-026"></a>
 ## GR-026 — Genesis Fountain
@@ -525,11 +641,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0382 — Genesis Fountain.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0382 — Genesis Fountain](NEW_OPERATIONS.md#aera-s-0382).
 
 **Reason:** The organized ascent-and-descent pattern is the retained function. It does not manufacture ordinary water or inherit restorative effects.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0382 — Genesis Fountain:** fixed; 4 required basins: Red, Yellow, Blue, Violet.
 
 <a id="gr-027"></a>
 ## GR-027 — Genesis Comet
@@ -538,13 +658,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0014 — Genesis Projectile.
+**Current disposition:** application. **Destination:** [AERA-S-0014 — Genesis Projectile](../SHAPINGS_MASTER.csv).
 
 **Reason:** A moving Genesis formation with a luminous tail is a Projectile presentation. Tail appearance supplies no distinct additional function.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0014 — Genesis Projectile:** fixed; 4 required basins: Red, Yellow, Blue, Violet.
 
 <a id="gr-028"></a>
 ## GR-028 — Genesis Aurora
@@ -553,13 +677,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** An evolving arrangement of suspended chromatic ribbons is retained as a Morphic presentation. It does not revive rejected Ribbon as an independent Shaping.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-029"></a>
 ## GR-029 — Genesis Halo
@@ -574,6 +702,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-030"></a>
 ## GR-030 — Genesis Rain
 
@@ -581,11 +713,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0383 — Genesis Rain.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0383 — Genesis Rain](NEW_OPERATIONS.md#aera-s-0383).
 
 **Reason:** Distributed precipitation fits rank 3. Rain remains distinct from the authored rank-5 orb Fall and from specialized restorative Healing Rain.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0383 — Genesis Rain:** fixed; 4 required basins: Red, Yellow, Blue, Violet.
 
 <a id="gr-031"></a>
 ## GR-031 — Genesis Garden
@@ -594,11 +730,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected behavior; mechanics open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0335 — Genesis Garden.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0335 — Genesis Garden](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0335).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0335 — Genesis Garden:** full-spectrum; 6 required basins: Red, Orange, Yellow, Green, Blue, Violet.
 
 <a id="gr-032"></a>
 ## GR-032 — Genesis Drift
@@ -613,6 +753,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-033"></a>
 ## GR-033 — Genesis Dew
 
@@ -620,13 +764,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0003 — Genesis Orb.
+**Current disposition:** application. **Destination:** [AERA-S-0003 — Genesis Orb](../SHAPINGS_MASTER.csv).
 
 **Reason:** Energy spheres deposited on vegetation are an Orb placement/accumulation application. No water production, biological nutrition or new harvesting law follows.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0003 — Genesis Orb:** fixed; 2 required basins: Red, Blue.
 
 <a id="gr-034"></a>
 ## GR-034 — Genesis Weave
@@ -635,11 +783,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0384 — Genesis Weave.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0384 — Genesis Weave](NEW_OPERATIONS.md#aera-s-0384).
 
 **Reason:** Coordinated assembly of strands is more than their individual existence. No manufactured garment, self-aware fabric or automatic enchantment is created by the definition.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0384 — Genesis Weave:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="gr-035"></a>
 ## GR-035 — Genesis Prism
@@ -648,11 +800,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0385 — Genesis Prism.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0385 — Genesis Prism](NEW_OPERATIONS.md#aera-s-0385).
 
 **Reason:** Chromatic separation is the retained source function, now specified as a bounded expression-level operation. This does not rewrite a White singularity, alter its basin positions, or claim unrestricted control of the entire Genesis Field.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0385 — Genesis Prism:** fixed; 5 required basins: Red, Orange, Yellow, Blue, Violet.
 
 <a id="gr-036"></a>
 ## GR-036 — Genesis Nebula
@@ -661,11 +817,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0386 — Genesis Nebula.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0386 — Genesis Nebula](NEW_OPERATIONS.md#aera-s-0386).
 
 **Reason:** Reorganization throughout a maintained volume supports rank 4. The source does not supply automatic concealment, movement obstruction, healing or biological intelligence.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0386 — Genesis Nebula:** fixed; 4 required basins: Orange, Green, Blue, Violet.
 
 <a id="gr-037"></a>
 ## GR-037 — Genesis Cradle
@@ -674,13 +834,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0380 — Genesis Cocoon.
+**Current disposition:** application. **Destination:** [AERA-S-0380 — Genesis Cocoon](NEW_OPERATIONS.md#aera-s-0380).
 
 **Reason:** Containing smaller manifestations is a Cradle application of the layered Genesis Cocoon envelope; no additional restorative or nurturing effect was selected.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0380 — Genesis Cocoon:** fixed; 4 required basins: Yellow, Green, Blue, Violet.
 
 <a id="gr-038"></a>
 ## GR-038 — Genesis Reflection
@@ -689,11 +853,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** alias. **Destination:** AERA-S-0345 — Reflection Shield.
+**Current disposition:** alias. **Destination:** [AERA-S-0345 — Reflection Shield](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0345).
 
 **Reason:** The old mirrored-geometry record is superseded by the functional Reflection record; do not count another Shaping.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0345 — Reflection Shield:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="gr-039"></a>
 ## GR-039 — Genesis Tapestry
@@ -702,13 +870,19 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0002 — Genesis Plane; AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0002 — Genesis Plane](../SHAPINGS_MASTER.csv); [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** Working composite application: a Plane supplies the patterned surface and Morphic supplies the evolution of its supported geometry. Artistic pattern does not establish a separate independent operator or revive rejected Canvas/Script identities.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0002 — Genesis Plane:** fixed; 2 required basins: Green, Blue.
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-040"></a>
 ## GR-040 — Genesis Migration
@@ -717,13 +891,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0393 — Genesis Collective.
+**Current disposition:** application. **Destination:** [AERA-S-0393 — Genesis Collective](NEW_OPERATIONS.md#aera-s-0393).
 
 **Reason:** Moving together is the Migration application of Genesis Collective. Coordination does not imply autonomous target acquisition or consciousness.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0393 — Genesis Collective:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="gr-041"></a>
 ## GR-041 — Genesis Crystallization
@@ -738,6 +916,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-042"></a>
 ## GR-042 — Genesis Serpent
 
@@ -750,6 +932,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 **Reason:** Serpent is only an animal-shaped geometry in the source. The prior exclusion of separate animal-shape identities remains in force; no independently selected Serpent function justifies a new operation.
 
 **Authority:** Prior explicit exclusion of separate animal-shape identities; retained as historical source evidence
+
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
 
 <a id="gr-043"></a>
 ## GR-043 — Genesis Pursuit
@@ -764,6 +950,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-044"></a>
 ## GR-044 — Genesis Interception
 
@@ -776,6 +966,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 **Reason:** Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
 
 <a id="gr-045"></a>
 ## GR-045 — Genesis Rebound
@@ -790,6 +984,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-046"></a>
 ## GR-046 — Genesis Suspension
 
@@ -797,13 +995,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0191 — Spatial Lock.
+**Current disposition:** application. **Destination:** [AERA-S-0191 — Spatial Lock](../SHAPINGS_MASTER.csv).
 
 **Reason:** Working application specification using the existing provisional Spatial Lock route: retain the position of an already supported Genesis expression relative to a selected local reference. The catalogue target does not itself prove this suspension mechanism. The mapping is a current technical proposal, not verified operator equivalence, arbitrary motion arrest or support of any physical load.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Provisional implementation mapping with explicit bounded suspension behavior; existing rank and basin set are inherited as working configuration, not a demonstrated mechanism
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0191 — Spatial Lock:** fixed; 4 required basins: Orange, Green, Blue, Violet.
 
 <a id="gr-047"></a>
 ## GR-047 — Genesis Replication
@@ -818,6 +1020,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-048"></a>
 ## GR-048 — Genesis Fusion
 
@@ -825,11 +1031,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0387 — Genesis Fusion.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0387 — Genesis Fusion](NEW_OPERATIONS.md#aera-s-0387).
 
 **Reason:** Combining maintained expressions is a structural transformation. Compatibility and the resulting identity must be specified; the name does not grant arbitrary transmutation, unlimited absorption, or synthesis of any requested effect.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0387 — Genesis Fusion:** fixed; 5 required basins: Red, Orange, Green, Blue, Violet.
 
 <a id="gr-049"></a>
 ## GR-049 — Genesis Division
@@ -838,11 +1048,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0388 — Genesis Division.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0388 — Genesis Division](NEW_OPERATIONS.md#aera-s-0388).
 
 **Reason:** Controlled partition of a manifestation is the retained geometric transformation. Division does not multiply matter, energy, resources or persons.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0388 — Genesis Division:** fixed; 3 required basins: Red, Blue, Violet.
 
 <a id="gr-050"></a>
 ## GR-050 — Genesis Morphic
@@ -851,11 +1065,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0336 — Genesis Morphic.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** R08 explicitly includes the identity-preserving geometry function as Genesis Morphic. The older candidate source status is historical; reproducible intrinsic item identities remain a separate question.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-051"></a>
 ## GR-051 — Genesis Restoration
@@ -870,6 +1088,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-052"></a>
 ## GR-052 — Genesis Sphere Within
 
@@ -877,7 +1099,7 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0003 — Genesis Orb; AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0003 — Genesis Orb](../SHAPINGS_MASTER.csv); [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** Working composite application: supported Genesis Orbs provide the nested nodes; Morphic accounts for evolving geometry; the Multiplicity pattern records simultaneous support. Every instance must remain supported. The Orb entry alone is not claimed to provide the full nested evolving arrangement.
 
@@ -887,6 +1109,12 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Modifier / application pattern:** GR-064; no independent operation count.
 
+**Current target basin requirements (r10):**
+
+- **AERA-S-0003 — Genesis Orb:** fixed; 2 required basins: Red, Blue.
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
+
 <a id="gr-053"></a>
 ## GR-053 — Genesis Möbius
 
@@ -894,13 +1122,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** The supplied circulating ribbon geometry is a Morphic presentation. No Möbius theorem, new spatial passage or special Black-realm power is inferred.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-054"></a>
 ## GR-054 — Genesis Knot
@@ -909,13 +1141,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** The selected knotted Genesis-manifold shape is a Morphic configuration. A knotted energy shape does not by itself change ambient space. The source reminder to reconcile Dimensional Geometry is retained: a future interpretation that changes spatial relationships would require its own supported implementation, and is not silently granted here.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-055"></a>
 ## GR-055 — Genesis Labyrinth
@@ -924,11 +1160,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0389 — Genesis Labyrinth.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0389 — Genesis Labyrinth](NEW_OPERATIONS.md#aera-s-0389).
 
 **Reason:** A reconfiguring boundary system fits rank 4. This is not mind manipulation, an infinite maze, a new dimension, or an automatic alteration of external space.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0389 — Genesis Labyrinth:** fixed; 5 required basins: Orange, Yellow, Green, Blue, Violet.
 
 <a id="gr-056"></a>
 ## GR-056 — Genesis Pendulum
@@ -943,6 +1183,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-057"></a>
 ## GR-057 — Genesis Shell
 
@@ -950,13 +1194,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0380 — Genesis Cocoon.
+**Current disposition:** application. **Destination:** [AERA-S-0380 — Genesis Cocoon](NEW_OPERATIONS.md#aera-s-0380).
 
 **Reason:** An enclosing outer geometry is a Shell application of Genesis Cocoon. The single-versus-layered presentation does not by itself add a new function.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0380 — Genesis Cocoon:** fixed; 4 required basins: Yellow, Green, Blue, Violet.
 
 <a id="gr-058"></a>
 ## GR-058 — Genesis Interlace
@@ -971,6 +1219,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-059"></a>
 ## GR-059 — Genesis Inversion
 
@@ -978,13 +1230,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** Inward/outward reorganization is a Morphic transformation configuration, not Chirality inversion or unmaking.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-060"></a>
 ## GR-060 — Genesis Resonant Array
@@ -993,11 +1249,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0390 — Genesis Resonant Array.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0390 — Genesis Resonant Array](NEW_OPERATIONS.md#aera-s-0390).
 
 **Reason:** Coordinated nodes fit Relational rank 3. This is a structural oscillation pattern, not an alias for the named Resonance personal-augmentation composite and not new Chirality use.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0390 — Genesis Resonant Array:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="gr-061"></a>
 ## GR-061 — Genesis Unfolding
@@ -1006,13 +1266,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** Unfolding is the compact-to-expanded application of Genesis Morphic. The named operation remains searchable without duplicating the same identity-preserving function.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-062"></a>
 ## GR-062 — Genesis Sculpting
@@ -1021,13 +1285,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** Shaping the geometry of an existing expression is the supplied Morphic function; the abstract action of sculpting is not another independent spell.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-063"></a>
 ## GR-063 — Genesis Animation
@@ -1036,11 +1304,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0391 — Genesis Animation.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0391 — Genesis Animation](NEW_OPERATIONS.md#aera-s-0391).
 
 **Reason:** Organized moving structure fits rank 3. The scope is the manifested Genesis structure, not a general power to animate arbitrary corpses, objects or people.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0391 — Genesis Animation:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="gr-064"></a>
 ## GR-064 — Genesis Multiplicity
@@ -1055,6 +1327,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Current working modifier/application classification of the retained function; not an independent Shaping, rank or recipe
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-065"></a>
 ## GR-065 — Genesis Assimilation
 
@@ -1062,13 +1338,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0387 — Genesis Fusion.
+**Current disposition:** application. **Destination:** [AERA-S-0387 — Genesis Fusion](NEW_OPERATIONS.md#aera-s-0387).
 
 **Reason:** Incorporating a compatible expression into a maintained host is an Assimilation application of Genesis Fusion. This mapping is limited to the supplied combination function; it grants neither universal absorption nor biological assimilation.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0387 — Genesis Fusion:** fixed; 5 required basins: Red, Orange, Green, Blue, Violet.
 
 <a id="gr-066"></a>
 ## GR-066 — Genesis Differentiation
@@ -1077,11 +1357,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0392 — Genesis Differentiation.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0392 — Genesis Differentiation](NEW_OPERATIONS.md#aera-s-0392).
 
 **Reason:** Regional differentiation is a structural transformation beyond changing an outline. Each property must itself be admissible; the function is not permission to assign any imagined property without limits.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0392 — Genesis Differentiation:** fixed; 5 required basins: Orange, Yellow, Green, Blue, Violet.
 
 <a id="gr-067"></a>
 ## GR-067 — Genesis Continuity
@@ -1090,13 +1374,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** Preserving function through geometry change is already part of the identity-preserving Morphic definition.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-068"></a>
 ## GR-068 — Genesis Reconstitution
@@ -1111,6 +1399,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-069"></a>
 ## GR-069 — Genesis Living Art
 
@@ -1118,13 +1410,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** application. **Destination:** AERA-S-0336 — Genesis Morphic.
+**Current disposition:** application. **Destination:** [AERA-S-0336 — Genesis Morphic](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0336).
 
 **Reason:** Evolving artistic geometry is a Morphic presentation, not a new operator or an alteration of the separate Living Art prophecy.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0336 — Genesis Morphic:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-070"></a>
 ## GR-070 — Genesis Collective
@@ -1133,11 +1429,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Workshop candidate
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0393 — Genesis Collective.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0393 — Genesis Collective](NEW_OPERATIONS.md#aera-s-0393).
 
 **Reason:** Coordinated distributed organization fits Collective rank 3. It does not create minds, promise automatic targeting, or copy the specific damaging links of Constellation.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0393 — Genesis Collective:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="gr-071"></a>
 ## GR-071 — Genesis Realization
@@ -1152,6 +1452,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr-072"></a>
 ## GR-072 — Illusion
 
@@ -1159,11 +1463,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0337 — Illusion.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0337 — Illusion](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0337).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0337 — Illusion:** fixed; 2 required basins: Green, Blue.
 
 <a id="gr-073"></a>
 ## GR-073 — Mirage
@@ -1172,11 +1480,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0338 — Mirage.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0338 — Mirage](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0338).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0338 — Mirage:** fixed; 4 required basins: Orange, Green, Blue, Violet.
 
 <a id="gr-074"></a>
 ## GR-074 — Clone
@@ -1185,13 +1497,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Research
 
-**Current disposition:** application. **Destination:** AERA-S-0337 — Illusion.
+**Current disposition:** application. **Destination:** [AERA-S-0337 — Illusion](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0337).
 
 **Reason:** The supplied nonphysical duplicate is an Illusion application. Physical interaction, independent consciousness and copying another being's magic remain unselected extensions.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0337 — Illusion:** fixed; 2 required basins: Green, Blue.
 
 <a id="gr-075"></a>
 ## GR-075 — Afterimage
@@ -1200,11 +1516,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0339 — Afterimage.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0339 — Afterimage](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0339).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0339 — Afterimage:** fixed; 2 required basins: Green, Blue.
 
 <a id="gr-076"></a>
 ## GR-076 — Veiling
@@ -1213,11 +1533,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0340 — Veiling.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0340 — Veiling](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0340).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0340 — Veiling:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-077"></a>
 ## GR-077 — Invisibility
@@ -1226,11 +1550,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0341 — Invisibility.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0341 — Invisibility](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0341).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability. Keep accepted Invisibility distinct as whole-subject dynamic concealment, with Veiling as a surface-specific technique. This is a working functional distinction, not a mathematical proof of separate operators.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0341 — Invisibility:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="gr-078"></a>
 ## GR-078 — Disguise
@@ -1239,11 +1567,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0342 — Disguise.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0342 — Disguise](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0342).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0342 — Disguise:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="gr-079"></a>
 ## GR-079 — Genesis Pillar
@@ -1252,13 +1584,17 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Research
 
-**Current disposition:** application. **Destination:** AERA-S-0013 — Genesis Beam.
+**Current disposition:** application. **Destination:** [AERA-S-0013 — Genesis Beam](../SHAPINGS_MASTER.csv).
 
 **Reason:** The supplied vertical energy projection is retained as a directional Genesis Beam application. A mechanically supporting column would instead use Hard Light; the name alone does not establish a separate pillar operation.
 
 **Authority:** Current functional reconciliation of retained source; source wording preserved; no claim of a separately author-locked synonym
 
 **Application boundary:** Scoped application or functional consolidation; not necessarily an identical operator in every possible interpretation
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0013 — Genesis Beam:** fixed; 2 required basins: Yellow, Green.
 
 <a id="gr-080"></a>
 ## GR-080 — Saturation
@@ -1267,11 +1603,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected direction; interception stage open
 
-**Current disposition:** alias. **Destination:** AERA-S-0355 — Genesis Butterflies.
+**Current disposition:** alias. **Destination:** [AERA-S-0355 — Genesis Butterflies](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0355).
 
-**Reason:** Saturation is the collective accumulation/absorption application of Genesis Butterflies, not another independent Shaping.
+**Reason:** Saturation is the collective accumulation/absorption application of Genesis Butterflies, not another independent Shaping. The Butterflies target configuration is now dynamic 1–6; this inheritance creates no additional master row.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0355 — Genesis Butterflies:** Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue, Violet. These are allowed basins, not mandatory six-basin occupancy; expressed colors follow the selected active basins.
 
 <a id="gr-081"></a>
 ## GR-081 — Entanglement
@@ -1280,11 +1620,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected consolidation
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0343 — Entanglement.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0343 — Entanglement](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0343).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0343 — Entanglement:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="gr-082"></a>
 ## GR-082 — Genesis Imprisonment
@@ -1293,11 +1637,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Research
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0394 — Genesis Imprisonment.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0394 — Genesis Imprisonment](NEW_OPERATIONS.md#aera-s-0394).
 
 **Reason:** The r07 decisions distinguish an enclosure from movement restraint. Rank 4 classifies the maintained containment function; it does not make the enclosure inescapable or a new pocket dimension.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0394 — Genesis Imprisonment:** fixed; 5 required basins: Orange, Yellow, Green, Blue, Violet.
 
 <a id="gr-083"></a>
 ## GR-083 — Genesis Silence
@@ -1306,11 +1654,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Research
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0395 — Genesis Silence.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0395 — Genesis Silence](NEW_OPERATIONS.md#aera-s-0395).
 
 **Reason:** Sustained acoustic attenuation fits a functional volume at rank 3. It is distinct from field-access Suppression, mind effects, invisibility and a guarantee that every sound vanishes.
 
 **Authority:** Retained named function and/or adopted architecture example; current completeness instruction authorizes this working editorial entry
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0395 — Genesis Silence:** fixed; 3 required basins: Orange, Green, Violet.
 
 <a id="gr-084"></a>
 ## GR-084 — Genesis Meteor
@@ -1319,11 +1671,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author example
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0396 — Genesis Meteor.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0396 — Genesis Meteor](NEW_OPERATIONS.md#aera-s-0396).
 
 **Reason:** Retain the author-example identity as a specialized coherent descent under the completeness instruction. Rank 4 is a working placement, not a claim of celestial mass, a specified blast radius, or an author-locked impact law.
 
 **Authority:** Retained author example; current completeness instruction selects a bounded working definition
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0396 — Genesis Meteor:** fixed; 4 required basins: Red, Yellow, Blue, Violet.
 
 <a id="gr-085"></a>
 ## GR-085 — Genesis Fireball
@@ -1338,6 +1694,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="int-01"></a>
 ## INT-01 — Genesis Dispel
 
@@ -1345,11 +1705,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected direction; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0344 — Genesis Dispel.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0344 — Genesis Dispel](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0344).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0344 — Genesis Dispel:** fixed; 4 required basins: Red, Yellow, Blue, Violet.
 
 <a id="int-02"></a>
 ## INT-02 — Genesis Reflection
@@ -1358,11 +1722,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected direction; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0345 — Reflection Shield.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0345 — Reflection Shield](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0345).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0345 — Reflection Shield:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="int-03"></a>
 ## INT-03 — Genesis Drain
@@ -1371,11 +1739,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected direction; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0346 — Genesis Drain.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0346 — Genesis Drain](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0346).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0346 — Genesis Drain:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="int-04"></a>
 ## INT-04 — Genesis Suppression
@@ -1384,11 +1756,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected direction; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0347 — Genesis Suppression.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0347 — Genesis Suppression](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0347).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0347 — Genesis Suppression:** fixed; 5 required basins: Orange, Yellow, Green, Blue, Violet.
 
 <a id="int-05"></a>
 ## INT-05 — Genesis Rupture
@@ -1397,11 +1773,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-selected direction; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0348 — Genesis Rupture.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0348 — Genesis Rupture](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0348).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0348 — Genesis Rupture:** fixed; 4 required basins: Red, Yellow, Blue, Violet.
 
 <a id="mod-01"></a>
 ## MOD-01 — Pursuit
@@ -1416,6 +1796,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="mod-02"></a>
 ## MOD-02 — Reconstitution
 
@@ -1428,6 +1812,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 **Reason:** Retain modifier status; no independent rank, basin set, master count or automatic rank surcharge.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
 
 <a id="mod-03"></a>
 ## MOD-03 — Rupture
@@ -1442,6 +1830,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="mod-04"></a>
 ## MOD-04 — Propagation
 
@@ -1455,6 +1847,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr7-001"></a>
 ## GR7-001 — Black Flame
 
@@ -1462,11 +1858,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected concept
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0349 — Black Flame.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0349 — Black Flame](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0349).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0349 — Black Flame:** fixed; 3 required basins: Red, Orange, Violet.
 
 <a id="gr7-002"></a>
 ## GR7-002 — Frostfire
@@ -1475,11 +1875,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected concept; thermal accounting open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0350 — Frostfire.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0350 — Frostfire](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0350).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0350 — Frostfire:** fixed; 3 required basins: Red, Yellow, Blue.
 
 <a id="gr7-003"></a>
 ## GR7-003 — Dreamfire
@@ -1488,11 +1892,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected candidate; may remain portal-only
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0351 — Dreamfire.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0351 — Dreamfire](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0351).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0351 — Dreamfire:** fixed; 5 required basins: Red, Orange, Green, Blue, Violet.
 
 <a id="gr7-004"></a>
 ## GR7-004 — Mirrorwalk
@@ -1501,11 +1909,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected concept
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0352 — Mirrorwalk.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0352 — Mirrorwalk](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0352).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0352 — Mirrorwalk:** fixed; 4 required basins: Red, Green, Blue, Violet.
 
 <a id="gr7-005"></a>
 ## GR7-005 — Hard Light
@@ -1514,11 +1926,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected candidate; distinct mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0353 — Hard Light.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0353 — Hard Light](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0353).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0353 — Hard Light:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="gr7-006"></a>
 ## GR7-006 — Solid Mist
@@ -1527,11 +1943,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected concept
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0354 — Solid Mist.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0354 — Solid Mist](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0354).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0354 — Solid Mist:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="gr7-007"></a>
 ## GR7-007 — Genesis Butterflies
@@ -1540,11 +1960,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected; replaces Moths; target acquisition open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0355 — Genesis Butterflies.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0355 — Genesis Butterflies](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0355).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0355 — Genesis Butterflies:** Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue, Violet. These are allowed basins, not mandatory six-basin occupancy; expressed colors follow the selected active basins.
 
 <a id="gr7-008"></a>
 ## GR7-008 — Withering
@@ -1553,11 +1977,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected direction
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0356 — Withering.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0356 — Withering](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0356).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0356 — Withering:** fixed; 4 required basins: Red, Yellow, Blue, Violet.
 
 <a id="gr7-009"></a>
 ## GR7-009 — Ravenous Flame
@@ -1566,11 +1994,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected concept
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0357 — Ravenous Flame.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0357 — Ravenous Flame](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0357).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0357 — Ravenous Flame:** fixed; 5 required basins: Red, Orange, Yellow, Green, Blue.
 
 <a id="gr7-010"></a>
 ## GR7-010 — Briar
@@ -1579,11 +2011,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Retained for research
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0397 — Briar.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0397 — Briar](NEW_OPERATIONS.md#aera-s-0397).
 
 **Reason:** The user expressed interest and deferred detailed Briar work; the current completeness instruction supplies this working retained function. Multiple coordinated growths fit rank 3 without claiming prior individual rank approval.
 
 **Authority:** Earlier author interest with detail deferred; working editorial realization under current completeness instruction
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0397 — Briar:** fixed; 4 required basins: Orange, Green, Blue, Violet.
 
 <a id="gr7-011"></a>
 ## GR7-011 — Fracture
@@ -1592,11 +2028,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Retained for research
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0398 — Fracture.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0398 — Fracture](NEW_OPERATIONS.md#aera-s-0398).
 
 **Reason:** The user identified Fracture as interesting; the current completeness instruction now records a bounded working function and rank. It remains distinct from universal unmaking and does not relabel Orange Decoherence as Resolution.
 
 **Authority:** Earlier author interest; working editorial realization under current completeness instruction
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0398 — Fracture:** fixed; 2 required basins: Red, Violet.
 
 <a id="gr7-012"></a>
 ## GR7-012 — Liquid Aegis
@@ -1605,11 +2045,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected concept
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0358 — Liquid Aegis.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0358 — Liquid Aegis](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0358).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0358 — Liquid Aegis:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="gr7-013"></a>
 ## GR7-013 — Aegis Garden
@@ -1618,11 +2062,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Selected concept
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0359 — Aegis Garden.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0359 — Aegis Garden](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0359).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0359 — Aegis Garden:** full-spectrum; 6 required basins: Red, Orange, Yellow, Green, Blue, Violet.
 
 <a id="gr7-014"></a>
 ## GR7-014 — Eruption Garden
@@ -1631,11 +2079,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Alias/variant of GR-031; not new count
 
-**Current disposition:** alias. **Destination:** AERA-S-0335 — Genesis Garden.
+**Current disposition:** alias. **Destination:** [AERA-S-0335 — Genesis Garden](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0335).
 
-**Reason:** Eruption Garden names the existing contact-triggered Garden cascade.
+**Reason:** Eruption Garden names the existing contact-triggered Garden cascade. The Genesis Garden target requires all six basins; the alias creates no additional master row.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0335 — Genesis Garden:** full-spectrum; 6 required basins: Red, Orange, Yellow, Green, Blue, Violet.
 
 <a id="gr7-015"></a>
 ## GR7-015 — Living Shadow
@@ -1650,6 +2102,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr7-016"></a>
 ## GR7-016 — Petrification
 
@@ -1657,11 +2113,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Alias GR-081
 
-**Current disposition:** alias. **Destination:** AERA-S-0343 — Entanglement.
+**Current disposition:** alias. **Destination:** [AERA-S-0343 — Entanglement](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0343).
 
 **Reason:** Petrification names the accepted movement restraint of Entanglement; it does not turn tissue to stone.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0343 — Entanglement:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="gr7-017"></a>
 ## GR7-017 — Genesis Moths
@@ -1670,11 +2130,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Retired alias GR7-007
 
-**Current disposition:** alias. **Destination:** AERA-S-0355 — Genesis Butterflies.
+**Current disposition:** alias. **Destination:** [AERA-S-0355 — Genesis Butterflies](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0355).
 
-**Reason:** The retired Moths term is retained only as a source crosswalk to Genesis Butterflies.
+**Reason:** The retired Moths term is retained only as a source crosswalk to Genesis Butterflies. The Butterflies target configuration is now dynamic 1–6; this inheritance creates no additional master row.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0355 — Genesis Butterflies:** Dynamic 1–6; any nonempty subset of Red, Orange, Yellow, Green, Blue, Violet. These are allowed basins, not mandatory six-basin occupancy; expressed colors follow the selected active basins.
 
 <a id="gr7-018"></a>
 ## GR7-018 — Glassfire
@@ -1689,6 +2153,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Explicit earlier unreviewed or set-aside decision preserved under the current correction
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="gr7-019"></a>
 ## GR7-019 — Phantom Frost
 
@@ -1701,6 +2169,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 **Reason:** Preserved only as rejected historical source evidence. It is not an active candidate or master-catalogue addition.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
 
 <a id="gr7-020"></a>
 ## GR7-020 — Liquid Flame
@@ -1715,6 +2187,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Explicit earlier unreviewed or set-aside decision preserved under the current correction
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="rh-001"></a>
 ## RH-001 — Mend
 
@@ -1722,11 +2198,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0360 — Mend.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0360 — Mend](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0360).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0360 — Mend:** fixed; 2 required basins: Orange, Green.
 
 <a id="rh-002"></a>
 ## RH-002 — Renewal
@@ -1735,11 +2215,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0361 — Renewal.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0361 — Renewal](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0361).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0361 — Renewal:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="rh-003"></a>
 ## RH-003 — Rejuvenation
@@ -1748,11 +2232,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0362 — Rejuvenation.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0362 — Rejuvenation](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0362).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0362 — Rejuvenation:** fixed; 3 required basins: Yellow, Blue, Violet.
 
 <a id="rh-004"></a>
 ## RH-004 — Regrowth
@@ -1761,11 +2249,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0363 — Regrowth.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0363 — Regrowth](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0363).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0363 — Regrowth:** fixed; 5 required basins: Red, Yellow, Green, Blue, Violet.
 
 <a id="rh-005"></a>
 ## RH-005 — Scarless
@@ -1774,11 +2266,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0364 — Scarless.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0364 — Scarless](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0364).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0364 — Scarless:** fixed; 3 required basins: Yellow, Blue, Violet.
 
 <a id="rh-006"></a>
 ## RH-006 — Purification
@@ -1787,11 +2283,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0365 — Purification.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0365 — Purification](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0365).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0365 — Purification:** fixed; 3 required basins: Yellow, Blue, Violet.
 
 <a id="rh-007"></a>
 ## RH-007 — Restorative Stasis
@@ -1800,11 +2300,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0366 — Restorative Stasis.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0366 — Restorative Stasis](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0366).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0366 — Restorative Stasis:** fixed; 4 required basins: Orange, Yellow, Green, Blue.
 
 <a id="rh-008"></a>
 ## RH-008 — Healing Bloom
@@ -1813,11 +2317,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0367 — Healing Bloom.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0367 — Healing Bloom](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0367).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0367 — Healing Bloom:** fixed; 3 required basins: Orange, Green, Blue.
 
 <a id="rh-009"></a>
 ## RH-009 — Healing Mist
@@ -1826,11 +2334,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0368 — Healing Mist.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0368 — Healing Mist](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0368).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0368 — Healing Mist:** fixed; 3 required basins: Red, Green, Blue.
 
 <a id="rh-010"></a>
 ## RH-010 — Healing Rain
@@ -1839,11 +2351,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0369 — Healing Rain.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0369 — Healing Rain](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0369).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0369 — Healing Rain:** fixed; 5 required basins: Red, Yellow, Green, Blue, Violet.
 
 <a id="rh-011"></a>
 ## RH-011 — Healing Spring
@@ -1852,11 +2368,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0370 — Healing Spring.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0370 — Healing Spring](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0370).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0370 — Healing Spring:** fixed; 3 required basins: Red, Green, Blue.
 
 <a id="rh-012"></a>
 ## RH-012 — Restoration Garden
@@ -1865,11 +2385,15 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Historical status:** Author-reviewed concept; mechanism open
 
-**Current disposition:** canonical_shaping. **Destination:** AERA-S-0371 — Restoration Garden.
+**Current disposition:** canonical_shaping. **Destination:** [AERA-S-0371 — Restoration Garden](../RESOLUTION/RANKED_SHAPINGS.md#aera-s-0371).
 
 **Reason:** Accepted function is canonical. The r08 rank and architecture assignment does not grant human mastery or manufacturing capability.
 
 **Authority:** Retained r08 disposition; the correction does not reinterpret this existing decision
+
+**Current target basin requirements (r10):**
+
+- **AERA-S-0371 — Restoration Garden:** full-spectrum; 6 required basins: Red, Orange, Yellow, Green, Blue, Violet.
 
 <a id="rh-013"></a>
 ## RH-013 — Blood Restoration
@@ -1884,6 +2408,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Explicit earlier unreviewed or set-aside decision preserved under the current correction
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="rh-014"></a>
 ## RH-014 — Nerve Restoration
 
@@ -1896,6 +2424,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 **Reason:** The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.
 
 **Authority:** Explicit earlier unreviewed or set-aside decision preserved under the current correction
+
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
 
 <a id="rh-015"></a>
 ## RH-015 — Resuscitation
@@ -1910,6 +2442,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Explicit earlier unreviewed or set-aside decision preserved under the current correction
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="rh-016"></a>
 ## RH-016 — Disease Purification
 
@@ -1922,6 +2458,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 **Reason:** The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.
 
 **Authority:** Explicit earlier unreviewed or set-aside decision preserved under the current correction
+
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
 
 <a id="rh-017"></a>
 ## RH-017 — Hemostasis
@@ -1936,6 +2476,10 @@ Applications are bounded uses or consolidations, not automatically formal synony
 
 **Authority:** Explicit earlier unreviewed or set-aside decision preserved under the current correction
 
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.
+
 <a id="rh-018"></a>
 ## RH-018 — Organ Restoration
 
@@ -1948,3 +2492,7 @@ Applications are bounded uses or consolidations, not automatically formal synony
 **Reason:** The r07 author decision expressly identifies the six RH-013–RH-018 healing extensions as unapproved. No later specific selection is present.
 
 **Authority:** Explicit earlier unreviewed or set-aside decision preserved under the current correction
+
+**Current target basin requirements (r10):**
+
+No independent basin assignment. No aggregate recipe is invented for an ordinary process, modifier or system.

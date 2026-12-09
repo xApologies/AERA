@@ -1,14 +1,14 @@
 {
-  "revision": "r09",
-  "prepared_date": "2026-12-08",
+  "revision": "r10",
+  "prepared_date": "2026-12-09",
   "repository": "xApologies/AERA",
-  "baseline_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
-  "baseline_master_rows": 371,
-  "baseline_master_sha256": "6db68d9baa09d76c614acfe304e85fa9ff5be770b2ed3a852bb0eb83418eae0c",
-  "master_rows_added": 50,
-  "master_rows_after": 421,
+  "baseline_commit": "d8c89eeac26f6f73553c77367f52607a70ef5ef0",
+  "baseline_master_rows": 421,
+  "baseline_master_sha256": "4341a5af3b52bc5f55b732ec7d5d4f58a355b7eee76bacb24df5ca7ca0d6e942",
+  "master_rows_added": 2,
+  "master_rows_after": 423,
   "master_kinds_after": {
-    "Individual": 311,
+    "Individual": 313,
     "Summon": 106,
     "Prime": 4
   },
@@ -21,19 +21,19 @@
     "Chirality": 11,
     "Resonance": 1,
     "Summoning": 110,
-    "Resolution": 92
+    "Resolution": 94
   },
-  "expected_master_sha256_after": "4341a5af3b52bc5f55b732ec7d5d4f58a355b7eee76bacb24df5ca7ca0d6e942",
-  "new_named_operations": 27,
-  "new_biological_operations": 23,
+  "expected_master_sha256_after": "4883f5ad5f81cf7918916815de49ca274ce4b720b97eae4acad64bd18c456c6a",
+  "new_named_operations": 2,
+  "new_biological_operations": 0,
   "existing_r08_additions_preserved": 43,
-  "resolution_operations_after": 92,
+  "resolution_operations_after": 94,
   "resolution_architecture_families": 12,
   "resolution_architecture_rank_steps": 60,
   "named_source_records": 134,
   "named_source_dispositions": {
-    "canonical_shaping": 70,
-    "application": 26,
+    "canonical_shaping": 71,
+    "application": 25,
     "modifier": 12,
     "alias": 9,
     "rejected": 7,
@@ -70,8 +70,120 @@
   "historical_master_counts": {
     "before_r08": 328,
     "after_r08": 371,
-    "superseded_legacy_master": 1245
+    "superseded_legacy_master": 1245,
+    "after_r09": 421
   },
   "counts_are_computed_from_records": true,
-  "remote_repository_modified_by_package_creation": false
+  "remote_repository_modified_by_package_creation": false,
+  "current_revision": "r10",
+  "new_distinct_function_groups": 1,
+  "canonical_named_source_records": 71,
+  "canonical_named_source_master_destinations": 72,
+  "canonical_named_source_function_groups": 71,
+  "basin_mode_counts": {
+    "fixed": 408,
+    "full-spectrum": 9,
+    "dynamic": 6
+  },
+  "named_master_row_count": 423,
+  "distinct_function_groups_after": 422,
+  "explicit_shared_function_groups": [
+    {
+      "source_id": "GR-024",
+      "master_ids": [
+        "AERA-S-0334",
+        "AERA-S-0422"
+      ],
+      "distinct_function_count": 1,
+      "basis": "Explicit revised r10 author instruction"
+    }
+  ],
+  "functional_count_scope": "Only the explicitly author-established Motes/Swarm pair is counted once; no other equivalence is inferred.",
+  "r09_history": {
+    "revision": "r09",
+    "prepared_date": "2026-12-08",
+    "repository": "xApologies/AERA",
+    "baseline_commit": "b29c108daa843fdf74b39cb8d5576eaf30ed7998",
+    "baseline_master_rows": 371,
+    "baseline_master_sha256": "6db68d9baa09d76c614acfe304e85fa9ff5be770b2ed3a852bb0eb83418eae0c",
+    "master_rows_added": 50,
+    "master_rows_after": 421,
+    "master_kinds_after": {
+      "Individual": 311,
+      "Summon": 106,
+      "Prime": 4
+    },
+    "master_disciplines_after": {
+      "Genesis Expression": 16,
+      "Elemental Transduction": 170,
+      "Dimensional Geometry": 11,
+      "Coherence": 5,
+      "Decoherence": 5,
+      "Chirality": 11,
+      "Resonance": 1,
+      "Summoning": 110,
+      "Resolution": 92
+    },
+    "expected_master_sha256_after": "4341a5af3b52bc5f55b732ec7d5d4f58a355b7eee76bacb24df5ca7ca0d6e942",
+    "new_named_operations": 27,
+    "new_biological_operations": 23,
+    "existing_r08_additions_preserved": 43,
+    "resolution_operations_after": 92,
+    "resolution_architecture_families": 12,
+    "resolution_architecture_rank_steps": 60,
+    "named_source_records": 134,
+    "named_source_dispositions": {
+      "canonical_shaping": 70,
+      "application": 26,
+      "modifier": 12,
+      "alias": 9,
+      "rejected": 7,
+      "non_shaping_system": 2,
+      "explicitly_deferred": 8
+    },
+    "approved_organism_profiles": 97,
+    "flora_profiles": 48,
+    "fauna_profiles": 49,
+    "organism_profiles_with_catalogue_links": 94,
+    "organism_dispositions": {
+      "new_shaping": 79,
+      "existing_shaping_application": 15,
+      "biological_process": 3
+    },
+    "ordinary_biological_process_ids": [
+      "FA-041",
+      "FA-047",
+      "FA-048"
+    ],
+    "explicitly_deferred_named_ids": [
+      "GR7-018",
+      "GR7-020",
+      "RH-013",
+      "RH-014",
+      "RH-015",
+      "RH-016",
+      "RH-017",
+      "RH-018"
+    ],
+    "provisional_magical_identity_records": 130,
+    "later_unapproved_name_only_queue": 20,
+    "unapproved_records_are_not_additions": true,
+    "historical_master_counts": {
+      "before_r08": 328,
+      "after_r08": 371,
+      "superseded_legacy_master": 1245
+    },
+    "counts_are_computed_from_records": true,
+    "remote_repository_modified_by_package_creation": false
+  },
+  "source_record_fields_preserved": [
+    "id",
+    "name",
+    "description",
+    "status",
+    "r06_record",
+    "r07_integration_history",
+    "r08_disposition_record",
+    "r09_record_history"
+  ]
 }

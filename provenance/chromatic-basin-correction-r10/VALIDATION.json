@@ -1,0 +1,21 @@
+{
+  "revision": "r10 revised",
+  "baseline": "d8c89eeac26f6f73553c77367f52607a70ef5ef0",
+  "mode": "working_tree",
+  "result": "PASS",
+  "checks_run": 5314,
+  "failed_checks": [],
+  "named_rows": 423,
+  "declared_function_groups_after_shared_Motes_Swarm_pair": 422,
+  "kinds": {
+    "Individual": 313,
+    "Summon": 106,
+    "Prime": 4
+  },
+  "basin_modes": {
+    "fixed": 408,
+    "full-spectrum": 9,
+    "dynamic": 6
+  },
+  "scope": "Actual schema, all dynamic subsets, source preservation and consumer coverage; not engineering closure or publication proof"
+}

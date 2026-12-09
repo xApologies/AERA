@@ -1,0 +1,12 @@
+id,name,basin_mode,basin_min,basin_max,basins
+AERA-S-0329,Genesis Fall,dynamic,1,6,Red;Orange;Yellow;Green;Blue;Violet
+AERA-S-0335,Genesis Garden,full-spectrum,6,6,Red;Orange;Yellow;Green;Blue;Violet
+AERA-S-0359,Aegis Garden,full-spectrum,6,6,Red;Orange;Yellow;Green;Blue;Violet
+AERA-S-0371,Restoration Garden,full-spectrum,6,6,Red;Orange;Yellow;Green;Blue;Violet
+AERA-S-0372,Genesis Bloom,full-spectrum,6,6,Red;Orange;Yellow;Green;Blue;Violet
+AERA-S-0332,Genesis Bloom — Eruption,full-spectrum,6,6,Red;Orange;Yellow;Green;Blue;Violet
+AERA-S-0334,Genesis Motes,dynamic,1,6,Red;Orange;Yellow;Green;Blue;Violet
+AERA-S-0355,Genesis Butterflies,dynamic,1,6,Red;Orange;Yellow;Green;Blue;Violet
+AERA-S-0373,Genesis River,dynamic,1,6,Red;Orange;Yellow;Green;Blue;Violet
+NEW,Genesis Swarm,dynamic,1,6,Red;Orange;Yellow;Green;Blue;Violet
+NEW,Genesis Veil,dynamic,1,6,Red;Orange;Yellow;Green;Blue;Violet

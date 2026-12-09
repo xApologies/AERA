@@ -28,3 +28,6 @@ L1/SHAPINGS/RESOLUTION/data/** -text -whitespace
 
 # Preserve exact r09 completion-source records.
 provenance/black-realm-compendium-r09/sources/** -text -whitespace
+
+# Preserve exact revised r10 author source bytes.
+provenance/chromatic-basin-correction-r10/sources/** -text -whitespace
